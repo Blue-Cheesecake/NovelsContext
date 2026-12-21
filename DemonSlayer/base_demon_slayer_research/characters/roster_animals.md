@@ -1,0 +1,49 @@
+# Birds, animal companions and animal-shaped constructs
+
+**Scope** • Manga C001–C205, named anime couriers and reported supplemental profiles. A bird’s regular partner does not prove who carried any particular uncredited message.
+
+[Roster and aliases](roster.md) · [R sources](../evidence/roster.md) · [Scene chronology](../03_story_progression.md) · [Research index](../00_start_here.md)
+
+The last column gives a recognition or disclosure window. An R key records the actual page consulted. Event summaries and chapter placements are indirect unless a source explicitly covers the scene. Supplementary names are not automatically known in dialogue. Japanese includes descriptive role labels when no name is given. A dash means no personal spelling established.
+
+## Kasugai couriers
+
+| ID | English lookup | Japanese | Alternate forms and cues | Identity, change and scene limits | Locators and sources |
+| --- | --- | --- | --- | --- | --- |
+| P300 | <a id="p300"></a>**Matsuemon Tennoji** | 天王寺松衛門 | Tennōji Matsuemon, 天王寺松右衛門, Tanjiro’s Kasugai crow | Blunt, sometimes scolding. Delivers missions. The first spelling appears in R14, R74 and R91, the second in R22 and R53. These are one bird. Later bond with Ginko reported in an extra. | v2 C008–C009 + Unwavering Resolve ep 10 bonus, Fanbook 2, Muichiro R05 R14 R39 R53 R74 R91 R22 · [FIRST](../history/journey.md#first) |
+| P301 | <a id="p301"></a>**Ukogi** | うこぎ | Chuntaro, Chuntarō, Chuntarou, チュン太郎, Kasugai sparrow 鎹雀 | Zenitsu’s sparrow. Carries information without human speech. Tanjiro’s apparent understanding does not make its chirps intelligible to every listener. | v2 C008 v3 C020 + Hashira Training profiles R01 R05 R22 R53 · [TEST](../history/journey.md#test) |
+| P302 | <a id="p302"></a>**Dongurimaru** | どんぐり丸 | Donguri-maru, Inosuke’s crow | Reportedly hides because its partner has repeatedly attempted to eat it. Sparse visibility cannot establish that Inosuke has no assigned bird. | v5 extra by C037 R19 R22 R53 |
+| P303 | <a id="p303"></a>**Isuzu** | 五十鈴 | Kanao’s crow | Reportedly concerned about Kanao’s emotional reserve. Treat the assignment as profile information without inventing a specific mission delivery. | Fanbook 2, Kasugai crow profiles, reported R19 R22 R74 |
+| P304 | <a id="p304"></a>**Hashibami** | 榛 | Genya’s crow | May have an uneasy relationship with its recipient. The official Hashira Training profile identifies a messenger for Genya. Name and friction with Tanjiro’s bird come through other sources. | v2 C008 + Hashira Training profiles, Fanbook 2 reported R05 R19 R22 R53 · [TEST](../history/journey.md#test) |
+| P305 | <a id="p305"></a>**Kanzaburo** | 寛三郎 | Kanzaburō, Giyu’s crow | Elderly, occasionally mishears information. This is an individual limitation. Neither age nor speech proves a particular delivery failed. | v17 extra by C149 R19 R22 R53 |
+| P306 | <a id="p306"></a>**En the crow** | 艶 | Shinobu’s crow | Associated by secondary guides with contacting Kyojuro. Do not assign all reports involving Shinobu to En. Distinguish En Kanamori. | v7 C053 + reported messenger assignment R19 R22 R74 · [WARD](../history/journey.md#ward) |
+| P307 | <a id="p307"></a>**Kaname** | 要 | Kyojuro’s crow | Associated with the train aftermath and guiding Tanjiro to the family home. Commentators differ in certainty about the exact bird seen flying in the film. | v8 C066–C067 + Mugen Train film farewell R19 R22 R53 · [DAWN](../history/journey.md#dawn) |
+| P308 | <a id="p308"></a>**Nijimaru** | 虹丸 | Tengen’s crow | Decorated to match the owner. Profile detail does not imply this bird knows the location of every missing investigator. | v10 extra by C085 R19 R22 R74 |
+| P309 | <a id="p309"></a>**Ginko** | 銀子 | Muichiro’s crow | Long eyelashes, fiercely protective of Muichiro’s reputation. Her speech around the doll concerns what she believes about him. Later partnership with Matsuemon is supplemental. | v12 C103 + Swordsmith Village ep 2, Fanbook 2, Muichiro R05 R19 R39 R53 · [DOLL](../history/last.md#doll) |
+| P310 | <a id="p310"></a>**Urara** | 麗 | Mitsuri’s crow | Distinctive ornament and shy demeanor. Traced to the village response. Same kanji as Rei, a different reading and species. | v13 C111 + Swordsmith Village eps 4–5 R05 R19 R22 R53 · [RELIEF](../history/last.md#relief) |
+| P311 | <a id="p311"></a>**Yuan** | 夕庵 | Yūan, Yuuan, Obanai’s crow | Associated with carrying information about Muichiro’s experience. Knowledge of that report does not establish an eyewitness source for every detail. | v22 C189–C190 R19 R22 R74 · [STREET](../history/last.md#street) |
+| P312 | <a id="p312"></a>**Sorai** | 爽籟 | Sōrai, Sourai, 爽藾, Sanemi’s crow | Warns its partner of the crisis at headquarters in supplemental reports. R74 prints a competing final character. Retain both for search. | v16 C137–C139 + Fanbook 2, bird profile reported R19 R22 R53 R74 · [ESTATE](../history/last.md#estate) |
+| P313 | <a id="p313"></a>**Zekka** | 絶佳 | Gyomei’s crow | Reportedly relays changing circumstances during the final battle. Specific wording or a fixed reporting frequency is unverified. | Castle campaign, individual profile R19 R22 R74 |
+| P314 | <a id="p314"></a>**Kagaya’s messenger** | 鎹鴉 | Ubuyashiki crow, scarfed crow | Speaks with unusual composure to Tamayo. No personal name verified. Do not assume every headquarters bird is this one. | v15 C128–C131 + Hashira Training ep 1 R05 R22 R53 · [INVITE](../history/last.md#invite) |
+| P315 | <a id="p315"></a>**Natagumo order couriers** | 鎹鴉 | two unassigned voices | One gives instructions to bring the siblings in. Another describes identifying features. Their partners are unclear. This is a role grouping, not proof of two additional permanent birds. | v6 C044 + Unwavering Resolve ep 21 R19 R53 R91 · [THREAD](../history/journey.md#thread) |
+| P316 | <a id="p316"></a>**Castle mapping and reporting birds** | 鎹鴉 | Kasugai Garasu, tagged crows | Distributed reporters, including birds carrying vision aids. Some may be regular named partners. Do not infer instant general access to the command room’s map. | v17 C144 v21 C179–C185 R06 R09 R11 · [FALL](../history/last.md#fall) |
+
+## Other animals
+
+| ID | English lookup | Japanese | Alternate forms and cues | Identity, change and scene limits | Locators and sources |
+| --- | --- | --- | --- | --- | --- |
+| P320 | <a id="p320"></a>**Chachamaru** | 茶々丸 | Tamayo’s courier cat, demon cat | Carries samples under a concealment aid. Later brings help to poisoned fighters, survives apparently fatal injury and appears with Yushiro in modern time. The exact change from ordinary cat should not be dated from its earlier visibility trick. | v3 C025 v22 C189 v23 C204–C205 R10 R32 R52 · [STREET](../history/last.md#street) [MODERN](../history/last.md#modern) |
+| P321 | <a id="p321"></a>**Kaburamaru** | 鏑丸 | Obanai’s white snake | Companion since captivity, helps compensate for lost sight. Kanao later says Sanemi entrusted her with the snake. Precise reasons for the choice are interpretive. | v22 C188 v22 C194–C195 v23 C204 R05 R70 R72 · [CYCLE](../history/last.md#cycle) [DISBAND](../history/last.md#disband) |
+| P322 | <a id="p322"></a>**Muscle mice** | ムキムキねずみ | Muscular mice, Muscular Mice, ninja mice, Ninju 忍獣 | Uzui’s unusually strong animal helpers, seen carrying supplies in the district. No individually verified names. Their special tasks are not a general property of village animals. | v9 C075–C079 R14 R51 · [SASH](../history/journey.md#sash) |
+| P323 | <a id="p323"></a>**Mother boar** | 母猪 | Inosuke’s animal foster mother | Boar care follows separation from Kotoha. Later contact with Takaharu’s household can explain language without eliminating that upbringing. | v4 C027 v18 C160 + v10 Inosuke bonus R14 R37 R71 · [BOAR](../history/before.md#boar) |
+| P324 | <a id="p324"></a>**Fugu** | フグ | Shinobu’s goldfish | Name reported under Shinobu’s supplemental secrets. Use as a domestic detail. No connection to the village attackers. | Fanbook 2, Shinobu R39 |
+| P325 | <a id="p325"></a>**Bear in Tanjuro’s lesson** | — | mountain bear | The remembered family danger helps Tanjiro interpret perception and intention. The later memory does not put him in full command of that state as a child. | v17 C151 R09 R11 · [DANCE](../history/before.md#dance) |
+| P326 | <a id="p326"></a>**Cat associated with the broken plate** | — | village cat | Identified by Tanjiro through scent. This is an early example of local confidence in his senses, independent of later training. | Unwavering Resolve ep 1 R63 R68 |
+
+## Do not count these as ordinary animal populations
+
+| ID | English lookup | Japanese | Alternate forms and cues | Identity, change and scene limits | Locators and sources |
+| --- | --- | --- | --- | --- | --- |
+| P330 | <a id="p330"></a>**Gyokko’s fish creatures** | 金魚の鬼 | giant goldfish demons | Manifestations involved in attacks on defenders and Kotetsu. Distinguish the attack on households from the group at the shed. Do not infer a separate wild species. | v13 C107–C111 v14 C117–C119 + Swordsmith Village eps 4–5 and 8 R45 R48 · [SPLIT](../history/last.md#split) |
+| P331 | <a id="p331"></a>**Natagumo spiders and transformed victims** | — | puppeteering spiders, spider-like humans | The thread puppets, controlling spiders and people altered by the brother present different recovery problems. A human victim’s changed appearance does not settle whether rescue is possible. | v4 C029–C034 v5 C041–v6 C044 R10 R53 R64 · [WEB](../history/journey.md#web) |
+| P332 | <a id="p332"></a>**Inosuke’s dream companions** | — | animal caricatures of the travelers | The dream remaps familiar companions as animal-like followers. They cannot provide a second set of eyewitnesses to real events in the carriage. | v7 C055–C058 R09 R43 R67 · [RAIL](../history/journey.md#rail) |
