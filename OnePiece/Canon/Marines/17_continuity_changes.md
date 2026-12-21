@@ -1,6 +1,6 @@
 # Continuity changes and established play
 
-**Created:** 14 November 2026. **Continuity:** manga default with separately labeled original TV anime material. **Baseline:** a few unspecified months before the first Luffy–Zoro encounter. **Loading:** always check before continuing a story. **Spoilers:** only those actually established in the user's branch should be entered here.
+**Created:** 14 November 2026. **Continuity:** manga default with separately labeled original TV anime material. **Baseline:** a few unspecified months before the first Luffy–Zoro encounter. **Template only.** Keep this file blank. Use the active [project](../../../README.md#projects) and its `continuity.md` when resuming play. In the project copy, include only disclosures established in that branch.
 
 ## Current state
 

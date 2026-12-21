@@ -46,5 +46,5 @@ Water weakness is not simply “seawater deletes powers”; seastone does not pr
 
 ## The next scene still needs an actual situation
 
-This baseline supplies a world, not an assignment. A later opening should establish place, present people, perceivable circumstances, and the user's supplied UCC context. It need not invent a crisis, a famous mentor, a secret lineage, or a recruitment offer. Use [story guidance](13_story_use_and_ucc_integration.md) and preserve the empty [branch ledger](17_continuity_changes.md) until choices or events actually establish something.
+This baseline supplies a world, not an assignment. A later opening should establish place, present people, perceivable circumstances, and the user's supplied UCC context. It need not invent a crisis, a famous mentor, a secret lineage, or a recruitment offer. Use [story guidance](13_story_use_and_ucc_integration.md). Record established choices and events in the active project’s `continuity.md`. Keep the [branch ledger template](17_continuity_changes.md) blank.
 

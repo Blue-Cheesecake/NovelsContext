@@ -4,7 +4,7 @@
 
 **Purpose:** a detailed, reusable reference for believable Marine-centered stories. **Starting timeline:** a few unspecified months before Luffy first meets Roronoa Zoro, anchored to manga Chapter 3 / original TV anime Episode 2. **Headquarters:** original Marineford in Paradise. **Continuity:** Eiichiro Oda's manga baseline; original TV anime differences identified. **Research date:** 15 November 2026 (Asia/Bangkok). **Access:** director reference; characters receive only knowledge they can plausibly possess.
 
-This supplementary collection contains **13 Markdown files**, approximately **55,000 words**, with individual dossiers for **all 18 conventional Marine ranks plus separate chore-worker status**, **15 operational workflows**, and **178 source-register entries**. Source entries are traceability records, not 178 independent primary sources; some deliberately reference the same page in different contexts.
+This supplement combines **13 original Markdown files** into one document of approximately **55,000 words**. It includes individual dossiers for **all 18 conventional Marine ranks plus separate chore-worker status**, **15 operational workflows**, and **178 source-register entries**. Source entries are traceability records, not 178 independent primary sources; some deliberately reference the same page in different contexts.
 
 The reference explains concrete work: what triggers a task, who acts, what they decide, what they produce, who receives it, and what can prevent completion. Rank, posting, assigned command, special authorization, personal ability, influence, and information access remain separate throughout. The Five Elders are excluded from the research subjects and job descriptions.
 
@@ -22,22 +22,22 @@ Do not load the entire collection into every scene. An ordinary gate inquiry nee
 
 ## File manifest
 
-Filename links work when the collection is downloaded together. “Open saved copy” accesses each individual file directly.
+Each original filename links to its section in this document.
 
-| File                                                                                             | Use                                                                                 | Saved copy                                                                                                                                                  |
-| ------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [01_scope_sources_and_rank_system.md](#section-01-scope-sources-and-rank-system)                 | Scope, evidence labels, hierarchy, translation, HQ/branch distinction               | [Open saved copy](https://chatgpt.com/library?file_id=libfile_fde3_f-1751d25449e08191b4142fd702171ae5_444ebd51ac5c8191887ebf24628d9c06&account_id=personal) |
-| [02_senior_leadership.md](#section-02-senior-leadership)                                         | Fleet Admiral, Admiral, Vice Admiral: decisions, work, limits, personality          | [Open saved copy](https://chatgpt.com/library?file_id=libfile_fde3_f-3ac10a3e4ac88191a526b580295ca760_444ebd51ac5c8191887ebf24628d9c06&account_id=personal) |
-| [03_senior_and_intermediate_officers.md](#section-03-senior-and-intermediate-officers)           | Rear Admiral, Commodore, Captain, Commander, Lieutenant Commander                   | [Open saved copy](https://chatgpt.com/library?file_id=libfile_fde3_f-ac4c837aa048819182f67dd7554e6446_444ebd51ac5c8191887ebf24628d9c06&account_id=personal) |
-| [04_junior_officers.md](#section-04-junior-officers)                                             | Lieutenant, Lieutenant Junior Grade, Ensign                                         | [Open saved copy](https://chatgpt.com/library?file_id=libfile_fde3_f-c3e13ff72d508191b053948b6a5d7005_444ebd51ac5c8191887ebf24628d9c06&account_id=personal) |
-| [05_warrant_enlisted_and_entry_support.md](#section-05-warrant-enlisted-and-entry-support)       | Warrant Officer, all enlisted grades, separate chore-worker status                  | [Open saved copy](https://chatgpt.com/library?file_id=libfile_fde3_f-fafc156f57d881918d343b6caf8722f3_444ebd51ac5c8191887ebf24628d9c06&account_id=personal) |
-| [06_assignments_specialties_and_postings.md](#section-06-assignments-specialties-and-postings)   | Assignments, 17 specialty functions, four posting scales, equipment and constraints | [Open saved copy](https://chatgpt.com/library?file_id=libfile_fde3_f-879d46f18ee08191a26125bfab47083a_444ebd51ac5c8191887ebf24628d9c06&account_id=personal) |
-| [07_operational_workflows_and_authority.md](#section-07-operational-workflows-and-authority)     | 15 complete cross-rank workflows with responsibility and handoff chains             | [Open saved copy](https://chatgpt.com/library?file_id=libfile_fde3_f-07aaafeb6c148191b2bdb6ca5238ddff_444ebd51ac5c8191887ebf24628d9c06&account_id=personal) |
-| [08_daily_work_and_character_interactions.md](#section-08-daily-work-and-character-interactions) | Five constructed duty cycles, eleven character guides, dialogue and morale          | [Open saved copy](https://chatgpt.com/library?file_id=libfile_fde3_f-7503ed1edbf88191806b095e642e7795_444ebd51ac5c8191887ebf24628d9c06&account_id=personal) |
-| [09_government_command_interface.md](#section-09-government-command-interface)                   | Government Commander-in-Chief and Marine-facing agency boundaries                   | [Open saved copy](https://chatgpt.com/library?file_id=libfile_fde3_f-20a97b2fc884819193139d813c8787ed_444ebd51ac5c8191887ebf24628d9c06&account_id=personal) |
-| [10_sources_and_evidence.md](#section-10-sources-and-evidence)                                   | Source register, inspection methods, claim routes, prior-context relationship       | [Open saved copy](https://chatgpt.com/library?file_id=libfile_fde3_f-7de612745f308191a32771254ae4ff56_444ebd51ac5c8191887ebf24628d9c06&account_id=personal) |
-| [11_uncertainties_and_verification_gaps.md](#section-11-uncertainties-and-verification-gaps)     | Uncertainties, verification priorities, proposed corrections                        | [Open saved copy](https://chatgpt.com/library?file_id=libfile_fde3_f-aca05aed0a188191a91928cd6671fb57_444ebd51ac5c8191887ebf24628d9c06&account_id=personal) |
-| [12_quick_reference.md](#section-12-quick-reference)                                             | Compact rank/work comparison and scene retrieval guide                              | [Open saved copy](https://chatgpt.com/library?file_id=libfile_fde3_f-4e77578c7bd8819180768be047c2d847_444ebd51ac5c8191887ebf24628d9c06&account_id=personal) |
+| File                                                                                             | Use                                                                                 |
+| ------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------- |
+| [01_scope_sources_and_rank_system.md](#section-01-scope-sources-and-rank-system)                 | Scope, evidence labels, hierarchy, translation, HQ/branch distinction               |
+| [02_senior_leadership.md](#section-02-senior-leadership)                                         | Fleet Admiral, Admiral, Vice Admiral: decisions, work, limits, personality          |
+| [03_senior_and_intermediate_officers.md](#section-03-senior-and-intermediate-officers)           | Rear Admiral, Commodore, Captain, Commander, Lieutenant Commander                   |
+| [04_junior_officers.md](#section-04-junior-officers)                                             | Lieutenant, Lieutenant Junior Grade, Ensign                                         |
+| [05_warrant_enlisted_and_entry_support.md](#section-05-warrant-enlisted-and-entry-support)       | Warrant Officer, all enlisted grades, separate chore-worker status                  |
+| [06_assignments_specialties_and_postings.md](#section-06-assignments-specialties-and-postings)   | Assignments, 17 specialty functions, four posting scales, equipment and constraints |
+| [07_operational_workflows_and_authority.md](#section-07-operational-workflows-and-authority)     | 15 complete cross-rank workflows with responsibility and handoff chains             |
+| [08_daily_work_and_character_interactions.md](#section-08-daily-work-and-character-interactions) | Five constructed duty cycles, eleven character guides, dialogue and morale          |
+| [09_government_command_interface.md](#section-09-government-command-interface)                   | Government Commander-in-Chief and Marine-facing agency boundaries                   |
+| [10_sources_and_evidence.md](#section-10-sources-and-evidence)                                   | Source register, inspection methods, claim routes, prior-context relationship       |
+| [11_uncertainties_and_verification_gaps.md](#section-11-uncertainties-and-verification-gaps)     | Uncertainties, verification priorities, proposed corrections                        |
+| [12_quick_reference.md](#section-12-quick-reference)                                             | Compact rank/work comparison and scene retrieval guide                              |
 
 ## Coverage checklist
 
@@ -81,7 +81,7 @@ Evidence and limits for these summaries are in the linked system, rank, assignme
 
 ## Relationship to the original project context
 
-This collection supplements the [original One Piece research index](https://chatgpt.com/library?file_id=libfile_fde3_f-8ed2c8c97d8c81919f819bf94742e9f7_444ebd51ac5c8191887ebf24628d9c06&account_id=personal). It preserves that collection unchanged. The original geography, world laws, character dossiers, and actual continuity ledger remain useful alongside these job descriptions.
+This collection supplements the [original One Piece research index](00_index.md). It preserves that collection unchanged. Use the original geography, world laws and character dossiers alongside the active project’s continuity record.
 
 The full standalone generic mode/baseline/progression guides were not attached in this research session; the supplied project story-use guidance and explicit research prompt were applied. No unrelated story-specific skill or UCC background was imported. This research activates no story mode.
 
@@ -2855,7 +2855,7 @@ This table is a route to evidence, not an assertion that every listed chapter wa
 
 The supplied original collection was read selectively by the research team: index, scope/timeline, Marine structure/operations, Government interfaces, chronology, geography and powers, senior/field character files, source/gap registers, and UCC/story-use guidance. It supplied useful hypotheses and known access limitations. New consequential claims were checked against external sources rather than treating prior generated prose as independent canon.
 
-The original baseline remains unchanged. Useful entry points are its [main index](https://chatgpt.com/library?file_id=libfile_fde3_f-8ed2c8c97d8c81919f819bf94742e9f7_444ebd51ac5c8191887ebf24628d9c06&account_id=personal), [Marine structure](https://chatgpt.com/library?file_id=libfile_fde3_f-d4b090542c34819190c78f42a03319ec_444ebd51ac5c8191887ebf24628d9c06&account_id=personal), [operations](https://chatgpt.com/library?file_id=libfile_fde3_f-a8c0d2ab623081918f27a8cc0c68350a_444ebd51ac5c8191887ebf24628d9c06&account_id=personal), and [uncertainties](https://chatgpt.com/library?file_id=libfile_fde3_f-1ded1ac87c908191bc580e27f8108424_444ebd51ac5c8191887ebf24628d9c06&account_id=personal). These IDs come from the supplied project index, not a newly invented file identity.
+The original baseline remains unchanged. Useful entry points are its [main index](00_index.md), [Marine structure](03_marines_structure.md), [operations](04_marines_operations.md), and [uncertainties](15_uncertainties_and_conflicts.md).
 
 The supplement's [verification gaps](#section-11-uncertainties-and-verification-gaps) identify refinements to earlier source locators and ambiguous shorthand. Earlier evidence is not silently overwritten, and no source-derived conclusion here changes the UCC continuity ledger.
 

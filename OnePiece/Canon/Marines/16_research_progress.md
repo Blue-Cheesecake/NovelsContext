@@ -48,6 +48,6 @@ These are specialist follow-ups, not promises that unverified details are alread
 
 ## 5. Resume protocol
 
-Read `00_index.md`, then the scope, starting snapshot, and continuity ledger. Confirm that no later story has added a branch change. Retrieve the scene's character, location, institutional, and mechanic sections. Consult optional future or restricted files only for the relevant purpose. Keep each character's knowledge narrower than the research collection.
+Read [the sourcebook index](00_index.md), then the scope and starting snapshot for this period. Check the active project’s latest save and continuity record for changes. Retrieve the scene's character, location, institutional, and mechanic sections. Consult optional future or restricted files only for the relevant purpose. Keep each character's knowledge narrower than the research collection.
 
-The empty ledger is intentional: this assignment researched a setting and did not start the story or take control of the UCC.
+The [empty ledger](17_continuity_changes.md) is a template. The research established a setting and left the opening and UCC choices to the player.

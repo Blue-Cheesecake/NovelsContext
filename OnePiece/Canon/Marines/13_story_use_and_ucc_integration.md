@@ -6,15 +6,15 @@
 
 The user controls the UCC's voluntary speech, actions, decisions, private thoughts, feelings, intentions, disclosures, and undefined biography. The story agent controls NPCs, setting, plausible elapsed time, and mechanically supported consequences. Do not make research access into character knowledge, or treat a broader narrative mode as delegation.
 
-The existing mode guide supplies these behaviors:
+The [shared narration instructions](../../../Shared/base_narration_instructions.md) define the modes. Apply them to One Piece scenes as follows.
 
 | Mode        | Apply the research this way                                                                                                                                             |
 | ----------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Interactive | Load the current location and relevant NPC dossier. Resolve the declared action and immediate consequences, let NPCs act, and stop at the next meaningful UCC decision. |
 | Narrative   | Describe an authorized span or other viewpoint; stop before an unresolved UCC decision. Do not invent agreement, training, travel, or dialogue to bridge a montage.     |
-| Hybrid      | Add a brief useful wider development, then return to a final and dominant interactive scene. Reader knowledge from a cutaway is not UCC knowledge.                      |
+| Dual        | Narrate until a meaningful choice calls for the player. Keep cutaway knowledge separate from what the UCC knows. If no choice arises, stay in novel prose.            |
 
-Interactive is the companion guide's fallback when play is requested without another choice. This research has not started a scene, selected a hometown, or chosen an occupation. One-off montages or cutaways return to the previous mode unless the user requests a persistent switch.
+Interactive is the shared guide's fallback when play is requested without another choice. This research has not started a scene, selected a hometown, or chosen an occupation. One-off montages or cutaways return to the previous mode unless the user requests a persistent switch.
 
 ## 2. Prepare only the context a scene needs
 
@@ -95,6 +95,6 @@ Their usefulness is the interaction they create: duty against discretion, eviden
 
 ## 9. Resume without this conversation
 
-Read the index, scope, starting snapshot, and latest continuity ledger. Confirm the last actual stopping point, not the next event in the future-reference file. Then retrieve only relevant character/location/mechanics sections. Preserve unresolved UCC choices, injuries, promises, resources, and who knows what.
+Read the active project’s index, latest save and continuity record. Use the scope and starting snapshot if they match the project’s selected period. Confirm the last actual stopping point, not the next event in the future-reference file. Then retrieve only relevant character/location/mechanics sections. Preserve unresolved UCC choices, injuries, promises, resources, and who knows what.
 
 Update the original research when evidence changes; update the branch ledger when story events happen. Keep those operations distinct. The future-reference file is a planning aid and never a record of completed play.
