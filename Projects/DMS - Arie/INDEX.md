@@ -5,6 +5,7 @@ Use this folder for the ChatGPT project **DMS - Arie**. Resume from the latest a
 - [Profile](profile.md) records confirmed character details. Place project-specific appearance references in `Images/`.
 - [Continuity](continuity.md) records what changed during play and who knows about it.
 - `Saves/` holds earlier save points in sequence. No save has been archived here yet.
+- Saves dir - Save points as a backup
 
 ## Research
 

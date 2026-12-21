@@ -23,8 +23,16 @@ To add a research collection, link its index in the project’s research table a
 
 Edit research under each collection’s `Canon/` directory. Record what happened during play in the active project. Canon checkpoints and blank forms are reference material.
 
-## Shared material and exports
+## Shared material
 
 - [Base narration instructions](Shared/base_narration_instructions.md) cover language, player control, modes and repository lookup.
 - [White hanfu dress](Shared/Images/outfit_white_hanfu_dress.jpg) is a shared visual reference. A project can link it from its profile.
-- [Demon Slayer seven-volume export](Exports/DemonSlayer/categorized_research/DS_00_Guide_and_Sources.md) is a consolidated snapshot. Keep the seven files together. Edits to the [individual research files](DemonSlayer/Canon/00_start_here.md) do not update this copy.
+
+## Canon exports
+
+Keep each set of three Markdown files together for the links between volumes. These are snapshots of the research. Changes under `Canon/` do not update the exports automatically.
+
+| Collection | Volume 1 | Volume 2 | Volume 3 |
+| --- | --- | --- | --- |
+| Demon Slayer | [World, laws and sources](Exports/DemonSlayer/DS_01_World_Laws_and_Sources.md) | [Timeline, adaptations and checkpoints](Exports/DemonSlayer/DS_02_Timeline_Adaptations_and_Checkpoints.md) | [Characters and relationships](Exports/DemonSlayer/DS_03_Characters_and_Relationships.md) |
+| One Piece | [World laws and timeline](Exports/OnePiece/OP_01_World_Laws_and_Timeline.md) | [Marines and World Government](Exports/OnePiece/OP_02_Marines_and_World_Government.md) | [Marine ranks and duties](Exports/OnePiece/OP_03_Marine_Ranks_and_Duties.md) |
