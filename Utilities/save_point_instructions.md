@@ -88,5 +88,41 @@ Additional requirements
 - Treat actual story progression and explicit player corrections as authoritative whenever they diverge from canon or earlier assumptions.  
 - Keep out-of-story discussions separate from in-story events.  
 - Review the completed file against the conversation for omissions and inconsistencies before finalizing it.  
-  
+
+### Comprehensive Character and World Continuity
+
+Treat this save point as a comprehensive record of the entire ongoing story, including all relevant characters, groups, organizations, locations, and parallel developments, regardless of Arie's direct involvement.
+
+Apply the same standards of completeness, accuracy, and continuity to relevant NPCs as to Arie, while respecting the distinction between UCC and NPC control.
+
+Explicitly preserve:
+- Individual NPC developments, experiences, decisions, motivations,
+  emotional changes, internal thoughts, and ongoing personal objectives.
+- NPC-to-NPC relationships, interactions, conversations, conflicts,
+  promises, and changes in interpersonal dynamics.
+- Individual character knowledge about other characters, events,
+  abilities, organizations, and circumstances, including the source
+  and limitations of that knowledge.
+- Independent events and parallel storylines occurring outside
+  Arie's presence or awareness.
+- Developments involving groups, organizations, factions, governments,
+  and other relevant entities.
+- Changes in physical condition, abilities, equipment, possessions,
+  responsibilities, affiliations, and circumstances.
+- Established secrets, misunderstandings, suspicions, discoveries,
+  and differences in knowledge between characters.
+- Unresolved matters and potential consequences belonging to
+  characters other than Arie.
+
+Do not reduce NPCs to their relationships with Arie. Preserve their
+individual agency, independent characterization, personal histories,
+relationships with one another, and ongoing storylines.
+
+Maintain strict separation between objective story facts, narrator
+knowledge, individual character knowledge, private thoughts, and
+information shared with others.
+
+Apply these requirements throughout all relevant sections of the
+save point.
+
 Do not continue the story or advance time. Once the ==save point== is complete, provide the downloadable dms_arie_save_point_17.md file
