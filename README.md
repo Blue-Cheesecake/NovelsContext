@@ -20,6 +20,7 @@ To add a research collection, link its index in the project’s research table a
 | --- | --- |
 | [Demon Slayer](DemonSlayer/INDEX.md) | Scene checkpoints, chapter and episode guides, character knowledge, world rules and daily life |
 | [One Piece](OnePiece/INDEX.md) | World chronology and laws, the early Marine setting, ranks and duties |
+| [Weak Hero](WeakHero/INDEX.md) | Webtoon chronology, characters, scene checkpoints, Korean school life and a separate screen guide |
 
 Edit research under each collection’s `Canon/` directory. Record what happened during play in the active project. Canon checkpoints and blank forms are reference material.
 
