@@ -5,7 +5,7 @@
 
 > **Private narrator reference.** Contains unrevealed backgrounds, relationships and future possibilities. Restore this run from the records below. Never initialize it again. The story is paused before the first scene.
 
-[Handoff](#handoff) · [Class register](#register) · [Room](#room) · [Faculty](#faculty) · [Routines](#routines) · [Prior connections](#connections) · [Open concerns](#concerns) · [Student profiles](#profiles) · [Save header](#header) · [Draw record](#draws) · [Validation](#validation)
+[Handoff](#handoff) · [Class register](#register) · [Aurora](#aurora) · [Room](#room) · [Faculty](#faculty) · [Routines](#routines) · [Prior connections](#connections) · [Open concerns](#concerns) · [Student profiles](#profiles) · [Save header](#header) · [Draw record](#draws) · [Validation](#validation)
 
 <a id="handoff"></a>
 
@@ -15,23 +15,23 @@ The default calendar opens on **March 2, before C001**. No clock time, viewpoint
 
 | Item | State to restore |
 |---|---|
-| Population | **23 generated first-year boys** assigned to 1-4. The target is 24, including one unresolved place. |
-| Aurora | Player-controlled. No assignment to this room, seat, physical presence, reaction, relationship, background, gender or knowledge has been generated. Use a supplied profile if available. |
-| Remaining place | If enrollment is established, count Aurora once. If a different placement is confirmed, apply section 06 of the generator before filling the allowance. Keep all 23 current identities. The allowance is administrative and has no desk number. |
+| Population | **24 students enrolled in Class 1-4**, including Aurora A. Fiora and all 23 original classmates. |
+| Aurora | [Aurora A. Fiora](#aurora) is the player-controlled student. His [profile](wh_aurora_ucc_appearance_and_profile.md#identity) confirms enrollment at Eunjang High School and supplies his personal details. |
+| Placement | The reserved place has been counted once. Aurora has no assigned desk, student number or duty group. Attendance remains uncalled for everyone. |
 | Current action | None. No pending line, attempt, answer or elapsed silence. The next boundary is a player instruction to start play. Interactive is the default if no other mode is chosen. |
-| Evidence | The classroom and its past are generated for this run. Dates for the original webtoon use the project calendar. The screen adaptation supplies no facts. |
+| Evidence | The classroom and the 23 classmates’ histories were generated for this run. The player supplies Aurora’s history. Dates for the original webtoon use the project calendar. The screen adaptation supplies no facts. |
 | Canon | Zero departures. Nobody has witnessed a C001 event yet. Keep the existing roles in 1-1, 1-5, 1-8 and 1-10. No generated student has a confirmed prior tie to a canon character. |
 | Shared knowledge | No class-wide rumor, accepted chat invitation, verified Shuttle Patch access, appointed officer or established pecking order. The staff roster and the narrator's notes are private. |
 
-**First use after this save.** Read the current player directions, project narration rules, most recent checkpoint if play has progressed and relevant calendar rows. Load this state as the baseline. Apply dated changes after it. Preserve private information until a character learns it. For a public list expose only the fields actually available to its audience. No private note is dialogue.
+**First use after this save.** Read the latest player directions, project narration rules, [Aurora’s profile](wh_aurora_ucc_appearance_and_profile.md), the relevant calendar entries, the latest applicable save and all play since that save. Load this state as the baseline. Apply dated changes after it. Preserve private information until a character learns it. For a public list expose only the fields actually available to its audience. No private note is dialogue.
 
-All dates and times below are local. A routine in the present tense describes a pre-existing habit or an intended weekly pattern. An enrollment entry or an expectation is never proof that the student attended. IDs in tables omit the common prefix `14-`.
+All dates and times below are local. A routine in the present tense describes a pre-existing habit or an intended weekly pattern. An enrollment entry or an expectation is never proof that the student attended. Generated IDs in tables omit the common prefix `14-`. The label **UCC** identifies Aurora throughout this record and has no school number attached.
 
 <a id="register"></a>
 
 ## 2. Class register
 
-Click an ID to open the profile. The romanization uses family name first. The first Hangul syllable is the family name. The full romanized form is the stable English display name. No localized aliases are assigned. A surname shared by two boys carries no kinship implication.
+Click an ID to open the profile. For S001–S023, romanized names are family name first and the first Hangul syllable is the family name. Keep each full romanized name as the English display name. For Aurora, preserve the order **Aurora A. Fiora**. No localized aliases are assigned. A surname shared by two boys carries no kinship implication.
 
 **Author view.** The distinguishing cues are aids for the narrator. They do not appear on the school's class list.
 
@@ -60,8 +60,23 @@ Click an ID to open the profile. The romanization uses family name first. The fi
 | [S021](#s021) | 문유찬 | Moon Yu-chan | 4D | F | Patient explaining games to family |
 | [S022](#s022) | 김상현 | Kim Sang-hyeon | 2A | E | Energetic reader for his grandfather |
 | [S023](#s023) | 황승민 | Hwang Seung-min | 3B | E | Reliable with repairs at home |
+| [UCC](#aurora) | Unspecified | Aurora A. Fiora | Unassigned | Unknown | Player-controlled · [Full profile](wh_aurora_ucc_appearance_and_profile.md) |
 
 **Names to keep separate.** Hyeon-u, Jeong-u, Geon-u and Seon-u belong to different households. Yoon U-jin and Yoon Jin-u have different schools of origin and no established connection. Seong-min and Seung-min also have different family names. In a crowded scene use the full name if recognition is uncertain.
+
+<a id="aurora"></a>
+
+### Aurora A. Fiora · Player-controlled student
+
+**Enrollment.** The [player’s profile](wh_aurora_ucc_appearance_and_profile.md#identity) confirms that Aurora is a first-year boy in Eunjang High School, Class 1-4. This snapshot already includes him. On restore, keep the register at 24 and retain the original S001–S023 IDs.
+
+**Name and appearance.** His first name is **Aurora**, his middle name is **A.** and his surname is **Fiora**. His Korean spelling, preferred form of address and birthday are open. He is **16** and **169 cm** tall, with a slim build, narrow shoulders, a fair complexion and delicate, feminine features. Loose white hair frames his face, with a fringe partly covering one eye. His irises are white around black pupils. His voice is high and boyish.
+
+**Uniform and perception.** His default outfit is Eunjang’s male uniform, a white shirt with a pale blue collar and matching trim, a blue tie and dark trousers. Someone who sees only his face may take him for a girl. Another student may recognize the boys’ uniform immediately. The [possible first impressions](wh_aurora_ucc_appearance_and_profile.md#impressions) are conditional. No encounter, observation, exchange or reaction involving Aurora has been established at the opening.
+
+**Who knows what.** Under K06, Na Hye-jin and the relevant school office have access to Aurora’s name and class assignment. No roll call or introduction has connected that name to a face for the class. Access to a register gives no one access to the private profile. Record later observations, introductions and corrections only for those who receive them.
+
+**Scope of the classroom records.** The individual backgrounds, feeder groups, finances, outside commitments, skill defaults and prior contacts in §§3–8 apply to the 23 generated classmates. Aurora’s previous school, route, household, resources, abilities, personality and prior acquaintances remain open. His words, thoughts, feelings, choices and voluntary actions belong to the player.
 
 <a id="room"></a>
 
@@ -77,13 +92,13 @@ Click an ID to open the profile. The romanization uses family name first. The fi
 | 4 | [S003](#s003) Seong-min | [S001](#s001) Hyeon-u | [S009](#s009) Si-u | [S021](#s021) Yu-chan | Unassigned |
 | 5 | [S017](#s017) Su-bin | [S004](#s004) Jun-yeong | [S011](#s011) Geon-u | [S012](#s012) Se-jin | [S019](#s019) Do-yun |
 
-**Capacity.** 25 physical desks, 23 placements and two unassigned desks. The target leaves one spare desk even if enrollment reaches 24. A later seat decision requires a teacher instruction or a player choice, as appropriate.
+**Capacity.** There are 25 desks for 24 enrolled students. The teacher’s 23 provisional placements leave **1A** at the front by the window and **4E** by the corridor unassigned. Neither desk is reserved for Aurora. Once all 24 have seats, one desk will be spare. Wait for a teacher assignment or a player choice before recording Aurora’s seat.
 
 **Who can notice what.** Adjacent desks in a row or column are near enough for ordinary low speech when the room is quiet. The B–C aisle and corridor noise matter. The last row has a good view of who leaves by the back door. Screen contents are private unless the angle, distance and attention support a reading. The teacher's upright folder rack can obstruct a view of hands at the first two desks. The room number establishes no sightline into 1-5.
 
 ### Feeder schools and home routes
 
-All feeder names and paths below are fictional planning details. The normal entry basis for all 23 is local first-year allocation after middle school. A shared route is an opportunity to meet. Familiarity starts only with the recorded contacts. Travel ranges are door to door, including ordinary waiting.
+All feeder names and paths below are fictional planning details. The 23 classmates listed here entered through local first-year allocation after middle school. Aurora has no established entry route or feeder school. A shared route is an opportunity to meet. Familiarity starts only with the recorded contacts. Travel ranges are door to door, including ordinary waiting.
 
 | Code | Former middle school | Home area | Typical route | Minutes | Pupils |
 | --- | --- | --- | --- | --- | --- |
@@ -206,7 +221,11 @@ The default clock has 08:30–08:40 homeroom, four morning lessons, 12:30–13:3
 | D | S004, S009, S014, S019 | 4 |
 | E | S005, S010, S015, S020 | 5 |
 
+Aurora has no assigned duty in this rotation. Keep the five existing groups intact until a change is established.
+
 ### Time outside school
+
+These personal schedules and household arrangements cover S001–S023 only.
 
 During ordinary weeks, the profiles below are the recurring commitments. The next occurrence after the opening boundary is pending. A timetable does not imply permission, arrival, completion or ability to pay for a second outing. Wednesday afternoon plans on opening day can use the shorter school clock. A jump through any interval must account for disrupted travel and real commitments before optional events.
 
@@ -459,6 +478,8 @@ All four are **latent**. There are no active public incidents, automatic revelat
 <a id="profiles"></a>
 
 ## 8. Private student profiles
+
+**S001–S023 only.** The shared values and ratings below cover the generated classmates. Use [Aurora’s separate profile](wh_aurora_ucc_appearance_and_profile.md) for the UCC.
 
 **How to read a profile.** Each entry covers one first-year boy, with age and measurements as of March 2. The first syllable of the Hangul name and first word of the display name give the surname. IDs remain stable if seats change. Fixed profile facts, the linked route, the shared rules below and the relevant H/K/L entries together form the complete starting record. Outside references X001–X023 identify people by their relationship to a student. An X entry can identify a household group when its members act together. No invented full name or extra history is required for a background contact.
 
@@ -1121,9 +1142,10 @@ canon:
   allow_causal_divergence: true
   forced_canon_interactions: false
 ucc:
-  name: Aurora
+  name: "Aurora A. Fiora"
+  profile: "wh_aurora_ucc_appearance_and_profile.md"
   player_controlled: true
-  enrollment: UNRESOLVED
+  enrollment: ENROLLED
   automatic_relationships: false
   automatic_decisions: false
   protagonist_privilege: false
@@ -1144,7 +1166,11 @@ run:
   calendar: "wh_estimated_world_timeline_2022.md"
   calendar_revision: "0"
   parent: null
-  corrections: []
+  corrections:
+    - source: "wh_aurora_ucc_appearance_and_profile.md#identity"
+      scope: "Snapshot 00, before C001"
+      change: "Aurora A. Fiora fills the reserved place in 1-4. The register already includes him."
+      story_time_elapsed: 0
   date: "2022-03-02"
   timezone: Asia/Seoul
   clock: unestablished
@@ -1171,10 +1197,18 @@ run:
 classroom:
   year_room: "1-4"
   target: 24
+  enrolled_total: 24
   enrolled_npcs: 23
-  pending_capacity: 1
-  ucc_enrollment: UNRESOLVED
+  enrolled_uccs: 1
+  pending_capacity: 0
+  ucc_enrollment: ENROLLED
+  ucc_name: "Aurora A. Fiora"
+  ucc_student_number: null
+  ucc_seat: null
+  ucc_duty_group: null
+  ucc_route: null
   student_ids: "14-S001 through 14-S023"
+  student_ids_scope: "Generated classmates only. The UCC is recorded separately."
   staff_ids: "14-T001 through 14-T011"
   homeroom_teacher: 14-T001
   desks: 25
@@ -1197,14 +1231,17 @@ handoff:
   scene_location: unselected
   present_approaching_absent: unestablished
   last_player_action: null
-  last_player_input: "(Request) Initialize Class 1-4 using @wh_eunjang_class_1_4_seed_generator.md with default settings. Generate and preserve the complete classroom population and initial circumstances. Keep the story paused."
+  initialization_request: "(Request) Initialize Class 1-4 using @wh_eunjang_class_1_4_seed_generator.md with default settings. Generate and preserve the complete classroom population and initial circumstances. Keep the story paused."
+  last_player_input: "(Request) Update @wh_eunjang_class_1_4_initial_state.md accordingly based on @wh_aurora_ucc_appearance_and_profile.md while preserving all existing classmates and their established contexts."
   last_completed_beat: null
   exact_pending_words_or_attempt: null
   next_action: "Await a start instruction. No in-story response is owed."
   remaining_delegation: none
   ucc_choices_made: []
   elapsed_story_time: 0
-  material_changes: ["Initial classroom context preserved outside play"]
+  material_changes:
+    - "Initial classroom context preserved outside play"
+    - "Aurora’s profile confirms enrollment. All 23 original classmates and their records remain intact. No seat, duty, attendance or encounter has been established for him."
 ```
 
 <a id="draws"></a>
@@ -1375,12 +1412,12 @@ Feeder groups A–F are recorded in section 3. Process each group in that order,
 
 | Check | Accepted state |
 |---|---|
-| Population and seats | 23 distinct student IDs and full names, 23 unique desk assignments, 2 unassigned desks and one possible enrollment. |
+| Population and seats | 24 enrolled students, including Aurora once and 23 classmates with distinct IDs. No pending places. The 23 planned desk assignments stand. Desks 1A and 4E remain unassigned. |
 | Adults and routes | 11 distinct staff, 6 feeder groups, 23 indexed outside contacts, all 5 weekdays covered. |
 | Shared history | 22 distinct pairs and 44 directed interpretations. No self-link. No classroom-wide conclusion from an individual memory. |
 | Time | No lesson, current-day message, encounter, travel, prospective wage, safety incident or optional review has been resolved. |
 | Chance | All 429 stored setup tickets reproduced with the same guide helper, ordered options and seed. No second initialization. |
-| Agency and canon | No UCC act, enrollment or profile invention. No change to the original calendar or generator. |
+| Agency and canon | The player’s profile confirms Aurora’s enrollment. No UCC action or NPC reaction has occurred. The original calendar and generator remain unchanged. |
 | Future saves | Retain run ID **WH14-70F85184**. Accumulate dated changes to the exact boundary. Never infer that an unresolved choice has been answered. |
 
-[Return to the handoff](#handoff) · [Generator](wh_eunjang_class_1_4_seed_generator.md) · [Baseline calendar](wh_estimated_world_timeline_2022.md)
+[Return to the handoff](#handoff) · [Aurora’s profile](wh_aurora_ucc_appearance_and_profile.md) · [Generator](wh_eunjang_class_1_4_seed_generator.md) · [Baseline calendar](wh_estimated_world_timeline_2022.md)
