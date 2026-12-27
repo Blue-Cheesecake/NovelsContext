@@ -111,7 +111,11 @@ Use the character’s circumstances on the date of the encounter. The following 
 
 ## 7. Ability and reputation
 
-Aurora’s strength, endurance, training, academic performance and experience in a fight remain open. A boy who thinks Aurora looks easy to push around can be wrong. After the events of chapter 1, a boy who hears about 1-5 might make the opposite mistake and expect every slight student to be dangerous.
+Aurora’s **strength, endurance, speed and fighting technique** are each comparable to those of **Gun Park (Park Gun)** from *Lookism*. He is an exceptionally powerful fighter by *Weak Hero* standards. His slight build and delicate features can mislead an opponent, but they do nothing to diminish his abilities.
+
+Use the comparison only as a guide for the narrator. The player decides when and how Aurora uses or reveals these abilities. His training history, past fights and academic performance remain open.
+
+A boy seeing Aurora for the first time might think he looks easy to push around. After the events of chapter 1, a student who has heard about 1-5 might be wary of every slight boy at Eunjang. Both are guessing.
 
 Keep observations specific. A witness who sees Aurora avoid one shove can describe that movement. Someone arriving later might see only an overturned desk. Neither account by itself establishes a fighting style, a reputation or a place on Shuttle Patch. Track who passed the account along, what they added and who had access to the post or conversation.
 
