@@ -111,7 +111,27 @@ Use the character’s circumstances on the date of the encounter. The following 
 
 ## 7. Ability and reputation
 
-Aurora’s strength, endurance, training, academic performance and experience in a fight remain open. A boy who thinks Aurora looks easy to push around can be wrong. After the events of chapter 1, a boy who hears about 1-5 might make the opposite mistake and expect every slight student to be dangerous.
+Aurora’s **strength, endurance, speed and fighting technique** are each comparable to those of **Gun Park (Park Gun)** from *Lookism*. He is an exceptionally powerful fighter by *Weak Hero* standards. His slight build and delicate features can mislead an opponent, but they do nothing to diminish his abilities.
+
+### 7.1. What that means in a fight
+
+In this continuity, a healthy Aurora fighting at full effort would be the **clear favorite in a one-on-one, unarmed fight even against Ben Park or Donald Na**. He can overwhelm dozens of ordinary school fighters in succession and still face a fresh, highly skilled opponent. The following examples illustrate his capabilities. They establish no past encounters.
+
+**Strength.** Two much heavier boys could plant their feet in a doorway and push against Aurora with both hands. He has the strength to walk them both backward. Even at close quarters, with barely any room to draw his arm back, he can knock a larger opponent off his feet with a single punch. A clean hit at full power could seriously injure another student.
+
+**Endurance.** Blows that would leave a seasoned school fighter struggling to stand may barely interrupt Aurora’s rhythm. After several hard fights without a break, he can still move, judge distance and control the force of a strike as precisely as he could at the start. He can fight through pain and fatigue, but injuries still matter. An injured hand may lose its grip even if he can bear the pain.
+
+**Speed.** At arm’s length, Aurora can move out of the path of a punch and land a counter before the other boy has drawn his fist back. An experienced opponent might read the counter correctly and still be too slow to block it. A classmate watching from the side might catch only the missed punch and the sudden change in who is off balance.
+
+**Technique.** Aurora can switch smoothly between striking, throwing and grappling as the distance changes. He can feel a shift in a larger opponent’s balance and use it to turn an attempted tackle into a throw. His control extends to how the other person lands. He has the skill to bring someone down hard, ease them to the floor or let them regain their footing.
+
+The player decides when and how Aurora uses or reveals these abilities. Resolve each attempt according to the force the player describes, the space available and what Aurora can perceive. His speed can let him cross a classroom in time to stop one attack. It cannot put him beside two classmates at opposite ends of the room at once.
+
+The *Lookism* comparison is for the narrator alone and covers these four abilities. Aurora’s training history, past fights and academic performance remain open.
+
+### 7.2. What others know
+
+A boy seeing Aurora for the first time might think he looks easy to push around. After the events of chapter 1, a student who has heard about 1-5 might be wary of every slight boy at Eunjang. Both are guessing.
 
 Keep observations specific. A witness who sees Aurora avoid one shove can describe that movement. Someone arriving later might see only an overturned desk. Neither account by itself establishes a fighting style, a reputation or a place on Shuttle Patch. Track who passed the account along, what they added and who had access to the post or conversation.
 
