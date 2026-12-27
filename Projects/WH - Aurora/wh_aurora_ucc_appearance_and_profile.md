@@ -2,13 +2,13 @@
 
 *WH – Aurora · Weak Hero · Original webtoon continuity · Seoul, 2022*
 
-**Aurora A. Fiora** is a sixteen-year-old boy in **Class 1-4 at Eunjang High School**. He is 169 cm tall, with a slight build, a delicate feminine face and loose white hair. His irises are white around distinct black pupils. He has a high, boyish voice and wears Eunjang’s male school uniform.
+**Aurora A. Fiora** is a sixteen-year-old boy in **Class 1-4 at Eunjang High School**. He is 169 cm tall, with a slight build, a delicate feminine face and long white hair that he usually wears loose. His irises are white around distinct black pupils. He has a high, boyish voice and wears Eunjang’s male school uniform.
 
 [Identity](#identity) · [Appearance](#appearance) · [Uniform](#uniform) · [Perception](#perception) · [First impressions](#impressions) · [Reusable descriptions](#descriptions)
 
 ## 1. Authority and use
 
-Aurora is the **user-controlled character (UCC)**. Use this profile for his established personal details. Use the latest save and subsequent play for his current circumstances and for what each person has learned about him. A student who recognizes the white hair across the schoolyard might still need someone to point out which name on a list belongs to him.
+Aurora is the **user-controlled character (UCC)**. Use this profile for his established personal details. Use the latest save and subsequent play for his current circumstances and for what each person has learned about him. A student who recognizes his long white hair across the schoolyard might still need someone to point out which name on a list belongs to him.
 
 <a id="identity"></a>
 
@@ -45,7 +45,7 @@ The opening remains **Wednesday, 2 March 2022, before chapter 1**. No arrival, a
 
 **Face.** His complexion is fair. A fine jaw tapers to a small chin. He has a small, neat nose, softly outlined lips and large eyes framed by dark brows and lash lines. His features are delicate, beautiful and feminine. His expression changes with the moment.
 
-**Hair.** Loose white layers curve around his cheeks. A thick, uneven sweep of fringe crosses his forehead and partly covers one eye. Longer strands fall around his neck. Keep the exact length open. In shadow the white can look silver or gray.
+**Hair.** Aurora has **long white hair**. He usually wears it loose, falling past his shoulders and down his back. Shorter layers curve around his cheeks. A thick, uneven fringe sweeps across his forehead and partly covers one eye. In shadow his hair can look silver or gray. Its exact length below his shoulders is unspecified.
 
 **Eyes.** The irises are **white** and the pupils **black**. Up close, the dark pupils stand out because there is so little contrast between the irises and the whites of his eyes. His eyes do not glow. The cause of his coloring and the state of his eyesight are unspecified.
 
@@ -53,7 +53,7 @@ The opening remains **Wednesday, 2 March 2022, before chapter 1**. No arrival, a
 
 ## 4. Default outfit
 
-Aurora wears **Eunjang High School’s male uniform**. Use the original webtoon’s white button-front shirt with a pale blue collar and matching trim, blue tie and dark trousers. The blue collar gives a clear edge to the white strands that fall across it. From farther away, the shirt and tie can identify the school to someone familiar with Eunjang.
+Aurora wears **Eunjang High School’s male uniform**. Use the original webtoon’s white button-front shirt with a pale blue collar and matching trim, blue tie and dark trousers. When his hair falls forward over his shoulders, the white strands stand out against the pale blue collar. From farther away, the shirt and tie can identify the school to someone familiar with Eunjang.
 
 Follow the season and the actual scene for sleeve length and outer layers. Leave the fit of the uniform, the way he wears his tie, his shoes, bag, accessories and off-campus wardrobe open. Carry forward any change of clothes, missing item, stain or damage until something accounts for the change.
 
@@ -61,7 +61,7 @@ Follow the season and the actual scene for sleeve length and outer layers. Leave
 
 ## 5. Voice and how others perceive him
 
-**Without school cues**, most strangers who see Aurora’s face and slight figure first are likely to take him for a girl around his age. His voice is high-pitched and boyish. Someone who already thinks he is a girl may hear him speak and keep that impression.
+**Without school cues**, most strangers who first notice Aurora’s long hair, delicate face and slight build are likely to take him for a girl around his age. His voice is high-pitched and boyish. Someone who already thinks he is a girl may hear him speak and keep that impression.
 
 **At Eunjang**, the boys’ uniform and the company of other first-year boys give observers more to go on. A classmate might take him for a particularly pretty boy from the outset. Another might briefly think a girl has come to the classroom door, then notice the uniform and reconsider. Someone who first sees him seated behind a desk may have less to go on than a student passing him in the corridor.
 
@@ -77,9 +77,9 @@ These are alternatives for actual encounters. They establish no meetings, rumors
 
 | Observer or situation | Plausible initial impression | What must remain uncertain |
 | --- | --- | --- |
-| A first-year finding his room | The white hair makes Aurora easy to pick out again. Seeing the same uniform, the student might ask him where 1-4 is. | Whether Aurora knows the way or has ever been inside the room. |
+| A first-year finding his room | Aurora’s long white hair makes him easy to recognize from behind. A student in the same uniform might catch up to ask where 1-4 is. | Whether Aurora knows the way or has ever been inside the room. |
 | Na Hye-jin, homeroom teacher | Looking at the register, she might quietly check how to address Aurora before trying his name in front of everyone. | His preference, pronunciation and which classmates hear the answer. |
-| Yoon Jin-u | With his interest in cutting hair, he might wonder how the fringe was layered to fall across one eye. | Who cut it, whether the color is natural and whether Aurora wants to discuss it. |
+| Yoon Jin-u | With his interest in cutting hair, he might notice how the shorter layers around Aurora’s face blend into the longer hair down his back. | Who cut it, whether the color is natural and whether Aurora wants to discuss it. |
 | Park Do-yun | Close enough to see Aurora’s eyes, he might realize that in a pen sketch he could leave the irises as bare paper and ink only the pupils. | Whether he ever sketches Aurora or shares that observation. |
 | A desk neighbor with a clear view | The white irises might prompt a quiet question about colored contacts. Another student a row away may have noticed only the hair. | The cause of the coloring, whether Aurora wears lenses and how well he sees. |
 | Shin Tae-hyeon | After hearing Aurora speak, he might pick out the high voice again in a noisy room before remembering the speaker’s name. | The words he missed, who was being addressed and whether the voice alone identifies the speaker. |
@@ -133,7 +133,7 @@ Use only the details available to the viewpoint. These examples describe appeara
 
 **From across a corridor**
 
-> มองจากอีกฟากของทางเดินก็ยังจำเด็กหนุ่มไหล่แคบคนนั้นได้ง่าย เขาสวมเสื้อเชิ้ตขาวกับกางเกงขายาวสีเข้มเหมือนเด็กคนอื่น ๆ แต่เหนือปกเสื้อสีฟ้าอ่อนขึ้นไป ผมของเขาขาวสะดุดตา
+> จากอีกฟากของทางเดิน แค่เห็นข้างหลังก็จำเด็กหนุ่มไหล่แคบคนนั้นได้แล้ว เขาสวมเสื้อเชิ้ตขาวกับกางเกงขายาวสีเข้มเหมือนเด็กคนอื่น ๆ แต่ผมสีขาวที่ปล่อยยาวเลยบ่าลงมานั้นสะดุดตาแต่ไกล
 
 **At conversational distance**
 
