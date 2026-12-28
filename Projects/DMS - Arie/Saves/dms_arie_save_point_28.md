@@ -1,3 +1,2126 @@
+# DMS – Arie | Save Point 28
+
+**Story paused · Narrative Mode · Day 74 of the Egghead count · After dark · The Ubuyashiki two-master, moored at Egghead**
+
+Dinner on the open deck is over. Garp has put down his glass and thanked the cooks. His look toward his warship falls between two thoughts that belong to **Garp alone**.
+
+> *...Damn.*
+>
+> *I told the cook to keep my dinner warm.*
+
+**Wait for the player.** Nobody has heard those thoughts. No question is waiting for Arie. Nobody has risen to leave, cleared the table, delivered the wrapped food or gone to bed. The next story passage begins here, with the company still together.
+
+[Exact scene](#pause28) · [Last player and narrator messages](#verbatim28) · [Pending plans](#open28) · [Resume](#resume28) · [All new exchanges](#inputs28) · [Previous history](#history28)
+
+| At a glance | Current position |
+| --- | --- |
+| Two ships | **Arie and Garp are on the travelers’ vessel.** Garp’s dog-prowed warship is visible from it. The voyage back from the survey island is over. The voyage to New Marineford has yet to start. |
+| Tonight | Arie and Muichiro intend to talk late and share a bed in Muichiro’s cabin. Arie wants his own adjoining cabin left as it is. Two pencil marks are on **Muichiro’s doorframe**. |
+| Tomorrow | Koby said to be back aboard by **07:30** for an **08:00** sailing. These are Day 75 plans. Tsuru is waiting at the new Headquarters according to Garp. There is no order for all thirteen travelers to report. |
+| Appointment | Arie remains a civilian. Garp promised to recommend him for Headquarters Vice Admiral. No winner was declared in the assessment, no appointment has been issued and no duties have begun. |
+| Contact | The cream and light-blue snails have worked locally. Muichiro consented to sharing **his** number for medical news. No handoff to Vegapunk, Koby or Helmeppo for that purpose has been shown. Two rice balls for the pupils are wrapped and still on this ship. |
+| Family | Arie already promised to seek out Muichiro when free. “One visit for every glass” was a playful request. Garp agreed to keep an eye on Arie. No leave schedule, payment or guarantee of a reunion followed. |
+| Boundaries | Arie Arisaka is the only user-controlled character (UCC). His last authorized actions were laughing, eating and drinking. No new dialogue, private thought, impairment or post-dinner decision was supplied for him. |
+
+[1 Overview](#overview28) · [2 Chronology](#progression28) · [3 Arie](#arie28) · [4 People and world](#status28) · [5 Knowledge](#knowledge28) · [6 Relationships](#bonds28) · [7 Canon](#canon28) · [8 Exact stop](#pause28) · [9 Unresolved](#open28) · [10 Resumption](#resume28)
+
+---
+
+<a id="overview28"></a>
+
+## 1. Story Overview
+
+### Where Arie came from
+
+Arie Arisaka is a human man from Dressrosa in the New World. Pirates killed his family when he was too young and weak to save them. He alone survived. He later hunted pirates alone, sometimes taking down entire crews, and was widely known among pirates as the **White Reaper** (ยมทูตขาว). The roughly 100 million to 900 million berries associated with successful hunts were rewards on his targets. He went after Kaidou’s bounty at Onigashima. He fought through subordinates, fought the Emperor himself and withdrew wounded and exhausted while he could still swim and dive. A merchant sailor, Peg, tried to get a rope to him and lost sight of him. No bounty was collected for Kaidou. What witnesses could prove about his fate was much less than what the reader knows.
+
+The overseas news and inquiries a few days later fall between the end of Water 7 and Thriller Bark, around manga chapters 441–442. Arie disappeared from overseas view for months. His own account involves setting sail from North Blue, reaching land by chance, walking inland for about a week, hunting, drinking river water and encountering attackers who healed and avoided daylight. The player established **Japan in South Blue**. Arie’s earlier geography was fallible. His exact route, entry into a concealed settlement and the correspondence between calendars remain open.
+
+### Where both canons enter the story
+
+**Demon Slayer.** At SV09 / MOLT in the Swordsmith Village, around chapter 120 and Swordsmith Village episode 9, Gyokko had unveiled his true form and demanded admiration. Before Muichiro’s expected reply, Arie came out from behind a tree. Kotetsu’s help, Muichiro’s poisoning, emerging memories and mark preceded the intervention. Muichiro still killed Gyokko. Arie helped Mitsuri against Zohakuten and went on to the Kamados. Tanjiro killed Hantengu and Nezuko survived sunlight. A stranger’s improvised claim to be an older brother became a promise to stay until the boy woke, a shared home, exchanges of instruction and a chosen family. Arie fought as an independent ally, never a ranked member of the Corps.
+
+Arie lost the copied black sword against Kokushibo. Muichiro and Genya survived. The sunrise battle ended with Muzan’s death, Tanjiro still human and Nezuko human again. The last meeting under Kiriya and the dissolution of the Corps correspond broadly to chapter 204. A week later thirteen people, Ginko and Kaburamaru sailed on the Ubuyashiki family’s two-master. They wanted to see the world and to seek help from Vegapunk for lasting injuries and the threat of early death among marked survivors. The family allowed copies of the records to travel. [Consequences by battle](#canon28) · [People and losses in Japan](#past-status)
+
+**One Piece.** Arie towed the loaded vessel across the Calm Belt into Paradise. Shanks’s Red Force overtook them after the interception of Kaidou. The original Eternal Pose and an open Gate of Justice brought them to Marineford **after Shanks stopped the Summit War**, around chapters 580–581. Ace and Whitebeard were dead. Law had evacuated Luffy and Jinbe. Arie declined to hunt at the battlefield. The party’s work among the wounded, the brothers’ meeting with a grieving Garp and Sengoku’s handover to Tsuru still matter at this dinner.
+
+The present is **early in the two-year separation after Marineford**. The paper reporting Luffy, Jinbe, Rayleigh and the sixteen bells had reached the company by Sabaody. Tsuru’s negotiations, Borsalino’s help, Sentomaru’s escort, coating, Fish-Man Island and the ascent led to an unusually early visit to Egghead. The Straw Hats remain scattered. Their later Egghead crisis has not begun. The new Headquarters is already in the New World by the player’s explicit ruling. Distinguish it from the battlefield at the original Marineford.
+
+### What brought everyone to this table
+
+Treatment concluded on Day 72. Day 73 included Saturn’s inquiry and Tsuru’s call. Sakazuki is Fleet Admiral, Kuzan has left and Borsalino is the sole serving Admiral. On Day 74 Garp visited, interviewed Arie and took the company to an uninhabited survey island. Arie assented verbally to revised terms. Garp called the practical assessment to a close while both could fight and promised a recommendation. The companions wanted time to travel. Muichiro had expected Arie to come too. Arie said he expected to enlist soon and encouraged him to go with the others. The brothers already held each other’s life paper. They now have functioning civilian Den Den Mushi as well.
+
+Garp intends to take Arie onward to Tsuru. On the return leg, with Garp’s permission, Koby and the navigator provided equipment for independent travel. Arie warned his companions against becoming pirates. Muichiro pointed out that piracy would let his brother come looking for them during working hours. [Save 27 stopped on that joke](#verbatim27). The new play runs from the laugh that answered it through the end of the shared meal on the travelers’ own ship.
+
+### Scope and narration
+
+Seventeen new story exchanges follow §2.539. **§§2.540–555 were Interactive. §2.556 explicitly switched to Narrative Mode**, asking for the crew and Garp through the end of dinner. That passage is complete. The save request is administrative. It adds no action, thought, dialogue or elapsed time. All new player inputs and story replies are preserved in [Appendix A](#inputs28) and [§8](#verbatim28). The complete supplied Save 27, including its older material, is [Appendix B](#history28). Each earlier use of “now” belongs to its own date. The active scene and later corrections take priority.
+
+Narrate physical action, setting and consequences in Thai. Use English for dialogue, speech tags and italicized private thoughts. Preserve supplied English exactly, translating only Thai portions of speech. The narrator controls NPCs within what they can know. The player retains Arie’s words, voluntary actions, thoughts, feelings, motives, disclosures, permissions, commitments and use of powers. A narrated expression can be remembered without settling what Arie privately felt. [Full resumption instructions](#resume28)
+
+---
+
+<a id="progression28"></a>
+
+## 2. Chronological Story Progression
+
+[On the warship](#t540) · [Time together](#t543) · [Egghead](#t548) · [The doorframe](#t550) · [Dinner invitation and drinks](#t552) · [The meal](#t556) · [Last thought](#pause28)
+
+### On the return leg to Egghead
+
+<a id="t540"></a>
+
+#### §2.540 · The cell next door
+
+Arie laughed at Muichiro’s suggestion and replied, “oh, no. You'd all end up in jail for sure.” Koby finally understood the joke and sighed in relief. Sanemi laughed at his face. Muichiro closed the wooden case and pursued the logic. Arie would have to take them to jail himself. Zenitsu wanted to know why he was still considering it. Muichiro explained that it would mean a few more days sailing together. Mitsuri covered her mouth. Muichiro tapped twice on the lid, the knock he had tested through the adjoining cabin wall and repeated on Arie’s unhurt shoulder. With the beginning of a smile he asked, “Big Brother, could I have the cell next to your cabin?” [Exchange](#pair540)
+
+<a id="t541"></a>
+
+#### §2.541 · What Muichiro actually wanted
+
+Straight-faced, Arie answered, “Well, I'll be damned. I think this kid actually wants to go to jail.” Muichiro matched his expression. “I don't.” Zenitsu’s second protest about planning a stay in prison finally broke his composure. Laughing, Muichiro said, “I just like having you next door, that's all.” As he fastened the case he thought of their actual cabins. Was Arie taking everything, or should he leave the room as it was for his brother’s return? [Exchange](#pair541)
+
+<a id="t542"></a>
+
+#### §2.542 · A room kept ready and a departure time
+
+“Oh, leave it as it is. Some day I might return.” Muichiro nodded happily and said he would air Arie’s bedding with his own. The remark leaves the timing of any return open. It does not revoke Arie’s earlier promise to seek Muichiro out when he has leave.
+
+The player then directed Arie to ask Koby when they were leaving. The scene rendered it as “Oh, Koby. When are we gonna leave for New Marineford?” Koby, helping the navigator roll the remaining charts, said the warship would replenish provisions and fresh water at Egghead. Garp wanted to sail at eight the next morning. Arie should be aboard by seven thirty. Mitsuri heard “Tomorrow morning?” and proposed a special dinner while everyone was still together. Inosuke immediately demanded meat. Zenitsu pointed out he always did. Muichiro thought, *One more night together.* Holding the Eternal Pose case, he asked what his brother wanted to eat. [Exchange](#pair542)
+
+<a id="t543"></a>
+
+#### §2.543 · Meat and an invitation for the night
+
+“Meat of course!” Arie beamed. Inosuke put both arms up in triumph. Mitsuri would check their stores. Still on the warship, the brothers sat at the stern. Muichiro was swinging his legs and leafing through his notebook, the blue-green ends of his hair moving in the sea wind. “Oh, can I sleep with you tonight?” Muichiro stopped turning the page, smiled and answered, “Of course!” He had privately meant to ask the same thing. He closed the book, moved closer and recalled their home in Japan. Looking out at the wake, he suggested staying up talking and asked about the early start. [Exchange](#pair543)
+
+<a id="t544"></a>
+
+#### §2.544 · Checking the width
+
+Arie smiled broadly. “Yeah, of course” Then he asked, “How about sleeping on the same bed? is it large enough?” Muichiro pictured the bed in his cabin on their own ship, put his shoulder beside Arie’s and looked down at their combined width. “Mm. I think we'll fit just fine.” He looked up with an innocent smile. “It's a good thing my big brother's so little.” This is his estimate, with the actual sleeping arrangements still ahead. [Exchange](#pair544)
+
+<a id="t545"></a>
+
+#### §2.545 · A question of height
+
+Arie answered with an ordinary expression, “Of course, I'm not a fatass.” Muichiro meant height. He held a hand level with his own head and moved it toward Arie. His brother was still a little taller, but he was fourteen and Arie was already twenty-four. He wondered who would be taller the next time they met. [Exchange](#pair545)
+
+<a id="t546"></a>
+
+#### §2.546 · Milk
+
+“Well. If you want to be taller, you should drink a lot of milk then. Mine is the same for several years, how unfortunate.” Muichiro looked down at his swinging legs and privately imagined reaching Sanemi’s height and standing next to Arie in another four or five years. With a perfectly serious face he asked how much milk Arie drank at fourteen. He meant to drink more. [Exchange](#pair546)
+
+<a id="t547"></a>
+
+#### §2.547 · A small gap would mean a short wait
+
+“Urgh, I don't remember.” Muichiro would just drink as much as he could. The player let the conversation run. The brothers talked about the former Hashira’s heights, Gyomei’s size at fourteen and how much milk that would have taken. Remembering Garp, Muichiro settled for Sanemi’s height. He drew two people side by side in the notebook, one with long hair and one with a sword longer than its owner. He proposed marking their heights on a doorframe and repeating the measurements on visits. He drew a line just above the long-haired figure. He hoped the difference on the first visit would be tiny. “That'd mean I didn't have to wait very long.” [Exchange](#pair547)
+
+<a id="t548"></a>
+
+#### §2.548 · Landfall and an extra place
+
+Arie chuckled. At the player’s direction they kept talking until arrival. Muichiro laughed at early guesses in the journal he had kept since Japan, rested his head against the uninjured shoulder and talked about possible presents for Kotetsu. The lookout’s “EGGHEAD IN SIGHT!” surprised him. “Oh, we're here already?”
+
+The dog-prowed vessel slowed into port. Crew orders, anchor chain and the gangway marked the transition. Their two-master was still where they had left it. Inosuke was chanting “MEAT!” at the way down before the gangway was properly in place. Zenitsu objected. Mitsuri enlisted Nezuko and Kanao to check ingredients. Garp, with his white suit jacket over his shoulder and increasingly visible facial bruises, followed the talk of meat. He confirmed to Koby that they also had dinner on the warship, walked past him and asked Arie for an extra seat. [Exchange](#pair548)
+
+<a id="t549"></a>
+
+#### §2.549 · Garp orders two dinners
+
+“Oh, of course.” Garp made sure Koby knew he had been invited. Koby was about to excuse the cook from preparing Garp’s dinner. Garp protested and instructed him to have it **kept warm**. Koby’s incredulous “YOU'RE HAVING TWO DINNERS?!” made Sanemi laugh. Mitsuri was delighted to find another big eater. Obanai silently inventoried Garp, Mitsuri, Inosuke and Arie and called Tanjiro to help secure more provisions. No specific shop, purchase, price or supplier appeared. As the others disembarked, Muichiro tucked away his notebook, carried the closed Eternal Pose box under one arm and offered Arie his other hand to go measure before dinner. [Exchange](#pair549)
+
+<a id="t550"></a>
+
+#### §2.550 · Two lines in pencil
+
+Arie smiled and followed. On their two-master Muichiro put the **Eternal Pose box in the cabinet by the chart table**, took a measuring tape and led the way to their adjoining stern cabins. He chose his own doorframe. “Shoes off. And stand up straight.” With a hardcover book flat on Arie’s head he drew a pencil line and wrote **Big Brother — 169 cm**. They traded places. Muichiro measured 160 cm and spanned the nine-centimeter gap with thumb and forefinger. *Only nine centimeters, huh?* He offered Arie the pencil. “I want it in your handwriting.” [Exchange](#pair550)
+
+<a id="t551"></a>
+
+#### §2.551 · The lower inscription
+
+Arie wrote **Muichiro — 160 cm** beside the lower mark. “Sometimes, I secretly wish you wouldn't get any taller.” Asked why, he walked close, rose on tiptoe and kissed Muichiro’s forehead. “Because then I wouldn't have to stand on tiptoe like this.” The gesture was playful even though he was already taller. Muichiro laughed, touched his forehead and pointed that out. Even if he grew as tall as Gyomei, he could always bend down. He demonstrated, offered his forehead again and looked up. “See? Now I can drink as much milk as I want.” Only the first kiss occurred. [Exchange](#pair551)
+
+### On the travelers’ open deck
+
+<a id="t552"></a>
+
+#### §2.552 · The party assembles
+
+Arie smiled, chuckled and took Muichiro to join the others. Tables were set end to end. Tanjiro and Genya carried dishes. Giyu grilled fish over charcoal beside Sanemi, who was turning the meat and chasing two persistent tasters away. Garp and Inosuke each had a skewer. Sanemi said he had already let them taste it five times **each**. Mitsuri emerged with stewed meat and called everyone to sit. There were grilled meat, meat and potatoes, salt-grilled fish, rolled omelet, pickles and several pots of hot rice.
+
+Muichiro chose adjacent seats and asked Nezuko for milk, sharing a knowing smile with Arie. Across from them Garp sat on a large crate Genya had found in place of a chair. He shook a bottle he had brought from his own warship. “How about a drink, Arisaka?” [Exchange](#pair552)
+
+<a id="t553"></a>
+
+#### §2.553 · “Average.”
+
+Arie inspected the label, looked disdainful and said, “Average.” As soon as Garp poured, Arie smiled again and drank. “Ah, booze is booze. Lucky for me, I've got a taste for it at any price.” Garp stared for two seconds before laughing about having his liquor insulted while pouring it. Sanemi recalled Arie’s face when supplies ran low on the voyage. Muichiro remembered too, sipping his milk. Garp had thought it quite good when he bought it. He asked the most Arie had ever paid for a single bottle. [Exchange](#pair553)
+
+<a id="t554"></a>
+
+#### §2.554 · A bottle worth a bounty
+
+Eating grilled meat between drinks, Arie estimated a little over **ten million berries** and explicitly said he did not remember precisely. When visiting kingdoms he said he frequented the fanciest, costliest places and ordered the most expensive thing on the menu. The price excluded tips to waitresses and hostesses who drank with him. Both the original Thai and its in-scene English are preserved. Neither the name of that bottle nor a particular kingdom was given.
+
+Garp stopped with his glass at his lips. Zenitsu shouted about one bottle. Tanjiro laid his chopsticks down. Mitsuri stared with rice still in her cheeks. Muichiro thought of the small paper boat with Kotetsu’s tiny bucket and contrasted that spending with the real open boat that had needed bailing in the rain. Sanemi choked on his rice. Garp laughed hard enough to clutch his injured side. He knew pirates who spent half their lives pursuing a bounty that high. He arranged a napkin over his left arm, rose from the crate, bent over to refill Arie’s drink with exaggerated courtesy and held out a palm for the waiter’s tip. [Exchange](#pair554)
+
+<a id="t555"></a>
+
+#### §2.555 · From money to visits
+
+Arie answered while drinking, “probably more than million each time.” He looked up at Garp, sighed and slowly shook his head as if disappointed. Even free service from an old geezer would make him think twice. He looked at Muichiro, put the near arm around his younger brother’s neck and teased that someone young, pretty and cute like him perked him up. Sanemi collapsed laughing over the table. Mitsuri covered her mouth. Garp pulled the napkin off his arm, protested that he had paid for the liquor and laughed too.
+
+Muichiro blinked, privately registered the estimate, picked up the water pitcher and carefully filled **another glass with plain water**. He slid it toward Arie and copied Garp’s open palm. “I'd like to be paid in visits, though. One visit for every glass I pour you.” The reply that followed was laughter, eating and drinking. No cash, agreement to the rate or number of visits was given. [Exchange](#pair555)
+
+<a id="t556"></a>
+
+#### §2.556 · Dinner to its last bite
+
+The player switched to Narrative Mode. The following events share one evening, in the order shown in the [full exchange](#verbatim28).
+
+1. **Garp’s advice.** Arie laughed, returned to grilled meat and drank at intervals. Garp beckoned Muichiro close and advised a smaller glass if charging by the glass. Muichiro looked straight at Garp’s little liquor cup. Zenitsu objected to the lesson. The laughter spread. Muichiro had poured water. He never poured any liquor in the scene.
+2. **Stew and appetite.** By sunset the grilled meat platter had gone back for a third refill. Garp kept helping himself to Mitsuri’s tender meat and broth-soaked potatoes. Seeing her on her fifth bowl, he asked where it all went. She flushed and began to explain. He burst out in enthusiastic approval and showed her how to dip a thick piece of grilled meat in the stew. She adored it and gave the already full Obanai a large piece. He tried it for her. She and Garp debated cuts, then bowl sizes. Obanai remembered the pain behind her past efforts to eat less. He had almost intervened. He revised his judgment of the old man, picked bones from Kaburamaru’s portion and answered “Sometimes” about biting. Garp liked the snake. Obanai privately found him talkative.
+3. **The contest at the platter.** Inosuke, mask beside him, recognized that Garp’s right hand left the chopsticks whenever laughter made him hold his ribs. Two pieces disappeared. On the third attempt Garp used his left hand. He had noticed the boy staring at his hand instead of laughing. He released the contested piece abruptly, nearly toppling Inosuke, who ate it and praised him. Tanjiro laughed. Zenitsu had urged taking any other piece.
+4. **A useful observation.** “TOKITARO!” drew Muichiro’s correction. Inosuke remembered the task he had been given on the ridge and mimed the second left punch opening into a grab. Garp confirmed only the sleeve and illustrated the tiny margin. Muichiro had missed the fingers from that distance. He thanked Inosuke and confirmed that was why he needed his help. Inosuke sat up proudly long enough for Zenitsu to take a piece off his plate.
+5. **The teachers identify themselves.** Garp asked who taught the underarm blow into his right ribs. Obanai said “probably,” Mitsuri recognized it, and Obanai asked specifically about the elbow. Garp reconstructed it, confirmed it stayed in and objected to the teacher’s satisfied “Good.” Sanemi raised the old chin incident, Obanai corrected it to two hits and brought up Sanemi’s loss to Arie’s first imitation. Garp identified the opening charge as Sanemi’s and praised the power. Giyu identified Water immediately afterward. Garp already knew Mist. “So I fought five people today!” Gyomei heard his enjoyment. Garp said it was the most fun in years.
+6. **Tomorrow’s practice.** Garp explained to Tanjiro how bracing harder against the initial pressure left nothing to push against. Tanjiro pressed his palms together, withdrew one and understood the impediment to turning. He remembered Giyu’s earlier comment on shoulders despite “Nothing.” Giyu said he had not wanted to interrupt. He agreed to show Tanjiro slowly tomorrow. Thinking that Arie could have shown him himself made Giyu feel the impending absence on the morning deck.
+7. **Lanterns and a way to receive news.** After dark Nezuko and Genya lit lanterns on the posts. Nezuko returned to Tanjiro and Kanao discussing the hospital search and suggested asking Muichiro. Kanao did. He agreed to give her his number and fetch her if a call came while she was elsewhere. Relieved, she remembered the bleeding hand and the question she could not answer. Zenitsu asked about Koby and the other man. Tanjiro expected Koby to call **if** he learned anything and suggested giving him the number tomorrow. Zenitsu remembered the rice ball and Helmeppo’s painstaking copy work, hoped the boys had eaten well and asked Nezuko for help making two grilled-meat rice balls. She agreed. He saved two particularly good pieces.
+8. **The Shinazugawas change the order of the morning.** Sanemi anticipated another question about “after sunrise.” Genya wanted an earlier start to ask Arie about Haki and still see him off before he was due back aboard by 07:30. His leg did not hurt then. He could not answer for tomorrow. Sanemi put meat in his bowl and told him to see Arie off first and train afterward. “I ain't going anywhere, am I?” Genya hid a smile in his rice, thinking of the apologies and explanations he had rehearsed, and now a whole day together. Gyomei agreed to the change and wanted to see Arie off too. Hearing Sanemi remind his brother to eat vegetables moved him to tears of gratitude. He reassured Genya.
+9. **Garp watches the company.** Zenitsu was defending two pieces of meat, Nezuko was laughing and Obanai was sliding food over to Mitsuri before she asked. Around them Garp saw Obanai intuit Mitsuri’s needs and the same fourteen-year-old who had taught a technique that made him miss twice attending to the man who had nearly cut him in two. Solo hunter reports, handovers and Wano photographs did not prepare him for these people. Asked if Arie had always been so spoiled, Muichiro said he used to live alone, doubted anyone had been there to spoil him, recalled Arie wishing for care when hurt, and said “I like doing it.” Garp paused. Inosuke got a piece from Zenitsu. Tanjiro offered one of his own in its place and Nezuko stepped in to stop the bickering. The commotion took Garp back to the two boys in East Blue, one asleep in his food and the other stealing it. He wondered where and what Luffy was eating and thought of Ace. Muichiro offered more stew, recalling his preference. Garp remembered the boy’s careful choice of a newspaper picture showing Luffy walking and smiled again.
+10. **Last servings.** After three rounds of deferring to each other Garp and Mitsuri split the last rice. Giyu found Obanai’s new salmon rice ball softer and better. Mitsuri offered to teach her mother’s chestnut cakes next. Obanai wanted that, privately hoping for the same hands-on guidance. He turned toward the sea to hide his ears. Zenitsu and Nezuko finished wrapping both pupils’ gifts with Kanao tying the string. Inosuke lay on the bench with his mask as a pillow, offering an eating challenge nobody took up.
+11. **A reminder and an undertaking.** Ginko flew down from her mast house to the seat back and protested that Muichiro had left nearly half his own fish after tending Arie’s. He laughed, remembered how she had once searched the estate until his solitary meals were cold and could barely remember his last such meal. He finished the fish. Picturing Garp contesting meat with Arie was reassuring. He asked Garp to see that Arie ate properly when working. Ginko added the risk of getting lost and the same tree approached from three directions. Muichiro confirmed the poor sense of direction. Garp slapped his knee and agreed to keep an eye on him.
+12. **The end.** Garp finished the last of his glass, put it beside the substantially depleted bottle, rubbed his stomach and praised dinner. He put his hands together, bowed his head and thanked Mitsuri and everyone who helped. Others joined in. Muichiro brought his hands together, bowed slightly and leaned back, second milk glass empty. Garp remembered something, looked at his own ship and thought about the dinner he had asked to be kept warm. [Stop](#pause28).
+
+---
+
+<a id="arie28"></a>
+
+## 3. Arie — Established Information
+
+### The person at the table
+
+**Arie Arisaka** (อารี, given name first), human male, twenty-four. His birthday has not been specified. He measured **169 cm** tonight. Slim build, narrow shoulders, flat chest, small waist, slender limbs, fair complexion, delicate feminine features, layered white hair framing his face, white irises around distinct black pupils and a high boyish voice. No assigned hair length beyond the established description or automatic eye glow. Strangers have mistaken him for a girl or woman. Familiar companions already know him. His appearance supplies no motive or identity beyond the player’s specifications.
+
+His default outfit is the plain white Hanfu dress with overlapping collar, loose flaring sleeves, broad sash, full pleated skirt and sheer outer panels, plus white shoes. The two old back loops belong to the garment. Arie was asked to remove his shoes for the measurements. No fresh change of outfit or explicit re-shoeing was played. Dust, a scuffed back and some blood at his mouth appeared after combat. Mitsuri offered a cloth. No account of accepting it, washing, changing or still bleeding at supper. He bruised his back and solar plexus, took a hard shin impact and a blow to one shoulder. Both arms remained usable. He downplayed the injury, accepted Muichiro’s massage and later let him rest against the unhurt side. No side, fracture, recovery interval, medical clearance or new physical limitation has been fixed.
+
+| Evidence since the joke | What can be carried forward | What stays open |
+| --- | --- | --- |
+| Straight face, beaming smiles, chuckles, a sigh and slow head shake, then laughter | He answered Muichiro’s joke in kind, easily moved from teasing to household plans, and teased Garp in front of friends. | The impression of disappointment was part of the visible performance. There was no new private monologue, reason for enlisting or confession about separation. |
+| Room and bedtime | He requested the room stay as it is, suggested sharing Muichiro’s bed, and agreed to staying up talking. The estimate of fit was Muichiro’s. | No inventory of what goes with him, definite return date, sleeping position or indication of how late they will stay up. |
+| Milk and measurement | He said his height has been unchanged for several years, lamented it jokingly, advised milk and did not remember his own intake. The height is now physically marked. He wrote his brother’s name, rose on tiptoe and kissed his forehead once. | The older brother did not actually need the extra height. Nothing establishes future growth, a biological anomaly or a reliable effect of milk. |
+| Food and drink | He chose meat, welcomed Garp, tasted the unnamed bottle he called “Average.” and drank while eating. He said he can enjoy liquor at all prices. His reaction to running low earlier was remembered by Sanemi and Muichiro. | Muichiro finished two glasses of milk. Garp finished the last of his own glass. No measured amount for Arie, empty bottle, intoxication level, alcohol immunity, hangover, tobacco use tonight or promise to share the next round. |
+| Bounty money | Arie described ordering the costliest offerings at luxury venues in kingdoms he visited. A bottle was **a little over ten million berries by his uncertain recollection**, excluding tips to waitresses and drinking companions employed by the venues. He answered the question about usual tips with “probably more than million each time.” | Preserve the missing article and uncertainty. No proof of an exact record, amount per individual, named worker, place, brand, date, total expenditure, current savings or universal spending pattern. No present tip was paid. |
+| How others recount him | Muichiro remembers the open boat that took rainwater and Arie’s wish for care when injured. Ginko remembers the same tree from three directions. Garp learned these at the table. | A retelling gives the listener a source, not personal experience. The boat is distinct from the paper model and from this vessel. Garp’s account of earlier reports does not confirm these dinner prices. |
+
+Arie’s informal address, occasional “Miss” objections, teasing of youngsters, laughter and habit of plugging his ears to ignore nagging have specific precedents. He can state a boundary about a killing edge, set conditions for a spar, speak plainly about being alone, mock an old man’s table service and happily drink what that man poured. Keep those particular actions. Do not infer a permanent disposition from any single one. His childhood family, the attackers, his survival and upbringing, the full origins of his abilities and the extent of his recognition remain incompletely documented. [Earlier disclosures](#arie27) · [First voyage and equipment](#new-arie) · [History of terms of address](#address)
+
+### Power, technique and cost
+
+There was **no new activation, training session, fight or clinical test** in these seventeen turns. The dinner recollections supplied new witnesses and corroboration. They did not change the fight. For detailed action, see [Japan](#past-feats), [instruction](#forms), [Haki](#haki), [Observation](#observation), [first eight exchanges](#progression26) and [conclusion](#progression27).
+
+| Capability | Demonstration and limit |
+| --- | --- |
+| Physical strength, control, endurance | Drove Gyokko through trees, deflected a wooden dragon and used a rotating kick against Zohakuten. Felled a tree, handled the oversized blades one-handed, won five arm-wrestling contests against Inosuke, fought through the night and remained active at sunrise. Swam and dived out of pursuit at Onigashima and towed the loaded vessel by chain. He is **not a Devil Fruit user**. Neither exact distance nor infinite endurance follows. |
+| Close combat against Garp | Caught a blow one-handed but left the ground, attacked from the air, used an ankle hold for leverage, threw Garp, inverted him with a neck flick and struck through the intervening guard with an elbow. A local discharge at the ankle broke Garp’s grip. Both suffered in the shin exchange. Five nail-led crescents left furrows. The neck turn’s mechanism and the nail waves’ name and Haki type remain open. |
+| Armament | Moving black markings on selected areas and on the scabbard. He attributed resistance to Gyokko’s touch to prior coating. He has projected force across a gap against Muzan. Garp sensed a concealed guard by contact and saw the shin markings. Guarding costs stamina and has not prevented all injury. His explanations are distinct from blanket invulnerability. |
+| Observation | Sensed intention and changes of target, the castle doors and danger to Tanjiro. Could not isolate the castle operator. He helped Muichiro and Gyomei practice. The Haki that tracked a position yet failed to land a blow during Mist was **Garp’s**. No new proof of Arie’s future sight, invisibility or Observation cancellation. |
+| Breathing and learning | Earlier Water First and Second practice and Water with Genya’s borrowed weapon. In the spar the coated scabbard carried Wind First into Water Third and Fourth, a Serpent redirection under the arm and Mist Seventh, Obscuring Clouds. Sanemi, Giyu, Obanai and Muichiro each taught or corrected him. Shoulder relaxation, angle, elbow, gaps and time spent moving slowly mattered. No numbered Serpent form was supplied. Unusually quick imitation still required practice. It is distinct from the pirate’s copying power. |
+| Supreme King’s Haki | Pressure and local interference with repair against Zohakuten, infusion on the old copy against Kokushibo, selective intimidation of the Kraken and an unmistakable coating on Tecchin’s new blade in front of Garp. The thin, tall cutting crescent of **Arie’s Style — Divine Departure** split ground, coastal stone and the sea. Garp evaded. Only the trailing shirttail was cut by the edge. The torn back was the earlier scabbard blow. No measured range, direct result against his guard, named Breathing form for this slash or universal suppression of regeneration. |
+| Physiology | Kokushibo observed and commented on unusually dense muscle and bone in otherwise largely human anatomy. Zenitsu has distinguished rhythms. Vegapunk recorded resting counts of 16 heartbeats and 3 breaths per minute with conscious Total Concentration, then 20 and 4 after stopping, both at 36.6 °C. These are limited observations. They neither establish an origin nor predict a sleeping or exertional result. Muichiro holds the signed emergency explanation. No new consent to testing. |
+
+**Accounts that require attribution.** Arie linked the technique to cutting Kaidou and said it can work at range while he has the strength. His estimate of about a dozen cuts deep enough to scar and the separately dated [Wano photographs](#photos) are different evidence. Garp mentioned pictures without showing them. Arie’s account of killing a demon and preventing regeneration did not tell Garp the opponent’s name or the whole collaborative battle. The actual castle sequence includes local delayed repair, subsequent regrowth and others’ decisive actions. Arie told Garp that a chance Sabaody gambling conversation with Rayleigh about Roger inspired his own adaptation. He did not claim apprenticeship, a witnessed demonstration, a meeting with Roger, training from Shanks, a particular game outcome or a date. Author comparisons and Garp’s private recognition are separate. The story supplied no public announcement at dinner.
+
+<a id="objects28"></a>
+
+### Objects, custody and spaces
+
+| Item | At the pause |
+| --- | --- |
+| Tecchin’s Nichirin ōdachi | His current weapon. Carry it **by hand, sheathed** unless the player establishes otherwise. Unsheathed length 197 cm, 137 cm blade, 60 cm hilt assembly, about 18.5 kg. Thick spine, shallow curve, pearl-white blade, silver edge, gold-colored collar, black oval guard showing a goose looking back at a tiny golden egg, ivory braid over black rayskin, blue-black lacquered wood scabbard, white cord and dark fittings. No fixed hand or dinner resting place. No new damage, active coating, personal name or bright red state. Tecchin’s free commission, private goose joke and maintenance offer stand. The Day 74 trial supersedes the profile’s earlier untested status. |
+| Lost weapons | The upside-down black sword with a golden crossguard was a copy of Yoru, reportedly equal to the original and taken by force from a pirate who could duplicate objects. It disintegrated including the hilt against Kokushibo. No present black blade, identified copier or explanation of access to Mihawk’s original. Genya recovered his lent short sword. Tecchin’s blade remained at Muichiro’s residence during the final battles. |
+| Contact | Arie has the cream civilian Den Den Mushi, Muichiro the light-blue one. Koby wrote both numbers and Muichiro copied Arie’s into his book. No numerical digits, precise current pockets, range to Japan or privacy guarantee. Keep the living animals fed. The officers’ equipment and earlier borrowed devices are separate. The two taps remain a proposed greeting. |
+| Life paper | Each of thirteen people kept the main piece and distributed pieces to the other twelve. Arie received Muichiro’s first. Muichiro keeps Arie’s in an inner pouch, Obanai has Mitsuri’s spare, Sanemi wears Genya’s under his shirt, and Gyomei’s envelopes have identifying knots. Direction alone does not measure distance or give a safe course. [Exchange](#cards) |
+| Navigation | Eternal Pose case secured in the chart-table cabinet. Named fixed destinations include Water Seven, Alabasta, Pucci, Dressrosa and Prodence. The separate case held single-needle Paradise and three-needle New World Log Poses. Obanai inspected the latter. Koby helped roll charts. Neither remaining case nor every chart has a newly narrated final storage position. No course was chosen. Earlier bearings to the original Marineford, Sabaody and controlled Egghead access retain their [own histories](#gear27). |
+| Home aboard ship | The unnamed roughly 25-meter, white-striped dark wooden two-master has ivory sails, two small boats, wheel by the deckhouse, below-deck galley and fixed table. Tonight’s joined tables are **outside**. Arie and Muichiro have adjoining stern cabins. The pencil marks are on the younger brother’s doorframe. A cord secures two paper ships on the shelf at the head of his bed. Kotetsu’s tiny bucket sits on the smaller one. The drawing of two figures is in the notebook. |
+| Other accommodation | Mitsuri, Nezuko and Kanao share a four-berth room. Tanjiro, Zenitsu, Inosuke and Genya share another. Sanemi, Giyu, Obanai and Gyomei use the forward communal quarters with Gyomei’s extended berth. Ginko has a roofed mast house. Sentomaru’s earlier temporary sleeping arrangement granted no permanent berth. The original company is thirteen humans and two animal companions. [Vessel and stores](#ship) |
+| Records and gifts | The party’s traveling medical and historical copies, Kanao’s original notes, the hospital-search copy with Garp’s pupils, the government’s pictures and Tsuru’s draft have separate custody. Muichiro gave Garp the protected Luffy clipping, last secured inside his suit. Tonight’s two wrapped rice balls have intended recipients, no confirmed delivery. No gift purchase for Japan occurred. |
+
+### Civilian status and proposed service
+
+He described restraint and “our Justice,” challenged the idea of obeying an unjust command even from the Fleet Admiral in a hypothetical, verbally accepted the [five-sheet revision](#draft24), accepted the assessment and expects to enlist. Garp intends to convey his assent and recommend him. The proposal anticipates a Headquarters Vice Admiral’s duties and instruction in law, command and coordination upon approval and entry. Nothing establishes rank, pay, oath, uniform, staff, vessel, starting date, leave allowance or a signed commission.
+
+Any companion would choose individually and require acceptance and a rank. Under the draft they would join his unit. Promotion alone would not transfer them. Permanent reassignment needs consultation and Headquarters approval. Consultation conveys no veto. Ordinary orders pass through the commander. General orders, investigations, discipline and suspension still apply. If he cannot be reached in immediate danger, intervention is possible with notice as soon as practicable. Major operations that risk war with an Emperor require authorization except immediate protection of life or response to an attack underway. Tsuru wrote “Yes, this includes Kaidou.” Civilian berths remain a separate issue. An evening as dinner host or guest confers no office.
+
+---
+
+<a id="status28"></a>
+
+## 4. NPC Status and Characterization
+
+The thirteen human travelers and Garp have finished dinner on the Ubuyashiki family’s two-master, moored at Egghead. The meal that Garp remembers asking to have kept warm belongs to the **other** ship. Everyone at the gathering is last accounted for on the family vessel. An earlier seat locates someone during the meal unless a later beat moves them. No one has been shown leaving for the night.
+
+Physical details below carry forward the [last individual findings](#status27) and [earlier histories](#past-status). Eating well, laughing, lighting lanterns or carrying food establishes what a person did tonight. The dinner supplied no new clinical examination.
+
+### At the table and around the deck
+
+**Muichiro Tokito, 14.** Beside Arie, leaning back against the bench after finishing his fish and thanking the cooks. His second glass of milk is empty. Both arms and legs intact, no new thigh trouble, wrist monitor reserved for occasional checks. Measured at 160 cm after asking for shoes off. He used a hardcover book as a straightedge. He put the Eternal Poses away in the cabinet by the chart table and has been taking responsibility for them without claiming command.
+
+He recovered from the disappointment of traveling separately enough to play out the joke about becoming a pirate, down to the cell next door. What he actually said he liked was having his brother next door. He offered to air both sets of bedding. He was glad to have another night together and had privately meant to ask the very thing Arie asked him. They intend to talk late and share his bed tonight. He can make fun of his brother’s height and still want the two marks written in each other’s hand. He imagined growing as tall as Sanemi, then hoped the change would be very small at their first reunion. How soon he sees Arie matters more to him in that thought than winning the comparison.
+
+He thanked Inosuke for catching what he missed, looked after Arie’s plate and still had nearly half his own fish left when Ginko intervened. He remembered meals going cold when he used to live alone. Garp’s good appetite, noisy company and undertaking to look out for Arie bring him some comfort. His offer to take calls for Kanao gives his blue snail another purpose. He still wants stories and gifts for Kotetsu, a possible invitation someday, repeat voyages and a chance to see the same place in different seasons. Koby’s picture of being welcomed at a harbor appeals to him. He has made no career choice.
+
+**Tanjiro Kamado.** Human, both arms intact, regaining stamina. His right eye is blind unaided. The device with the green case offers light, edges, large shapes and some nearby motion. He still relies on his left eye for detail. Answered Obanai’s request for help with extra provisions, brought food up with Genya and offered his own piece of meat when Zenitsu lost one to Inosuke. At dinner he put down his chopsticks over the price of the bottle, tried Garp’s explanation with his palms and secured a slow lesson from Giyu for tomorrow. He is curious and willing to ask again when the first answer was evasive. He encouraged Zenitsu and proposed giving Koby the number in the morning. He still owes Kanao a review of patient memories. Seeing more of the world before weighing service and eventually taking thanks and gifts home with Nezuko remain personal aims.
+
+**Nezuko Kamado.** Human, fluent, active by daylight and after dark. Helped with dinner, served water, arranged milk, lit lanterns with Genya, returned to the table and helped settle the quarrel over meat. She proposed asking Muichiro about his phone. She gladly helped Zenitsu make two rice balls for the young Marines. The packets are ready. She has interests of her own in houses, clothing, gifts for Aoi and the girls, and returning home. Her attentiveness to the two with impaired sight and help sorting patient notes continue. No incident involving an arrest has occurred.
+
+**Zenitsu Agatsuma.** Close enough to talk to Tanjiro and quarrel with Inosuke over dinner. Gets around and uses stairs without a stick, with caution still warranted at speed. Loudly opposed prison planning, tips by the glass and competition over a single piece of meat. His quieter preoccupation was whether Koby would call about the man under the wall. He remembered the two pupils’ care with the account and wondered if they were eating well. He initiated the food gift, was delighted by Nezuko’s offer, defended the filling, lost a piece to Inosuke and had help from Tanjiro. He and Nezuko finished both packets with Kanao’s help. Their delivery is open. He still wants a pleasure voyage and still has grounds for private concern over how Arie might respond to unjust orders.
+
+**Inosuke Hashibira.** Last sprawled on the bench with his boar head as a pillow, claiming he could eat more if challenged. No taker. Removed the mask to eat, revealing his dark hair with blue ends. His torso wound had healed and his return to training was gradual. No new injury or change to his paired swords. He and Garp went from accomplices at the grill to delighted rivals. He exploited the recurring interruption when Garp protected his ribs, was caught by the switch to left-handed chopsticks and nearly overbalanced when Garp let go. His pride in being trusted as an observer paid off. He reproduced the attempted grab, was vindicated and sat up proudly when Muichiro thanked him. His own proposed match, the biggest beast in the sea and his preference for the wildest needle remain hopes. No agreed bout, lookout appointment or sail decoration.
+
+**Kanao Tsuyuri, 16.** At dinner, spoke quietly with Tanjiro and tied the food packets. Butterfly ornament, blind right eye unaided, smaller device with blue case and portable receptor. Its gray image has gaps and limited detail, motion and range. Protect her left eye. She holds the original patient notes. Relieved at Muichiro’s offer to fetch her if the doctor calls, she privately hopes for news before they sail too far. The memory of the bleeding hand and the question about holding things still troubles her. She wants to hear the answer she could not give the man. She also wants Aoi to be the first back home to see the findings crediting Shinobu. No hospital reply or new sight test.
+
+**Genya Shinazugawa.** Carried dishes with Tanjiro, found the crate that served as Garp’s seat and helped Nezuko light the lanterns. Beside Sanemi and close enough to speak with Gyomei. Has his short sword. He can walk and take stairs but prolonged standing can tire him. No racing yet. He explicitly denied pain **at that moment** and could not predict how the leg would feel tomorrow. Still unable to use Breathing. He wants strength without eating demons and has questions about Haki for Arie before embarkation. His interest in the Marines survives alongside his wish to sail with his brother.
+
+He had been trying to fit the questions, training and farewell into the early morning. Sanemi’s assurance that they had the rest of the day together left him hiding a smile over his rice. He had imagined apologies and explanations many times. He had scarcely imagined the ordinary pleasure of bickering about waking up and then spending a whole day together. He checked that the new plan suited Gyomei too.
+
+**Sanemi Shinazugawa.** At the table with Genya after grilling. Less tightness in his chest, improved reach overhead, strengthening gradually. The intermittent cheek finding had been absent nearly three weeks at discharge. Keeps the signed cup. He scolded two persistent tasters, laughed until he bent over the table, choked briefly on rice at the little-boat remark and took unmistakable pride in Garp’s praise for the opening charge after Obanai brought up his defeat again. No continuing choking problem. His concern for Genya comes through in the pain check, moving training until after the farewell, putting stew in his bowl and insisting on vegetables. He has time for Genya. A shared watch is still ahead. He retains his own questions about authority, rescue and judgment at sea.
+
+**Giyu Tomioka.** Grilled fish and joined the table. Both arms retained. First to reach seven consecutive nights without the monitored pattern, with room now to imagine growing old. He admitted what the comment on Arie’s shoulders meant, explained why he had cut the conversation short and agreed to demonstrate the transition slowly for Tanjiro tomorrow. Only then did the coming gap on the morning deck really register. He privately thought Arie could have shown Tanjiro himself. He recognized the improvement in Obanai’s rice ball without embellishment. He wants to handle a bigger vessel and travel for pleasure. His answer to joining remains “Not yet.”
+
+**Mitsuri Kanroji, 19.** At dinner after initiating and helping organize the special meal. Small cheek scar, treated shoulder, softer fastening and attention to pain during training. No new wrist injury. A question about the stack of bowls briefly embarrassed her. Garp’s enthusiasm had her experimenting with dipping grilled meat in the stew, comparing portions and arguing cheerfully about cuts. They split the last rice after offering it to each other three times. She was pleased by his thanks, by the recognition of Obanai’s teaching and by the improved salmon rice ball. She offered to teach Obanai the chestnut cakes next. Recipes to bring home, her family, putting her strength to use and news of the rescued man still matter to her.
+
+**Obanai Iguro, 21.** Beside Mitsuri. Limited right vision predates the final battle. Shoulder improved after earlier overtraining. He anticipated the need for provisions, enjoyed Mitsuri’s delight even when already full, picked bones out of fish for Kaburamaru and confirmed the point he cared about in Arie’s technique. He almost intervened over the appetite question. Seeing Mitsuri happily compete with Garp softened his judgment of the talkative visitor. He tested a softer rice ball on Giyu and accepted the cake lesson. He privately wants the same hands-on instruction as before and turned toward the sea to hide his ears. Navigation with Muichiro, Armament, discretion about instruction, travel with Mitsuri and the chestnut cakes all remain live interests. No permanent navigation post.
+
+**Gyomei Himejima, 27.** Near enough to hear the brothers and answer Genya, at the end of the table during the teachers’ conversation. Blind since childhood, both legs intact, heart under less strain. Prayer beads, audible checker and tactile portraits remain part of his continuity. Pleased by Garp’s enjoyment and moved to tears listening to the brothers talk about the ordinary day they could spend together. His gratitude at living to hear this sits alongside his earlier fear for Genya. He accepted the later practice time and wants to see Arie off. His desire to travel by choice, his offer to help prevent piracy, Kiriya and the temple children still matter.
+
+**Ginko.** Healthy at last report. Flew from her mast house to the bench back beside Muichiro. Reminded him about the fish, volunteered the tree story and enlisted Garp’s help with Arie’s sense of direction. Her longstanding attention to Muichiro’s meals and her expectation of a place on future journeys continue. No new messenger mission.
+
+**Kaburamaru.** Obanai’s white snake extended his head from the collar as Obanai prepared boneless fish. Last with Obanai, with no injury, bite or transfer of care. His presence prompted Garp’s question. Nothing in the exchange establishes human speech or understanding of the group’s plans.
+
+### The dinner guest and people attached to the return voyage
+
+**Monkey D. Garp, 78 by his account.** Headquarters Vice Admiral retained to teach, still commanding the dog-prowed warship. Currently a guest **on the two-master**, across from Arie, seated on Genya’s crate. White hair and beard, nearly three meters tall. The old forehead injury had healed before this visit. Today’s spar affected head, face, nose, mouth, nape, arms, left hand and forearm, right shin, right ribs and back. Facial bruising was more visible at docking. He repeatedly guarded his right ribs when laughing and still used the left hand deftly. The cut shirt tail moved in the breeze. The tear across his back was a separate blow. His jacket, the protected clipping last kept inside it, his Justice coat and tie retain their [separate histories](#status27). No fresh medical verdict.
+
+He asked to join dinner and Arie welcomed him. He brought liquor he had bought, played waiter, advised Muichiro about small glasses, recognized four teachers in his opponent’s movements and said he had not had this much fun in years. His laughter coexisted with grief. The bickering recalled the boys in East Blue, curiosity about what Luffy was eating and the private thought that Ace would have liked these people. Muichiro noticed his preference for the stew and offered it again. Garp accepted, later promised to look out for Arie, finished his glass and thanked the cooks. His **last action** was to look at his own ship. Full and newly remembering the dinner he asked Koby to have kept warm, he has yet to do anything about it. His recommendation and report, duty to his pupils and voyage to Tsuru remain ahead.
+
+**Koby.** Pink-haired, glasses, no new injury. Last seen in the docking exchange at Egghead, incredulous that Garp wanted both dinners. His exact post afterward is unknown. Relieved at the joke on the return trip, he helped roll the charts and gave Arie the boarding and sailing times. His aspirations, war memories, interest in being welcome in a harbor and intended search with Helmeppo endure. No result or visit to the family table.
+
+**Helmeppo.** Blond, paired curved weapons, no new injury. Last with the returning party, no personal scene after arrival. His care for Koby, competition with him, practical encouragement of Genya and painstaking clean copy for the rescue inquiry stand. The dinner scene gives him a prospective gift without establishing that he has heard about it.
+
+**Dr. Vegapunk.** In the returning party, exact whereabouts after docking unstated. No new injury. Protects confidences, has offered to ask naval physicians, and has work on maintenance, staff, vision aids and the estimate for Saturn. Still owes Muichiro an answer if he calls at twenty-five. The children now have a proposed way to receive his news. He has yet to be shown learning it.
+
+**Sentomaru.** Science Unit captain, escort and protector. Returned with the expedition. No precise new post, injury or conversation. His security responsibilities, controlled navigation, satisfaction at the choice of an empty island and arrangements for the two-master carry forward. No promise to escort the next voyage.
+
+**Local staff.** The navigation officer worked with Koby, who helped roll remaining charts. The lookout announced Egghead. The warship crew took stations and brought her in. Fresh water and provisions were planned during the stop. The cook was the intended recipient of Garp’s order through Koby. No named staff member has a new medical finding, private motive, completed resupply report or assigned role in the civilians’ voyage. Earlier supply, launch and observation personnel remain distinct.
+
+<a id="remote28"></a>
+
+### Beyond the dining table
+
+The new exchanges show the two ships and their immediate company. **No fresh cutaway or outbound report updates any distant party.** These are the last established positions, including independent priorities that continue to matter. An unknown whereabouts or current condition stays unknown. The [individual histories](#status26), [prior overview](#remote27) and [separate overseas scenes](#others21) remain part of this record.
+
+| Person, group or place | Last reliable situation and independent aims |
+| --- | --- |
+| Tsuru | At New Marineford according to Garp. She collected bounty and Wano evidence, kept treatment separate from her offer, prepared the revised command arrangement and asked Arie to spare her old friend. Interviews and handling an exceptional applicant still lie ahead. |
+| Sengoku | Left the Fleet Admiral’s office. Favored Kuzan, confronted both candidates about the threatened split, sought dates for the wounds and ordered a discreet site check. Retains his own memories of physically restraining Garp during the war. No dinner-era location shown. |
+| Kong | Commander-in-Chief. Took the unusual proposal to the Elders, wanted the risk of losing both Admirals addressed, kept Garp teaching. No established receipt of Saturn’s later note. |
+| Sakazuki | Won the ten-day contest and now leads the Marines. Values decisiveness and responsibility under orders, sought evidence beyond the weapon itself. Vacancies, command burdens, transfer pressures and Arie’s suitability remain distinct issues. |
+| Kuzan | Lost and left rather than serve under Sakazuki. His history with Garp at the old hulls, Ohara and his wish to affect decisions before people suffer remain his own. No current inventory of injuries, declared destination or new affiliation in play. |
+| Borsalino | Sole serving Admiral. Helped get the boy a hearing and the patients to Vegapunk. His relief at the boy’s prospects coexists with the operational burden he anticipated. His assignment regarding Punk Hazard was separate from today’s survey island. |
+| Gion and Tokikake | Serving Vice Admirals. Garp brought up Gion’s swordsmanship and ties to Tsuru and cautioned against judging Tokikake by appearances. Neither received an on-page offer. Issho and Aramaki have yet to enter the service here. |
+| Saturn and Pangaea Castle staff | Small requisitions stood out to Saturn amid reconstruction and Pacifista costs. He requested a staffing and maintenance estimate within the month and advance notice before any voluntary instruction under Vegapunk. An officer was to send Kong a separate note about enlistment interest, past duties and teachers following the assessment. Saturn’s answer on individual interviews was “Not yet.” No completed dispatch, receipt, new decision or release of private charts is shown. |
+| Other Elders and Cipher Pol | Warcury raised accountability and earlier Red Hair contact. Ju Peter considered origin, aims and obedience. Mars weighed possible use against pirates. Nusjuro considered sword and cost. The quiet inquiry into earlier contact, requests about earlier images and the copying sword remain separate. [Their deliberations](#elders22) · [Saturn](#saturn23) |
+| Egghead clinic and staff | Individual assistants, clinicians, test staff and dock workers retain their prior duties and memories. Vision aids, supplies, records, training estimates and safe use after discharge are continuing matters. No automatic access to the table, no new experiments and no new shipment. |
+| Marineford relief chain | The man who scratched under stone was alive when extracted and asked about the yellow-haired boy. The man with an injured left forearm, burn on the left of his neck and red embroidered pouch is a different patient. The girl in the interview hypothetical is a third, separate subject. No man has been identified by a new reply. |
+| Russ and Peg | Russ saw the snowball game from the Clementine and phoned Peg, who had tried to throw Arie a line during the escape. Peg cared whether the swimmer could walk. The account of a snowball in the boy’s face and the exposure of the address of Peg’s daughter and grandchildren have independent consequences. |
+| Silver Fang and the old hand | A veteran’s story about Garron’s eighty-three becoming sixteen, his own scar from fleeing and two years of imprisonment deterred a merchant attack. No inferred death toll. Silver Fang wondered about the hunter’s new company. |
+| Brokers and pursuing interests | A lighthouse report and unusual convoy attracted intermediaries. Kid tasked Killer, Drake ordered observation and Doflamingo instructed Trebol to inquire discreetly. No confirmed active pursuit of these two vessels, rendezvous or approach to Egghead. |
+| Wano, Ryugu and the wider seas | Kaidou remained an Emperor after the escape. The travelers’ earlier stay in the Ryugu Kingdom and withdrawal of the Kraken stand. Other crews, the first escort’s diversion, former Whitebeard territories and escaped prisoners have no new contact with the group. |
+| Ubuyashiki household | Kiriya, Kuina and Kanata remain responsible after the final meeting. The family owns the vessel and permitted the voyage and copied materials. Gyomei still owes a visit and a conversation about the temple children. |
+| Butterfly Mansion and the Kamados’ home ties | Aoi promised care of graves. Kiyo, Sumi and Naho remain in the travelers’ thoughts. Urokodaki entrusted thanks to the siblings. The desire to bring back evidence bearing Shinobu’s name, news and gifts has yet to become a delivery. |
+| Swordsmiths and family | Kotetsu remains a prospective recipient of stories and a souvenir. Tecchin offered maintenance while able to forge. Mitsuri’s family welcomed Obanai. No report of the live-blade trial, new invitation delivered, return home or wedding has been played. |
+
+[Relief and government threads](#other25) · [The prior clinic](#care23) · [Individual sightings](#t439) · [Voices at home](#shore-knowledge) · [Earlier losses and survivors](#past-status)
+
+---
+
+<a id="knowledge28"></a>
+
+## 5. Character Knowledge and Impressions
+
+Start with [who learned what before the joke](#knowledge27). The following entries identify new sources, changed impressions and important limits. A person’s own recollection belongs to that person unless they spoke it aloud. A report can change a listener’s understanding even when the underlying event is much older.
+
+| Where the information emerged | Who can use it |
+| --- | --- |
+| Navigation table and order of departure | Arie answered Muichiro. Koby and the reacting companions heard the joke resolve. Arie asked Koby directly about leaving. Mitsuri reacted to the time, Muichiro understood they had tonight and Genya later used the boarding deadline. No general readout of the proposed commission. |
+| Stern bench and the two cabins | The two brothers have the full conversation, height comparison, sleeping arrangement and doorframe writing. The marks are physically there to find. Nobody else has been shown reading them. |
+| Docking and invitation | Garp and Koby had their exchange about two meals. Garp has Arie’s invitation and Mitsuri’s welcome. The two ships remain separate. |
+| Dinner on deck | Public jokes, the teachers’ exchange and louder remarks were available to nearby diners. Use the actual replies to establish who definitely followed them. The quiet patient discussion and the Shinazugawas’ conversation have narrower evidence. Neither ship has an automatic audio link to the other. |
+| Private reflections | A look, tears or laughter can be noticed. They convey no exact words of a memory. The last two thoughts are Garp’s alone. Koby heard the earlier request at docking. Garp has made no fresh request at the cut. |
+
+### What Arie can carry forward
+
+**Arie.** He knows the promise he made, the cabin arrangements, the two measurements and writing, Koby’s instructions, whom he invited, the liquor he judged and what he told the table. Muichiro voiced his reason for wanting a small difference by their first reunion, his wish to have Arie nearby and his proposed payment in visits. Arie was present for the meal, including the public discussion of his teachers. His attention to each separate conversation is unspecified. He does not receive Garp’s memories, Muichiro’s private relief, Giyu’s sense of impending absence, Genya’s unasked questions or the patient work by narration alone. No player-supplied inner thought in this span. The narrator cannot infer agreement from his laughter.
+
+### Individual sources and limits aboard the two-master
+
+**Muichiro.** Knows Arie’s history of solitary travel, earlier injuries and desire for care from their talks. He heard the invitation to share a bed, the account of unchanged height for several years, the forgotten milk quantity and Arie’s affectionate explanation about tiptoe kisses. He saw the measurements and watched Arie write his name. The new price story sits alongside what he knew of the open boat, the rain and dwindling drink. He imagined the little model and Kotetsu’s bucket. He has no financial records. Inosuke supplied the attempted grab he missed, Garp confirmed sleeve contact and estimated the margin. He now knows how close it was without knowing every private word on the field. Kanao told him the purpose of her request. He has Garp’s spoken assurance about watching Arie, no access to Garp’s thoughts of Ace and no confirmed date for a visit.
+
+**Garp.** Previously had reports, photographs from Wano, his encounter at Marineford, Muichiro’s accounts, the interview, his own combat experience and Arie’s account of gambling with Rayleigh. He now connects the hunter in those reports with the man being served fish by his younger brother. Arie himself admitted his tastes, estimates and tipping habits, accepted the invitation to drink and mocked his service. Neither the exact price nor an account balance is verified. Muichiro supplied the recollection of Arie wishing for someone to care for him when hurt. Garp’s teasing question about being spoiled preceded that answer. He heard Muichiro’s concern about food and Ginko’s directions warning and tree anecdote. His response was a personal undertaking. He does not automatically know about the shared bed, marks, full private conversation on separation or future route.
+
+Garp already knew Muichiro invented Mist Seventh. He can now associate the opening charge with Sanemi, the immediate yielding transition with Giyu’s explicitly named **Water Breathing** and the underarm direction change with Obanai’s qualified identification, supported by Mitsuri. The elbow check was his own reconstruction. He has heard about two chin hits and Sanemi’s loss in training. The reader knows the schools and forms from the [spar](#t528). The dialogue did not give Garp every formal title, number or lesson. He also knows Inosuke noticed the attempted grab. “So I fought five people today!” acknowledges four teachers and one opponent. He has no new report about Luffy’s location or meal.
+
+**Tanjiro.** Had known Arie’s protection at dawn, his own account of seeking restraint and the group’s separate plans. He reacted to the bottle price. From Garp’s explanation, his own palms and Giyu’s admission he now understands why loading a block could hinder a turn and what the remark about shoulders referred to. Giyu’s private recollection and later thought about tomorrow remain private. Tanjiro remembers the red pouch with a possible white flower and knows the plan to make the doctor’s reply possible. He thinks Koby will call if he learns something. He has no confirmation of a patient outcome, contact transfer or every detail of Sakazuki’s confrontation with Koby.
+
+**Nezuko.** Knows Big Brother Arie from personal experience and Tanjiro’s accounts, the voluntary nature of travel and the phone trials. She heard the need for a contact, knew to approach Muichiro and participated in preparing the two gifts. She knows about the milk request without necessarily knowing the brothers’ private joke. Her help with notes does not make her an eyewitness ashore at Marineford. The imagined crisis about her remains hypothetical.
+
+**Zenitsu.** Had heard Arie’s rhythm and fragments of a dangerous command discussion and spoken privately with Giyu. He now has the brothers’ public prison banter, Arie’s reported bottle price, the small-glass joke and the possibility of a call. He heard the man scratching under the rubble. He personally remembers Koby, Helmeppo, the rice ball, the careful copying and the message entrusted to them. He knows Tanjiro’s hope and the two new packets. No answer, proof of delivery or identification. His hearing does not expose thoughts or guarantee every quiet word on a noisy deck. [Limits on the earlier overhearing](#hearing24)
+
+**Inosuke.** Recognizes White Hair’s strength from practice and contests, including five arm-wrestling losses. He saw the left fist become a grab, demonstrated it to Muichiro, heard Garp’s confirmation and now knows he contributed a detail the inventor missed. He independently learned to exploit Garp’s right-side pain during the meat contest and saw the left-hand counter. No duel victory, promised fight, mastery of the techniques, choice of route or permission for a skull follows.
+
+**Kanao.** Knows Arie’s concern about sight and what Vegapunk actually told her about outside interest. She watched the spar through her left eye, with no new diagnostic verdict. She has her own memory of the injured arm, bleeding hand and repeated question, Tanjiro’s pouch clue, Nezuko’s suggestion and Muichiro’s promise to share his number and fetch her. The promise does not establish a digit exchange, a physician’s answer or a direct connection to Japan. She helped tie the gifts without knowing the intended recipients’ response.
+
+**Genya.** Has firsthand experience of Upper One, the borrowed blade and dark reinforcement, the first Marine terms, offers of training and limits on being a passenger. Knows the 07:30 deadline and his own intention to ask about Haki. He has Sanemi’s explicit reassurance and Gyomei’s agreement to the change. He saw tears and heard “It's nothing, Genya.” He does not know Gyomei’s entire private reflection. No accepted morning appointment with Arie, Haki awakening, new Breathing skill or service guarantee.
+
+**Sanemi.** He personally trained Arie, lost the earlier contest, had heard Obanai’s correction before dinner and remembers the shortage of liquor en route. He heard the spending account and the boat comparison, personally confirmed his part in the charge and received Garp’s praise. He knows Genya wants to ask questions and see Arie off, and that the leg was painless then. Morning condition, training outcome, Genya’s private recollection of rehearsed apologies and the full terms of Arie’s private assessment remain outside that evidence.
+
+**Giyu.** His firsthand Water lessons and observation of the spar inform his assessment of Arie’s corrected shoulders. He now knows Tanjiro heard and remembered the remark, and has agreed to a slow demonstration. He tasted the earlier and later rice balls. He knows his own exchange with Zenitsu about protecting Nezuko and going back for Arie in an imagined emergency. That remains a private hypothetical. No new joining decision or actual order to disobey.
+
+**Mitsuri.** Knows Arie’s appetite from earlier meals, his distant punch against Upper Four and the smith’s bargain. Saw blood at his mouth after the spar and heard his dinner preference and plans to leave. She reacted to the bottle price and vouched for Obanai’s technique. Garp’s enjoyment of her cooking and Giyu’s improved verdict are firsthand. She has no demonstrated access to Obanai’s private concern, his reason for welcoming more lessons, the spar’s private verdict or fresh news of the man beneath the wall.
+
+**Obanai.** Has his own experience teaching the elbow adjustment and being struck twice. Garp’s reconstruction supports what he had recognized on the ridge. He remembers Mitsuri’s earlier story of suppressing her appetite and judged Garp more kindly as he watched her pleasure. He heard Giyu’s verdict on the softer rice ball and Mitsuri’s offer. His knowledge of the early proposal, navigation equipment and needle risk gives him no authority over a final itinerary, teacher disclosures or approval at Headquarters.
+
+**Gyomei.** Knows Arie’s pressure through their experiments, the joint struggle against Upper One, portions of the prior interview and the earlier wish to take a voyage for pleasure. Heard Garp’s verdict on enjoyment and the brothers’ scheduling conversation. He can draw on tone, speech, touch and sound. He cannot be given a visual sequence of the spar, a sighting of Genya’s hidden smile, a reading of the height marks or the thoughts behind Garp’s pause.
+
+**Ginko.** Has personal experience reminding Muichiro to eat, finding Arie at the same forked tree by different approaches and guiding him. She saw the unfinished fish and publicly gave Garp the tree story. She heard his assurance. No new information from a flight, no reading of a phone dial and no knowledge of the precise terms of a naval appointment through proximity.
+
+**Kaburamaru.** Familiar with Obanai and the people close to him. The offered fish and movement at the collar are observable. Garp learned from Obanai that the snake sometimes bites. No interpretation of the conversation or knowledge of plans is assigned to Kaburamaru.
+
+### People outside the dinner conversation
+
+**Koby.** Knew the photograph, requested rank, inspection and opening Armament, then personally arranged phones and navigation equipment for separate travel. He now understands Muichiro was joking. He gave Arie the times of **07:30 aboard and 08:00 sailing**. Garp told him to ask the cook to keep his dinner warm. He had written both civilian numbers earlier. The proposed reminder or direct contact for the rescue inquiry is a separate step. No evidence he heard the spending story, teacher accounts, private verdict, Rayleigh conversation or plans for the rice balls.
+
+**Helmeppo.** His direct sources include the earlier jokes, Garp’s appearance after the fight, Genya’s interest and work with Koby on the rescue copy. No demonstrated knowledge of Koby’s entire supply conversation, the new food, the dinner discussions or an outcome for the missing man.
+
+**Vegapunk.** Knows the histories entrusted to him, limited findings, research boundaries, his own offer and the observation visit. The younger travelers’ discussion creates a possible line back to his clinic. It does not supply him a number, patient result, new consent, combat recording or confidential assessment.
+
+**Sentomaru.** Knows the prior escort, Kraken encounter, survey arrangements, injuries visible at the reunion and controlled navigation arrangements. No new access to family conversations, hospital notes, command decisions or any chosen civilian route.
+
+**Navigation officer, lookout, crew, cook and supply personnel.** Each has access to their own duties and relevant exchanges. The navigation officer has the authorized civilian equipment context. The lookout announced the approach. The cook has no narrated reply. Garp remembers giving the instruction. Whether Koby relayed it and what the cook actually did remain open. No crew-wide release of dossiers, costs, phone numbers or private orders occurred.
+
+### People who have no new source at tonight’s table
+
+Their earlier personal knowledge is preserved in [the officers’ and witnesses’ records](#knowledge26), [the wider seas](#old-sea), [Marineford](#sightings), [later contacts](#others21) and [Japan](#past-individuals). No one received this dinner scene simply by being interested in Arie.
+
+| Holder | Source, impression or limit |
+| --- | --- |
+| Tsuru | Her interviews, photographs, historical handovers and proposed terms. She knows what she wanted tested. No shown account of Garp’s verdict, torn clothing, private Rayleigh exchange or dinner. |
+| Sengoku | Knows the wartime handover and sought attribution and dates for the wounds. No update on the recommendation. |
+| Kong | Knows the earlier escalation of the offer and his own decision to retain Garp. No demonstrated receipt of a final report or later instruction. |
+| Sakazuki | Sought a test of command responsibility. Garp’s thought that Arie will give him a headache remains Garp’s. |
+| Kuzan | His own doubts about what the companions want and his conversations with Garp. No newly heard plans or demonstration. |
+| Borsalino | Direct contact with the brothers and scientist and a general report. His concern about early death is distinct from access to detailed charts. |
+| Elders and intelligence officers | Use their individual [political concerns](#remote28) and [actual proceedings](#elders22). Procurement clues, limited results, government interest and private medical files have different audiences. The table has not supplied Garp’s newly learned teacher associations to Saturn. |
+| Kaidou and subordinates | Kaidou fought Arie. A subordinate knows what that individual saw. The old X, over thirty distinguishable newer marks in incomplete photographs and Arie’s own estimate are different evidence. No precise attribution of all marks or knowledge of the present sword follows. |
+| Rayleigh, Roger and Shanks | Only Arie’s side of the gambling conversation has been given. Roger is part of Garp’s recollection. No apprenticeship. Shanks saw Arie alive in person, warned the travelers and left an invitation for a drink. The player’s comparison of techniques supplies no message to either living pirate. |
+| Beckman, Yasopp and Lucky Roux | Beckman noticed the replacement weapon. Yasopp first said “she” and pursued a wager. Roux disputed what he had predicted. No resolution. |
+| Whitebeard’s survivors | Marco conveyed Whitebeard’s curiosity after his death. Izo and Vista have distinct sighting and sword evidence. Ace never met Arie in this branch. Garp imagined what Ace would think. |
+| Teach’s company | Teach had expected Kaidou to deal with the hunter. Shiryu, Van Augur, Burgess and Sanjuan Wolf retain their own assessments. No new encounter or intelligence from Garp. |
+| Kid, Killer, Heat and Drake | Heat asked about the hunter. Kid and Killer had the convoy trail. Drake recognized the name from Marine days. No confirmed tracking success. Hawkins’s readings concerned Luffy. |
+| Doflamingo and Trebol | The earlier inquiry in Dressrosa gives them no knowledge that a fixed bearing to the island has been supplied or that the group might consider it. |
+| Mihawk, Moria and Big Mom | A photograph was of interest to Mihawk. Moria declined a search. Big Mom saw possible recruitment value. None has been shown receiving these new events. |
+| Straw Hats | Luffy, Zoro, Nami, Usopp, Sanji, Chopper, Robin and Franky discussed overseas news before Brook joined. Robin and Franky had distinct hearsay. No shared knowledge of the dinner or Rayleigh account. The travelers saw news of the sixteen bells and have not decoded Luffy’s arm message. Neither the clipping nor Garp’s memory tells him what Luffy is eating. |
+| Civilian witnesses, Japan and the clinic | Russ had a sighting. Peg received a call. The household, smiths, families and mansion residents have their own last evidence. No phone call to Japan, report of tonight’s inscriptions or general relay of protected records. |
+
+---
+
+<a id="bonds28"></a>
+
+## 6. Relationships and Interpersonal Dynamics
+
+### The brothers and the question of time
+
+In the village Arie once needed help with the name of the poisoned boy he had just claimed as his little brother. Hearing his name in Arie’s voice brought back the way Yuichiro said it. That history still belongs to Muichiro. His bond with Arie grew from the hand at the stretcher and the promise to be there when he woke, through a shared home, care, grief, training and the journey they once could only imagine. “Big Brother” is their chosen relationship. It does not replace the dead twin or establish blood kinship. [Earlier promises](#promise) · [The brothers before this trip](#past-ties) · [The decision to travel separately](#t536)
+
+Muichiro had been eager to show Arie things he had never seen, even when the likely answer was that Arie did not know what they were either. His first response to separate travel was disappointment. He asked Arie to come looking for him too and got an unqualified “Of course.” He wanted his own phone, copied the number and proposed the same two taps that carry through the thin wood between their cabins. He now used those taps on the closed case as part of the cell joke. “I just like having you next door, that's all.” The visit on leave, a call, room kept ready and time spent together tonight have separate meanings and different practical requirements.
+
+| Something either brother could recall | Detail worth preserving |
+| --- | --- |
+| Finding a way around a rule | Muichiro once imagined steering the entire warship through a gate without disobeying an order to stay aboard and joked about becoming Admiral so he could order Arie to stay. Piracy for visits during working hours, a neighboring cell and tips paid in visits continue that dry humor. Koby’s relief and Zenitsu’s horror were genuine. |
+| Growing taller | Arie said “Of course, I'm not a fatass.” Muichiro meant height. The lines mark 169 and 160, with the other brother’s hand at each. Muichiro’s drawing and thumb-to-finger comparison are distinct moments. His hope to catch Sanemi someday coexists with wanting almost no change at the first visit. He bent down after the tiptoe kiss so that even reaching Gyomei’s height need not cost him his milk. |
+| The cabin | The previous home had bedding near a partition. Their present cabins share a wall. He will air both sets of bedding, expects to talk late, and estimated their bed space using shoulder width. None of those exchanges was a public announcement. His head on the unhurt shoulder, the kiss and the arm around his neck are concrete acts of brotherly affection. No further gesture has been supplied. |
+| Serving each other | In Japan Muichiro picked bones out of fish and chose meat for Arie. Tonight he did it again and neglected his own fish until Ginko reminded him. He explained the older brother’s earlier wish for care to Garp and added, “I like doing it.” Ginko used to have to find Muichiro because he forgot to eat. Picturing Arie with company at meals makes tomorrow easier for him to imagine. |
+| Ginko and the two of them | Ginko has looked out for Muichiro since before Arie and has guided the older brother home. Her story about the same tree from three directions has a real history. Her old demand for an apology, the mast house and her insistence on being counted in future trips survive. No new assignment to fly home. |
+
+### People who taught and tested one another
+
+- **Arie and Garp.** At Marineford they encountered a grieving man. More recently they discussed command, restraint, conscience and grief, then traded blows under an agreement to defend seriously. Garp’s injuries and enjoyment are both real. Arie granted him a place at his table, disparaged the bottle Garp paid for and teased his service. “Arisaka,” “White Reaper,” “kid,” “old geezer,” “sir” and “YOU UNGRATEFUL LITTLE BRAT!” have different occasions. Garp’s comparison between the solitary hunter in the reports and the man being served by his younger brother is his own. Respect and familiarity do not settle a future conflict over orders. [Garp’s interview](#interview24) · [The spar decision](#t532)
+- **Garp and Muichiro.** Garp imitated the boy earlier, remembered the goose on the guard and had his mock massage refused. Muichiro praised his brother after Garp admitted he had missed twice despite sensing him. At dinner Garp went from giving shrewd advice about tip-sized cups to pausing over a plain answer about loneliness. Muichiro had earlier chosen a picture showing Luffy could walk. Tonight he noticed which stew Garp liked. His offer came during a private recollection of the grandsons. He did not learn the contents of that recollection. Garp’s pledge answers both the food concern and Ginko’s warning.
+- **Garp, Ace and Luffy.** The quarrel between the boys put Garp back on a mountain in East Blue. One boy fell asleep over food and the younger stole it despite the inevitable punch. *...Luffy.* He wondered where and what Luffy was eating. *You'd have liked this lot, Ace.* He passed a thumb around the rim of his empty glass once. The relief in the clipping, grief at Ace’s death and pleasure in this table coexist. None is a conversation with either boy.
+- **Sanemi, Obanai, Giyu, Muichiro and Arie.** Each has a distinct stake in what carried over into combat. Wind’s launch won praise. Water’s yielding transition denied a counter. Serpent’s elbow stayed in, to Obanai’s satisfaction and Garp’s indignation. Mist’s timing had improved enough for Muichiro to say “He waited this time.” The chin count is two. Sanemi’s earlier loss is still a sensitive subject. Garp could now thank or blame the teachers in person. He fought only Arie.
+- **Inosuke, Muichiro, Zenitsu and Garp.** “White Hair,” “MONJIRO” on the ridge and “TOKITARO” tonight coexist with a keen memory of the assigned observation. Muichiro’s “Mm. That's why I asked you.” explains Inosuke’s pride. Garp and Inosuke were co-conspirators at the grill and delighted opponents afterward. The left-handed trick, the reach for the sleeve and Zenitsu’s theft from a proud Inosuke are three different moments.
+- **Tanjiro and Giyu.** Tanjiro persisted past the earlier “Nothing.” Garp’s physical explanation let him understand the opening Giyu had seen. Giyu’s “I didn't want to interrupt” and agreement to show it gently tomorrow are spoken. *You could have shown him yourself tomorrow* is his unvoiced thought about Arie. Giyu’s and Zenitsu’s earlier intentions in a hypothetical emergency involving Arie and Nezuko remain separate from this lesson.
+- **Gyomei and Arie.** Co-operation against Upper One, experiments with intent, the earlier invitation to supper at Muichiro’s home, care for Genya and a shared voyage are part of Gyomei’s connection to him. Gyomei asked Garp about the fun of the encounter by what he could hear. He explicitly wants to be present for Arie’s departure.
+
+### The other lives at this table
+
+**Genya and Sanemi.** Genya wants to become stronger without eating demons, to learn from Arie and to spend time with the brother who once seemed lost to him. Sanemi’s earlier answer about properly tied ropes, repeated “after sunrise,” the practical test of when pain can be known, meat in Genya’s bowl and irritated insistence on vegetables belong together. “I ain't going anywhere, am I?” gave Genya a morning he had scarcely imagined after rehearsing apologies. His hidden smile and *We've got the rest of the day* remained his. Gyomei’s gratitude at living to hear them came out as tears. His explanation stopped at “It's nothing, Genya.” The adjustment to practice is real. The day itself still lies ahead.
+
+**Mitsuri, Obanai, Giyu and Kaburamaru.** Appetite once cost Mitsuri the chance to be accepted as she was by a suitor. Obanai knew how much laughter had covered that story. He almost intervened when Garp counted bowls, then saw her happily comparing portions with him. Garp’s approval, experiment with stew and final division of rice gave her a fellow enthusiast. She fed Obanai a piece and he ate it despite being full. He anticipated her needs, cared for the snake and sought another verdict from Giyu. The earlier “It's hard” and “It's good, though” give “...It's softer” and “It tastes better this way” their weight. Obanai wants to learn the cakes and privately wants her hands over his again. His ears and turn toward the sea are visible. No mutual declaration or settled future follows.
+
+**Tanjiro, Nezuko, Kanao, Zenitsu and the pupils.** Arie’s earlier protection and concern for sight matter to the Kamados and Kanao. Nezuko’s early “Big brother!” in sunlight was for Tanjiro. “Big Brother Arie” and her former “Big Sister” mistake have their own history. Here she found the practical contact solution and helped stop the meat argument. Kanao’s own memories drive her follow-up. Tanjiro’s red pouch recollection complemented hers. Zenitsu remembers a different survivor, Koby eating a rice ball and Helmeppo copying the details despite grumbling. He defended the best pieces for both boys. Tanjiro replaced the lost piece, Nezuko helped make the rice balls and Kanao tied the packages. Their purpose is kindness and thanks. They carry no narrated report, written number or confirmed delivery.
+
+**Connections beyond the table.** Koby and Helmeppo’s rivalry, disputed potatoes, handkerchief and attention to the spelling of Zenitsu’s message have not disappeared. Koby still aspires to Admiral and wants people to welcome the sight of his ship. Genya remembers Helmeppo’s advice. Sentomaru’s protective duty and practical skepticism coexist with familiarity. Vegapunk’s promise to take a call when Muichiro is twenty-five is separate from Arie’s visit promise. Tsuru’s concern for Garp sits alongside her scrutiny of Arie. The clipping, the smith’s goose, the unclaimed drink with Shanks and Rayleigh’s stories have distinct histories and audiences. [Prior ties](#bonds27) · [Connections at sea](#sea-ties) · [People in Japan](#past-ties)
+
+---
+
+<a id="canon28"></a>
+
+## 7. Canon Continuity and Divergences
+
+Use the established branch even when a later published scene assumes a different injury, death, absence, allegiance or place. The [earlier comparison and corrections](#canon27), [battle record](#dms-canon), [detailed divergence history](#past-canon) and [correction notes](#discrepancies) retain the smaller interventions and witness limits. The summary below gives their continuing effects at this meal.
+
+### Demon Slayer
+
+| Period | Retained events and consequences specific to this continuity |
+| --- | --- |
+| Swordsmith Village | Muichiro’s water-prison escape, memories and mark precede Arie. Gyokko’s touch failed against Arie as established by the player. Arie struck him through trees, protected the poisoned boy and gave him an opening. Muichiro killed Gyokko. Arie deflected the wooden dragon, used a rotating kick and distant force against Zohakuten, delayed local repair and left Mitsuri to hold the manifestation. Tanjiro killed Hantengu. Nezuko withstood sunlight. Arie witnessed it and denied healing her. |
+| Recovery and training | Relocation, Amane’s council, discussion of marks, Kagaya’s decline, the training rotation and Giyu’s return retain their roles. A new household, outside testimony, a second sword, private Haki work and reciprocal teaching change who has practiced what. No official Haki curriculum or Corps rank for Arie. His Japanese training affected a later Marine assessment. |
+| Estate and Infinity Castle | Kagaya, Amane, Hinaki and Nichika died. Arie and Muichiro fell together and were separated from Gyomei. Changed arrivals and protection preserved Muichiro’s hand and legs. Genya obtained hair. The later sword-fragment and transformed-firearm route was unnecessary. The black copy failed after the infused attack. Regrowth and multiple fighters’ contributions still mattered. Muichiro and Sanemi took the head twice around regrowth. Gyomei dealt with the weapon and crushed the second head. Muichiro and Genya survived. |
+| Other rooms and dawn | Shinobu died and her poison contributed to Kanao and Inosuke defeating Doma. Akaza faced Giyu and Tanjiro. Tamayo died. Her medicines, Yushiro’s interference and Muzan killing Nakime remain. Arie redirected a sweep, intervened before engulfment, displaced Muzan and helped dislodge the head. The others, drugs, blades and sunlight remained essential. Giyu kept his right arm, Gyomei his left leg and Tanjiro both arms. Muzan died. Human Tanjiro never completed the transfer, so there was no subsequent demon rampage, attack on Nezuko or rescue injection requiring another sacrifice of Kanao’s sight. |
+| After the war | Nezuko returned human. Six surviving active Hashira bowed at the final meeting. The Corps dissolved. The family ship, thirteen humans, two animal companions, traveling copies, friendships, visits and medical work create an ongoing future. Existing visual damage and the limited results of treatment stand. No guarantee about the age of twenty-five, no imposed wedding, deathbed promise, new custody of the snake, descendants or chapter 205 outcome. |
+
+### One Piece
+
+1. **Before and through Marineford.** Arie’s bounty work, the copier, solo Kaidou raid, missing swimmer and Japan are branch additions. No defeat of Kaidou, government employment before this application or change to Banaro was established. Shanks intercepted Kaidou. Ace died protecting Luffy, Whitebeard died, Teach obtained a second power, Koby spoke, Shanks intervened and Law evacuated Luffy and Jinbe. Arie’s company came after the ceasefire. Arie worked ashore with Tanjiro, Zenitsu, Inosuke, Kanao, Mitsuri and Obanai. The brothers met Garp there. Nezuko, Giyu, Gyomei, Sanemi and Genya stayed aboard. At least one man was extracted alive. No revised global casualty figure.
+2. **Postwar route.** The group’s dealings with Tsuru and Garp, the Government interest, the proposed unit, the thirteen-way paper exchange, coating and convoy, the first escort’s diversion and replacement, the Kraken, visit to Ryugu and access to Vegapunk are branch developments. The bell report and crew separation retain their chronology. Luffy has no new word from Garp here.
+3. **Care and oversight.** On Egghead, measurements, conditioning and follow-up, limited sight aids, the fourteen-day comparison and the doctor’s discretion supersede earlier fears in specific ways. No certain cure, guaranteed longevity, mass training or free circulation of the results. The Day 6 correction still assigns “yeah? why not?” to Sentomaru’s rank question. [Corrected exchange](#day-six-text)
+4. **Command.** The established ten-day result, two Admiral vacancies and move to New Marineford govern this phase. The approved survey island was distinct from Punk Hazard. The assessment damaged that island’s terrain and the two combatants’ clothing and bodies. Garp’s promised recommendation does not confer powers of office. No new bounty, public combat ranking or public proof of an attack’s lineage. [Succession](#t491) · [Headquarters ruling](#t539)
+5. **What changed tonight.** The return passage ended, the brothers made a plan and marked the doorframe, Garp became a guest and learned more about the instructors, contact arrangements advanced and training was rescheduled. A family meal and stories have changed relationships. The New Marineford leg, civilian route, future applications, further government action, hospital results, changes in former Whitebeard territories, future recruitment and Straw Hat reunion remain unplayed. A named destination on an Eternal Pose does not trigger its later arc.
+
+---
+
+<a id="pause28"></a>
+
+## 8. Current Scene and Exact Stopping Point
+
+**Day 74, at night, at the end of the meal on the open deck of the Ubuyashiki family’s moored two-master at Egghead.** No clock time was supplied. Lanterns hang lit from the posts around the joined tables. The sea breeze has carried off much of the smell of coals and meat. Harbor machinery is intermittently audible. The warship’s lit windows reflect on the water. Garp is looking toward that ship from this one.
+
+| Place or person | Last visible or audible state |
+| --- | --- |
+| Arie | At the table beside Muichiro, opposite Garp. His last authorized actions are laughing, eating grilled meat and drinking during dinner. A stack of plates was in front of him. His meal has ended. No individual last words, posture change, private reaction, exact blood alcohol level, fresh health assessment or decision about what comes next. His sword was last sheathed. Do not choose a resting spot or place his arm permanently around Muichiro based on the earlier joke. |
+| Muichiro and Ginko | Muichiro finished his fish and thanked Garp. After the general thanks he brought his hands together, inclined his head and leaned back comfortably on the bench, his second milk glass empty. Ginko last perched on the back beside him. The two new marks are below at his doorway. No one is there in the last image. |
+| Garp | Across from the brothers, last seated on a large wooden crate. He has visible bruises and sore right ribs. His torn shirttail moved in the wind. He drained his own glass, put it beside the much depleted bottle, rubbed his full stomach, praised dinner, brought his hands together, bowed his head to the cooks and said “Thanks for the meal!” Other voices followed. Then the private recollection and look across the harbor. No answer, departure or decision about the other meal. |
+| Mitsuri, Obanai, Kaburamaru, Giyu | Mitsuri answered Garp’s praise. Garp and she split the remaining rice. Obanai had turned toward the sea at the cake offer, next to Mitsuri, with Kaburamaru last at his collar. Giyu enjoyed the improved salmon rice ball. No specific exit or post-meal work has been assigned. |
+| Tanjiro, Nezuko, Kanao and Zenitsu | Around the table. Nezuko and Genya had lit the lanterns. Tanjiro, Nezuko, Kanao and Zenitsu had been near enough for the quieter discussion. The two grilled-meat rice balls are wrapped and tied for Koby and Helmeppo. No one has taken them to the warship. No exact final hand or table position was supplied for the package. |
+| Inosuke | Stretched out on a bench with his boar mask under his head and belly up. Nobody took up his offer to eat more. No sleep has been established. |
+| Genya, Sanemi and Gyomei | The brothers were adjacent within Gyomei’s hearing. Genya had no leg pain at the check. Gyomei’s tears and reassurance were earlier in the meal. His evidence is auditory and tactile. The changed training plan stands. |
+| Other personnel | Koby last addressed Garp at docking. Helmeppo, Vegapunk, Sentomaru and the navigator are not established dinner guests or listeners. No response from the cook has been shown. The table is still set. There is no current attack, pursuit, medical emergency, incoming call, alarm or order to move. |
+
+**Perception.** Nearby people may see Garp turn his head. They may recall what was said to Koby if they heard it then. The look does not tell them what he is thinking. Quiet conversations, recollections, motives and memories retain their individual limits. Garp’s last spoken line was the thanks, followed by general replies. His last thought is not a request for Arie to answer.
+
+**Whose turn?** The dinner narration has reached its requested end. **The player has the next turn to resume or direct play.** No character has an unanswered question addressed to Arie, no NPC has reserved dialogue and no UCC choice has been supplied for the next moment. The last explicit mode was **Narrative**. Wait here.
+
+<a id="verbatim28"></a>
+
+### §2.556 · Last playable exchange, verbatim
+
+The blocks preserve the original language, line breaks, speech and thought markers. The later request for a save is outside the fiction.
+
+#### Player
+
+~~~text
+(narrative) Arie laughs, eats, and drinks. Update situations, actions, dialogue, thoughts, of Arie's crew, Garp, until finish eating.
+~~~
+
+#### Narrator
+
+~~~text
+อารีหัวเราะลั่น ก่อนจะหันกลับไปจัดการกับเนื้อย่างตรงหน้า ยกแก้วขึ้นดื่มเป็นระยะ ๆ ระหว่างที่คนอื่น ๆ เริ่มลงมือรับประทานอาหารกันบ้าง
+
+การ์ปเหลือบมองแก้วน้ำที่มุอิจิโร่เพิ่งรินให้อารี แล้วกวักมือเรียกเด็กหนุ่มให้โน้มตัวเข้ามาใกล้
+
+“Oi, Muichiro. A little advice.”
+
+“Hm?”
+
+“If you're charging by the glass, use a smaller one.”
+
+มุอิจิโร่ก้มมองแก้วน้ำ
+
+“...Oh.”
+
+เขาหันไปมองถ้วยเหล้าใบเล็กที่วางอยู่ข้างขวดของการ์ปทันที
+
+“DON'T TEACH HIM THAT!” Zenitsu yelled.
+
+เสียงหัวเราะดังขึ้นรอบโต๊ะอีกครั้ง
+
+***
+
+กว่าอาทิตย์จะลับขอบฟ้า เนื้อย่างจานใหญ่บนโต๊ะก็ถูกยกกลับไปเติมเป็นครั้งที่สามแล้ว
+
+การ์ปค้นพบว่าตัวเองชอบเนื้อตุ๋นมันฝรั่งฝีมือมิตสึริเป็นพิเศษ เนื้อที่ผ่านการเคี่ยวจนนุ่มแทบละลายในปากกับมันฝรั่งที่ดูดซับน้ำซุปเข้าไปจนชุ่มทำให้เขาเผลอตักเพิ่มอยู่หลายครั้ง กระทั่งเงยหน้าขึ้นมาพบว่าหญิงสาวเจ้าของฝีมือกำลังจัดการกับข้าวชามที่ห้าของตัวเองอยู่ฝั่งตรงข้าม
+
+“...Oi.”
+
+มิตสึริหยุดตะเกียบ
+
+“Hmm?”
+
+การ์ปมองชามเปล่าที่ซ้อนกันอยู่ข้างตัวเธอ
+
+“Where the hell does all that food go?”
+
+มิตสึริกลืนข้าวลงคอ แก้มเริ่มแดงขึ้นมาเล็กน้อย
+
+“W-Well, I've always eaten quite a lot since I was little, so...”
+
+“BWAHAHAHA! THAT'S GREAT!”
+
+“Eh?”
+
+“Here! Try dipping this in the stew! It's even better that way!”
+
+การ์ปคีบเนื้อย่างชิ้นหนาจุ่มลงในน้ำเนื้อตุ๋นแล้วส่งเข้าปากทั้งชิ้น
+
+มิตสึริลองทำตามทันที
+
+ดวงตาสีเขียวอ่อนเบิกกว้าง
+
+“OH MY GOODNESS!”
+
+“Good, isn't it?!”
+
+“It's delicious!! Iguro-san! You have to try this!”
+
+โอบาไนที่นั่งอยู่ข้างเธอมองเนื้อชิ้นโตที่ถูกคีบมาวางลงบนจานของตัวเอง ทั้งที่เขาเพิ่งอิ่มไปตั้งแต่เมื่อครู่
+
+“...All right.”
+
+มิตสึริรอจนเขาลองชิม
+
+“How is it?”
+
+“It's good.”
+
+“Right?!”
+
+เธอหันกลับไปแลกเปลี่ยนความคิดเห็นเรื่องอาหารกับการ์ปอย่างออกรสออกชาติ ไม่นานทั้งคู่ก็เริ่มถกเถียงกันว่าเนื้อส่วนไหนเหมาะสำหรับนำไปย่างและส่วนไหนควรนำไปตุ๋น
+
+โอบาไนใช้ตะเกียบเขี่ยก้างชิ้นเล็กออกจากเนื้อปลาที่แบ่งไว้ให้คาบุรามารุ
+
+มีอยู่ช่วงหนึ่งเมื่อครู่ที่เขาเกือบจะพูดแทรกขึ้นไปแล้ว
+
+เขาจำได้ดีว่าเหตุใดคันโรจิจึงเคยพยายามบังคับตัวเองให้กินอาหารน้อยลง และจำได้ด้วยว่าก่อนจะเล่าเรื่องนั้นให้เขาฟัง เธอหัวเราะกลบเกลื่อนไปกี่ครั้ง
+
+แต่ตอนนี้ชายชราฝั่งตรงข้ามกำลังยื่นชามข้าวเปล่าให้เธอดูอย่างภาคภูมิใจ ขณะที่คันโรจิประท้วงว่าชามของเขาใหญ่กว่าของเธอตั้งเยอะ จะนับจำนวนชามเท่ากันได้อย่างไร
+
+*...I suppose he's all right.*
+
+คาบุรามารุเลื้อยศีรษะออกมาจากปกเสื้อของเขา
+
+“Here.”
+
+“That's a nice snake you've got there, lad!”
+
+การ์ปชะโงกหน้าข้ามโต๊ะมาดู
+
+“Does he bite?”
+
+“Sometimes.”
+
+“Bwahahaha! I like him!”
+
+*He certainly talks a lot, though.*
+
+***
+
+อิโนะสุเกะค้นพบวิธีที่จะเอาชนะการ์ปในการแย่งเนื้อได้ในที่สุด
+
+เขาเฝ้าสังเกตอยู่พักใหญ่จนพบว่าทุกครั้งที่ชายชราหัวเราะจนต้องกุมชายโครง มือขวาจะละจากตะเกียบไปชั่วขณะ
+
+และในระหว่างนั้นเอง เนื้อชิ้นที่การ์ปกำลังเล็งอยู่ก็จะหายไป
+
+ครั้งแรกการ์ปไม่ได้ใส่ใจ
+
+ครั้งที่สองเขาเริ่มสงสัย
+
+ครั้งที่สาม ตะเกียบสองคู่กระทบกันดังแกร๊กเหนือจานเนื้อย่าง
+
+มือของการ์ปยังคงกุมชายโครงอยู่เหมือนเดิม
+
+แต่คราวนี้เขาถือตะเกียบด้วยมือซ้าย
+
+“GOTCHA!”
+
+“WHAT?!”
+
+อิโนะสุเกะเบิกตากว้าง ผมสีดำปลายสีน้ำเงินยุ่งเหยิงหลังจากถอดหัวหมูป่าวางไว้ข้างตัวตั้งแต่เริ่มกินข้าว
+
+การ์ปยิ้มเห็นฟัน
+
+“You've been waiting for me to laugh, haven't you?”
+
+“HOW'D YOU KNOW?!”
+
+“Because you haven't laughed at a single damn thing I've said for the past ten minutes! You've just been staring at my hand!”
+
+ทันจิโร่หัวเราะจนต้องวางชามข้าวลง ส่วนเซ็นอิตสึยกมือกุมขมับ
+
+“Just take another piece! There are plenty of them!”
+
+“SHUT UP! THIS ONE'S MINE!”
+
+“Then take it!”
+
+การ์ปปล่อยตะเกียบทันที แรงดึงของอิโนะสุเกะทำให้เจ้าตัวหงายหลังเกือบตกม้านั่ง
+
+“BWAHAHAHAHA!”
+
+คราวนี้อิโนะสุเกะเองก็หัวเราะออกมาด้วย
+
+“YOU'RE PRETTY GOOD, OLD MAN!”
+
+เขายัดเนื้อชิ้นแห่งชัยชนะเข้าปาก แล้วหันไปหามุอิจิโร่ราวกับเพิ่งนึกอะไรขึ้นได้
+
+“HEY! TOKITARO!”
+
+“Muichiro,” Muichiro corrected him.
+
+“I REMEMBER WHAT YOU TOLD ME TO WATCH!”
+
+มุอิจิโร่ที่กำลังแกะก้างปลาออกจากปลาย่างให้อารีเงยหน้าขึ้นทันที
+
+“What did you see?”
+
+“WHEN WHITE HAIR STARTED WALKING REALLY SLOWLY, THE OLD MAN DID THIS!”
+
+อิโนะสุเกะวางตะเกียบ กำหมัดซ้ายแล้วเหวี่ยงออกไป ก่อนจะกางนิ้วเปลี่ยนเป็นคว้ากลางอากาศ
+
+“HE TRIED TO GRAB HIM THE SECOND TIME!”
+
+การ์ปเลิกคิ้ว
+
+“Oh? You caught that?”
+
+“OF COURSE I DID! I WAS WATCHING!”
+
+“Did you manage to touch him?” Muichiro asked.
+
+“Just the sleeve. Another inch and I'd have had him.”
+
+การ์ปยกมือซ้ายขึ้นมา กางนิ้วโป้งกับนิ้วชี้แสดงระยะห่าง
+
+มุอิจิโร่พิจารณาระยะนั้นอยู่ครู่หนึ่ง
+
+*That close...*
+
+ตอนที่มองจากบนสันเขา เขารู้ว่าการเคลื่อนไหวครั้งที่สองของพี่ชายได้ผลดีกว่าครั้งแรก แต่ระยะทางไกลเกินกว่าจะเห็นว่านิ้วของการ์ปเกือบคว้าตัวอารีไว้ได้แล้ว
+
+“Thank you, Inosuke. I missed that.”
+
+อิโนะสุเกะเชิดหน้าขึ้นทันที
+
+“OF COURSE YOU DID! THAT'S WHY YOU NEED ME!”
+
+“Mm. That's why I asked you.”
+
+เด็กหนุ่มผู้ประกาศตัวเป็นราชาแห่งขุนเขานั่งยืดอกอยู่พักใหญ่ กระทั่งเซ็นอิตสึฉวยโอกาสคีบเนื้อชิ้นหนึ่งออกจากจานของเขาไป
+
+“HEY!!”
+
+***
+
+“Come to think of it...”
+
+การ์ปวางแก้วเหล้าลงแล้วกวาดตามองบรรดานักดาบที่นั่งร่วมโต๊ะ
+
+“Which one of you taught him the one that got me right here?”
+
+เขาชี้ชายโครงขวาของตัวเอง
+
+“Went under my arm and came right up from the side. With that long, almost perfectly straight scabbard of his!”
+
+โอบาไนเงยหน้าขึ้น
+
+“That was probably mine.”
+
+“YOU?!”
+
+การ์ปมองเจ้าของคำตอบตั้งแต่ศีรษะจรดเอว
+
+มิตสึริพยักหน้าหงึกหงัก
+
+“Yes! I recognized it right away! Iguro-san taught him that!”
+
+“Did he keep his elbow in?” Obanai asked.
+
+“Eh?”
+
+“His elbow. When he turned his wrist.”
+
+การ์ปลองยกแขนจำลองท่าทางของอารีตามความทรงจำ
+
+“...Yeah. Come to think of it, he did.”
+
+“Good.”
+
+“WHAT DO YOU MEAN, GOOD?!”
+
+ซาเนมิหัวเราะออกมาอีกครั้ง
+
+“You should've seen him when he was learning it. Hit this bastard right under the chin.”
+
+“Twice,” Obanai added.
+
+“BWAHAHAHAHA! Is that right?!”
+
+“Shinazugawa lost to him the first time Arie tried imitating his technique.”
+
+“WHY THE HELL ARE YOU BRINGING THAT UP AGAIN?!”
+
+การ์ปหันขวับไปทางซาเนมิ
+
+“Wait a minute! Was yours the first one?! The one where he came charging in from below?”
+
+“Yeah. What about it?”
+
+“That one had some damn good power behind it!”
+
+ซาเนมิชะงักเล็กน้อย เขาเหลือบมองอารีที่กำลังกินเนื้ออยู่กลางวงสนทนา ก่อนจะยกมุมปากขึ้น
+
+“...Damn right it did.”
+
+“And the one immediately after that?”
+
+“Water Breathing,” Giyu answered.
+
+การ์ปหันไปหากิยู
+
+“You?”
+
+“Yes.”
+
+ชายชรามองคนทั้งสี่สลับกันไปมา ก่อนจะเอนหลังหัวเราะจนลังไม้ที่นั่งอยู่ส่งเสียงเอี๊ยดอ๊าด
+
+“BWAHAHAHAHA! So I fought five people today!”
+
+ตรงปลายโต๊ะ เกียวเมหัวเราะเบา ๆ
+
+“It sounds as though you enjoyed yourself considerably, Mr. Garp.”
+
+“More than I have in years!”
+
+กิยูคีบปลาย่างเข้าปากช้า ๆ ระหว่างฟังการ์ปพยายามอธิบายให้ทันจิโร่เข้าใจว่าเหตุใดการเปลี่ยนจากการโจมตีครั้งแรกเป็นครั้งที่สองจึงทำให้เขาตอบโต้กลับได้ยากนัก
+
+“See, I was expecting him to push harder. So I put more strength into both arms. And the moment I did that, there was nothing there to push against!”
+
+ทันจิโร่ลองประกบฝ่ามือเข้าหากันแล้วออกแรงดัน ก่อนจะถอนมือข้างหนึ่งออก
+
+“Ah! So your own strength made it harder for you to turn around!”
+
+“Exactly!”
+
+“Giyu-san! Is that what you were talking about earlier? When you said his shoulders were better?”
+
+กิยูหยุดเคี้ยว
+
+ทันจิโร่ยังจำได้เสียด้วย
+
+“...Yes.”
+
+“But you told me it was nothing!”
+
+“I didn't want to interrupt.”
+
+ทันจิโร่มองเขาอยู่ครู่หนึ่ง ก่อนจะหัวเราะออกมา
+
+“Then could you show me tomorrow? Slowly, like we've been practicing.”
+
+“I can do that.”
+
+กิยูมองข้ามโต๊ะไปยังชายผมขาวที่ครั้งหนึ่งเคยต้องให้เขาคอยเตือนเรื่องการเกร็งไหล่ระหว่างเปลี่ยนกระบวนท่า
+
+*You could have shown him yourself tomorrow.*
+
+ความคิดนั้นผุดขึ้นมาโดยไม่ทันตั้งตัว
+
+เขาจึงเพิ่งรู้สึกขึ้นมาอย่างชัดเจนว่า นับตั้งแต่วันพรุ่งนี้ บนดาดฟ้าเรือในยามเช้าจะขาดใครไปคนหนึ่ง
+
+***
+
+แสงสุดท้ายของวันลับหายไปจากผิวน้ำแล้ว
+
+เนซึโกะกับเก็นยะช่วยกันจุดตะเกียงแขวนตามเสารอบโต๊ะอาหาร ลมเย็นจากทะเลพัดเอากลิ่นถ่านกับกลิ่นเนื้อย่างจางลงไป เสียงเครื่องจักรจากท่าเรือเอ็กเฮดยังคงดังแว่วมาตามลมเป็นครั้งคราว
+
+เมื่อกลับมานั่ง เนซึโกะพบว่าทันจิโร่กับคานาโอะกำลังคุยกันเบา ๆ เรื่องเด็นเด็นมูชิ
+
+“...We should leave a number with Dr. Vegapunk before we sail,” Kanao said.
+
+“That's right. Otherwise, even if he hears back from the hospitals, he won't know where to reach us.”
+
+“Should we ask Muichiro-kun?” Nezuko suggested.
+
+คานาโอะพยักหน้า ก่อนจะหันไปเรียกเจ้าของเด็นเด็นมูชิสีฟ้า
+
+เมื่อฟังเหตุผลจบ มุอิจิโร่ก็ตอบตกลงโดยไม่ต้องคิดนาน
+
+“Of course. I'll give you my number.”
+
+“And if he calls while I'm somewhere else on the ship...”
+
+“I'll come get you.”
+
+“Thank you.”
+
+คานาโอะยิ้มออกมาอย่างโล่งอก
+
+*I hope we'll hear something before we get too far away.*
+
+เธอยังจำมือเปื้อนเลือดที่พยายามขยับนิ้วซ้ำแล้วซ้ำอีกได้ดี จำได้แม้กระทั่งน้ำเสียงของชายคนนั้นในครั้งสุดท้ายที่ถามเธอว่าเขาจะยังหยิบจับสิ่งของได้หรือเปล่า
+
+ตอนนั้นเธอไม่มีคำตอบให้เขา
+
+ผ่านมาเนิ่นนานขนาดนี้แล้ว เธอเองก็ยังอยากรู้คำตอบอยู่ดี
+
+“...Do you think Koby will call us too?”
+
+เสียงเซ็นอิตสึดังมาจากอีกฝั่งหนึ่งของทันจิโร่
+
+เขาใช้ตะเกียบเขี่ยมันฝรั่งในชามไปมา
+
+“About that man?”
+
+ทันจิโร่พยักหน้า
+
+“I'm sure he will if he finds out anything. We should give him the number tomorrow morning too.”
+
+“Yeah...”
+
+เซ็นอิตสึนึกถึงเด็กหนุ่มผมสีชมพูที่นั่งกินข้าวปั้นอยู่ตรงหน้าเขาในวันนั้น กับเพื่อนผมทองที่บ่นกระปอดกระแปดพลางตั้งใจคัดลอกข้อมูลทุกบรรทัดเสียจนเขาเองยังรู้สึกเกรงใจ
+
+*I hope those two are getting something good to eat tonight.*
+
+เขาเหลือบมองเนื้อย่างที่ยังเหลืออยู่บนจานใหญ่
+
+“Hey, Nezuko-chan.”
+
+“Yes?”
+
+“Do you think we could make a couple of rice balls for Koby and Helmeppo? With some of that meat inside?”
+
+“That's a lovely idea! I'll help you make them.”
+
+ใบหน้าของเซ็นอิตสึสว่างขึ้นทันตา
+
+“REALLY?!”
+
+“Of course!”
+
+ทันจิโร่หัวเราะ ส่วนคานาโอะยกมือปิดปาก เมื่อเห็นเซ็นอิตสึรีบกันเนื้อส่วนที่ดูดีที่สุดออกมาสองชิ้น ก่อนที่อิโนะสุเกะจะสังเกตเห็นเสียอีก
+
+***
+
+“Brother.”
+
+“Mm?”
+
+“About tomorrow morning...”
+
+ซาเนมิถอนหายใจ
+
+“After sunrise, Genya. I know.”
+
+“I KNOW YOU KNOW!”
+
+เก็นยะหน้าแดงขึ้นมาทันทีเมื่อได้ยินเสียงหัวเราะเบา ๆ จากเกียวเมที่นั่งอยู่ถัดไป
+
+“That's not what I was gonna ask.”
+
+“Then what?”
+
+เด็กหนุ่มมองไปทางเรือรบที่จอดอยู่ไม่ไกล แสงจากช่องหน้าต่างหลายสิบช่องสะท้อนเป็นทางยาวบนผิวน้ำ
+
+“Arie-san has to be back on that ship by seven thirty.”
+
+“Yeah.”
+
+“Do you think we could start a little earlier? I wanted to ask him a few things about Haki before he leaves. And I still want to see him off, so...”
+
+ซาเนมิเหลือบมองขาข้างที่เคยบาดเจ็บของน้องชาย
+
+“Does it hurt?”
+
+“No. Not right now.”
+
+“Tomorrow morning?”
+
+“...How am I supposed to know that?”
+
+“Exactly.”
+
+เก็นยะอ้าปากจะเถียงแล้วก็หุบลง
+
+ซาเนมิคีบเนื้อตุ๋นชิ้นหนึ่งใส่ชามให้น้องชาย
+
+“Go see him off first. We can train afterward. We've got the rest of the damn day.”
+
+“But you said—”
+
+“I ain't going anywhere, am I?”
+
+เก็นยะนิ่งไป
+
+ซาเนมิเลิกคิ้ว
+
+“What?”
+
+“...Nothing.”
+
+เก็นยะก้มหน้ากินข้าวต่อ พยายามอย่างยิ่งที่จะไม่ให้พี่ชายเห็นรอยยิ้มของตน
+
+*We've got the rest of the day.*
+
+เมื่อก่อนเขาเคยคิดเอาไว้มากมายว่าหากได้กลับมาพูดคุยกับพี่ชายอีกครั้ง เขาอยากจะพูดอะไรบ้าง อยากขอโทษเรื่องใดก่อน อยากอธิบายเรื่องอะไรให้เข้าใจ
+
+แต่กลับไม่เคยนึกถึงวันที่ตัวเองจะได้นั่งข้าง ๆ พี่ชาย เถียงกันเรื่องเวลาตื่นนอน แล้วมีวันพรุ่งนี้ทั้งวันให้ใช้เวลาด้วยกัน
+
+“Mr. Himejima, would that be all right with you too?”
+
+“Certainly.”
+
+เกียวเมวางชามข้าวลง มือข้างหนึ่งเลื่อนไปสัมผัสลูกประคำตามความเคยชิน
+
+“I would also like to be there when Arie departs.”
+
+เสียงของซาเนมิที่กำลังบ่นให้น้องชายกินผักด้วยดังอยู่ใกล้หู
+
+เกียวเมหลับตาลง รอยยิ้มอ่อนโยนปรากฏบนใบหน้า
+
+*How fortunate I am to have lived long enough to hear this.*
+
+น้ำตาสองสายไหลลงมาตามแก้ม
+
+“Mr. Himejima?!”
+
+“It's nothing, Genya. Please continue eating.”
+
+“...All right.”
+
+***
+
+เมื่ออาหารเริ่มพร่องไปจากโต๊ะ การ์ปก็เริ่มมีเวลามองดูผู้ร่วมโต๊ะของตัวเองมากขึ้น
+
+เด็กหนุ่มผมสีเหลืองกำลังปกป้องเนื้อสองชิ้นจากเด็กหัวหมูอย่างเอาเป็นเอาตาย เด็กสาวผมยาวที่เพิ่งรับอาสาจะช่วยเขากลับหัวเราะจนแทบหยุดไม่ได้ ชายหนุ่มเจ้าของงูขาวกำลังเลื่อนจานอาหารไปให้หญิงสาวผมสีชมพู ก่อนที่เธอจะทันเอ่ยปากขอเสียอีก
+
+ส่วนคนที่นั่งตรงหน้าเขา...
+
+อารียังคงกินดื่มอย่างสบายอกสบายใจ มีเด็กชายอายุสิบสี่ปีนั่งอยู่ข้าง ๆ คอยเลือกชิ้นเนื้อที่ย่างกำลังดีใส่จานให้เป็นระยะ
+
+การ์ปมองภาพนั้นอยู่พักหนึ่ง
+
+เด็กชายคนนั้นเพิ่งสอนวิธีเคลื่อนไหวที่ทำให้เขาชกวืดไปถึงสองครั้ง
+
+และตอนนี้กำลังตั้งอกตั้งใจแกะก้างปลาเล็ก ๆ ออกจากเนื้อปลาให้ชายที่เกือบจะฟันเขาขาดเป็นสองท่อนเมื่อไม่กี่ชั่วโมงก่อน
+
+*What a strange bunch.*
+
+การ์ปยกแก้วขึ้นดื่ม
+
+เขาเคยอ่านรายงานเกี่ยวกับชายที่ออกล่าโจรสลัดเพียงลำพังมาหลายฉบับแล้ว เคยเห็นภาพถ่ายจากวาโนะ เคยได้ยินตัวเลขค่าหัวที่ชายคนนี้นำไปขึ้นเงินจนเจ้าหน้าที่บางสาขาจำชื่อได้แม่น
+
+แต่หากมีใครบอกเขาเมื่อครึ่งปีก่อนว่ายมทูตขาวจะกลับออกทะเลมาพร้อมคนกลุ่มนี้ มาพร้อมกับน้องชายที่คอยเป็นห่วงว่าจะได้พบพี่อีกเมื่อไร...
+
+เขาคงอยากเห็นหน้าคนเขียนรายงานสักหน่อย
+
+“Oi, Muichiro.”
+
+“Yes, Mr. Garp?”
+
+“Has your brother always been this spoiled?”
+
+มุอิจิโร่เงยหน้าขึ้นจากจานปลา มองอารี แล้วหันกลับไปมองการ์ป
+
+“Actually, he used to live alone.”
+
+“Yeah, I know that much.”
+
+“So I don't think he had anyone to spoil him.”
+
+มือที่กำลังยกแก้วเหล้าของการ์ปหยุดไปเล็กน้อย
+
+มุอิจิโร่ใช้ปลายตะเกียบเกลี่ยเนื้อปลาที่แกะก้างเรียบร้อยแล้วเข้าด้วยกัน
+
+“He told me once that sometimes, when he got hurt, he wished someone would take care of him.”
+
+เด็กชายยิ้มบาง ๆ
+
+“I like doing it.”
+
+การ์ปมองเขาอยู่ครู่หนึ่ง
+
+“...I see.”
+
+เขาดื่มเหล้าที่เหลืออยู่ในแก้วจนหมด
+
+เสียงหัวเราะของอิโนะสุเกะดังขึ้นอีกครั้งเมื่อเซ็นอิตสึพลาดท่าเสียเนื้อไปหนึ่งชิ้น ทันจิโร่รีบยื่นชิ้นของตัวเองให้แทน ทั้งสามคนเถียงกันข้ามโต๊ะจนเนซึโกะต้องเข้ามาห้าม
+
+การ์ปเคยได้ยินเสียงเอะอะทำนองนี้อยู่บ่อย ๆ บนภูเขาแห่งหนึ่งในอีสต์บลู
+
+ที่นั่นมีเด็กคนหนึ่งซึ่งสามารถหลับคาชามข้าวได้อย่างน่าเหลือเชื่อ และเด็กอีกคนซึ่งจะฉวยโอกาสนั้นขโมยอาหารจากจานของพี่ชายทันทีโดยไม่เคยเรียนรู้จากหมัดที่ได้รับเมื่ออีกฝ่ายตื่นขึ้นมาเลยสักครั้ง
+
+*...Luffy.*
+
+เขาสงสัยเหลือเกินว่าตอนนี้เจ้าหลานตัวแสบกำลังกินอะไรอยู่ที่ไหน
+
+แล้วความคิดหนึ่งก็ตามมาอย่างเงียบงัน
+
+*You'd have liked this lot, Ace.*
+
+ลมทะเลพัดชายเสื้อเชิ้ตที่ถูกฟันขาดของเขากระพือเบา ๆ
+
+การ์ปก้มลงมองแก้วเปล่าในมือ ใช้นิ้วโป้งลูบขอบแก้วไปหนึ่งรอบ
+
+“Mr. Garp?”
+
+“Hmm?”
+
+มุอิจิโร่เลื่อนจานเนื้อตุ๋นที่ยังเหลืออยู่มาให้
+
+“You liked this one, didn't you?”
+
+การ์ปมองเด็กชายตรงหน้า
+
+เด็กคนเดียวกับที่ตั้งใจเลือกภาพในหนังสือพิมพ์ซึ่งแสดงให้เห็นว่าลูฟี่ยังเดินได้ด้วยขาของตัวเอง แล้วเก็บรักษามันไว้ให้เขาจนถึงวันนี้
+
+“...Yeah.”
+
+เขายิ้มกว้างขึ้น
+
+“I sure did!”
+
+***
+
+เมื่อถึงข้าวหม้อสุดท้าย มิตสึริกับการ์ปก็ลงเอยด้วยการแบ่งข้าวที่เหลือกันคนละครึ่ง หลังจากต่างฝ่ายต่างเกี่ยงให้อีกคนอยู่สามรอบ
+
+กิยูได้รับข้าวปั้นไส้ปลาแซลมอนอีกลูกจากโอบาไน
+
+“Try it.”
+
+เขารับมากัดโดยไม่ถามอะไร
+
+โอบาไนรอ
+
+มิตสึริเองก็หยุดกินแล้วชะโงกหน้ามาดู
+
+“...It's softer.”
+
+“Of course it is.”
+
+“It tastes better this way.”
+
+โอบาไนมองกิยูอย่างระแวงเล็กน้อย คล้ายกำลังพิจารณาว่าอีกฝ่ายตั้งใจจะกวนประสาทเขาหรือเปล่า แต่กิยูก็กินข้าวปั้นต่อไปอย่างเอร็ดอร่อย
+
+“See, Iguro-san! You've got it now!”
+
+มิตสึริยิ้มจนตาหยี
+
+“Next time, I'll teach you how to make the chestnut cakes too!”
+
+“...I'd like that.”
+
+*Especially if you teach me the same way.*
+
+โอบาไนเบือนหน้าไปทางทะเลก่อนที่เธอจะทันสังเกตเห็นใบหูของเขา
+
+ไม่ไกลกันนัก เซ็นอิตสึกับเนซึโกะห่อข้าวปั้นสองลูกสำหรับทหารเรือทั้งคู่เรียบร้อยแล้ว คานาโอะช่วยผูกเชือกให้ ส่วนอิโนะสุเกะนอนแผ่พุงอยู่บนม้านั่ง ใช้หัวหมูป่าหนุนศีรษะพร้อมประกาศว่ายังกินได้อีกหากใครกล้าท้าทายเขา
+
+ไม่มีใครรับคำท้า
+
+กิงโกะบินลงมาจากบ้านหลังเล็กบนเสากระโดง เกาะพนักม้านั่งข้างมุอิจิโร่แล้วก้มลงสำรวจจานอาหาร
+
+“MUICHIRO!”
+
+“Mm?”
+
+“YOU HAVEN'T FINISHED YOUR FISH!”
+
+มุอิจิโร่ก้มลงมองจานของตัวเอง
+
+“...Oh.”
+
+ปลาของอารีถูกแกะก้างเรียบร้อยตั้งนานแล้ว ส่วนปลาของเขาเองยังเหลืออยู่อีกเกือบครึ่งตัว
+
+“YOU ALWAYS DO THIS!”
+
+“I know, I know.”
+
+เสียงบ่นอันคุ้นเคยทำให้มุอิจิโร่หัวเราะเบา ๆ
+
+เมื่อก่อนตอนอยู่ที่บ้านตามลำพัง กิงโกะเคยต้องบินตามหาเขาทั่วบริเวณที่พักเพื่อเตือนให้กลับมากินข้าว บางวันกว่ามันจะหาเจอ อาหารที่คนเตรียมไว้ให้ก็เย็นชืดไปหมดแล้ว
+
+เขาแทบจำไม่ได้แล้วว่าครั้งสุดท้ายที่กินข้าวคนเดียวเช่นนั้นคือเมื่อไร
+
+มุอิจิโร่คีบปลาคำสุดท้ายเข้าปาก มองไปรอบโต๊ะที่ยังมีเสียงพูดคุยดังไม่ขาดสาย ก่อนจะหันกลับมามองอารีข้างตัว
+
+*Tomorrow, he'll be eating with Mr. Garp.*
+
+อย่างน้อยพี่ชายก็คงมีคนแย่งเนื้อด้วย
+
+และเท่าที่เห็นในคืนนี้ คนคนนั้นคงไม่ยอมให้บรรยากาศบนโต๊ะอาหารเงียบเหงาง่าย ๆ แน่
+
+“Mr. Garp.”
+
+“Yeah?”
+
+“Please make sure Big Brother eats properly when he's working.”
+
+การ์ปเหลือบมองกองจานตรงหน้าอารี แล้วหันกลับมามองเด็กชายอย่างเหลือเชื่อ
+
+“THAT'S what you're worried about?!”
+
+“AND MAKE SURE HE DOESN'T GET LOST!” Ginko added.
+
+“...Lost?”
+
+“He's not very good with directions,” Muichiro explained.
+
+“HE ONCE CAME BACK TO THE SAME TREE FROM THREE DIFFERENT DIRECTIONS!”
+
+เสียงหัวเราะของผู้ที่เคยอยู่ด้วยในญี่ปุ่นดังขึ้นพร้อมกัน
+
+การ์ปอ้าปากค้างอยู่ครู่หนึ่ง ก่อนจะตบเข่าตัวเองฉาดใหญ่
+
+“BWAHAHAHAHAHA! ALL RIGHT! I'LL KEEP AN EYE ON HIM!”
+
+มุอิจิโร่ยิ้มกว้าง
+
+“Thank you!”
+
+การ์ปแหงนหน้าดื่มเหล้าก้นแก้วจนหมดเป็นคนสุดท้าย วางแก้วลงข้างขวดที่พร่องไปมาก แล้วลูบท้องอย่างอิ่มหนำ
+
+“Ahhh! That was one hell of a dinner!”
+
+“I'm so glad you liked it!” Mitsuri replied.
+
+“I haven't eaten this well in ages!”
+
+เขาประสานมือเข้าหากัน ก้มศีรษะให้หญิงสาวกับทุกคนที่ช่วยกันทำอาหารอย่างจริงใจ
+
+“Thanks for the meal!”
+
+เสียงขอบคุณจากคนอื่น ๆ ดังตามมารอบโต๊ะ
+
+มุอิจิโร่เองก็ประสานมือ ก้มศีรษะเล็กน้อย ก่อนจะเอนหลังพิงพนักม้านั่งอย่างสบายตัว แก้วนมใบที่สองของเขาว่างเปล่าเรียบร้อยแล้ว
+
+ส่วนฝั่งตรงข้าม การ์ปเพิ่งนึกอะไรบางอย่างขึ้นได้
+
+*...Damn.*
+
+เขาหันไปมองเรือรบของตัวเอง
+
+*I told the cook to keep my dinner warm.*
+~~~
+
+**End of play.** [Scene positions](#pause28) · [Pending matters](#open28) · [Resumption](#resume28)
+
+---
+
+<a id="open28"></a>
+
+## 9. Unresolved Matters
+
+### At the table and tonight
+
+- **Garp’s second dinner.** He asked Koby to tell the warship cook to keep it warm. His private shorthand is preserved exactly in §8. The relay, preparation, temperature, whether he will go back for it, eat it, share it, forget it or do anything else with it are unplayed. Garp emptied a glass earlier as well. The narration gives no exact pour count. No one has been tasked with clearing these tables.
+- **The two gifts for the pupils.** Zenitsu and Nezuko finished making two rice balls filled with grilled meat. Kanao tied the wrapping. No courier, departure, handover or response has been established. The softer salmon rice ball went to Giyu. It is a separate item.
+- **The brothers.** Plans to talk and share a bed in Muichiro’s room are mutual. They have not walked down, prepared bedding, talked in bed or gone to sleep. His second offer of a forehead remained playful. Arie directed that his own room be left as it is. Airing the bedding, packing, carrying the sword and caring for the snails are distinct from the room decision. No hidden reason for the request, wardrobe change, itinerary for tonight, first phone knock or extra visit pledge.
+- **Injuries and rest.** Last known bruising, spent effort and earlier restrictions stand. Nothing establishes instant healing or a problem from drinking. A new inspection, assistance, treatment, weapons check and any answer from Arie require their own opportunity. No duel overlay or numerical recovery.
+
+### Day 75 and later decisions
+
+| When or under what condition | Intention, owner and remaining choice |
+| --- | --- |
+| Before Arie goes | Genya would like to ask about Haki. He told Sanemi. He has yet to put those questions to Arie. No appointment, demonstration or answer. Muichiro, Genya and the others have their own opportunities to see Arie. Gyomei expressly wants to see him off. Attendance, farewells, any further exchanges and departure are still ahead. |
+| Morning contact | Tanjiro proposed giving Koby the number for news of the survivor. Koby originally wrote down both brothers’ numbers while issuing the phones. His retention of the numbers for this purpose and agreement to use a particular one have not been shown. |
+| By 07:30, planned 08:00 sailing | Koby gave Arie the report-back time and Garp’s sailing time for the warship. The ship will take on supplies and water. No confirmed completion, boarding, exact crossing time or arrival. The civilians’ ship has no parallel departure order. |
+| After seeing Arie off | The earlier “after sunrise” plan for Genya now allows a farewell **first**. Sanemi proposed training afterward. Gyomei agreed. Recheck the leg then. No specific exercise, exact hour, outcome or new entry in Genya’s notebook. Their hoped-for shared watch is a separate event. |
+| Tomorrow, time open | Giyu agreed to show Tanjiro the yielding transition slowly, within his recovery. Neither hearing Garp’s explanation nor the palm exercise completes the lesson. No commitment for Arie to teach it. |
+| Before the travelers set sail | Muichiro offered his number and promised to fetch Kanao. A contact still has to reach Vegapunk for hospital follow-up. No digits have been given in the story. Muichiro offered his own number. Nothing here grants permission to distribute Arie’s. No phone has been shown communicating with Japan. |
+| At Headquarters | Garp still owes the report and conveyance of Arie’s verbal assent. Remaining interviews, Tsuru’s handling of it, higher approval, allocation of authority, paperwork and actual entry are undecided. “Not yet” from Saturn concerns a separate potential round of interviews. No current rank for Arie or assigned unit. |
+| At a later visit | Arie promised to look for Muichiro when free. The boys have cards and phones, two taps to try and a doorframe for measuring. Frequency, destinations, first missed call, first successful long-distance call, date of return and actual growth are open. Arie’s earlier promise to show Muichiro the world stands without a new date. |
+
+### Two independent searches
+
+**The man under the wall.** Koby and Helmeppo have the clean copy and site sketch with the corrected second staircase, trapped leg, hair, rescuer details and handover. They mean to ask those who moved the wounded. He was alive on extraction and asked for the yellow-haired boy. Zenitsu’s intended message remains “Tell him I'm glad he kept scratching.” His identity, subsequent condition, location, delivery and response are unknown. Mitsuri and the others who helped have their own interest in the result.
+
+**The injured arm.** Kanao has her own notes. Tanjiro remembered tucking a small red pouch with what he thought was a white flower back inside a shirt. The wound below the left elbow, burn on the left side of the neck, bleeding, finger movement and repeated question about holding things align with Kanao’s patient. Nezuko helped organize notes. Kanao and Tanjiro still have the other cases to compare. Coat numbers, hospitals, transfers, discharges, the man’s hand and name remain unresolved. Vegapunk offered to try naval physicians. His offer and tonight’s possible contact route are no clinical result or guarantee of access.
+
+### Long-running commitments and questions
+
+| Owners | Preserve without deciding the outcome |
+| --- | --- |
+| The travelers | No elected captain, name, pirate emblem, boar skull, permanent command chart, watch bill, route vote, first destination, civilian escort, reliable return to Japan or departure date. No firm commitment to enlist or take a bounty job as a group. The poses give options. Check current news and hazards before choosing. The movement of a New World needle indicates risk. Older fixed bearings do not track a relocated institution. |
+| Arie, teachers and learners | Haki and sailing with Muichiro, Genya’s interest, earlier offers, Sanemi’s and Inosuke’s interests, Mitsuri and Obanai’s hopes for Armament and Gyomei’s work with intent all survive the separation plan. Garp wondered about Koby tracking the timing. Inosuke has no accepted challenge. No Gion match, planned hull test, new mastery or formal lesson schedule. |
+| Kanao, Tanjiro, clinicians and marked survivors | Protect remaining vision, keep devices and spares, follow care instructions, monitor when appropriate and respect research consent. The results to date do not decide lifespan or the risk of renewed full manifestation. Muichiro hopes to speak to Vegapunk at twenty-five. [Care and discharge](#care23) |
+| Homes and families | Thanks to Urokodaki, family height marks, news and gifts for the mansion, Aoi’s promised care of graves and first sight of the results crediting Shinobu. Gyomei’s conversation about the temple children and visit to Kiriya. Stories, a souvenir and possible future invitation for Kotetsu. Mitsuri’s wish to collect recipes, Obanai’s visits and promised chestnut-cake lesson. None of tonight’s plans completes those things. |
+| Arie, Tecchin and past witnesses | Sword care around salt water and feedback for the smith, unknown limits of sustained combat with the new weapon, unknown copier and original access, early small boat and old firearm history, route to Japan, family killers and origin of strength. The raid’s exact casualties, scar attribution, extreme range, mechanics of the inversion and independent Rayleigh account stay open. |
+| Government and Navy | Two Admiral vacancies, transfers and divided loyalties, possible candidates, command burden and the succession’s continuing effects. Saturn’s estimate within the month and advance notice requirement, separate review for research, possible note to Kong, any subsequent questioning, the Cipher Pol Red Hair inquiry, scar dates and copied sword inquiry remain independent. No broad release of clinical records. |
+| Other seas | Shanks’s invitation, the disputed wager, Russ and Peg’s contact and family privacy, the old hand’s warning, Silver Fang’s decision, merchant and broker reports, Killer’s work, Drake’s watch and Trebol’s quiet inquiry. Ryugu, the Kraken, displaced territories, escapees, the earlier escort and the separated Straw Hats still have their own timelines. No new attack, sighting, transfer of knowledge or call from this meal. |
+
+[Earlier unresolved evidence](#open27) · [Day 74 interview and duties](#open24) · [Active medical questions](#medicine) · [Early promises](#promise)
+
+---
+
+<a id="resume28"></a>
+
+## 10. Instructions for Resuming the Story
+
+1. **Stay paused until asked to resume.** Read the top of this file, [§8](#pause28) including the last input and full reply, [§§2.550–556](#t550), and the relevant [people](#status28), [knowledge](#knowledge28) and [open plans](#open28). Include all play since this checkpoint. The archival “Arie’s turn” after the pirate joke is obsolete. No time passes during a save.
+2. **Last explicit mode was Narrative.** The requested dinner update is finished. On a plain continuation retain the active mode and begin inside the next immediate moment. A new mode instruction governs. For a specifically one-off chapter, cutaway or montage, restore the prior mode afterward as directed by the project rules. The mode before dinner was Interactive. The dinner action authorization has ended in every mode.
+3. **Preserve the exact cut.** Night, Day 74. The empty glass, depleted bottle, empty second milk glass, wrapped gifts, lanterns, neighboring diners and distant lit warship belong where §8 leaves them. Garp has just remembered his second dinner. Do not repeat the meal, make that thought audible, assume that anyone has moved, skip the promised evening, or begin at 07:30 without an authorized transition. No one has asked Arie a new question.
+4. **Protect the player’s part.** Arie alone is the UCC. Supply no extra action, smile, stagger, kiss, toast, reply, report, private rationale, Haki, packing, permission, change of plans or future obligation on his behalf. Resolve only supplied or explicitly delegated behavior. NPCs may take initiative within their own knowledge. End at the first real choice when a response from him is needed.
+5. **Narrate in the established languages.** Check Writer, Novel Writer and related fiction, voice, pacing and language guidance on a new session or mode change, using the closest suitable guidance if unavailable. Keep preparation outside fiction. Thai for action, setting and consequences. English for quoted speech, speech tags and italic inner thought. Translate only the Thai portions of mixed speech. Preserve the player’s English exactly, including lowercase starts, repetition and punctuation. Distinguish descriptive directions from speech. Only supplied or explicitly delegated UCC thoughts are available and remain private.
+6. **Use continuous prose for Narrative, a close response opportunity for Interactive and sustained prose leading into a meaningful choice for Dual.** Keep private grief private. A working telephone, shared ship, gifted observer, medical contact, or report in someone else’s file does not automatically transmit information. Preserve existing injuries and possessions. Do not revive the combat figures. Follow canon forward wherever the played branch permits.
+
+### Project references
+
+Use the active conversation and supplied files. At the start of a session check [Blue-Cheesecake/NovelsContext on main, DMS - Arie](https://github.com/Blue-Cheesecake/NovelsContext/blob/main/Projects/DMS%20-%20Arie/INDEX.md) and its profile and continuity through the project’s GitHub connection. A blank template establishes no facts. Consult [Demon Slayer](https://github.com/Blue-Cheesecake/NovelsContext/blob/main/DemonSlayer/INDEX.md) and [One Piece](https://github.com/Blue-Cheesecake/NovelsContext/blob/main/OnePiece/INDEX.md) research for the appropriate era and subject. Keep unrelated characters and other Arie projects separate.
+
+| Load as relevant | Purpose |
+| --- | --- |
+| `dms_arie_save_point_28.md` and any subsequent play | Live checkpoint through §2.556, including the full earlier save. New explicit player directions and corrections, then actual played events, govern any inconsistency. |
+| `base_narration_instructions.md` and current project instructions | Character control, language, mode, source priority and pacing. |
+| `dms_arie_ucc_appearance_and_profile_01.md` and `dms_arie_x_op_crew_01.md` | Appearance, weapon, identity, early crew habits and reasons for sailing. Save developments supersede earlier status, especially the tested sword, contact tools, injuries, sight aids and plans. |
+| `dms_arie_save_point_27.md` through `dms_arie_save_point_21.md` | Use [the attached history](#history28) first for the preceding question, duel, interview, clinic and parallel lines. Older “resume” instructions belong only to their past scene. |
+| `dms_arie_save_points_13_to_20.md`, `dms_arie_save_points_07_to_12.md`, `dms_arie_save_points_01_to_06.md` | Earlier evidence for Japan, the crossing, powers, training, recovery, exchanges, overseas witnesses and promises. |
+| `DS_01_World_Laws_and_Sources.md`, `DS_02_Timeline_Adaptations_and_Checkpoints.md`, `DS_03_Characters_and_Relationships.md` | Canon reference for original constraints, voices, relationships and divergence points. |
+| `OP_01_World_Laws_and_Timeline.md`, `OP_02_Marines_and_World_Government.md`, `OP_03_Marine_Ranks_and_Duties.md`, `op_during_timeskip_context.md` | Navigation, powers, government structure, service and this postwar interval. Distinguish earlier rosters and later reader knowledge from conditions at the pause. |
+
+[Current scene](#pause28) · [Chronology](#progression28) · [Original exchanges](#inputs28) · [History](#history28)
+
+---
+
+<a id="inputs28"></a>
+
+## Appendix A · Original play after Save Point 27
+
+§§2.540–555 below preserve the Interactive exchanges in order. [§2.556 in §8](#verbatim28) contains both messages of the Narrative dinner passage. The blocks separate player directions, words supplied by the player and the words actually narrated. The administrative request to save and out-of-story preparation are excluded.
+
+[540](#pair540) · [541](#pair541) · [542](#pair542) · [543](#pair543) · [544](#pair544) · [545](#pair545) · [546](#pair546) · [547](#pair547) · [548](#pair548) · [549](#pair549) · [550](#pair550) · [551](#pair551) · [552](#pair552) · [553](#pair553) · [554](#pair554) · [555](#pair555) · [556](#verbatim28)
+
+<a id="pair540"></a>
+
+### §2.540 · The cell next door
+
+[Chronology](#t540) · [Current stop](#pause28)
+
+**Player**
+
+~~~text
+(interactive) Arie laughs. "oh, no. พวกเจ้าจะโดนจับเข้าคุกแน่"
+~~~
+
+**Narrator**
+
+~~~text
+อารีหัวเราะออกมา
+
+“oh, no. You'd all end up in jail for sure.”
+
+“...Oh! You were joking!”
+
+โคบี้ถอนหายใจอย่างโล่งอก ซาเนมิหลุดหัวเราะเมื่อเห็นสีหน้าของเขา
+
+มุอิจิโร่ก้มลงปิดฝากล่องไม้
+
+“Well, you'd have to take us there yourself, wouldn't you?”
+
+“WHY ARE YOU STILL CONSIDERING IT?!” Zenitsu cried.
+
+“I'm just saying we'd get to sail together for a few more days.”
+
+มิตสึริยกมือขึ้นปิดปากกลั้นหัวเราะ ขณะที่มุอิจิโร่ใช้นิ้วเคาะฝากล่องไม้เบา ๆ สองครั้ง
+
+ก๊อก ก๊อก
+
+คราวนี้มุมปากของเด็กหนุ่มยกขึ้นเล็กน้อย
+
+“Big Brother, could I have the cell next to your cabin?”
+~~~
+
+<a id="pair541"></a>
+
+### §2.541 · The question about the cabin
+
+[Chronology](#t541) · [Current stop](#pause28)
+
+**Player**
+
+~~~text
+(interactive) Arie replies with สีหน้าเรียบเฉย
+"บ้ะ เจ้าเด็กนี่สงสัยอยากติดคุกจริงๆ"
+~~~
+
+**Narrator**
+
+~~~text
+อารีตอบด้วยสีหน้าเรียบเฉย
+
+“Well, I'll be damned. I think this kid actually wants to go to jail.”
+
+มุอิจิโร่สบตาอารีอยู่ครู่หนึ่งด้วยสีหน้าเรียบเฉยไม่แพ้กัน
+
+“I don't.”
+
+“THEN STOP MAKING PLANS FOR WHEN YOU GET THERE!”
+
+ในที่สุดมุอิจิโร่ก็หลุดหัวเราะออกมาเมื่อเซ็นอิตสึโวยวายเป็นครั้งที่สอง
+
+“I just like having you next door, that's all.”
+
+เด็กหนุ่มก้มลงลงกลอนกล่องไม้ ก่อนจะนึกอะไรขึ้นมาได้
+
+“Oh, right. Big Brother.”
+
+เขาเงยหน้าขึ้นอีกครั้ง
+
+“Are you taking all your things with you when you leave? Or should I leave your room the way it is for when you come back?”
+~~~
+
+<a id="pair542"></a>
+
+### §2.542 · A room left ready and a sailing time
+
+[Chronology](#t542) · [Current stop](#pause28)
+
+**Player**
+
+~~~text
+(interactive) Arie replies.
+
+"Oh, leave it as it is. Some day I might return."
+
+---
+
+\<then Arie asks Koby when we gonna leave.>
+~~~
+
+**Narrator**
+
+~~~text
+“Oh, leave it as it is. Some day I might return.”
+
+“Mm!”
+
+มุอิจิโร่พยักหน้าพร้อมรอยยิ้ม
+
+“I'll air out your bedding whenever I do mine, then.”
+
+อารีหันไปหาโคบี้
+
+“Oh, Koby. When are we gonna leave for New Marineford?”
+
+“Tomorrow morning! Vice Admiral Garp wants to set sail at eight.”
+
+โคบี้ช่วยนายทหารฝ่ายเดินเรือม้วนแผนที่ที่เหลือบนโต๊ะ
+
+“We'll be replenishing our supplies at Egghead and taking on fresh water. As long as you're back on board by seven thirty, you should be fine.”
+
+“Tomorrow morning?”
+
+มิตสึริที่ได้ยินบทสนทนาขยับเข้ามาใกล้
+
+“Then we can all have dinner together tonight! Oh, we should make something special!”
+
+“Meat!” Inosuke shouted.
+
+“You say that every time,” Zenitsu muttered.
+
+มุอิจิโร่เองก็ดูจะพอใจกับกำหนดการนั้นไม่น้อย
+
+*One more night together.*
+
+เขาอุ้มกล่องเอเทอร์นัลโพสขึ้นแนบอกแล้วหันมาหาอารี
+
+“Is there anything you'd like to eat before you go, Big Brother?”
+~~~
+
+<a id="pair543"></a>
+
+### §2.543 · One more night together
+
+[Chronology](#t543) · [Current stop](#pause28)
+
+**Player**
+
+~~~text
+(interactive) Arie replies with beaming smile.
+"Meat of course!"
+while heading back to Egghead, Arie stays with Muichiro and says.
+"Oh, can I sleep with you tonight?"
+~~~
+
+**Narrator**
+
+~~~text
+อารียิ้มกว้างอย่างร่าเริง
+
+“Meat of course!”
+
+“HAHAHAHA! I KNEW IT!!”
+
+อิโนะสุเกะชูสองแขนขึ้นอย่างผู้มีชัย
+
+“Meat it is, then!” Mitsuri said happily. “I'll see what we have left when we get back!”
+
+***
+
+ระหว่างที่เรือรบแล่นกลับเอ็กเฮด อารีอยู่กับมุอิจิโร่บริเวณท้ายเรือ เด็กหนุ่มนั่งห้อยขาอยู่บนม้านั่งไม้ พลิกสมุดบันทึกของตัวเองดูไปเรื่อย ๆ ปลายผมสีเขียวอมฟ้าปลิวไสวไปตามลมทะเล
+
+“Oh, can I sleep with you tonight?”
+
+มือที่กำลังจะพลิกหน้ากระดาษหยุดลง
+
+มุอิจิโร่เงยหน้าขึ้นมองอารี ก่อนที่รอยยิ้มจะค่อย ๆ ปรากฏขึ้นบนใบหน้า
+
+“Of course!”
+
+*I was going to ask you that myself.*
+
+เขาปิดสมุดบันทึกลงแล้วขยับมานั่งชิดอารีอีกนิด
+
+“Just like when we were back at my house.”
+
+เด็กหนุ่มทอดสายตามองฟองคลื่นสีขาวที่ทอดยาวออกไปเบื้องหลังเรืออยู่ครู่หนึ่ง
+
+“It's been a while since we slept in the same room, hasn't it?”
+
+แล้วเขาก็หันกลับมายิ้มให้พี่ชาย
+
+“Let's stay up and talk for a while tonight. You don't have to get up that early tomorrow, do you?”
+~~~
+
+<a id="pair544"></a>
+
+### §2.544 · Measuring shoulders
+
+[Chronology](#t544) · [Current stop](#pause28)
+
+**Player**
+
+~~~text
+(interactive) Arie replies with beaming smile. "Yeah, of course"
+then ask.
+"How about sleeping on the same bed? is it large enough?"
+~~~
+
+**Narrator**
+
+~~~text
+อารียิ้มกว้าง
+
+“Yeah, of course”
+
+ก่อนจะถามต่อ
+
+“How about sleeping on the same bed? is it large enough?”
+
+“Hmm...”
+
+มุอิจิโร่เอียงศีรษะเล็กน้อย พยายามนึกถึงความกว้างของเตียงในห้องพักของตัวเองบนเรือ
+
+จากนั้นก็ขยับไหล่เข้ามาแนบกับไหล่ของอารี ก้มมองความกว้างของตัวพวกเขาสองคนรวมกันอยู่ครู่หนึ่ง
+
+“Mm. I think we'll fit just fine.”
+
+เขาเงยหน้าขึ้นมองอารีด้วยรอยยิ้มซื่อ ๆ
+
+“It's a good thing my big brother's so little.”
+~~~
+
+<a id="pair545"></a>
+
+### §2.545 · Fourteen and twenty-four
+
+[Chronology](#t545) · [Current stop](#pause28)
+
+**Player**
+
+~~~text
+(interactive) Arie replies with normal face.
+"Of course, I'm not a fatass."
+~~~
+
+**Narrator**
+
+~~~text
+อารีตอบด้วยสีหน้าเรียบเฉย
+
+“Of course, I'm not a fatass.”
+
+“I meant your height.”
+
+มุอิจิโร่ยกมือขึ้นทาบเหนือศีรษะตัวเองแล้วเลื่อนมาทางอารีเพื่อกะส่วนต่าง
+
+“...Hmm. You're still a little taller than me.”
+
+เขาลดมือลง ก่อนจะยิ้มออกมา
+
+“But I'm only fourteen. You're already twenty-four.”
+
+เด็กหนุ่มเว้นจังหวะไปนิดหนึ่ง
+
+“I wonder which one of us will be taller the next time we meet.”
+~~~
+
+<a id="pair546"></a>
+
+### §2.546 · How much milk?
+
+[Chronology](#t546) · [Current stop](#pause28)
+
+**Player**
+
+~~~text
+(interactive) Arie replies 
+"Well. If you want to be taller, you should drink a lot of milk then. Mine is the same for several years, how unfortunate."
+~~~
+
+**Narrator**
+
+~~~text
+“Well. If you want to be taller, you should drink a lot of milk then. Mine is the same for several years, how unfortunate.”
+
+“Milk, huh...”
+
+มุอิจิโร่ก้มลงมองขาของตัวเองพลางแกว่งเท้าไปมา
+
+*I wonder if I could grow as tall as Shinazugawa-san.*
+
+เขานึกภาพตัวเองในอีกสี่ห้าปีข้างหน้ายืนเคียงข้างอารี แล้วก็อดยิ้มออกมาไม่ได้
+
+“Big Brother, how much milk did you drink when you were my age?”
+
+เขาหันมามองอารีด้วยสีหน้าจริงจัง
+
+“I'll make sure to drink more than that.”
+~~~
+
+<a id="pair547"></a>
+
+### §2.547 · How long before the first visit?
+
+[Chronology](#t547) · [Current stop](#pause28)
+
+**Player**
+
+~~~text
+(interactive) Arie replies. "Urgh, I don't remember." พวกเขาคุยเล่นกันไปซักพักนึง
+~~~
+
+**Narrator**
+
+~~~text
+“Urgh, I don't remember.”
+
+“Then I'll just drink as much as I can.”
+
+มุอิจิโร่หัวเราะเบา ๆ
+
+สองพี่น้องนั่งคุยเล่นกันต่ออีกพักใหญ่ ตั้งแต่เรื่องความสูงของบรรดาอดีตเสาหลัก ไปจนถึงข้อสงสัยของมุอิจิโร่ว่าในวัยสิบสี่ปี ฮิเมจิมะตัวใหญ่ขนาดไหน และต้องดื่มนมวันละกี่ขวดถึงจะโตได้เท่านั้น
+
+กระทั่งเจ้าตัวนึกขึ้นได้ว่ายังมีคนอย่างการ์ปอยู่อีก
+
+“...Actually, I think I'd be satisfied if I grew as tall as Shinazugawa-san.”
+
+มุอิจิโร่เปิดสมุดบันทึกขึ้นมาอีกครั้ง ใช้ดินสอวาดรูปคนสองคนยืนเคียงกันอย่างง่าย ๆ คนหนึ่งมีผมยาว อีกคนหนึ่งถือดาบยาวเกินตัว
+
+“When we get back to our ship, let's mark our heights on the doorframe. Then we can measure ourselves again every time you visit.”
+
+เขามองรูปที่ตัวเองวาดอยู่ครู่หนึ่ง ก่อนจะใช้ปลายดินสอขีดเส้นเล็ก ๆ เหนือศีรษะของคนผมยาวขึ้นไปเพียงนิดเดียว
+
+“Although... I hope I won't have grown much the first time you come back.”
+
+มุอิจิโร่หันมายิ้มให้อารี
+
+“That'd mean I didn't have to wait very long.”
+~~~
+
+<a id="pair548"></a>
+
+### §2.548 · The return to Egghead
+
+[Chronology](#t548) · [Current stop](#pause28)
+
+**Player**
+
+~~~text
+(interactive) Arie chuckles. พวกเขาคุยเล่นกันไปเรื่อยจนกระทั่งถึงที่หมาย
+~~~
+
+**Narrator**
+
+~~~text
+อารีหัวเราะเบา ๆ
+
+ทั้งสองนั่งคุยเล่นกันต่อไปเรื่อย ๆ บางครั้งมุอิจิโร่ก็เปิดสมุดย้อนกลับไปดูสิ่งที่จดไว้ตั้งแต่เดินทางออกจากญี่ปุ่น มีอยู่หลายหน้าที่เจ้าตัวอ่านแล้วต้องหัวเราะกับข้อสันนิษฐานแปลก ๆ ของตัวเองในสมัยที่ยังไม่ค่อยรู้จักทะเลแถบนี้ดีนัก
+
+พอเริ่มเมื่อย เขาก็เอนศีรษะพิงไหล่ข้างที่ไม่ได้รับบาดเจ็บของอารี พลางเล่าให้ฟังว่าตั้งใจจะซื้ออะไรกลับไปฝากโคเท็ตสึบ้าง
+
+จนกระทั่งเสียงตะโกนจากจุดสังเกตการณ์ดังลงมา
+
+“EGGHEAD IN SIGHT!”
+
+มุอิจิโร่เงยหน้าขึ้น
+
+“Oh, we're here already?”
+
+***
+
+เรือรบหัวสุนัขค่อย ๆ ลดความเร็วลงเมื่อเข้าสู่เขตท่าเรือของเอ็กเฮด เหล่าทหารเรือประจำตำแหน่งกันอย่างคล่องแคล่ว เสียงโซ่สมอและเสียงตะโกนรับส่งคำสั่งดังไปทั่วดาดฟ้า
+
+ถัดออกไปไม่ไกล เรือสองเสากระโดงของพวกเขายังคงจอดอยู่ที่เดิม
+
+“MEAT! MEAT! MEAT!”
+
+อิโนะสุเกะไปยืนรออยู่ตรงทางลงเรือตั้งแต่สะพานเทียบยังวางไม่เรียบร้อย
+
+“Would you stop chanting that?! We haven't even started cooking yet!” Zenitsu complained.
+
+“Nezuko-chan! Kanao-chan! Let's go see what ingredients we have!”
+
+“Okay!”
+
+ระหว่างที่มิตสึริกำลังรวบรวมกำลังคนเข้าครัว เสียงหัวเราะอันคุ้นหูก็ดังมาจากทางด้านหลัง
+
+“BWAHAHAHAHA! Did somebody say meat?!”
+
+การ์ปเดินเข้ามาพร้อมกับเสื้อสูทที่พาดอยู่บนไหล่ รอยช้ำบนใบหน้าของเขาเห็นได้ชัดกว่าเมื่อตอนอยู่บนเกาะเสียอีก
+
+“Mr. Garp, aren't we having dinner aboard the warship?” Koby asked.
+
+“We are!”
+
+“Then why are you heading that way, sir?”
+
+การ์ปเดินผ่านโคบี้ไปหน้าตาเฉย ก่อนจะก้มลงมองอารีด้วยรอยยิ้มกว้าง
+
+“Say, Arisaka! Got room for one more at your dinner table tonight?”
+~~~
+
+<a id="pair549"></a>
+
+### §2.549 · Two dinners
+
+[Chronology](#t549) · [Current stop](#pause28)
+
+**Player**
+
+~~~text
+(interactive) Arie replies. "Oh, of course."
+~~~
+
+**Narrator**
+
+~~~text
+“Oh, of course.”
+
+“BWAHAHAHAHA! You hear that, Koby?! I'm invited!”
+
+“Yes, sir. I heard him.”
+
+โคบี้ถอนหายใจอย่างอ่อนใจ
+
+“I'll let the cook know he doesn't have to prepare your dinner, then.”
+
+“WHAT?! Why would you do that?!”
+
+“...Eh?”
+
+การ์ปขมวดคิ้วมองลูกศิษย์ราวกับอีกฝ่ายเพิ่งพูดอะไรที่เข้าใจยากเหลือเกิน
+
+“Just tell him to keep it warm for me!”
+
+“YOU'RE HAVING TWO DINNERS?!”
+
+ซาเนมิหลุดหัวเราะพรืด ส่วนมิตสึริที่ได้ยินเข้ากลับดูจะยินดีเป็นพิเศษ
+
+“Oh, you have a big appetite too, Mr. Garp?!”
+
+“You bet I do, little lady!”
+
+“Wonderful! I'll make plenty, then!”
+
+โอบาไนเหลือบมองการ์ป ตามด้วยมิตสึริ อิโนะสุเกะ และอารีทีละคน
+
+*...We'd better get more meat.*
+
+“Kamado. Come with me. We're going to need more provisions.”
+
+“Ah, right!”
+
+ระหว่างที่คนอื่น ๆ ทยอยลงจากเรือ มุอิจิโร่ก็เก็บสมุดบันทึกเข้าที่แล้วลุกขึ้นจากม้านั่ง หยิบกล่องเอเทอร์นัลโพสขึ้นมาอุ้มไว้ด้วยแขนข้างหนึ่ง ก่อนจะยื่นมืออีกข้างให้อารี
+
+“Come on, Big Brother. Let's go measure our heights before dinner.”
+~~~
+
+<a id="pair550"></a>
+
+### §2.550 · Nine centimeters
+
+[Chronology](#t550) · [Current stop](#pause28)
+
+**Player**
+
+~~~text
+(interactive) Arie smiles and follows Muichiro to measure the heights
+~~~
+
+**Narrator**
+
+~~~text
+อารียิ้มแล้วเดินตามมุอิจิโร่ลงจากเรือรบ
+
+ทันทีที่กลับขึ้นมาบนเรือของตัวเอง มุอิจิโร่ก็นำกล่องเอเทอร์นัลโพสไปเก็บไว้ในตู้บริเวณโต๊ะแผนที่ ก่อนจะหยิบสายวัดติดมือกลับมาด้วย
+
+“This way!”
+
+เด็กหนุ่มเดินนำไปยังห้องพักสองห้องที่อยู่ติดกันบริเวณท้ายเรือ เลือกวงกบประตูห้องของตัวเองเป็นที่วัดส่วนสูง
+
+“Shoes off. And stand up straight.”
+
+มุอิจิโร่ใช้สมุดปกแข็งวางราบบนศีรษะของอารี แล้วใช้ดินสอขีดเส้นตามขอบสมุดอย่างตั้งอกตั้งใจ
+
+“One hundred and sixty-nine centimeters.”
+
+เขาเขียนกำกับไว้ข้างเส้นด้วยลายมือของตัวเอง
+
+> **Big Brother — 169 cm**
+
+จากนั้นทั้งสองก็สลับที่กันวัดบ้าง
+
+เมื่อมุอิจิโร่หันกลับมาดูผล เขาก็พบว่าเส้นของตัวเองอยู่ต่ำกว่าเส้นของอารีเก้าเซนติเมตรพอดี
+
+“One hundred and sixty...”
+
+เขาใช้นิ้วหัวแม่มือกับนิ้วชี้กางเทียบระยะห่างระหว่างสองเส้น
+
+*Only nine centimeters, huh?*
+
+“That's closer than I thought.”
+
+มุอิจิโร่ยิ้มอย่างพอใจ ก่อนจะยื่นดินสอให้อารี
+
+“Will you write my name for me, Big Brother?”
+
+เขาชี้ไปยังพื้นที่ว่างข้างเส้นของตัวเอง
+
+“I want it in your handwriting.”
+~~~
+
+<a id="pair551"></a>
+
+### §2.551 · The second inscription
+
+[Chronology](#t551) · [Current stop](#pause28)
+
+**Player**
+
+~~~text
+(interactive) Arie write name for him by hand.
+"บางที เราก็แอบคิดว่าเจ้าไม่ต้องสูงก็ได้นะ"
+จากนั้นก็เดินเข้าไปใกล้ ไปจุ้บหน้าผาก Muichiro
+"เพราะว่าเราจะได้ไม่ต้องเขย่งแบบนี้ยังไงล่ะ"
+~~~
+
+**Narrator**
+
+~~~text
+อารีรับดินสอมาเขียนชื่อมุอิจิโร่ลงบนวงกบประตูด้วยลายมือของตัวเอง
+
+> **Big Brother — 169 cm**  
+> **Muichiro — 160 cm**
+
+“Sometimes, I secretly wish you wouldn't get any taller.”
+
+มุอิจิโร่เอียงศีรษะด้วยความสงสัย
+
+“Hm? Why?”
+
+อารีเดินเข้าไปใกล้ เขย่งปลายเท้าขึ้นแล้วจุ๊บหน้าผากมุอิจิโร่เบา ๆ หนึ่งที
+
+“Because then I wouldn't have to stand on tiptoe like this.”
+
+มุอิจิโร่กะพริบตาปริบ ๆ ก่อนจะหลุดหัวเราะออกมา
+
+“Big Brother, you're still taller than me. You didn't even have to do that.”
+
+เขายกมือขึ้นลูบหน้าผากตัวเองเบา ๆ รอยยิ้มยังคงอยู่บนใบหน้า
+
+“Besides, even if I grow as tall as Himejima-san someday...”
+
+เด็กหนุ่มโน้มตัวลงเล็กน้อย ยื่นหน้าผากมาให้ตรงหน้าอารีอีกครั้ง
+
+“I can always bend down for you.”
+
+เขาเงยตาขึ้นมองพี่ชายอย่างขี้เล่น
+
+“See? Now I can drink as much milk as I want.”
+~~~
+
+<a id="pair552"></a>
+
+### §2.552 · Dinner on deck
+
+[Chronology](#t552) · [Current stop](#pause28)
+
+**Player**
+
+~~~text
+(interactive) Arie smiles, chuckles and takes Muichiro to regroup for dinner.
+~~~
+
+**Narrator**
+
+~~~text
+อารียิ้มพลางหัวเราะเบา ๆ ก่อนจะพามุอิจิโร่กลับไปรวมตัวกับคนอื่น ๆ เพื่อรับประทานอาหารเย็น
+
+ทันทีที่ขึ้นมาถึงดาดฟ้าเรือ กลิ่นเนื้อย่างก็ลอยมาแตะจมูก
+
+โต๊ะไม้หลายตัวถูกยกมาต่อกันเป็นแนวยาวกลางดาดฟ้า ทันจิโร่กับเก็นยะกำลังช่วยกันยกจานอาหารออกมาจากห้องครัว ส่วนกิยูกำลังย่างปลาอยู่ข้างเตาถ่าน โดยมีซาเนมิยืนคีบเนื้อพลิกไปมาอยู่ข้าง ๆ
+
+“Oi! You two! Get the hell away from the grill!”
+
+“BWAHAHAHAHA! What's the harm in a little taste?!”
+
+“YEAH! WHAT'S THE HARM?!”
+
+“I'VE ALREADY LET YOU TASTE IT FIVE TIMES EACH!”
+
+การ์ปกับอิโนะสุเกะต่างถือเนื้อย่างอยู่ในมือคนละไม้ ดูเหมือนทั้งคู่จะสนิทสนมกันได้อย่างรวดเร็วทีเดียว
+
+“Ah! Arie-san! Muichiro-kun! You're just in time!”
+
+มิตสึริโผล่หน้าออกมาจากประตูห้องครัวพร้อมจานเนื้อตุ๋นใบใหญ่ในมือ
+
+“Everyone, come sit down! Dinner's ready!”
+
+ไม่นานนักอาหารก็วางเรียงจนแทบไม่เหลือที่ว่างบนโต๊ะ ทั้งเนื้อย่าง เนื้อตุ๋นมันฝรั่ง ปลาย่างเกลือ ไข่ม้วน ผักดอง และข้าวสวยร้อน ๆ อีกหลายหม้อ
+
+มุอิจิโร่เลือกที่นั่งสองที่ติดกันสำหรับตัวเองกับอารี ก่อนจะหันไปหาเนซึโกะที่กำลังรินน้ำให้ทุกคน
+
+“Nezuko, do we have any milk?”
+
+“Milk? Yes, I think there's still some in the kitchen.”
+
+“Could I have a glass, please?”
+
+“Of course!”
+
+มุอิจิโร่หันมายิ้มให้อารีอย่างรู้กัน
+
+ฝั่งตรงข้าม การ์ปนั่งลงบนลังไม้ใบใหญ่ที่เก็นยะหาให้แทนเก้าอี้ เขากวาดตามองอาหารบนโต๊ะอย่างถูกอกถูกใจ
+
+“Now THIS is what I call a meal!”
+
+“Please help yourself, Mr. Garp!” Mitsuri said cheerfully.
+
+“Oh, before we start...” 
+
+การ์ปเอื้อมมือไปหยิบขวดเหล้าที่นำติดมาจากเรือรบของตัวเองขึ้นมา เขย่าขวดเล็กน้อยพลางยิ้มกว้างให้อารี
+
+“How about a drink, Arisaka?”
+~~~
+
+<a id="pair553"></a>
+
+### §2.553 · An average bottle
+
+[Chronology](#t553) · [Current stop](#pause28)
+
+**Player**
+
+~~~text
+(interactive) Arie มองไปที่ยี่ห้อขวดเหล้าเพราะทำหน้าเหยียด "Average." และกลับมาทำหน้ายิ้มแย้มและดื่ม "อ่า มันก็เหล้าเหมือนกันแหละ ดีนะ ที่ลิ้นเรามันรับเหล้าได้ทุกราคา"
+~~~
+
+**Narrator**
+
+~~~text
+อารีเหลือบมองยี่ห้อบนฉลากขวดเหล้าแล้วเบ้ปากอย่างดูแคลน
+
+“Average.”
+
+“...HUH?!”
+
+แต่พอการ์ปรินเหล้าให้ สีหน้าของอารีก็กลับมายิ้มแย้มแจ่มใสตามเดิม เขายกแก้วขึ้นดื่ม
+
+“Ah, booze is booze. Lucky for me, I've got a taste for it at any price.”
+
+การ์ปจ้องหน้าอารีอยู่สองวินาทีก่อนจะระเบิดเสียงหัวเราะออกมา
+
+“BWAHAHAHAHA! You've got some nerve, insulting a man's liquor while he's pouring it for you!”
+
+ซาเนมิหัวเราะหึ ๆ พลางคีบเนื้อย่างเข้าปาก
+
+“Should've seen his face when he was running out of the stuff on our way here.”
+
+มุอิจิโร่พยักหน้าเห็นด้วยขณะยกแก้วนมขึ้นดื่ม
+
+“Mm. I remember.”
+
+“Is that so?!”
+
+การ์ปหัวเราะพลางรินเหล้าใส่แก้วของตัวเอง ก่อนจะยกขวดขึ้นพิจารณาฉลากอีกครั้ง
+
+“You know, I thought this was pretty damn good when I bought it.”
+
+เขาวางขวดลงบนโต๊ะแล้วโน้มตัวมาข้างหน้าอย่างสนอกสนใจ
+
+“Tell me something, Arisaka. What's the most you've ever spent on a single bottle of booze?”
+~~~
+
+<a id="pair554"></a>
+
+### §2.554 · The price of a bottle
+
+[Chronology](#t554) · [Current stop](#pause28)
+
+**Player**
+
+~~~text
+(interactive) Arie replies while eating and drinking.
+"ประมาณ 10 กว่าล้านเบรีมั้ง จำไม่ได้ เวลาแวะที่อาณาจักรไหนก็แวะแต่ร้านหรูๆแพงๆสั่งแต่อะไรที่มันแพงที่สุดนี่แหละ อิอิ บ้ะ นี่ยังไม่รวมทิปที่ให้กับเด็กเสิร์ฟกับเด็กนั่งดริ้งนะนี่ hahahaha"
+~~~
+
+**Narrator**
+
+~~~text
+อารีตอบพลางกินเนื้อย่างสลับกับดื่มเหล้าไปด้วย
+
+“A little over ten million berries, I guess? I don't remember. Whenever I stopped by some kingdom, I'd only go to the fanciest, most expensive places and order whatever was the most expensive thing on the menu. Hehe. Hell, that's not even counting the tips I gave the waitresses and the hostesses who sat and drank with me. hahahaha”
+
+การ์ปชะงักค้างทั้งที่แก้วเหล้ายังจ่ออยู่ริมฝีปาก
+
+“...Ten million?”
+
+“FOR ONE BOTTLE?!” Zenitsu exclaimed.
+
+ทันจิโร่ถึงกับวางตะเกียบลง ส่วนมิตสึริเบิกตากว้างทั้งที่แก้มทั้งสองข้างยังเต็มไปด้วยข้าว
+
+มุอิจิโร่ค่อย ๆ ลดแก้วนมลง
+
+*Ten million berries...*
+
+ภาพเรือกระดาษลำเล็กที่มีถังน้ำจิ๋วฝีมือโคเท็ตสึวางอยู่บนที่นั่งผุดขึ้นมาในหัว
+
+“...And you sailed around in a little boat that you had to bail water out of every time it rained.”
+
+ซาเนมิสำลักข้าวทันที
+
+“BWAHAHAHAHAHAHA!!”
+
+การ์ปหัวเราะลั่นจนต้องเอามือกุมชายโครงข้างที่โดนอารีอัดไปเมื่อตอนกลางวัน
+
+“I've seen pirates spend half their lives trying to get a bounty that high! And you drank the damn thing!”
+
+ชายชราหัวเราะต่ออีกพักใหญ่ ก่อนจะเหลือบมองขวดเหล้าในมือ ทันใดนั้นเขาก็หยิบผ้าเช็ดปากมาพาดแขนซ้าย ลุกขึ้นจากลังไม้แล้วโน้มตัวลงรินเหล้าเติมให้อารีอย่างสุภาพผิดวิสัย
+
+“Will that be all for this evening, sir?”
+
+ซาเนมิเริ่มสั่นไปทั้งไหล่
+
+การ์ปยื่นฝ่ามือข้างหนึ่งมาตรงหน้าอารีพร้อมรอยยิ้มกว้าง
+
+“Now, how much do you usually tip the waiter?”
+~~~
+
+<a id="pair555"></a>
+
+### §2.555 · One visit per glass
+
+[Chronology](#t555) · [Current stop](#pause28)
+
+**Player**
+
+~~~text
+(interactive) Arie replies while drinking. 
+"probably more than million each time." และเงยหน้ามามอง Garp ชั่วครู่ก่อนจะถอนหายใจและส่ายหัวช้าๆราวกับผิดหวัง 
+"แต่คนแก่ๆแบบเจ้ามารินให้แบบนี้เนี่ย ทำให้ฟรียังคิดหนักเลย"
+แล้วก็หันไปมองหน้า Muichiro ที่นั่งข้างๆชั่วครู่ แขนข้างหนึ่งที่ติดกันเปลี่ยนมาโอบคอ
+"มันต้องคนหนุ่มสาวสวยๆน่ารักๆแบบนี้สิ hahahaha มันถึงจะกระชุ่มกระชวยหน่อย"
+~~~
+
+**Narrator**
+
+~~~text
+อารีตอบพลางดื่มเหล้า
+
+“probably more than million each time.”
+
+เขาเงยหน้าขึ้นมองการ์ปอยู่ครู่หนึ่ง ก่อนจะถอนหายใจแล้วส่ายศีรษะช้า ๆ ราวกับผิดหวัง
+
+“But having an old geezer like you pour my drinks? I'd have to think twice even if you did it for free.”
+
+“WHAT WAS THAT?!”
+
+อารีหันไปมองมุอิจิโร่ที่นั่งอยู่ข้าง ๆ ครู่หนึ่ง ก่อนจะยกแขนข้างที่อยู่ติดกันขึ้นโอบคอน้องชาย
+
+“Now, someone young, pretty and cute like this! hahahaha That's what really perks me up!”
+
+ซาเนมิฟุบหน้าลงกับโต๊ะหัวเราะจนตัวโยน มิตสึริรีบยกมือปิดปาก ขณะที่การ์ปกระชากผ้าเช็ดปากออกจากแขน
+
+“YOU UNGRATEFUL LITTLE BRAT! I'M THE ONE WHO PAID FOR THE DAMN BOOZE!!”
+
+“BWAHAHAHAHAHAHA!!”
+
+ท้ายที่สุดเจ้าตัวก็หัวเราะตามไปด้วยเสียเอง
+
+ส่วนมุอิจิโร่ที่ยังอยู่ในวงแขนของอารีนั้นกะพริบตาสองครั้ง
+
+*More than a million each time?*
+
+เขาเอื้อมมือไปหยิบเหยือกน้ำบนโต๊ะ บรรจงรินน้ำเปล่าลงในแก้วอีกใบของอารี ก่อนจะเลื่อนมาตรงหน้าเขา
+
+“There you go, Big Brother.”
+
+เด็กหนุ่มยิ้มพลางแบมือเลียนแบบการ์ปเมื่อครู่
+
+“I'd like to be paid in visits, though. One visit for every glass I pour you.”
+~~~
+
+### §2.556 · Narrative dinner
+
+[The complete final player input and narrator reply](#verbatim28) · [Dinner in English](#t556)
+
+---
+
+<a id="history28"></a>
+
+## Appendix B · Complete earlier continuity through §2.539
+
+**Historical material only.** The supplied Save Point 27 follows intact, including all of its embedded earlier records. Expand this section before following a link into it. For older entries expand the relevant nested section too, or search the text for the anchor. All older pauses, descriptions of current time, outstanding replies and resumption instructions refer to the dates on those pages. Return to [Save Point 28](#pause28) for the live state.
+
+| Topic | Historical record |
+| --- | --- |
+| Previous scene and its exact exchange | [Save 27](#overview27) · [Navigation table](#pause27) · [Actual words](#verbatim27) · [Former open matters](#open27) |
+| Family and contact | [Choosing the voyage](#t535) · [First disappointment](#t536) · [Promise](#t537) · [Two snails](#t538) · [Navigation](#t539) · [Earlier bonds](#bonds27) |
+| Physical test | [Opening exchanges](#progression26) · [Later exchanges](#progression27) · [Scabbard and teachers](#t528) · [Live attack](#t530) · [Rayleigh](#t531) · [Decision](#t532) · [Retired accounting](#ledger27) |
+| Personal evidence | [Arie](#arie27) · [Possessions](#gear27) · [Others](#status27) · [Knowledge](#knowledge27) · [Terms of address](#address) |
+| Government and command | [Interview](#interview24) · [Previous listeners](#hearing24) · [Draft](#draft24) · [Succession](#t491) · [Saturn](#saturn23) · [Elders](#elders22) · [Images](#photos) |
+| Clinical and relief questions | [Limits](#medicine) · [Day 6 correction](#day-six-text) · [Care](#care23) · [Discharge](#discharge23) · [Concurrent scenes](#other25) |
+| Home, sea and other crews | [Household](#shore-knowledge) · [Vessel](#ship) · [Cards](#cards) · [Foreign interests](#others21) · [Overseas history](#earlier-sea) · [Marineford](#sightings) |
+| Japan and earlier changes | [Feats](#past-feats) · [Teachers](#forms) · [Witnesses](#past-witnesses) · [Losses](#past-status) · [Divergences](#past-canon) · [Corrections](#discrepancies) · [Previous history index](#history27) |
+
+<details>
+<summary>Open Save Point 27 with the preceding continuity record</summary>
+
 # DMS – Arie | Save Point 27
 
 **Paused · Interactive Mode · Day 74 by the Egghead count · Garp’s warship, returning to Egghead · Arie’s turn**
@@ -13000,3 +15123,18 @@ Garp’s question is unanswered. [Current room](#pause24) · [Latest player inpu
 > “If we became pirates, you wouldn't even have to wait for a day off to come looking for us.”
 
 [Exact scene and both messages](#pause27) · [Knowledge](#knowledge27) · [Open matters](#open27) · [Resume](#resume27)
+
+
+</details>
+
+---
+
+<a id="return28"></a>
+
+## End of Save Point 28 · Paused after §2.556
+
+**Day 74 · Night at Egghead · Narrative Mode · Player to resume.** Still on the travelers’ two-master. The shared meal has ended. Muichiro is beside Arie. Garp looked across at his own ship. No fresh dialogue or movement followed his private thought.
+
+> *I told the cook to keep my dinner warm.*
+
+[Exact cut](#pause28) · [Full last exchange](#verbatim28) · [Open plans](#open28) · [Resume here](#resume28)
