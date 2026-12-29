@@ -1,0 +1,27 @@
+name: Novel graph checks
+on:
+  pull_request:
+    paths:
+      - 'Utilities/KnowledgeGraph/**'
+      - 'Projects/*/Graph/**'
+      - '.github/workflows/novel-graph.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Test graph tools and reproduce sample
+        run: python3 -B -m unittest discover -s Utilities/KnowledgeGraph -v
+      - name: Check indexed evidence
+        run: |
+          for graph in Projects/*/Graph/*/graph.jsonl Utilities/KnowledgeGraph/example/graph.jsonl
+          do
+            if [ -f "$graph" ]; then
+              python3 -B Utilities/KnowledgeGraph/kg.py check "$graph"
+            fi
+          done

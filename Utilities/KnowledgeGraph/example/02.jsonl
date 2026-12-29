@@ -1,0 +1,6 @@
+{"type":"save","v":1,"project":"Lantern","run":"demo","save":2,"path":"Utilities/KnowledgeGraph/example/02.md","lines":[1,1]}
+{"type":"end","target":"on_pier","reason":"changed","lines":[3,3]}
+{"type":"edge","id":"in_boathouse","subject":"lantern","predicate":"at","object":"boathouse","layer":"story","lines":[3,3]}
+{"type":"edge","id":"full_tank","subject":"lantern","predicate":"fuel","value":"full","layer":"story","lines":[4,4]}
+{"type":"edge","id":"kit_check","subject":"lantern","predicate":"fuel","value":"full","layer":"pov","holder":"kit","stance":"knows","basis":"Kit saw the oil through the glass.","lines":[4,4]}
+{"type":"edge","id":"next_turn","subject":"mali","predicate":"pending_reply","value":"Can you bring the matches?","layer":"narrator","lines":[6,6]}
