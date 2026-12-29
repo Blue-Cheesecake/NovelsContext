@@ -78,42 +78,43 @@ For an existing story with duplicated canon, start with a fresh build from revie
 
 ## Generate a graph from existing Markdown
 
-1. Open `Projects/<exact name>/INDEX.md`, any local rules and the [shared instructions](../../Shared/base_narration_instructions.md). Identify the run and the latest applicable save. New runs get new directories. Use a persistent run ID if the project already has one.
+1. Open `Projects/<exact name>/INDEX.md`, any local rules and the [shared instructions](../../Shared/base_narration_instructions.md). Identify the run and the latest applicable save. Follow the [project layout](../../Projects/AGENTS.md). The primary graph uses `Graph/main/`. Keep independent runs in separate folders. Use the persistent run ID recorded in the project, which may differ from the folder name.
 2. **Choose coverage.** For complete history, start at baseline 0 or the first played save. For a fast start, seed one reviewed snapshot at the latest save. Earlier dates stay outside coverage. Track the scope and any gaps in a short project note.
 3. **Locate evidence.** Scan the project profile, continuity, chosen canon passages and saves. `scan` prints one JSON object per nonblank Markdown line with its repository path, inclusive line range and text. Use literal `--find` and inclusive `--start` / `--end` to limit the output. Read surrounding paragraphs and table headers before interpreting a match.
 4. **Review the meaning.** A person or an assistant using the [import prompt](PROMPTS.md#initial-import) writes one small change file per save. Map alternate names to stable IDs, separate testimony from fact and identify the person who learned each claim. Python reads the selected Markdown passages, can copy exact text with `extract`, calculates evidence hashes and validates graph structure. It cannot decide whether a joke, rumor or future plan is true.
-5. **Build in numeric order.** Keep reviewed input in `Projects/<exact name>/Graph/<run>/changes/0001.jsonl` and the generated graph alongside `changes/` as `graph.jsonl`. Use zero-padded filenames for sorting and integers inside JSON. The scan below inspects an existing source. The other commands assume the corresponding changes have been reviewed and saved.
+5. **Build in numeric order.** Keep reviewed input in `Projects/<exact name>/Graph/main/changes/0001.jsonl` and the generated graph alongside `changes/` as `graph.jsonl`. Use zero-padded filenames for sorting and integers inside JSON. When the project indexes a separate baseline, include `0000.jsonl` first. The [WH – Aurora example](../../Projects/WH%20-%20Aurora/Graph/main/README.md) below replays all reviewed changes and queries the second handoff.
 
 ```sh
 kg=Utilities/KnowledgeGraph/kg.py
 project='WH - Aurora'
 run=WH14-70F85184
 base="Projects/$project"
-dir="$base/Graph/$run"
+dir="$base/Graph/main"
 graph="$dir/graph.jsonl"
-python3 "$kg" scan "$base/Saves/wh_aurora_save_point_02.md" --start 1 --end 16
-python3 "$kg" update "$graph" "$dir/changes/0001.jsonl" "$dir/changes/0002.jsonl" --dry-run
-python3 "$kg" update "$graph" "$dir/changes/0001.jsonl" "$dir/changes/0002.jsonl"
+python3 "$kg" scan "$base/Saves/wh_aurora_save_point_02.md" --start 1 --end 19
+python3 "$kg" update "$graph" "$dir"/changes/*.jsonl --dry-run
+python3 "$kg" update "$graph" "$dir"/changes/*.jsonl
 python3 "$kg" check "$graph"
+python3 "$kg" query "$graph" --project "$project" --run "$run" --at 2 --layer narrator --entity scene
 ```
 
 ### Example of a first import at Save 2
 
-The [WH – Aurora handoff](../../Projects/WH%20-%20Aurora/Saves/wh_aurora_save_point_02.md#L1-L16) says who has the next turn and identifies E21–E47 as new. Here is a deliberately small **alternative** seed for that save. It covers just the mode and turn. A full import would reuse the IDs from Save 1 and close the previous handoff.
+The [WH – Aurora handoff](../../Projects/WH%20-%20Aurora/Saves/wh_aurora_save_point_02.md#sp02-resume) says who has the next turn and identifies E21–E47 as new. Here is a deliberately small **alternative** seed for that save. It covers just the mode and turn. The published graph reuses the earlier IDs and closes the previous handoff.
 
 ```jsonl
-{"type":"save","v":1,"project":"WH - Aurora","run":"WH14-70F85184","save":2,"path":"Projects/WH - Aurora/Saves/wh_aurora_save_point_02.md","lines":[11,12]}
-{"type":"node","id":"scene","kind":"scene","name":"Active scene","lines":[13,16]}
-{"type":"node","id":"aurora","kind":"character","name":"Aurora A. Fiora","lines":[26,26]}
+{"type":"save","v":1,"project":"WH - Aurora","run":"WH14-70F85184","save":2,"path":"Projects/WH - Aurora/Saves/wh_aurora_save_point_02.md","lines":[9,15]}
+{"type":"node","id":"scene","kind":"scene","name":"Active scene","lines":[16,19]}
+{"type":"node","id":"aurora","kind":"character","name":"Aurora A. Fiora","lines":[113,113]}
 {"type":"edge","id":"mode_02","subject":"scene","predicate":"mode","value":"Interactive","layer":"narrator","lines":[5,5]}
 {"type":"edge","id":"turn_02","subject":"scene","predicate":"next_turn","object":"aurora","layer":"narrator","lines":[5,7]}
 ```
 
-Use it in a separate trial graph if you want to check that mapping. Read the cited passage before reusing line numbers in another revision. The included graphs use fictional examples.
+Use it in a separate trial graph if you want to check that mapping. Read the cited passage before reusing line numbers in another revision.
 
 ### Consolidated archives
 
-A filename range or a top-level heading is a lead. Verify the actual boundaries. For instance, [DMS – Arie 21–27](../../Projects/DMS%20-%20Arie/Archive/PreIncremental/Saves/dms_arie_save_points_21_to_27.md) contains summaries followed by originals, and [Save 28](../../Projects/DMS%20-%20Arie/Archive/PreIncremental/Saves/dms_arie_save_point_28.md) embeds earlier material. Use the archive index and original-save anchors to select each save once. Keep one change file per logical save even when several cite the same Markdown file. Use the original passages for evidence. Skip repeated appendices, historical pause instructions and duplicate individual copies.
+Use the project index to identify active volumes in `Saves/`. Verify each entry’s boundaries. For example, [DMS – Arie 21–30](../../Projects/DMS%20-%20Arie/Saves/dms_arie_save_points_21_to_30.md) contains ten increments. Keep one change file per logical save even when several cite the same Markdown file. Exclude `Archive/PreIncremental/`, repeated appendices, historical pause instructions and duplicate copies from the active import.
 
 If consolidation moves the evidence, map the old citations to the new ranges, preserving IDs and save numbers. Rebuild into a fresh file and compare the records with the previous graph. A pure relocation changes paths and lines while keeping excerpt hashes and story content stable. Review any changed wording separately before replacing the graph. Keep an older Git revision for audit.
 

@@ -1,4 +1,4 @@
-{"type":"save","v":1,"project":"WH - Aurora","run":"WH14-70F85184","save":1,"path":"Projects/WH - Aurora/Saves/Incremental/wh_aurora_save_point_01.md","lines":[9,15]}
+{"type":"save","v":1,"project":"WH - Aurora","run":"WH14-70F85184","save":1,"path":"Projects/WH - Aurora/Saves/wh_aurora_save_point_01.md","lines":[9,15]}
 {"type":"node","id":"landing","kind":"place","name":"Upper landing at the rooftop door","aliases":["Roof threshold"],"lines":[301,301]}
 {"type":"node","id":"class15","kind":"class","name":"Eunjang High Class 1-5","aliases":["1-5","Class 1-5"],"lines":[281,281]}
 {"type":"node","id":"gray","kind":"character","name":"Gray Yeon","aliases":["Gray","P001"],"lines":[281,281]}

@@ -4,6 +4,8 @@ To resume a story, open the index that matches the ChatGPT project. To check the
 
 ## Projects
 
+Follow the [shared project layout](Projects/AGENTS.md) when adding a project, saving a new interval or moving an existing story to incremental saves.
+
 | ChatGPT project | Path for project instructions |
 | --- | --- |
 | [DMS - Arie](Projects/DMS%20-%20Arie/INDEX.md) | `Projects/DMS - Arie/INDEX.md` |

@@ -8,11 +8,11 @@ The player controls their characters (UCCs). Narrate the world and all other cha
 
 On start or resumption, open `Blue-Cheesecake/NovelsContext` on `main` unless the user specifies another ref. Use one GitHub commit for graphs and sources. Refresh it on resumption or repository changes. Read `Shared/base_narration_instructions.md` when available. Check `Projects/<exact ChatGPT project name>/INDEX.md`, local rules, profile, continuity and the save’s final exchange. Preserve case, spaces and punctuation. Use an explicit project path if supplied. If project or run is unclear, ask before reading private records. Keep runs separate. Consult other projects only on request.
 
-Follow the index to relevant `Canon/` passages and scene checkpoints within each collection’s scope, edition and cutoff. Treat `Exports/` as copies. Skip blanks and duplicates.
+Follow the index to relevant `Canon/` passages and scene checkpoints within each collection’s scope, edition and cutoff. Treat `Exports/` as copies. Skip blanks and duplicates. For incremental projects, apply the baseline and every entry in `Saves/` through the target once in order. Exclude `Archive/PreIncremental/` from play.
 
 ### Graph lookup
 
-Confirm the run and coverage in project records and `Projects/<exact name>/Graph/<run>/graph.jsonl`. Use `python3 Utilities/KnowledgeGraph/kg.py query "<graph-path>" --project "<exact name>" --run "<run>" --at <save>`. For GitHub add `--repo Blue-Cheesecake/NovelsContext --ref <commit>`. Select the last indexed save ending at or before the requested moment. Exclude later outcomes.
+Use the indexed graph path, normally `Projects/<exact name>/Graph/main/graph.jsonl`. Confirm coverage and the persistent run ID in the guide and header. The folder name can differ from the ID. Use `python3 Utilities/KnowledgeGraph/kg.py query "<graph-path>" --project "<exact name>" --run "<run>" --at <save>`. For GitHub add `--repo Blue-Cheesecake/NovelsContext --ref <commit>`. Select the last indexed save ending at or before the requested moment. Exclude later outcomes.
 
 Run fresh queries in separate views each turn and when time, place, viewpoint or cast changes. Reuse a checked graph at the same revision.
 

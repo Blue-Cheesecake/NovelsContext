@@ -1,4 +1,4 @@
-{"type":"save","v":1,"project":"WH - Aurora","run":"WH14-70F85184","save":2,"path":"Projects/WH - Aurora/Saves/Incremental/wh_aurora_save_point_02.md","lines":[9,15]}
+{"type":"save","v":1,"project":"WH - Aurora","run":"WH14-70F85184","save":2,"path":"Projects/WH - Aurora/Saves/wh_aurora_save_point_02.md","lines":[9,15]}
 {"type":"node","id":"out04","kind":"character","name":"Standing companion","aliases":["OUT-04"],"lines":[177,177]}
 {"type":"node","id":"out05","kind":"character","name":"Crouching companion","aliases":["OUT-05"],"lines":[178,178]}
 {"type":"node","id":"store01","kind":"character","name":"Convenience store employee","aliases":["STORE-01"],"lines":[179,179]}

@@ -12,8 +12,9 @@ from tempfile import TemporaryDirectory
 PROJECT = Path(__file__).resolve().parents[1]
 ROOT = PROJECT.parents[1]
 RUN = "WH14-70F85184"
-GRAPH = PROJECT / "Graph" / RUN
-SAVES = PROJECT / "Saves" / "Incremental"
+GRAPH = PROJECT / "Graph" / "main"
+SAVES = PROJECT / "Saves"
+BASELINE = PROJECT / "wh_eunjang_class_1_4_initial_state.md"
 
 
 def check(condition, path, message):
@@ -80,7 +81,8 @@ def main():
         expected.update({event: number for event in events})
         previous = path
 
-    changes = [GRAPH / "changes" / f"{i:04d}.jsonl" for i in range(len(paths) + 1)]
+    sources = [p.relative_to(ROOT).as_posix() for p in [BASELINE, *paths]]
+    changes = [GRAPH / "changes" / f"{i:04d}.jsonl" for i in range(len(sources))]
     check(set(changes) == set((GRAPH / "changes").glob("*.jsonl")), GRAPH, "graph/save coverage differs")
     graph = GRAPH / "graph.jsonl"
     kg = [sys.executable, "-B", "Utilities/KnowledgeGraph/kg.py"]
@@ -93,10 +95,13 @@ def main():
     save = -1
     for line in graph.read_text(encoding="utf-8").splitlines():
         row = json.loads(line)
+        check("archive" not in row["path"].casefold().split("/"), graph,
+              f"archived evidence in {row['path']}")
         if row["type"] == "save":
             save += 1
             check((row["project"], row["run"], row["save"]) == (PROJECT.name, RUN, save),
                   graph, f"wrong identity or order at block {save}")
+            check(row["path"] == sources[save], graph, f"block {save} must cite {sources[save]}")
         elif row["type"] == "node" and re.fullmatch(r"e\d+", row["id"]):
             nodes[row["id"]] = save
         elif (row.get("layer") == "story" and row["predicate"] == "summary"

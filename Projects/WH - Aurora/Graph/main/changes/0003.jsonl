@@ -1,4 +1,4 @@
-{"type":"save","v":1,"project":"WH - Aurora","run":"WH14-70F85184","save":3,"path":"Projects/WH - Aurora/Saves/Incremental/wh_aurora_save_point_03.md","lines":[9,15]}
+{"type":"save","v":1,"project":"WH - Aurora","run":"WH14-70F85184","save":3,"path":"Projects/WH - Aurora/Saves/wh_aurora_save_point_03.md","lines":[9,15]}
 {"type":"node","id":"teddy","kind":"character","name":"Teddy Jin","aliases":["Teddy","P007"],"lines":[146,146]}
 {"type":"node","id":"chad","kind":"character","name":"Chad Jang","aliases":["Chad","P012"],"lines":[148,148]}
 {"type":"node","id":"gerard","kind":"character","name":"Gerard Jin","aliases":["Gerard","P004"],"lines":[149,149]}

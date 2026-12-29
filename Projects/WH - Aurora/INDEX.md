@@ -6,19 +6,19 @@ Read the [Base Narration Instructions](../../Shared/base_narration_instructions.
 
 ## Where to resume
 
-**Paused at [Save 03, §8](Saves/Incremental/wh_aurora_save_point_03.md#sp03-stopping-point) · E74 · Interactive Mode · Aurora’s turn.** Gray and Eugene are seated in 1-5. Aurora has the returned shirt. Gray has just asked how often Aurora fights. The working date is the [next school morning](Saves/Incremental/wh_aurora_save_point_03.md#sp03-calendar-note), estimated March 10 before homeroom. Wait for the player.
+**Paused at [Save 03, §8](Saves/wh_aurora_save_point_03.md#sp03-stopping-point) · E74 · Interactive Mode · Aurora’s turn.** Gray and Eugene are seated in 1-5. Aurora has the returned shirt. Gray has just asked how often Aurora fights. The working date is the [next school morning](Saves/wh_aurora_save_point_03.md#sp03-calendar-note), estimated March 10 before homeroom. Wait for the player.
 
 Read the [integrated classroom baseline](wh_eunjang_class_1_4_initial_state.md#handoff) and [profile](wh_aurora_ucc_appearance_and_profile.md). Then apply every increment **in numerical order through the target**. For historical questions, apply profile revisions at their recorded boundaries. Only the target’s handoff is live. Reconcile subsequent play and player corrections before resuming.
 
 | Increment | New events | Where play stopped |
 | --- | --- | --- |
-| [01](Saves/Incremental/wh_aurora_save_point_01.md#sp01-chronology) | E01–E20 | [Top landing](Saves/Incremental/wh_aurora_save_point_01.md#sp01-stopping-point), before choosing a bench |
-| [02](Saves/Incremental/wh_aurora_save_point_02.md#sp02-chronology) | E21–E47 | [Front window in 1-4](Saves/Incremental/wh_aurora_save_point_02.md#sp02-stopping-point), after Dong-hyeon’s question |
-| [03](Saves/Incremental/wh_aurora_save_point_03.md#sp03-chronology) | E48–E74 | [Gray and Eugene’s desks](Saves/Incremental/wh_aurora_save_point_03.md#sp03-stopping-point), before Aurora’s answer |
+| [01](Saves/wh_aurora_save_point_01.md#sp01-chronology) | E01–E20 | [Top landing](Saves/wh_aurora_save_point_01.md#sp01-stopping-point), before choosing a bench |
+| [02](Saves/wh_aurora_save_point_02.md#sp02-chronology) | E21–E47 | [Front window in 1-4](Saves/wh_aurora_save_point_02.md#sp02-stopping-point), after Dong-hyeon’s question |
+| [03](Saves/wh_aurora_save_point_03.md#sp03-chronology) | E48–E74 | [Gray and Eugene’s desks](Saves/wh_aurora_save_point_03.md#sp03-stopping-point), before Aurora’s answer |
 
-Use [Saves/Incremental](Saves/Incremental/) for this run. The two older files directly under `Saves/` are retained for recovery. Exclude them from ordinary restoration and graph imports. An archive can supply a numbered increment only when it contains its complete text. If a required interval is missing, recover it before continuing.
+Store active increments directly in [Saves/](Saves/) under the [shared project layout](../AGENTS.md). The [archived cumulative originals](Archive/PreIncremental/README.md) are for recovery only. Exclude them from ordinary restoration and graph imports. If a required interval is missing, recover it before continuing.
 
-Use the [run graph guide](Graph/WH14-70F85184/README.md) and the [compiled graph](Graph/WH14-70F85184/graph.jsonl) to locate evidence and check each person’s knowledge before play. The [save prompt](Utilities/wh_aurora_save_point_prompt.md) accepts a number alone. For 04, review 01–03 and record new play from E75.
+The primary graph lives in `Graph/main/`. Pass `WH14-70F85184` to `--run`. Use the [run graph guide](Graph/main/README.md) and the [compiled graph](Graph/main/graph.jsonl) to locate evidence and check each person’s knowledge before play. The [save prompt](Utilities/wh_aurora_save_point_prompt.md) accepts a number alone. For 04, review 01–03 and record new play from E75.
 
 ### Historical opening · Snapshot 00
 

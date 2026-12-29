@@ -1,17 +1,17 @@
 # WH – Aurora | Run WH14-70F85184
 
-[Project index](../../INDEX.md) · [Incremental saves](../../Saves/Incremental/) · [Reviewed changes](changes/) · [Compiled graph](graph.jsonl) · [Graph specification](../../../../Utilities/KnowledgeGraph/SPEC.md)
+[Project index](../../INDEX.md) · [Incremental saves](../../Saves/) · [Reviewed changes](changes/) · [Compiled graph](graph.jsonl) · [Graph specification](../../../../Utilities/KnowledgeGraph/SPEC.md)
 
-Use the graph to locate passages, then read the Markdown. Restore every increment through the target. Only the final applicable §8 gives the current exchange. Apply later play and player corrections before acting.
+The primary graph lives in `Graph/main/`. Its run ID is `WH14-70F85184`. Cite active files under `Saves/` for played intervals and exclude `Archive/`. Use the graph to locate passages, then read the Markdown. Restore every increment through the target. Only the final applicable §8 gives the current exchange. Apply later play and player corrections before acting.
 
 ## Coverage
 
 | Graph checkpoint | Evidence | Scope |
 | --- | --- | --- |
 | [0](changes/0000.jsonl) | [Snapshot 00](../../wh_eunjang_class_1_4_initial_state.md) | Pre-play enrollment, 24 students including Aurora, 11 teachers and selected opening facts. This is a graph baseline only. |
-| [1](changes/0001.jsonl) | [01](../../Saves/Incremental/wh_aurora_save_point_01.md#sp01-stopping-point) | E01–E20, landing at the roof door |
-| [2](changes/0002.jsonl) | [02](../../Saves/Incremental/wh_aurora_save_point_02.md#sp02-stopping-point) | E21–E47, Dong-hyeon’s question in 1-4 |
-| [3](changes/0003.jsonl) | [03](../../Saves/Incremental/wh_aurora_save_point_03.md#sp03-stopping-point) | E48–E74, Gray’s question in 1-5 |
+| [1](changes/0001.jsonl) | [01](../../Saves/wh_aurora_save_point_01.md#sp01-stopping-point) | E01–E20, landing at the roof door |
+| [2](changes/0002.jsonl) | [02](../../Saves/wh_aurora_save_point_02.md#sp02-stopping-point) | E21–E47, Dong-hyeon’s question in 1-4 |
+| [3](changes/0003.jsonl) | [03](../../Saves/wh_aurora_save_point_03.md#sp03-stopping-point) | E48–E74, Gray’s question in 1-5 |
 
 Every played event has an event node and a short summary. Participants, knowledge, relationships, abilities and possessions are selective. Consult §§3–7 for detail, §9 for threads and §8 for verbatim handoffs. Earlier dialogue survives in the form recorded in each source. An absent edge means unindexed.
 
@@ -28,7 +28,7 @@ Run from the repository root with Python 3.10 or later. Substitute the desired c
 project='WH - Aurora'
 run=WH14-70F85184
 base="Projects/$project"
-dir="$base/Graph/$run"
+dir="$base/Graph/main"
 graph="$dir/graph.jsonl"
 kg=Utilities/KnowledgeGraph/kg.py
 

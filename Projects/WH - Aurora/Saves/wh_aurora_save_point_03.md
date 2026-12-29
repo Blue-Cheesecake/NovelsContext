@@ -6,7 +6,7 @@
 
 Gray is twirling his pen between his fingers. With a slight smile he has just asked **“Do you get into fights a lot, Aurora?”** Eugene is listening. Aurora has explained how he would respond to open hostility. He has given neither boy his fighting history. [Exact player input and narrator reply in §8](#sp03-stopping-point).
 
-**Incremental save · WH14-70F85184 · E48–E74**  
+**Incremental save · WH14-70F85184 · E48–E74**\
 Required before this file — Snapshot 00 → 01 → 02. Only the last loaded checkpoint sets the turn.
 
 | Resume field | State at E74 |
@@ -366,13 +366,13 @@ The [event record](#sp03-chronology) preserves E48–E74, including the dialogue
 
 | Dependency | Record |
 | --- | --- |
-| Edition | WH – Aurora · `WH14-70F85184` · Incremental · `/WH - Aurora/Incremental/` |
+| Edition | WH – Aurora · `WH14-70F85184` · Incremental · `Projects/WH - Aurora/Saves/` |
 | Required earlier saves | 01 → 02 |
 | Direct predecessor | `wh_aurora_save_point_02.md` through E47 |
 | This file | `wh_aurora_save_point_03.md` · E48–E74 · 27 events |
 | Baseline | Snapshot 00 and standing references in 01, Appendix B. Apply the profile revision in 02, §3 and Appendix B. |
 
-A complete archive entry can supply its numbered increment. Apply every number once. Keep unanswered questions, earlier claims and unresolved matters until a dated update changes them. If this is the latest file, the handoff below replaces the previous one in full.
+A complete entry in an active volume under `Saves/` can supply its numbered increment. Apply every number once. Keep unanswered questions, earlier claims and unresolved matters until a dated update changes them. If this is the latest file, the handoff below replaces the previous one in full.
 
 <a id="sp03-live-record"></a>
 
@@ -386,7 +386,7 @@ run:
   save_number: '03'
   previous_story_save: wh_aurora_save_point_02.md
   edition: incremental
-  previous_save_sha256: d8d46f502e3b2414ee093fbf0f56055c2663eac49941c7a16ed6523346ef9793
+  previous_save_sha256: 7e22ac5fe6a65ba207a0669943e4ca4923bea1ff0569759939c755c1de59fd6c
   interval: E48–E74
   processed_through: E74
   date: '2022-03-10'

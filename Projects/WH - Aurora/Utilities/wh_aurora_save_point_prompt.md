@@ -16,27 +16,27 @@ Use the number in the current request. No template edits or separate predecessor
 
 ## Locate the chain
 
-Use [Saves/Incremental](../Saves/Incremental/) in this repository or `/WH - Aurora/Incremental/` in the player’s saved files. Read the [project index](../INDEX.md) first. Match the run and **Incremental save** header before selecting a copy. Existing cumulative files one level up are historical. Count identical copies once and resolve conflicting versions before proceeding.
+Read the [project index](../INDEX.md) first. Select active increments directly from [Saves/](../Saves/). Match the run and **Incremental save** header when using project files or player-supplied copies. Exclude the [cumulative originals](../Archive/PreIncremental/README.md) from the active chain. Count identical copies once and resolve conflicting versions before proceeding.
 
 1. Parse the requested number N as a positive decimal integer. Use at least two digits for every save number and preserve all digits from 100 onward. Ask for the number only if missing or ambiguous. Output `wh_aurora_save_point_NN.md`.
 2. For 01, start with the first story exchange after the Class 1-4 baseline. Snapshot 00 is the classroom reference. There is no numbered story save 00. For any later save, find the direct predecessor N − 1 and **recover every increment from 01 through that predecessor**. Naming only one previous file in the request identifies the boundary and does not waive the earlier dependencies.
 3. Search the conversation, project sources and saved files. Match run, branch, filename, event range and actual ending. Prefer the incremental edition for this run over an older cumulative export of the same number. An intact entry in `wh_aurora_save_points_XX_to_YY.md` can supply any covered number. Select only the required entries. A range label, index or summary alone cannot supply an entry.
-4. Read the chain in ascending numeric order. Apply each event and state change once, even if an individual file and an archive overlap. Use a legacy copy for recovery only if the active increment is unavailable and its own interval and updates can be verified. Never count inherited sections as additional events. Earlier stops are historical. Only the latest applicable handoff is active. Reuse verified material already loaded in this session.
+4. Read the chain in ascending numeric order. Apply each event and state change once, even if an individual file and an active volume overlap. For recovery, verify and restore any missing increment before resuming. Never count inherited sections as additional events. Earlier stops are historical. Only the latest applicable handoff is active. Reuse verified material already loaded in this session.
 5. Resolve gaps, conflicting copies, branch differences or an existing destination from available evidence. If still blocked, identify the exact missing interval or conflict and ask only for what is needed. Never invent a bridge, silently change N, regenerate the class, overwrite another save or treat a later save as a replacement for a missing increment.
 
 | Request | Required history | New output |
 | --- | --- | --- |
 | 01 | Snapshot 00 and opening play | `wh_aurora_save_point_01.md` |
-| 04 | 01–03 individually, in complete archives, or a combination | `wh_aurora_save_point_04.md` |
+| 04 | 01–03 individually, in complete active volumes, or a combination | `wh_aurora_save_point_04.md` |
 | 100 | 01–99, ending at 99 | `wh_aurora_save_point_100.md` |
 
 ## Read the interval
 
-Query the [run graph](../Graph/WH14-70F85184/README.md) at the last indexed checkpoint at or before the predecessor. Check history, active scene and relevant POVs against Markdown. For 01 the classroom baseline is graph block 0. If graph coverage falls short, recover the remaining history from Markdown.
+Query the [run graph](../Graph/main/README.md) at the last indexed checkpoint at or before the predecessor. Check history, active scene and relevant POVs against Markdown. For 01 the classroom baseline is graph block 0. If graph coverage falls short, recover the remaining history from Markdown.
 
 Match the predecessor’s own §8 to the conversation. Review everything after it through the latest in-story beat, including responses still owed at the old stop, corrections, mode changes, delegations, time skips, cutaways and simultaneous scenes. If a pending input from an older save is answered now, reference it and record the new result once. Exclude administrative requests, planning, examples and rejected drafts.
 
-Use current player instructions and corrections first, then established play, the ordered saves, project profiles and rules, and relevant canon. Corrections affect their stated subject without giving anyone new knowledge. Consult the current project instructions, `base_narration_instructions.md` and [WH – Aurora project index](https://github.com/Blue-Cheesecake/NovelsContext/blob/main/Projects/WH%20-%20Aurora/INDEX.md). Use the original Korean webtoon and the relevant chapter, character, place and encounter records. Keep screen continuity separate.
+Use current player instructions and corrections first, then established play, the ordered saves, project profiles and rules, and relevant canon. Corrections affect their stated subject without giving anyone new knowledge. Consult the current project instructions, `base_narration_instructions.md` and [WH – Aurora project index](../INDEX.md). Use the original Korean webtoon and the relevant chapter, character, place and encounter records. Keep screen continuity separate.
 
 | Standing reference | How to use it |
 | --- | --- |
@@ -101,11 +101,11 @@ State the baseline and required save range, current mode, viewpoint, tone, expir
 
 **Appendix A · Original play.** Preserve available new player and narrator messages verbatim in chronological order, linked to §2. Link the final pair and pending input to §8 instead of duplicating them. Label corrections and directions separately. Identify unavailable text and its coverage honestly. Never convert a summary into a purported transcript.
 
-**Appendix B · Required history.** Give only the run, baseline revision reference, direct predecessor filename, required range, previous endpoint and this increment’s event range. For 01, identify the external baseline and profile versions. For later saves, refer to 01 and any intervening revision updates. Use a compact archive locator if needed. Earlier files remain external dependencies. If using a restore record, keep changed fields and the current handoff. Replace the prior handoff in full. A later change to an existing record updates only the affected fields. Keep all other established facts. End with a short reminder of the current pause and links to §§8–10.
+**Appendix B · Required history.** Give only the run, baseline revision reference, direct predecessor filename, required range, previous endpoint and this increment’s event range. For 01, identify the external baseline and profile versions. For later saves, refer to 01 and any intervening revision updates. Use a compact volume locator if needed. If recording a predecessor digest, hash the exact bytes of the active predecessor in the same edition. Earlier files remain external dependencies. If using a restore record, keep changed fields and the current handoff. Replace the prior handoff in full. A later change to an existing record updates only the affected fields. Keep all other established facts. End with a short reminder of the current pause and links to §§8–10.
 
 ## Repository updates
 
-For an authorized repository update, place the finished Markdown in `Projects/WH - Aurora/Saves/Incremental/`. Keep the existing event-heading style (`**E75 · Event title.**` for the next new event after E74). Update the project index with the new interval and active stop. When the graph update is authorized, follow the [run guide](../Graph/WH14-70F85184/README.md) to add the corresponding change file, rebuild, compare snapshots and replay. Include these files together in a requested PR. A normal save request alone leaves GitHub unchanged.
+For an authorized repository update, place the finished Markdown in `Projects/WH - Aurora/Saves/`. Keep the existing event-heading style (`**E75 · Event title.**` for the next new event after E74). Update the project index with the new interval and active stop. When the graph update is authorized, follow the [run guide](../Graph/main/README.md) to add `Graph/main/changes/NNNN.jsonl`, update `Graph/main/graph.jsonl`, compare snapshots and replay. Retain run ID `WH14-70F85184`. Run [the verifier](verify_saves.py) before publishing. Include these files together in a requested PR. A normal save request alone leaves GitHub unchanged.
 
 ## Verify and deliver
 
