@@ -1,65 +1,65 @@
-{"inherits":[{"as":"ds","at":6,"path":"DemonSlayer/Graph/manga/graph.jsonl","project":"DemonSlayer","run":"manga"},{"as":"op","at":4,"path":"OnePiece/Graph/manga/graph.jsonl","project":"OnePiece","run":"manga"}],"lines":[347,349],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_01_to_06.md","project":"DMS - Arie","run":"main","save":1,"type":"save","v":1}
-{"id":"scene","kind":"scene","lines":[347,351],"name":"Active handoff","type":"node"}
+{"inherits":[{"as":"ds","at":6,"path":"DemonSlayer/Graph/manga/graph.jsonl","project":"DemonSlayer","run":"manga"},{"as":"op","at":4,"path":"OnePiece/Graph/manga/graph.jsonl","project":"OnePiece","run":"manga"}],"lines":[23,34],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_01_to_10.md","project":"DMS - Arie","run":"main","save":1,"type":"save","v":1}
+{"id":"scene","kind":"scene","lines":[30,34],"name":"Active handoff","type":"node"}
 {"aliases":["อารี","Arie Arisaka","White Reaper","ยมทูตขาว"],"id":"arie","kind":"character","lines":[19,29],"name":"Arie","path":"Projects/DMS - Arie/dms_arie_ucc_appearance_and_profile_01.md","type":"node"}
-{"id":"black_copy","kind":"item","lines":[590,590],"name":"Black sword carried on Arie’s back","type":"node"}
-{"aliases":["2.1"],"id":"e001","kind":"event","lines":[383,383],"name":"§2.1","type":"node"}
-{"id":"title_1","layer":"narrator","lines":[383,383],"predicate":"section_title","subject":"e001","type":"edge","value":"The first near miss and the four trees"}
-{"aliases":["2.2"],"id":"e002","kind":"event","lines":[395,395],"name":"§2.2","type":"node"}
-{"id":"seq_2","layer":"story","lines":[395,401],"object":"e001","predicate":"follows","subject":"e002","type":"edge"}
-{"id":"title_2","layer":"narrator","lines":[395,395],"predicate":"section_title","subject":"e002","type":"edge","value":"Looking up"}
-{"aliases":["2.3"],"id":"e003","kind":"event","lines":[403,403],"name":"§2.3","type":"node"}
-{"id":"seq_3","layer":"story","lines":[403,421],"object":"e002","predicate":"follows","subject":"e003","type":"edge"}
-{"id":"title_3","layer":"narrator","lines":[403,403],"predicate":"section_title","subject":"e003","type":"edge","value":"The second contact and the opening Muichiro took"}
-{"id":"index_3_muichiro","layer":"narrator","lines":[403,403],"object":"ds:muichiro","predicate":"title_mentions","subject":"e003","type":"edge"}
-{"aliases":["2.4"],"id":"e004","kind":"event","lines":[423,423],"name":"§2.4","type":"node"}
-{"id":"seq_4","layer":"story","lines":[423,451],"object":"e003","predicate":"follows","subject":"e004","type":"edge"}
-{"id":"title_4","layer":"narrator","lines":[423,423],"predicate":"section_title","subject":"e004","type":"edge","value":"Haki, the last insult and Gyokko’s death"}
-{"id":"index_4_gyokko","layer":"narrator","lines":[423,423],"object":"ds:gyokko","predicate":"title_mentions","subject":"e004","type":"edge"}
-{"id":"index_4_haki","layer":"narrator","lines":[423,423],"object":"op:haki","predicate":"title_mentions","subject":"e004","type":"edge"}
-{"aliases":["2.5"],"id":"e005","kind":"event","lines":[453,453],"name":"§2.5","type":"node"}
-{"id":"seq_5","layer":"story","lines":[453,467],"object":"e004","predicate":"follows","subject":"e005","type":"edge"}
-{"id":"title_5","layer":"narrator","lines":[453,453],"predicate":"section_title","subject":"e005","type":"edge","value":"“Little one,” fourteen and the hidden village"}
-{"aliases":["2.6"],"id":"e006","kind":"event","lines":[469,469],"name":"§2.6","type":"node"}
-{"id":"seq_6","layer":"story","lines":[469,483],"object":"e005","predicate":"follows","subject":"e006","type":"edge"}
-{"id":"title_6","layer":"narrator","lines":[469,469],"predicate":"section_title","subject":"e006","type":"edge","value":"A second noise and the collapse"}
-{"aliases":["2.7"],"id":"e007","kind":"event","lines":[485,485],"name":"§2.7","type":"node"}
-{"id":"seq_7","layer":"story","lines":[485,517],"object":"e006","predicate":"follows","subject":"e007","type":"edge"}
-{"id":"title_7","layer":"narrator","lines":[485,485],"predicate":"section_title","subject":"e007","type":"edge","value":"Catching Muichiro and teasing him about the warning"}
-{"id":"index_7_muichiro","layer":"narrator","lines":[485,485],"object":"ds:muichiro","predicate":"title_mentions","subject":"e007","type":"edge"}
-{"aliases":["2.8"],"id":"e008","kind":"event","lines":[519,519],"name":"§2.8","type":"node"}
-{"id":"seq_8","layer":"story","lines":[519,537],"object":"e007","predicate":"follows","subject":"e008","type":"edge"}
-{"id":"title_8","layer":"narrator","lines":[519,519],"predicate":"section_title","subject":"e008","type":"edge","value":"A solemn pause, a failed plan and the call for help"}
-{"aliases":["2.9"],"id":"e009","kind":"event","lines":[539,539],"name":"§2.9","type":"node"}
-{"id":"seq_9","layer":"story","lines":[539,553],"object":"e008","predicate":"follows","subject":"e009","type":"edge"}
-{"id":"title_9","layer":"narrator","lines":[539,539],"predicate":"section_title","subject":"e009","type":"edge","value":"What the demons did"}
-{"aliases":["2.10"],"id":"e010","kind":"event","lines":[555,555],"name":"§2.10","type":"node"}
-{"id":"seq_10","layer":"story","lines":[555,567],"object":"e009","predicate":"follows","subject":"e010","type":"edge"}
-{"id":"title_10","layer":"narrator","lines":[555,555],"predicate":"section_title","subject":"e010","type":"edge","value":"Two very different reasons to be scared"}
-{"aliases":["2.11"],"id":"e011","kind":"event","lines":[569,569],"name":"§2.11","type":"node"}
-{"id":"seq_11","layer":"story","lines":[569,575],"object":"e010","predicate":"follows","subject":"e011","type":"edge"}
-{"id":"title_11","layer":"narrator","lines":[569,569],"predicate":"section_title","subject":"e011","type":"edge","value":"The answer that made Muichiro laugh"}
-{"id":"index_11_muichiro","layer":"narrator","lines":[569,569],"object":"ds:muichiro","predicate":"title_mentions","subject":"e011","type":"edge"}
-{"id":"s01_027","layer":"narrator","lines":[349,349],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
-{"id":"s01_028","layer":"narrator","lines":[349,349],"predicate":"setting","subject":"scene","type":"edge","value":"Swordsmith Village · Night of the attack · Interactive Mode · Play paused"}
-{"extract":true,"id":"s01_029","layer":"narrator","lines":[351,351],"predicate":"handoff","subject":"scene","type":"edge"}
-{"id":"s01_030","layer":"narrator","lines":[349,351],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
-{"id":"s01_031","layer":"narrator","lines":[569,575],"object":"e011","predicate":"last_event","subject":"scene","type":"edge"}
-{"id":"s01_032","layer":"story","lines":[349,351],"object":"ds:swordsmith_village","predicate":"at","subject":"arie","type":"edge"}
-{"id":"s01_033","layer":"story","lines":[587,587],"predicate":"age_at_entry","subject":"arie","type":"edge","value":"24"}
-{"id":"s01_034","layer":"story","lines":[587,587],"predicate":"height_cm","subject":"arie","type":"edge","value":"169"}
-{"id":"s01_035","layer":"story","lines":[587,587],"predicate":"identity","subject":"arie","type":"edge","value":"Human male. He/him."}
-{"id":"s01_036","layer":"story","lines":[588,588],"predicate":"appearance","subject":"arie","type":"edge","value":"Slight build, delicate face, white hair, white irises, black pupils and a high boyish voice."}
-{"id":"s01_037","layer":"story","lines":[589,589],"predicate":"usual_clothing","subject":"arie","type":"edge","value":"White Hanfu and white shoes."}
-{"id":"s01_038","layer":"narrator","lines":[351,351],"object":"arie","predicate":"player_controls","subject":"scene","type":"edge"}
-{"id":"s01_039","layer":"story","lines":[361,361],"object":"ds:japan","predicate":"in_country","subject":"ds:swordsmith_village","type":"edge"}
-{"id":"s01_040","layer":"story","lines":[363,363],"predicate":"entry_point","subject":"e001","type":"edge","value":"Swordsmith Village SV09, just after Gyokko revealed his true form."}
-{"id":"s01_041","layer":"story","lines":[590,590],"object":"black_copy","predicate":"primary_weapon","subject":"arie","type":"edge"}
-{"id":"s01_042","layer":"story","lines":[590,590],"predicate":"dimensions","subject":"black_copy","type":"edge","value":"197 cm overall, blade 137 cm, hilt assembly 60 cm."}
-{"id":"s01_043","layer":"story","lines":[590,590],"predicate":"carry_method","subject":"black_copy","type":"edge","value":"Upside down in two loops on his back without a scabbard."}
-{"id":"s01_044","layer":"story","lines":[383,393],"object":"ds:gyokko","predicate":"struck","subject":"arie","type":"edge"}
-{"id":"s01_045","layer":"story","lines":[403,451],"predicate":"resisted","subject":"arie","type":"edge","value":"Gyokko’s contact did not change either hand into fish."}
-{"id":"s01_046","layer":"story","lines":[403,451],"object":"ds:gyokko","predicate":"defeated","subject":"ds:muichiro","type":"edge"}
-{"id":"s01_047","layer":"story","lines":[485,517],"object":"ds:muichiro","predicate":"caught","subject":"arie","type":"edge"}
-{"basis":"Saw the contact and heard Gyokko describe his touch and Arie name Haki.","holder":"ds:muichiro","id":"s01_048","layer":"pov","lines":[403,451],"predicate":"hand_contact","stance":"knows","subject":"arie","type":"edge","value":"Hands intact after blocking Gyokko. A dark pattern appeared briefly."}
-{"basis":"Heard Arie name it after Gyokko was beheaded.","holder":"ds:muichiro","id":"s01_049","layer":"pov","lines":[423,451],"object":"op:haki","predicate":"named_power","stance":"knows","subject":"arie","type":"edge"}
-{"id":"s01_050","layer":"story","lines":[351,351],"predicate":"condition_record","subject":"ds:muichiro","type":"edge","value":"Conscious and poisoned after Upper Five."}
+{"id":"black_copy","kind":"item","lines":[53,53],"name":"Black sword carried on Arie’s back","type":"node"}
+{"aliases":["2.1"],"id":"e001","kind":"event","lines":[57,57],"name":"§2.1","type":"node"}
+{"id":"title_1","layer":"narrator","lines":[57,57],"predicate":"section_title","subject":"e001","type":"edge","value":"The first near miss and the four trees"}
+{"aliases":["2.2"],"id":"e002","kind":"event","lines":[70,70],"name":"§2.2","type":"node"}
+{"id":"seq_2","layer":"story","lines":[70,76],"object":"e001","predicate":"follows","subject":"e002","type":"edge"}
+{"id":"title_2","layer":"narrator","lines":[70,70],"predicate":"section_title","subject":"e002","type":"edge","value":"Looking up"}
+{"aliases":["2.3"],"id":"e003","kind":"event","lines":[79,79],"name":"§2.3","type":"node"}
+{"id":"seq_3","layer":"story","lines":[79,97],"object":"e002","predicate":"follows","subject":"e003","type":"edge"}
+{"id":"title_3","layer":"narrator","lines":[79,79],"predicate":"section_title","subject":"e003","type":"edge","value":"The second contact and the opening Muichiro took"}
+{"id":"index_3_muichiro","layer":"narrator","lines":[79,79],"object":"ds:muichiro","predicate":"title_mentions","subject":"e003","type":"edge"}
+{"aliases":["2.4"],"id":"e004","kind":"event","lines":[100,100],"name":"§2.4","type":"node"}
+{"id":"seq_4","layer":"story","lines":[100,128],"object":"e003","predicate":"follows","subject":"e004","type":"edge"}
+{"id":"title_4","layer":"narrator","lines":[100,100],"predicate":"section_title","subject":"e004","type":"edge","value":"Haki, the last insult and Gyokko’s death"}
+{"id":"index_4_gyokko","layer":"narrator","lines":[100,100],"object":"ds:gyokko","predicate":"title_mentions","subject":"e004","type":"edge"}
+{"id":"index_4_haki","layer":"narrator","lines":[100,100],"object":"op:haki","predicate":"title_mentions","subject":"e004","type":"edge"}
+{"aliases":["2.5"],"id":"e005","kind":"event","lines":[131,131],"name":"§2.5","type":"node"}
+{"id":"seq_5","layer":"story","lines":[131,145],"object":"e004","predicate":"follows","subject":"e005","type":"edge"}
+{"id":"title_5","layer":"narrator","lines":[131,131],"predicate":"section_title","subject":"e005","type":"edge","value":"“Little one,” fourteen and the hidden village"}
+{"aliases":["2.6"],"id":"e006","kind":"event","lines":[148,148],"name":"§2.6","type":"node"}
+{"id":"seq_6","layer":"story","lines":[148,162],"object":"e005","predicate":"follows","subject":"e006","type":"edge"}
+{"id":"title_6","layer":"narrator","lines":[148,148],"predicate":"section_title","subject":"e006","type":"edge","value":"A second noise and the collapse"}
+{"aliases":["2.7"],"id":"e007","kind":"event","lines":[165,165],"name":"§2.7","type":"node"}
+{"id":"seq_7","layer":"story","lines":[165,197],"object":"e006","predicate":"follows","subject":"e007","type":"edge"}
+{"id":"title_7","layer":"narrator","lines":[165,165],"predicate":"section_title","subject":"e007","type":"edge","value":"Catching Muichiro and teasing him about the warning"}
+{"id":"index_7_muichiro","layer":"narrator","lines":[165,165],"object":"ds:muichiro","predicate":"title_mentions","subject":"e007","type":"edge"}
+{"aliases":["2.8"],"id":"e008","kind":"event","lines":[200,200],"name":"§2.8","type":"node"}
+{"id":"seq_8","layer":"story","lines":[200,218],"object":"e007","predicate":"follows","subject":"e008","type":"edge"}
+{"id":"title_8","layer":"narrator","lines":[200,200],"predicate":"section_title","subject":"e008","type":"edge","value":"A solemn pause, a failed plan and the call for help"}
+{"aliases":["2.9"],"id":"e009","kind":"event","lines":[221,221],"name":"§2.9","type":"node"}
+{"id":"seq_9","layer":"story","lines":[221,235],"object":"e008","predicate":"follows","subject":"e009","type":"edge"}
+{"id":"title_9","layer":"narrator","lines":[221,221],"predicate":"section_title","subject":"e009","type":"edge","value":"What the demons did"}
+{"aliases":["2.10"],"id":"e010","kind":"event","lines":[238,238],"name":"§2.10","type":"node"}
+{"id":"seq_10","layer":"story","lines":[238,250],"object":"e009","predicate":"follows","subject":"e010","type":"edge"}
+{"id":"title_10","layer":"narrator","lines":[238,238],"predicate":"section_title","subject":"e010","type":"edge","value":"Two very different reasons to be scared"}
+{"aliases":["2.11"],"id":"e011","kind":"event","lines":[253,253],"name":"§2.11","type":"node"}
+{"id":"seq_11","layer":"story","lines":[253,290],"object":"e010","predicate":"follows","subject":"e011","type":"edge"}
+{"id":"title_11","layer":"narrator","lines":[253,253],"predicate":"section_title","subject":"e011","type":"edge","value":"The answer that made Muichiro laugh"}
+{"id":"index_11_muichiro","layer":"narrator","lines":[253,253],"object":"ds:muichiro","predicate":"title_mentions","subject":"e011","type":"edge"}
+{"id":"s01_027","layer":"narrator","lines":[30,30],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
+{"id":"s01_028","layer":"narrator","lines":[30,30],"predicate":"setting","subject":"scene","type":"edge","value":"Swordsmith Village · Night of the attack · Interactive Mode · Play paused"}
+{"extract":true,"id":"s01_029","layer":"narrator","lines":[32,32],"predicate":"handoff","subject":"scene","type":"edge"}
+{"id":"s01_030","layer":"narrator","lines":[30,32],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
+{"id":"s01_031","layer":"narrator","lines":[253,290],"object":"e011","predicate":"last_event","subject":"scene","type":"edge"}
+{"id":"s01_032","layer":"story","lines":[30,32],"object":"ds:swordsmith_village","predicate":"at","subject":"arie","type":"edge"}
+{"id":"s01_033","layer":"story","lines":[50,50],"predicate":"age_at_entry","subject":"arie","type":"edge","value":"24"}
+{"id":"s01_034","layer":"story","lines":[50,50],"predicate":"height_cm","subject":"arie","type":"edge","value":"169"}
+{"id":"s01_035","layer":"story","lines":[50,50],"predicate":"identity","subject":"arie","type":"edge","value":"Human male. He/him."}
+{"id":"s01_036","layer":"story","lines":[51,51],"predicate":"appearance","subject":"arie","type":"edge","value":"Slight build, delicate face, white hair, white irises, black pupils and a high boyish voice."}
+{"id":"s01_037","layer":"story","lines":[52,52],"predicate":"usual_clothing","subject":"arie","type":"edge","value":"White Hanfu and white shoes."}
+{"id":"s01_038","layer":"narrator","lines":[32,32],"object":"arie","predicate":"player_controls","subject":"scene","type":"edge"}
+{"id":"s01_039","layer":"story","lines":[40,40],"object":"ds:japan","predicate":"in_country","subject":"ds:swordsmith_village","type":"edge"}
+{"id":"s01_040","layer":"story","lines":[42,42],"predicate":"entry_point","subject":"e001","type":"edge","value":"Swordsmith Village SV09, just after Gyokko revealed his true form."}
+{"id":"s01_041","layer":"story","lines":[53,53],"object":"black_copy","predicate":"primary_weapon","subject":"arie","type":"edge"}
+{"id":"s01_042","layer":"story","lines":[53,53],"predicate":"dimensions","subject":"black_copy","type":"edge","value":"197 cm overall, blade 137 cm, hilt assembly 60 cm."}
+{"id":"s01_043","layer":"story","lines":[53,53],"predicate":"carry_method","subject":"black_copy","type":"edge","value":"Upside down in two loops on his back without a scabbard."}
+{"id":"s01_044","layer":"story","lines":[57,67],"object":"ds:gyokko","predicate":"struck","subject":"arie","type":"edge"}
+{"id":"s01_045","layer":"story","lines":[79,128],"predicate":"resisted","subject":"arie","type":"edge","value":"Gyokko’s contact did not change either hand into fish."}
+{"id":"s01_046","layer":"story","lines":[79,128],"object":"ds:gyokko","predicate":"defeated","subject":"ds:muichiro","type":"edge"}
+{"id":"s01_047","layer":"story","lines":[165,197],"object":"ds:muichiro","predicate":"caught","subject":"arie","type":"edge"}
+{"basis":"Saw the contact and heard Gyokko describe his touch and Arie name Haki.","holder":"ds:muichiro","id":"s01_048","layer":"pov","lines":[79,128],"predicate":"hand_contact","stance":"knows","subject":"arie","type":"edge","value":"Hands intact after blocking Gyokko. A dark pattern appeared briefly."}
+{"basis":"Heard Arie name it after Gyokko was beheaded.","holder":"ds:muichiro","id":"s01_049","layer":"pov","lines":[100,128],"object":"op:haki","predicate":"named_power","stance":"knows","subject":"arie","type":"edge"}
+{"id":"s01_050","layer":"story","lines":[32,32],"predicate":"condition_record","subject":"ds:muichiro","type":"edge","value":"Conscious and poisoned after Upper Five."}

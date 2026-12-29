@@ -1,93 +1,93 @@
-{"lines":[4548,4550],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_07_to_12.md","project":"DMS - Arie","run":"main","save":9,"type":"save","v":1}
-{"id":"mist_home","kind":"place","lines":[4550,4550],"name":"Mist Hashira’s residence","type":"node"}
-{"aliases":["2.165"],"id":"e165","kind":"event","lines":[4598,4598],"name":"§2.165","type":"node"}
-{"id":"seq_165","layer":"story","lines":[4598,4606],"object":"e164","predicate":"follows","subject":"e165","type":"edge"}
-{"id":"title_165","layer":"narrator","lines":[4598,4598],"predicate":"section_title","subject":"e165","type":"edge","value":"A door spared and two boats kept"}
-{"aliases":["2.166"],"id":"e166","kind":"event","lines":[4610,4610],"name":"§2.166","type":"node"}
-{"id":"seq_166","layer":"story","lines":[4610,4614],"object":"e165","predicate":"follows","subject":"e166","type":"edge"}
-{"id":"title_166","layer":"narrator","lines":[4610,4610],"predicate":"section_title","subject":"e166","type":"edge","value":"Wherever night finds him"}
-{"aliases":["2.167"],"id":"e167","kind":"event","lines":[4618,4618],"name":"§2.167","type":"node"}
-{"id":"seq_167","layer":"story","lines":[4618,4624],"object":"e166","predicate":"follows","subject":"e167","type":"edge"}
-{"id":"title_167","layer":"narrator","lines":[4618,4618],"predicate":"section_title","subject":"e167","type":"edge","value":"Dinner, an extra futon and a race to wake up"}
-{"aliases":["2.168"],"id":"e168","kind":"event","lines":[4628,4628],"name":"§2.168","type":"node"}
-{"id":"seq_168","layer":"story","lines":[4628,4632],"object":"e167","predicate":"follows","subject":"e168","type":"edge"}
-{"id":"title_168","layer":"narrator","lines":[4628,4628],"predicate":"section_title","subject":"e168","type":"edge","value":"An early good morning"}
-{"aliases":["2.169"],"id":"e169","kind":"event","lines":[4636,4636],"name":"§2.169","type":"node"}
-{"id":"seq_169","layer":"story","lines":[4636,4640],"object":"e168","predicate":"follows","subject":"e169","type":"edge"}
-{"id":"title_169","layer":"narrator","lines":[4636,4636],"predicate":"section_title","subject":"e169","type":"edge","value":"The meeting can wait until after the examination"}
-{"aliases":["2.170"],"id":"e170","kind":"event","lines":[4644,4644],"name":"§2.170","type":"node"}
-{"id":"seq_170","layer":"story","lines":[4644,4650],"object":"e169","predicate":"follows","subject":"e170","type":"edge"}
-{"id":"title_170","layer":"narrator","lines":[4644,4644],"predicate":"section_title","subject":"e170","type":"edge","value":"Five crossings of one bridge"}
-{"aliases":["2.171"],"id":"e171","kind":"event","lines":[4654,4654],"name":"§2.171","type":"node"}
-{"id":"seq_171","layer":"story","lines":[4654,4662],"object":"e170","predicate":"follows","subject":"e171","type":"edge"}
-{"id":"title_171","layer":"narrator","lines":[4654,4654],"predicate":"section_title","subject":"e171","type":"edge","value":"Breakfast, clearance and a disappointment for Kotetsu"}
-{"id":"index_171_kotetsu","layer":"narrator","lines":[4654,4654],"object":"ds:kotetsu","predicate":"title_mentions","subject":"e171","type":"edge"}
-{"aliases":["2.172"],"id":"e172","kind":"event","lines":[4666,4666],"name":"§2.172","type":"node"}
-{"id":"seq_172","layer":"story","lines":[4666,4674],"object":"e171","predicate":"follows","subject":"e172","type":"edge"}
-{"id":"title_172","layer":"narrator","lines":[4666,4666],"predicate":"section_title","subject":"e172","type":"edge","value":"Two invitations and a farewell"}
-{"aliases":["2.173"],"id":"e173","kind":"event","lines":[4678,4678],"name":"§2.173","type":"node"}
-{"id":"seq_173","layer":"story","lines":[4678,4684],"object":"e172","predicate":"follows","subject":"e173","type":"edge"}
-{"id":"title_173","layer":"narrator","lines":[4678,4678],"predicate":"section_title","subject":"e173","type":"edge","value":"Carrying the sword separately"}
-{"aliases":["2.174"],"id":"e174","kind":"event","lines":[4688,4688],"name":"§2.174","type":"node"}
-{"id":"seq_174","layer":"story","lines":[4688,4750],"object":"e173","predicate":"follows","subject":"e174","type":"edge"}
-{"id":"title_174","layer":"narrator","lines":[4688,4688],"predicate":"section_title","subject":"e174","type":"edge","value":"Two ways home and the emergency Hashira meeting"}
-{"aliases":["2.175"],"id":"e175","kind":"event","lines":[4754,4754],"name":"§2.175","type":"node"}
-{"id":"seq_175","layer":"story","lines":[4754,4762],"object":"e174","predicate":"follows","subject":"e175","type":"edge"}
-{"id":"title_175","layer":"narrator","lines":[4754,4754],"predicate":"section_title","subject":"e175","type":"edge","value":"“I'm home, Big Brother.”"}
-{"aliases":["2.176"],"id":"e176","kind":"event","lines":[4766,4766],"name":"§2.176","type":"node"}
-{"id":"seq_176","layer":"story","lines":[4766,4772],"object":"e175","predicate":"follows","subject":"e176","type":"edge"}
-{"id":"title_176","layer":"narrator","lines":[4766,4766],"predicate":"section_title","subject":"e176","type":"edge","value":"An acceptance, a departing messenger and a question of time"}
-{"aliases":["2.177"],"id":"e177","kind":"event","lines":[4776,4776],"name":"§2.177","type":"node"}
-{"id":"seq_177","layer":"story","lines":[4776,4780],"object":"e176","predicate":"follows","subject":"e177","type":"edge"}
-{"id":"title_177","layer":"narrator","lines":[4776,4776],"predicate":"section_title","subject":"e177","type":"edge","value":"The distance sounds manageable"}
-{"aliases":["2.178"],"id":"e178","kind":"event","lines":[4784,4784],"name":"§2.178","type":"node"}
-{"id":"seq_178","layer":"story","lines":[4784,4790],"object":"e177","predicate":"follows","subject":"e178","type":"edge"}
-{"id":"title_178","layer":"narrator","lines":[4784,4784],"predicate":"section_title","subject":"e178","type":"edge","value":"What he had been counting"}
-{"aliases":["2.179"],"id":"e179","kind":"event","lines":[4794,4794],"name":"§2.179","type":"node"}
-{"id":"seq_179","layer":"story","lines":[4794,4800],"object":"e178","predicate":"follows","subject":"e179","type":"edge"}
-{"id":"title_179","layer":"narrator","lines":[4794,4794],"predicate":"section_title","subject":"e179","type":"edge","value":"The cause is missing"}
-{"aliases":["2.180"],"id":"e180","kind":"event","lines":[4804,4804],"name":"§2.180","type":"node"}
-{"id":"seq_180","layer":"story","lines":[4804,4810],"object":"e179","predicate":"follows","subject":"e180","type":"edge"}
-{"id":"title_180","layer":"narrator","lines":[4804,4804],"predicate":"section_title","subject":"e180","type":"edge","value":"A hypothesis about limits"}
-{"aliases":["2.181"],"id":"e181","kind":"event","lines":[4814,4814],"name":"§2.181","type":"node"}
-{"id":"seq_181","layer":"story","lines":[4814,4818],"object":"e180","predicate":"follows","subject":"e181","type":"edge"}
-{"id":"title_181","layer":"narrator","lines":[4814,4814],"predicate":"section_title","subject":"e181","type":"edge","value":"The old Emperor he had hoped for"}
-{"aliases":["2.182"],"id":"e182","kind":"event","lines":[4822,4822],"name":"§2.182","type":"node"}
-{"id":"seq_182","layer":"story","lines":[4822,4826],"object":"e181","predicate":"follows","subject":"e182","type":"edge"}
-{"id":"title_182","layer":"narrator","lines":[4822,4822],"predicate":"section_title","subject":"e182","type":"edge","value":"Stamina and a particular blow"}
-{"aliases":["2.183"],"id":"e183","kind":"event","lines":[4830,4830],"name":"§2.183","type":"node"}
-{"id":"seq_183","layer":"story","lines":[4830,4834],"object":"e182","predicate":"follows","subject":"e183","type":"edge"}
-{"id":"title_183","layer":"narrator","lines":[4830,4830],"predicate":"section_title","subject":"e183","type":"edge","value":"Less than Muichiro expected"}
-{"id":"index_183_muichiro","layer":"narrator","lines":[4830,4830],"object":"ds:muichiro","predicate":"title_mentions","subject":"e183","type":"edge"}
-{"aliases":["2.184"],"id":"e184","kind":"event","lines":[4838,4838],"name":"§2.184","type":"node"}
-{"id":"seq_184","layer":"story","lines":[4838,4844],"object":"e183","predicate":"follows","subject":"e184","type":"edge"}
-{"id":"title_184","layer":"narrator","lines":[4838,4838],"predicate":"section_title","subject":"e184","type":"edge","value":"The raid on Kaidou’s base"}
-{"id":"index_184_kaido","layer":"narrator","lines":[4838,4838],"object":"op:kaido","predicate":"title_mentions","subject":"e184","type":"edge"}
-{"aliases":["2.185"],"id":"e185","kind":"event","lines":[4848,4848],"name":"§2.185","type":"node"}
-{"id":"seq_185","layer":"story","lines":[4848,4852],"object":"e184","predicate":"follows","subject":"e185","type":"edge"}
-{"id":"title_185","layer":"narrator","lines":[4848,4848],"predicate":"section_title","subject":"e185","type":"edge","value":"No boat on the escape"}
-{"aliases":["2.186"],"id":"e186","kind":"event","lines":[4856,4856],"name":"§2.186","type":"node"}
-{"id":"seq_186","layer":"story","lines":[4856,4860],"object":"e185","predicate":"follows","subject":"e186","type":"edge"}
-{"id":"title_186","layer":"narrator","lines":[4856,4856],"predicate":"section_title","subject":"e186","type":"edge","value":"Two different meanings of “you”"}
-{"aliases":["2.187"],"id":"e187","kind":"event","lines":[4864,4864],"name":"§2.187","type":"node"}
-{"id":"seq_187","layer":"story","lines":[4864,4881],"object":"e186","predicate":"follows","subject":"e187","type":"edge"}
-{"id":"title_187","layer":"narrator","lines":[4864,4864],"predicate":"section_title","subject":"e187","type":"edge","value":"A lesson from newspaper knowledge and a practical problem"}
-{"lines":[4550,4550],"reason":"changed","target":"s08_049","type":"end"}
-{"id":"s09_050","layer":"narrator","lines":[4550,4550],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
-{"lines":[4550,4550],"reason":"changed","target":"s08_050","type":"end"}
-{"id":"s09_051","layer":"narrator","lines":[4550,4550],"predicate":"setting","subject":"scene","type":"edge","value":"Paused in Interactive Mode · Muichiro Tokito’s home · Late afternoon into early evening, the day the Hashira left the village"}
-{"lines":[4552,4556],"reason":"changed","target":"s08_051","type":"end"}
-{"extract":true,"id":"s09_052","layer":"narrator","lines":[4552,4556],"predicate":"handoff","subject":"scene","type":"edge"}
-{"lines":[4550,4556],"reason":"changed","target":"s08_052","type":"end"}
-{"id":"s09_053","layer":"narrator","lines":[4550,4556],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
-{"lines":[4864,4881],"reason":"changed","target":"s08_053","type":"end"}
-{"id":"s09_054","layer":"narrator","lines":[4864,4881],"object":"e187","predicate":"last_event","subject":"scene","type":"edge"}
-{"lines":[4550,4556],"reason":"changed","target":"s08_054","type":"end"}
-{"id":"s09_055","layer":"story","lines":[4550,4556],"object":"mist_home","predicate":"at","subject":"arie","type":"edge"}
-{"lines":[4654,4662],"reason":"resolved","target":"s04_040","type":"end"}
-{"id":"s09_056","layer":"story","lines":[4688,4750],"object":"mist_home","predicate":"escorted_to","subject":"ds:ginko","type":"edge"}
-{"id":"s09_057","layer":"story","lines":[4726,4726],"predicate":"reported_commitment","subject":"ds:mitsuri","type":"edge","value":"Told the Hashira that Arie agreed to stay in Japan until Muzan fell."}
-{"basis":"Heard the records at the Hashira meeting and told Arie.","holder":"ds:muichiro","id":"s09_058","layer":"pov","lines":[4784,4790],"predicate":"lifespan_warning","stance":"knows","subject":"ds:mark","type":"edge","value":"Past bearers reportedly died before age 25."}
-{"basis":"Recalled Amane’s account.","holder":"ds:muichiro","id":"s09_059","layer":"pov","lines":[4784,4800],"predicate":"cause","stance":"unaware","subject":"ds:mark","type":"edge","value":"The cause of early death was not explained to him."}
-{"basis":"Heard Arie describe the solo raid at home.","holder":"ds:muichiro","id":"s09_060","layer":"pov","lines":[4838,4844],"object":"op:kaido","predicate":"raid_target","stance":"knows","subject":"arie","type":"edge"}
-{"basis":"Arie explained how he escaped.","holder":"ds:muichiro","id":"s09_061","layer":"pov","lines":[4848,4852],"predicate":"escape_method","stance":"knows","subject":"arie","type":"edge","value":"Swam away from the fight."}
+{"lines":[6692,6707],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_01_to_10.md","project":"DMS - Arie","run":"main","save":9,"type":"save","v":1}
+{"id":"mist_home","kind":"place","lines":[6699,6699],"name":"Mist Hashira’s residence","type":"node"}
+{"aliases":["2.165"],"id":"e165","kind":"event","lines":[6714,6714],"name":"§2.165","type":"node"}
+{"id":"seq_165","layer":"story","lines":[6714,6724],"object":"e164","predicate":"follows","subject":"e165","type":"edge"}
+{"id":"title_165","layer":"narrator","lines":[6714,6714],"predicate":"section_title","subject":"e165","type":"edge","value":"A door spared and two boats kept"}
+{"aliases":["2.166"],"id":"e166","kind":"event","lines":[6727,6727],"name":"§2.166","type":"node"}
+{"id":"seq_166","layer":"story","lines":[6727,6758],"object":"e165","predicate":"follows","subject":"e166","type":"edge"}
+{"id":"title_166","layer":"narrator","lines":[6727,6727],"predicate":"section_title","subject":"e166","type":"edge","value":"Wherever night finds him"}
+{"aliases":["2.167"],"id":"e167","kind":"event","lines":[6761,6761],"name":"§2.167","type":"node"}
+{"id":"seq_167","layer":"story","lines":[6761,6831],"object":"e166","predicate":"follows","subject":"e167","type":"edge"}
+{"id":"title_167","layer":"narrator","lines":[6761,6761],"predicate":"section_title","subject":"e167","type":"edge","value":"Dinner, an extra futon and a race to wake up"}
+{"aliases":["2.168"],"id":"e168","kind":"event","lines":[6834,6834],"name":"§2.168","type":"node"}
+{"id":"seq_168","layer":"story","lines":[6834,6871],"object":"e167","predicate":"follows","subject":"e168","type":"edge"}
+{"id":"title_168","layer":"narrator","lines":[6834,6834],"predicate":"section_title","subject":"e168","type":"edge","value":"An early good morning"}
+{"aliases":["2.169"],"id":"e169","kind":"event","lines":[6874,6874],"name":"§2.169","type":"node"}
+{"id":"seq_169","layer":"story","lines":[6874,6908],"object":"e168","predicate":"follows","subject":"e169","type":"edge"}
+{"id":"title_169","layer":"narrator","lines":[6874,6874],"predicate":"section_title","subject":"e169","type":"edge","value":"The meeting can wait until after the examination"}
+{"aliases":["2.170"],"id":"e170","kind":"event","lines":[6911,6911],"name":"§2.170","type":"node"}
+{"id":"seq_170","layer":"story","lines":[6911,6990],"object":"e169","predicate":"follows","subject":"e170","type":"edge"}
+{"id":"title_170","layer":"narrator","lines":[6911,6911],"predicate":"section_title","subject":"e170","type":"edge","value":"Five crossings of one bridge"}
+{"aliases":["2.171"],"id":"e171","kind":"event","lines":[6993,6993],"name":"§2.171","type":"node"}
+{"id":"seq_171","layer":"story","lines":[6993,7107],"object":"e170","predicate":"follows","subject":"e171","type":"edge"}
+{"id":"title_171","layer":"narrator","lines":[6993,6993],"predicate":"section_title","subject":"e171","type":"edge","value":"Breakfast, clearance and a disappointment for Kotetsu"}
+{"id":"index_171_kotetsu","layer":"narrator","lines":[6993,6993],"object":"ds:kotetsu","predicate":"title_mentions","subject":"e171","type":"edge"}
+{"aliases":["2.172"],"id":"e172","kind":"event","lines":[7110,7110],"name":"§2.172","type":"node"}
+{"id":"seq_172","layer":"story","lines":[7110,7184],"object":"e171","predicate":"follows","subject":"e172","type":"edge"}
+{"id":"title_172","layer":"narrator","lines":[7110,7110],"predicate":"section_title","subject":"e172","type":"edge","value":"Two invitations and a farewell"}
+{"aliases":["2.173"],"id":"e173","kind":"event","lines":[7187,7187],"name":"§2.173","type":"node"}
+{"id":"seq_173","layer":"story","lines":[7187,7258],"object":"e172","predicate":"follows","subject":"e173","type":"edge"}
+{"id":"title_173","layer":"narrator","lines":[7187,7187],"predicate":"section_title","subject":"e173","type":"edge","value":"Carrying the sword separately"}
+{"aliases":["2.174"],"id":"e174","kind":"event","lines":[7261,7261],"name":"§2.174","type":"node"}
+{"id":"seq_174","layer":"story","lines":[7261,8475],"object":"e173","predicate":"follows","subject":"e174","type":"edge"}
+{"id":"title_174","layer":"narrator","lines":[7261,7261],"predicate":"section_title","subject":"e174","type":"edge","value":"Two ways home and the emergency Hashira meeting"}
+{"aliases":["2.175"],"id":"e175","kind":"event","lines":[8478,8478],"name":"§2.175","type":"node"}
+{"id":"seq_175","layer":"story","lines":[8478,8537],"object":"e174","predicate":"follows","subject":"e175","type":"edge"}
+{"id":"title_175","layer":"narrator","lines":[8478,8478],"predicate":"section_title","subject":"e175","type":"edge","value":"“I'm home, Big Brother.”"}
+{"aliases":["2.176"],"id":"e176","kind":"event","lines":[8540,8540],"name":"§2.176","type":"node"}
+{"id":"seq_176","layer":"story","lines":[8540,8587],"object":"e175","predicate":"follows","subject":"e176","type":"edge"}
+{"id":"title_176","layer":"narrator","lines":[8540,8540],"predicate":"section_title","subject":"e176","type":"edge","value":"An acceptance, a departing messenger and a question of time"}
+{"aliases":["2.177"],"id":"e177","kind":"event","lines":[8590,8590],"name":"§2.177","type":"node"}
+{"id":"seq_177","layer":"story","lines":[8590,8627],"object":"e176","predicate":"follows","subject":"e177","type":"edge"}
+{"id":"title_177","layer":"narrator","lines":[8590,8590],"predicate":"section_title","subject":"e177","type":"edge","value":"The distance sounds manageable"}
+{"aliases":["2.178"],"id":"e178","kind":"event","lines":[8630,8630],"name":"§2.178","type":"node"}
+{"id":"seq_178","layer":"story","lines":[8630,8669],"object":"e177","predicate":"follows","subject":"e178","type":"edge"}
+{"id":"title_178","layer":"narrator","lines":[8630,8630],"predicate":"section_title","subject":"e178","type":"edge","value":"What he had been counting"}
+{"aliases":["2.179"],"id":"e179","kind":"event","lines":[8672,8672],"name":"§2.179","type":"node"}
+{"id":"seq_179","layer":"story","lines":[8672,8717],"object":"e178","predicate":"follows","subject":"e179","type":"edge"}
+{"id":"title_179","layer":"narrator","lines":[8672,8672],"predicate":"section_title","subject":"e179","type":"edge","value":"The cause is missing"}
+{"aliases":["2.180"],"id":"e180","kind":"event","lines":[8720,8720],"name":"§2.180","type":"node"}
+{"id":"seq_180","layer":"story","lines":[8720,8753],"object":"e179","predicate":"follows","subject":"e180","type":"edge"}
+{"id":"title_180","layer":"narrator","lines":[8720,8720],"predicate":"section_title","subject":"e180","type":"edge","value":"A hypothesis about limits"}
+{"aliases":["2.181"],"id":"e181","kind":"event","lines":[8756,8756],"name":"§2.181","type":"node"}
+{"id":"seq_181","layer":"story","lines":[8756,8787],"object":"e180","predicate":"follows","subject":"e181","type":"edge"}
+{"id":"title_181","layer":"narrator","lines":[8756,8756],"predicate":"section_title","subject":"e181","type":"edge","value":"The old Emperor he had hoped for"}
+{"aliases":["2.182"],"id":"e182","kind":"event","lines":[8790,8790],"name":"§2.182","type":"node"}
+{"id":"seq_182","layer":"story","lines":[8790,8821],"object":"e181","predicate":"follows","subject":"e182","type":"edge"}
+{"id":"title_182","layer":"narrator","lines":[8790,8790],"predicate":"section_title","subject":"e182","type":"edge","value":"Stamina and a particular blow"}
+{"aliases":["2.183"],"id":"e183","kind":"event","lines":[8824,8824],"name":"§2.183","type":"node"}
+{"id":"seq_183","layer":"story","lines":[8824,8853],"object":"e182","predicate":"follows","subject":"e183","type":"edge"}
+{"id":"title_183","layer":"narrator","lines":[8824,8824],"predicate":"section_title","subject":"e183","type":"edge","value":"Less than Muichiro expected"}
+{"id":"index_183_muichiro","layer":"narrator","lines":[8824,8824],"object":"ds:muichiro","predicate":"title_mentions","subject":"e183","type":"edge"}
+{"aliases":["2.184"],"id":"e184","kind":"event","lines":[8856,8856],"name":"§2.184","type":"node"}
+{"id":"seq_184","layer":"story","lines":[8856,8897],"object":"e183","predicate":"follows","subject":"e184","type":"edge"}
+{"id":"title_184","layer":"narrator","lines":[8856,8856],"predicate":"section_title","subject":"e184","type":"edge","value":"The raid on Kaidou’s base"}
+{"id":"index_184_kaido","layer":"narrator","lines":[8856,8856],"object":"op:kaido","predicate":"title_mentions","subject":"e184","type":"edge"}
+{"aliases":["2.185"],"id":"e185","kind":"event","lines":[8900,8900],"name":"§2.185","type":"node"}
+{"id":"seq_185","layer":"story","lines":[8900,8941],"object":"e184","predicate":"follows","subject":"e185","type":"edge"}
+{"id":"title_185","layer":"narrator","lines":[8900,8900],"predicate":"section_title","subject":"e185","type":"edge","value":"No boat on the escape"}
+{"aliases":["2.186"],"id":"e186","kind":"event","lines":[8944,8944],"name":"§2.186","type":"node"}
+{"id":"seq_186","layer":"story","lines":[8944,8983],"object":"e185","predicate":"follows","subject":"e186","type":"edge"}
+{"id":"title_186","layer":"narrator","lines":[8944,8944],"predicate":"section_title","subject":"e186","type":"edge","value":"Two different meanings of “you”"}
+{"aliases":["2.187"],"id":"e187","kind":"event","lines":[8986,8986],"name":"§2.187","type":"node"}
+{"id":"seq_187","layer":"story","lines":[8986,9064],"object":"e186","predicate":"follows","subject":"e187","type":"edge"}
+{"id":"title_187","layer":"narrator","lines":[8986,8986],"predicate":"section_title","subject":"e187","type":"edge","value":"A lesson from newspaper knowledge and a practical problem"}
+{"lines":[6699,6699],"reason":"changed","target":"s08_049","type":"end"}
+{"id":"s09_050","layer":"narrator","lines":[6699,6699],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
+{"lines":[6699,6699],"reason":"changed","target":"s08_050","type":"end"}
+{"id":"s09_051","layer":"narrator","lines":[6699,6699],"predicate":"setting","subject":"scene","type":"edge","value":"Paused in Interactive Mode · Muichiro Tokito’s home · Late afternoon into early evening, the day the Hashira left the village"}
+{"lines":[6699,6707],"reason":"changed","target":"s08_051","type":"end"}
+{"id":"s09_052","layer":"narrator","lines":[6699,6707],"predicate":"handoff","subject":"scene","type":"edge","value":"> “Big Brother, suppose you actually managed to defeat Kaidou.”\n>\n> “How were you planning to bring him back to the Marines in this little boat?”\n\n**Arie has the next turn.** Between those two lines Muichiro picked up the **small paper model** and put it on his palm. He has already asked. Nothing has happened since. [Read the last turn exactly as played](#lastpair)."}
+{"lines":[6699,6707],"reason":"changed","target":"s08_052","type":"end"}
+{"id":"s09_053","layer":"narrator","lines":[6699,6707],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
+{"lines":[8986,9064],"reason":"changed","target":"s08_053","type":"end"}
+{"id":"s09_054","layer":"narrator","lines":[8986,9064],"object":"e187","predicate":"last_event","subject":"scene","type":"edge"}
+{"lines":[6699,6707],"reason":"changed","target":"s08_054","type":"end"}
+{"id":"s09_055","layer":"story","lines":[6699,6707],"object":"mist_home","predicate":"at","subject":"arie","type":"edge"}
+{"lines":[6993,7107],"reason":"resolved","target":"s04_040","type":"end"}
+{"id":"s09_056","layer":"story","lines":[7282,7336],"object":"mist_home","predicate":"escorted_to","subject":"ds:ginko","type":"edge"}
+{"id":"s09_057","layer":"story","lines":[7842,7848],"predicate":"reported_commitment","subject":"ds:mitsuri","type":"edge","value":"Told the Hashira that Arie agreed to stay in Japan until Muzan fell."}
+{"basis":"Heard the records at the Hashira meeting and told Arie.","holder":"ds:muichiro","id":"s09_058","layer":"pov","lines":[8630,8669],"predicate":"lifespan_warning","stance":"knows","subject":"ds:mark","type":"edge","value":"Past bearers reportedly died before age 25."}
+{"basis":"Recalled Amane’s account.","holder":"ds:muichiro","id":"s09_059","layer":"pov","lines":[8630,8717],"predicate":"cause","stance":"unaware","subject":"ds:mark","type":"edge","value":"The cause of early death was not explained to him."}
+{"basis":"Heard Arie describe the solo raid at home.","holder":"ds:muichiro","id":"s09_060","layer":"pov","lines":[8856,8897],"object":"op:kaido","predicate":"raid_target","stance":"knows","subject":"arie","type":"edge"}
+{"basis":"Arie explained how he escaped.","holder":"ds:muichiro","id":"s09_061","layer":"pov","lines":[8900,8941],"predicate":"escape_method","stance":"knows","subject":"arie","type":"edge","value":"Swam away from the fight."}

@@ -1,89 +1,89 @@
-{"lines":[144,146],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","project":"DMS - Arie","run":"main","save":21,"type":"save","v":1}
-{"id":"study","kind":"event","lines":[156,159],"name":"Egghead assessment of marks and injuries","type":"node"}
-{"aliases":["2.430"],"id":"e430","kind":"event","lines":[213,213],"name":"§2.430","type":"node"}
-{"id":"seq_430","layer":"story","lines":[213,241],"object":"e429","predicate":"follows","subject":"e430","type":"edge"}
-{"id":"title_430","layer":"narrator","lines":[213,213],"predicate":"section_title","subject":"e430","type":"edge","value":"A first visit for both brothers"}
-{"aliases":["2.431"],"id":"e431","kind":"event","lines":[245,245],"name":"§2.431","type":"node"}
-{"id":"seq_431","layer":"story","lines":[245,253],"object":"e430","predicate":"follows","subject":"e431","type":"edge"}
-{"id":"title_431","layer":"narrator","lines":[245,245],"predicate":"section_title","subject":"e431","type":"edge","value":"A useful piece of paper"}
-{"aliases":["2.432"],"id":"e432","kind":"event","lines":[257,257],"name":"§2.432","type":"node"}
-{"id":"seq_432","layer":"story","lines":[257,272],"object":"e431","predicate":"follows","subject":"e432","type":"edge"}
-{"id":"title_432","layer":"narrator","lines":[257,257],"predicate":"section_title","subject":"e432","type":"edge","value":"Muichiro’s card, civilian travelers and the view from another ship"}
-{"id":"index_432_muichiro","layer":"narrator","lines":[257,257],"object":"ds:muichiro","predicate":"title_mentions","subject":"e432","type":"edge"}
-{"aliases":["2.433"],"id":"e433","kind":"event","lines":[276,276],"name":"§2.433","type":"node"}
-{"id":"seq_433","layer":"story","lines":[276,285],"object":"e432","predicate":"follows","subject":"e433","type":"edge"}
-{"id":"title_433","layer":"narrator","lines":[276,276],"predicate":"section_title","subject":"e433","type":"edge","value":"How long does it take to find a boat?"}
-{"aliases":["2.434"],"id":"e434","kind":"event","lines":[289,289],"name":"§2.434","type":"node"}
-{"id":"seq_434","layer":"story","lines":[289,301],"object":"e433","predicate":"follows","subject":"e434","type":"edge"}
-{"id":"title_434","layer":"narrator","lines":[289,289],"predicate":"section_title","subject":"e434","type":"edge","value":"Sometimes he found it"}
-{"aliases":["2.435"],"id":"e435","kind":"event","lines":[305,305],"name":"§2.435","type":"node"}
-{"id":"seq_435","layer":"story","lines":[305,315],"object":"e434","predicate":"follows","subject":"e435","type":"edge"}
-{"id":"title_435","layer":"narrator","lines":[305,305],"predicate":"section_title","subject":"e435","type":"edge","value":"How far will the warship go?"}
-{"aliases":["2.436"],"id":"e436","kind":"event","lines":[319,319],"name":"§2.436","type":"node"}
-{"id":"seq_436","layer":"story","lines":[319,331],"object":"e435","predicate":"follows","subject":"e436","type":"edge"}
-{"id":"title_436","layer":"narrator","lines":[319,319],"predicate":"section_title","subject":"e436","type":"edge","value":"A quiet life and the price of a drink"}
-{"aliases":["2.437"],"id":"e437","kind":"event","lines":[335,335],"name":"§2.437","type":"node"}
-{"id":"seq_437","layer":"story","lines":[335,344],"object":"e436","predicate":"follows","subject":"e437","type":"edge"}
-{"id":"title_437","layer":"narrator","lines":[335,335],"predicate":"section_title","subject":"e437","type":"edge","value":"Sentomaru’s proposed contingency"}
-{"id":"index_437_sentomaru","layer":"narrator","lines":[335,335],"object":"op:sentomaru","predicate":"title_mentions","subject":"e437","type":"edge"}
-{"aliases":["2.438"],"id":"e438","kind":"event","lines":[348,348],"name":"§2.438","type":"node"}
-{"id":"seq_438","layer":"story","lines":[348,360],"object":"e437","predicate":"follows","subject":"e438","type":"edge"}
-{"id":"title_438","layer":"narrator","lines":[348,348],"predicate":"section_title","subject":"e438","type":"edge","value":"Winter comes to the deck"}
-{"aliases":["2.439"],"id":"e439","kind":"event","lines":[364,364],"name":"§2.439","type":"node"}
-{"id":"seq_439","layer":"story","lines":[364,399],"object":"e438","predicate":"follows","subject":"e439","type":"edge"}
-{"id":"title_439","layer":"narrator","lines":[364,364],"predicate":"section_title","subject":"e439","type":"edge","value":"Two hits, an evening estimate and a very visible escort"}
-{"aliases":["2.440"],"id":"e440","kind":"event","lines":[403,403],"name":"§2.440","type":"node"}
-{"id":"seq_440","layer":"story","lines":[403,445],"object":"e439","predicate":"follows","subject":"e440","type":"edge"}
-{"id":"title_440","layer":"narrator","lines":[403,403],"predicate":"section_title","subject":"e440","type":"edge","value":"Reports converge on the Navy and the Five Elders"}
-{"aliases":["2.441"],"id":"e441","kind":"event","lines":[449,449],"name":"§2.441","type":"node"}
-{"id":"seq_441","layer":"story","lines":[449,501],"object":"e440","predicate":"follows","subject":"e441","type":"edge"}
-{"id":"title_441","layer":"narrator","lines":[449,449],"predicate":"section_title","subject":"e441","type":"edge","value":"The invitation seen from Egghead, twelve days of anticipation and a face for a voice"}
-{"id":"index_441_egghead","layer":"narrator","lines":[449,449],"object":"op:egghead","predicate":"title_mentions","subject":"e441","type":"edge"}
-{"aliases":["2.442"],"id":"e442","kind":"event","lines":[505,505],"name":"§2.442","type":"node"}
-{"id":"seq_442","layer":"story","lines":[505,518],"object":"e441","predicate":"follows","subject":"e442","type":"edge"}
-{"id":"title_442","layer":"narrator","lines":[505,505],"predicate":"section_title","subject":"e442","type":"edge","value":"A pipe, a greeting and the walk inland"}
-{"aliases":["2.443"],"id":"e443","kind":"event","lines":[522,522],"name":"§2.443","type":"node"}
-{"id":"seq_443","layer":"story","lines":[522,532],"object":"e442","predicate":"follows","subject":"e443","type":"edge"}
-{"id":"title_443","layer":"narrator","lines":[522,522],"predicate":"section_title","subject":"e443","type":"edge","value":"The answer that Borsalino could not give"}
-{"aliases":["2.444"],"id":"e444","kind":"event","lines":[536,536],"name":"§2.444","type":"node"}
-{"id":"seq_444","layer":"story","lines":[536,549],"object":"e443","predicate":"follows","subject":"e444","type":"edge"}
-{"id":"title_444","layer":"narrator","lines":[536,536],"predicate":"section_title","subject":"e444","type":"edge","value":"Who took longer and who taught himself"}
-{"aliases":["2.445"],"id":"e445","kind":"event","lines":[553,553],"name":"§2.445","type":"node"}
-{"id":"seq_445","layer":"story","lines":[553,638],"object":"e444","predicate":"follows","subject":"e445","type":"edge"}
-{"id":"title_445","layer":"narrator","lines":[553,553],"predicate":"section_title","subject":"e445","type":"edge","value":"The sleeping swordsmen, Shinobu’s observations and a question of time"}
-{"id":"index_445_shinobu","layer":"narrator","lines":[553,553],"object":"ds:shinobu","predicate":"title_mentions","subject":"e445","type":"edge"}
-{"lines":[146,146],"reason":"changed","target":"s20_036","type":"end"}
-{"id":"s21_037","layer":"narrator","lines":[146,146],"predicate":"mode","subject":"scene","type":"edge","value":"Narrative"}
-{"lines":[146,146],"reason":"changed","target":"s20_037","type":"end"}
-{"id":"s21_038","layer":"narrator","lines":[146,146],"predicate":"setting","subject":"scene","type":"edge","value":"Paused · Narrative Mode · Egghead, second evening · Arie’s answer is due"}
-{"lines":[148,150],"reason":"changed","target":"s20_038","type":"end"}
-{"extract":true,"id":"s21_039","layer":"narrator","lines":[148,150],"predicate":"handoff","subject":"scene","type":"edge"}
-{"lines":[146,150],"reason":"changed","target":"s20_039","type":"end"}
-{"id":"s21_040","layer":"narrator","lines":[146,150],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
-{"lines":[553,638],"reason":"changed","target":"s20_040","type":"end"}
-{"id":"s21_041","layer":"narrator","lines":[553,638],"object":"e445","predicate":"last_event","subject":"scene","type":"edge"}
-{"lines":[146,150],"reason":"changed","target":"s20_041","type":"end"}
-{"id":"s21_042","layer":"story","lines":[146,150],"object":"op:egghead","predicate":"at","subject":"arie","type":"edge"}
-{"id":"s21_043","layer":"story","lines":[213,241],"object":"op:fish_man_island","predicate":"first_visit_to","subject":"arie","type":"edge"}
-{"id":"s21_044","layer":"story","lines":[245,272],"predicate":"used_to_locate_ship","subject":"arie","type":"edge","value":"Muichiro’s piece of life paper."}
-{"id":"s21_045","layer":"story","lines":[159,159],"object":"travelers","predicate":"escorted","subject":"op:sentomaru","type":"edge"}
-{"basis":"Sentomaru reported privately.","holder":"op:borsalino","id":"s21_046","layer":"pov","lines":[417,417],"predicate":"kraken_incident","stance":"knows","subject":"arie","type":"edge","value":"Directed Supreme King’s Haki at the Kraken. No one in the party lost consciousness."}
-{"lines":[449,518],"reason":"changed","target":"s20_042","type":"end"}
-{"id":"s21_047","layer":"story","lines":[449,518],"object":"op:egghead","predicate":"at","subject":"ship","type":"edge"}
-{"lines":[156,159],"reason":"changed","target":"s19_067","type":"end"}
-{"id":"s21_048","layer":"story","lines":[156,159],"predicate":"medical_visit","subject":"travelers","type":"edge","value":"Examined at Egghead. The visitors keep their records and the visit is voluntary."}
-{"id":"s21_049","layer":"story","lines":[553,638],"object":"op:vegapunk","predicate":"investigator","subject":"study","type":"edge"}
-{"id":"s21_050","layer":"story","lines":[157,157],"predicate":"initial_finding","subject":"study","type":"edge","value":"Five confirmed histories with recurring responses at rest. A link to early death is hypothetical."}
-{"id":"s21_051","layer":"story","lines":[157,157],"object":"study","predicate":"interrupted_response_in","subject":"ds:mitsuri","type":"edge"}
-{"id":"s21_052","layer":"story","lines":[157,157],"object":"study","predicate":"interrupted_response_in","subject":"ds:muichiro","type":"edge"}
-{"id":"s21_053","layer":"story","lines":[158,158],"object":"ds:shinobu","predicate":"recorded_credit_to","subject":"ds:kanao","type":"edge"}
-{"id":"s21_054","layer":"story","lines":[156,156],"object":"ds:tanjiro","predicate":"showed_monitor_to","subject":"ds:muichiro","type":"edge"}
-{"id":"s21_055","layer":"story","lines":[156,156],"object":"ds:mitsuri","predicate":"showed_monitor_to","subject":"ds:muichiro","type":"edge"}
-{"basis":"Kanao answered the bedtime question, Tanjiro named the practice and Giyu described stopping.","holder":"op:vegapunk","id":"late_bedtime","layer":"pov","lines":[572,572],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"sleep_report","stance":"knows","subject":"travelers","type":"edge","value":"Several swordsmen continued Total Concentration in their sleep. Giyu could stop by paying attention."}
-{"basis":"He did the arithmetic silently while looking at the monitor.","holder":"ds:muichiro","id":"late_age","layer":"pov","lines":[632,632],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"age_comparison","stance":"thought","subject":"arie","type":"edge","value":"If he reached twenty-five, Muichiro would be a year older than Arie was that day."}
-{"basis":"Obanai saw her response change and learned of the other cases.","holder":"ds:obanai","id":"late_styles","layer":"pov","lines":[913,913],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"clinical_pattern","stance":"knows","subject":"ds:mitsuri","type":"edge","value":"The problem seen in other schools could not be explained by Mitsuri's Love Breathing alone."}
-{"basis":"She recognized her sister's recording conventions and heard the acknowledgment.","holder":"ds:kanao","id":"late_credit","layer":"pov","lines":[921,921],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"research_credit","stance":"knows","subject":"op:vegapunk","type":"edge","value":"Vegapunk credited Shinobu's work. Kanao kept a sheet documenting that credit."}
-{"basis":"Sentomaru described the encounter to the doctor.","holder":"op:vegapunk","id":"late_kraken","layer":"pov","lines":[941,941],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"kraken_report","stance":"knows","subject":"arie","type":"edge","value":"Sentomaru reported that Arie drove off the Kraken with Conqueror's Haki while his sword stayed sheathed."}
-{"basis":"Arie answered in person and the teachers identified their schools.","holder":"op:vegapunk","id":"late_breathing","layer":"pov","lines":[942,942],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"training_report","stance":"knows","subject":"arie","type":"edge","value":"Arie reported learning Breathing in days and developing no mark so far. This came before any scan of him."}
-{"basis":"Tanjiro gave the clinical history and Giyu explained his source.","holder":"op:vegapunk","id":"late_organs","layer":"pov","lines":[943,943],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"battle_testimony","stance":"knows","subject":"ds:tanjiro","type":"edge","value":"Tanjiro described Muzan as having seven hearts and five brains. Giyu corroborated hearing that count in battle."}
-{"basis":"Vegapunk explained two traces to Sentomaru in private.","holder":"op:sentomaru","id":"late_traces","layer":"pov","lines":[945,945],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"sleep_risk","stance":"knows","subject":"travelers","type":"edge","value":"Continued exertion during sleep could be dangerous for the group."}
+{"lines":[23,36],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_30.md","project":"DMS - Arie","run":"main","save":21,"type":"save","v":1}
+{"id":"study","kind":"event","lines":[2194,2196],"name":"Egghead assessment of marks and injuries","type":"node"}
+{"aliases":["2.430"],"id":"e430","kind":"event","lines":[43,43],"name":"§2.430","type":"node"}
+{"id":"seq_430","layer":"story","lines":[43,73],"object":"e429","predicate":"follows","subject":"e430","type":"edge"}
+{"id":"title_430","layer":"narrator","lines":[43,43],"predicate":"section_title","subject":"e430","type":"edge","value":"A first visit for both brothers"}
+{"aliases":["2.431"],"id":"e431","kind":"event","lines":[76,76],"name":"§2.431","type":"node"}
+{"id":"seq_431","layer":"story","lines":[76,86],"object":"e430","predicate":"follows","subject":"e431","type":"edge"}
+{"id":"title_431","layer":"narrator","lines":[76,76],"predicate":"section_title","subject":"e431","type":"edge","value":"A useful piece of paper"}
+{"aliases":["2.432"],"id":"e432","kind":"event","lines":[89,89],"name":"§2.432","type":"node"}
+{"id":"seq_432","layer":"story","lines":[89,106],"object":"e431","predicate":"follows","subject":"e432","type":"edge"}
+{"id":"title_432","layer":"narrator","lines":[89,89],"predicate":"section_title","subject":"e432","type":"edge","value":"Muichiro’s card, civilian travelers and the view from another ship"}
+{"id":"index_432_muichiro","layer":"narrator","lines":[89,89],"object":"ds:muichiro","predicate":"title_mentions","subject":"e432","type":"edge"}
+{"aliases":["2.433"],"id":"e433","kind":"event","lines":[109,109],"name":"§2.433","type":"node"}
+{"id":"seq_433","layer":"story","lines":[109,120],"object":"e432","predicate":"follows","subject":"e433","type":"edge"}
+{"id":"title_433","layer":"narrator","lines":[109,109],"predicate":"section_title","subject":"e433","type":"edge","value":"How long does it take to find a boat?"}
+{"aliases":["2.434"],"id":"e434","kind":"event","lines":[123,123],"name":"§2.434","type":"node"}
+{"id":"seq_434","layer":"story","lines":[123,137],"object":"e433","predicate":"follows","subject":"e434","type":"edge"}
+{"id":"title_434","layer":"narrator","lines":[123,123],"predicate":"section_title","subject":"e434","type":"edge","value":"Sometimes he found it"}
+{"aliases":["2.435"],"id":"e435","kind":"event","lines":[140,140],"name":"§2.435","type":"node"}
+{"id":"seq_435","layer":"story","lines":[140,152],"object":"e434","predicate":"follows","subject":"e435","type":"edge"}
+{"id":"title_435","layer":"narrator","lines":[140,140],"predicate":"section_title","subject":"e435","type":"edge","value":"How far will the warship go?"}
+{"aliases":["2.436"],"id":"e436","kind":"event","lines":[155,155],"name":"§2.436","type":"node"}
+{"id":"seq_436","layer":"story","lines":[155,169],"object":"e435","predicate":"follows","subject":"e436","type":"edge"}
+{"id":"title_436","layer":"narrator","lines":[155,155],"predicate":"section_title","subject":"e436","type":"edge","value":"A quiet life and the price of a drink"}
+{"aliases":["2.437"],"id":"e437","kind":"event","lines":[172,172],"name":"§2.437","type":"node"}
+{"id":"seq_437","layer":"story","lines":[172,183],"object":"e436","predicate":"follows","subject":"e437","type":"edge"}
+{"id":"title_437","layer":"narrator","lines":[172,172],"predicate":"section_title","subject":"e437","type":"edge","value":"Sentomaru’s proposed contingency"}
+{"id":"index_437_sentomaru","layer":"narrator","lines":[172,172],"object":"op:sentomaru","predicate":"title_mentions","subject":"e437","type":"edge"}
+{"aliases":["2.438"],"id":"e438","kind":"event","lines":[186,186],"name":"§2.438","type":"node"}
+{"id":"seq_438","layer":"story","lines":[186,200],"object":"e437","predicate":"follows","subject":"e438","type":"edge"}
+{"id":"title_438","layer":"narrator","lines":[186,186],"predicate":"section_title","subject":"e438","type":"edge","value":"Winter comes to the deck"}
+{"aliases":["2.439"],"id":"e439","kind":"event","lines":[203,203],"name":"§2.439","type":"node"}
+{"id":"seq_439","layer":"story","lines":[203,240],"object":"e438","predicate":"follows","subject":"e439","type":"edge"}
+{"id":"title_439","layer":"narrator","lines":[203,203],"predicate":"section_title","subject":"e439","type":"edge","value":"Two hits, an evening estimate and a very visible escort"}
+{"aliases":["2.440"],"id":"e440","kind":"event","lines":[243,243],"name":"§2.440","type":"node"}
+{"id":"seq_440","layer":"story","lines":[243,287],"object":"e439","predicate":"follows","subject":"e440","type":"edge"}
+{"id":"title_440","layer":"narrator","lines":[243,243],"predicate":"section_title","subject":"e440","type":"edge","value":"Reports converge on the Navy and the Five Elders"}
+{"aliases":["2.441"],"id":"e441","kind":"event","lines":[290,290],"name":"§2.441","type":"node"}
+{"id":"seq_441","layer":"story","lines":[290,344],"object":"e440","predicate":"follows","subject":"e441","type":"edge"}
+{"id":"title_441","layer":"narrator","lines":[290,290],"predicate":"section_title","subject":"e441","type":"edge","value":"The invitation seen from Egghead, twelve days of anticipation and a face for a voice"}
+{"id":"index_441_egghead","layer":"narrator","lines":[290,290],"object":"op:egghead","predicate":"title_mentions","subject":"e441","type":"edge"}
+{"aliases":["2.442"],"id":"e442","kind":"event","lines":[347,347],"name":"§2.442","type":"node"}
+{"id":"seq_442","layer":"story","lines":[347,362],"object":"e441","predicate":"follows","subject":"e442","type":"edge"}
+{"id":"title_442","layer":"narrator","lines":[347,347],"predicate":"section_title","subject":"e442","type":"edge","value":"A pipe, a greeting and the walk inland"}
+{"aliases":["2.443"],"id":"e443","kind":"event","lines":[365,365],"name":"§2.443","type":"node"}
+{"id":"seq_443","layer":"story","lines":[365,377],"object":"e442","predicate":"follows","subject":"e443","type":"edge"}
+{"id":"title_443","layer":"narrator","lines":[365,365],"predicate":"section_title","subject":"e443","type":"edge","value":"The answer that Borsalino could not give"}
+{"aliases":["2.444"],"id":"e444","kind":"event","lines":[380,380],"name":"§2.444","type":"node"}
+{"id":"seq_444","layer":"story","lines":[380,395],"object":"e443","predicate":"follows","subject":"e444","type":"edge"}
+{"id":"title_444","layer":"narrator","lines":[380,380],"predicate":"section_title","subject":"e444","type":"edge","value":"Who took longer and who taught himself"}
+{"aliases":["2.445"],"id":"e445","kind":"event","lines":[398,398],"name":"§2.445","type":"node"}
+{"id":"seq_445","layer":"story","lines":[398,2187],"object":"e444","predicate":"follows","subject":"e445","type":"edge"}
+{"id":"title_445","layer":"narrator","lines":[398,398],"predicate":"section_title","subject":"e445","type":"edge","value":"The sleeping swordsmen, Shinobu’s observations and a question of time"}
+{"id":"index_445_shinobu","layer":"narrator","lines":[398,398],"object":"ds:shinobu","predicate":"title_mentions","subject":"e445","type":"edge"}
+{"lines":[30,30],"reason":"changed","target":"s20_036","type":"end"}
+{"id":"s21_037","layer":"narrator","lines":[30,30],"predicate":"mode","subject":"scene","type":"edge","value":"Narrative"}
+{"lines":[30,30],"reason":"changed","target":"s20_037","type":"end"}
+{"id":"s21_038","layer":"narrator","lines":[30,30],"predicate":"setting","subject":"scene","type":"edge","value":"Paused · Narrative Mode · Egghead, second evening · Arie’s answer is due"}
+{"lines":[32,34],"reason":"changed","target":"s20_038","type":"end"}
+{"extract":true,"id":"s21_039","layer":"narrator","lines":[32,34],"predicate":"handoff","subject":"scene","type":"edge"}
+{"lines":[30,34],"reason":"changed","target":"s20_039","type":"end"}
+{"id":"s21_040","layer":"narrator","lines":[30,34],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
+{"lines":[398,2187],"reason":"changed","target":"s20_040","type":"end"}
+{"id":"s21_041","layer":"narrator","lines":[398,2187],"object":"e445","predicate":"last_event","subject":"scene","type":"edge"}
+{"lines":[30,34],"reason":"changed","target":"s20_041","type":"end"}
+{"id":"s21_042","layer":"story","lines":[30,34],"object":"op:egghead","predicate":"at","subject":"arie","type":"edge"}
+{"id":"s21_043","layer":"story","lines":[43,73],"object":"op:fish_man_island","predicate":"first_visit_to","subject":"arie","type":"edge"}
+{"id":"s21_044","layer":"story","lines":[76,106],"predicate":"used_to_locate_ship","subject":"arie","type":"edge","value":"Muichiro’s piece of life paper."}
+{"id":"s21_045","layer":"story","lines":[2191,2191],"object":"travelers","predicate":"escorted","subject":"op:sentomaru","type":"edge"}
+{"basis":"Sentomaru reported privately.","holder":"op:borsalino","id":"s21_046","layer":"pov","lines":[259,259],"predicate":"kraken_incident","stance":"knows","subject":"arie","type":"edge","value":"Directed Supreme King’s Haki at the Kraken. No one in the party lost consciousness."}
+{"lines":[290,362],"reason":"changed","target":"s20_042","type":"end"}
+{"id":"s21_047","layer":"story","lines":[290,362],"object":"op:egghead","predicate":"at","subject":"ship","type":"edge"}
+{"lines":[2194,2196],"reason":"changed","target":"s19_067","type":"end"}
+{"id":"s21_048","layer":"story","lines":[2194,2196],"predicate":"medical_visit","subject":"travelers","type":"edge","value":"Examined at Egghead. The visitors keep their records and the visit is voluntary."}
+{"id":"s21_049","layer":"story","lines":[2194,2195],"object":"op:vegapunk","predicate":"investigator","subject":"study","type":"edge"}
+{"id":"s21_050","layer":"story","lines":[2195,2195],"predicate":"initial_finding","subject":"study","type":"edge","value":"Five confirmed histories with recurring responses at rest. A link to early death is hypothetical."}
+{"id":"s21_051","layer":"story","lines":[2195,2195],"object":"study","predicate":"interrupted_response_in","subject":"ds:mitsuri","type":"edge"}
+{"id":"s21_052","layer":"story","lines":[2195,2195],"object":"study","predicate":"interrupted_response_in","subject":"ds:muichiro","type":"edge"}
+{"id":"s21_053","layer":"story","lines":[2194,2194],"object":"ds:shinobu","predicate":"recorded_credit_to","subject":"ds:kanao","type":"edge"}
+{"id":"s21_054","layer":"story","lines":[2196,2196],"object":"ds:tanjiro","predicate":"showed_monitor_to","subject":"ds:muichiro","type":"edge"}
+{"id":"s21_055","layer":"story","lines":[2196,2196],"object":"ds:mitsuri","predicate":"showed_monitor_to","subject":"ds:muichiro","type":"edge"}
+{"basis":"Kanao answered the bedtime question, Tanjiro named the practice and Giyu described stopping.","holder":"op:vegapunk","id":"late_bedtime","layer":"pov","lines":[2193,2193],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_30.md","predicate":"sleep_report","stance":"knows","subject":"travelers","type":"edge","value":"Several swordsmen continued Total Concentration in their sleep. Giyu could stop by paying attention."}
+{"basis":"He did the arithmetic silently while looking at the monitor.","holder":"ds:muichiro","id":"late_age","layer":"pov","lines":[2196,2196],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_30.md","predicate":"age_comparison","stance":"thought","subject":"arie","type":"edge","value":"If he reached twenty-five, Muichiro would be a year older than Arie was that day."}
+{"basis":"Obanai saw her response change and learned of the other cases.","holder":"ds:obanai","id":"late_styles","layer":"pov","lines":[2195,2195],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_30.md","predicate":"clinical_pattern","stance":"knows","subject":"ds:mitsuri","type":"edge","value":"The problem seen in other schools could not be explained by Mitsuri's Love Breathing alone."}
+{"basis":"She recognized her sister's recording conventions and heard the acknowledgment.","holder":"ds:kanao","id":"late_credit","layer":"pov","lines":[2194,2194],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_30.md","predicate":"research_credit","stance":"knows","subject":"op:vegapunk","type":"edge","value":"Vegapunk credited Shinobu's work. Kanao kept a sheet documenting that credit."}
+{"basis":"Sentomaru described the encounter to the doctor.","holder":"op:vegapunk","id":"late_kraken","layer":"pov","lines":[2192,2192],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_30.md","predicate":"kraken_report","stance":"knows","subject":"arie","type":"edge","value":"Sentomaru reported that Arie drove off the Kraken with Conqueror's Haki while his sword stayed sheathed."}
+{"basis":"Arie answered in person and the teachers identified their schools.","holder":"op:vegapunk","id":"late_breathing","layer":"pov","lines":[2193,2193],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_30.md","predicate":"training_report","stance":"knows","subject":"arie","type":"edge","value":"Arie reported learning Breathing in days and developing no mark so far. This came before any scan of him."}
+{"basis":"Tanjiro gave the clinical history and Giyu explained his source.","holder":"op:vegapunk","id":"late_organs","layer":"pov","lines":[2194,2194],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_30.md","predicate":"battle_testimony","stance":"knows","subject":"ds:tanjiro","type":"edge","value":"Tanjiro described Muzan as having seven hearts and five brains. Giyu corroborated hearing that count in battle."}
+{"basis":"Vegapunk explained two traces to Sentomaru in private.","holder":"op:sentomaru","id":"late_traces","layer":"pov","lines":[2195,2195],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_30.md","predicate":"sleep_risk","stance":"knows","subject":"travelers","type":"edge","value":"Continued exertion during sleep could be dangerous for the group."}

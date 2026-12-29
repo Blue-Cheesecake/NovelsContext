@@ -1,120 +1,120 @@
-{"lines":[15501,15503],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_13_to_20.md","project":"DMS - Arie","run":"main","save":17,"type":"save","v":1}
-{"aliases":["travel party"],"id":"travelers","kind":"group","lines":[15606,15608],"name":"Travelers from Japan","type":"node"}
-{"aliases":["two-master"],"id":"ship","kind":"ship","lines":[15570,15574],"name":"Ubuyashiki two-master","type":"node"}
-{"aliases":["2.343"],"id":"e343","kind":"event","lines":[15558,15558],"name":"§2.343","type":"node"}
-{"id":"seq_343","layer":"story","lines":[15558,15562],"object":"e342","predicate":"follows","subject":"e343","type":"edge"}
-{"id":"title_343","layer":"narrator","lines":[15558,15558],"predicate":"section_title","subject":"e343","type":"edge","value":"After the last meeting, a question about clothes"}
-{"aliases":["2.344"],"id":"e344","kind":"event","lines":[15564,15564],"name":"§2.344","type":"node"}
-{"id":"seq_344","layer":"story","lines":[15564,15568],"object":"e343","predicate":"follows","subject":"e344","type":"edge"}
-{"id":"title_344","layer":"narrator","lines":[15564,15564],"predicate":"section_title","subject":"e344","type":"edge","value":"The laugh, the message and the photographs"}
-{"aliases":["2.345"],"id":"e345","kind":"event","lines":[15570,15570],"name":"§2.345","type":"node"}
-{"id":"seq_345","layer":"story","lines":[15570,15574],"object":"e344","predicate":"follows","subject":"e345","type":"edge"}
-{"id":"title_345","layer":"narrator","lines":[15570,15570],"predicate":"section_title","subject":"e345","type":"edge","value":"What happened to Amane’s proposal"}
-{"id":"index_345_amane","layer":"narrator","lines":[15570,15570],"object":"ds:amane","predicate":"title_mentions","subject":"e345","type":"edge"}
-{"aliases":["2.346"],"id":"e346","kind":"event","lines":[15576,15576],"name":"§2.346","type":"node"}
-{"id":"seq_346","layer":"story","lines":[15576,15580],"object":"e345","predicate":"follows","subject":"e346","type":"edge"}
-{"id":"title_346","layer":"narrator","lines":[15576,15576],"predicate":"section_title","subject":"e346","type":"edge","value":"Gyomei asks what is still needed of him"}
-{"id":"index_346_gyomei","layer":"narrator","lines":[15576,15576],"object":"ds:gyomei","predicate":"title_mentions","subject":"e346","type":"edge"}
-{"aliases":["2.347"],"id":"e347","kind":"event","lines":[15584,15584],"name":"§2.347","type":"node"}
-{"id":"seq_347","layer":"story","lines":[15584,15588],"object":"e346","predicate":"follows","subject":"e347","type":"edge"}
-{"id":"title_347","layer":"narrator","lines":[15584,15584],"predicate":"section_title","subject":"e347","type":"edge","value":"The Kanroji household, the next morning"}
-{"aliases":["2.348"],"id":"e348","kind":"event","lines":[15590,15590],"name":"§2.348","type":"node"}
-{"id":"seq_348","layer":"story","lines":[15590,15594],"object":"e347","predicate":"follows","subject":"e348","type":"edge"}
-{"id":"title_348","layer":"narrator","lines":[15590,15590],"predicate":"section_title","subject":"e348","type":"edge","value":"Three pupils come up Mount Sagiri"}
-{"aliases":["2.349"],"id":"e349","kind":"event","lines":[15596,15596],"name":"§2.349","type":"node"}
-{"id":"seq_349","layer":"story","lines":[15596,15598],"object":"e348","predicate":"follows","subject":"e349","type":"edge"}
-{"id":"title_349","layer":"narrator","lines":[15596,15596],"predicate":"section_title","subject":"e349","type":"edge","value":"The two new marks on the post at home"}
-{"aliases":["2.350"],"id":"e350","kind":"event","lines":[15600,15600],"name":"§2.350","type":"node"}
-{"id":"seq_350","layer":"story","lines":[15600,15604],"object":"e349","predicate":"follows","subject":"e350","type":"edge"}
-{"id":"title_350","layer":"narrator","lines":[15600,15600],"predicate":"section_title","subject":"e350","type":"edge","value":"Kanao gives her own reason"}
-{"id":"index_350_kanao","layer":"narrator","lines":[15600,15600],"object":"ds:kanao","predicate":"title_mentions","subject":"e350","type":"edge"}
-{"aliases":["2.351"],"id":"e351","kind":"event","lines":[15606,15606],"name":"§2.351","type":"node"}
-{"id":"seq_351","layer":"story","lines":[15606,15608],"object":"e350","predicate":"follows","subject":"e351","type":"edge"}
-{"id":"title_351","layer":"narrator","lines":[15606,15606],"predicate":"section_title","subject":"e351","type":"edge","value":"Thirteen, fourteen, fifteen"}
-{"aliases":["2.352"],"id":"e352","kind":"event","lines":[15612,15612],"name":"§2.352","type":"node"}
-{"id":"seq_352","layer":"story","lines":[15612,15616],"object":"e351","predicate":"follows","subject":"e352","type":"edge"}
-{"id":"title_352","layer":"narrator","lines":[15612,15612],"predicate":"section_title","subject":"e352","type":"edge","value":"First sight of the harbor"}
-{"aliases":["2.353"],"id":"e353","kind":"event","lines":[15618,15618],"name":"§2.353","type":"node"}
-{"id":"seq_353","layer":"story","lines":[15618,15620],"object":"e352","predicate":"follows","subject":"e353","type":"edge"}
-{"id":"title_353","layer":"narrator","lines":[15618,15618],"predicate":"section_title","subject":"e353","type":"edge","value":"A place for everyone"}
-{"aliases":["2.354"],"id":"e354","kind":"event","lines":[15622,15622],"name":"§2.354","type":"node"}
-{"id":"seq_354","layer":"story","lines":[15622,15626],"object":"e353","predicate":"follows","subject":"e354","type":"edge"}
-{"id":"title_354","layer":"narrator","lines":[15622,15622],"predicate":"section_title","subject":"e354","type":"edge","value":"Three days of seamanship and a quieter lesson in brotherhood"}
-{"aliases":["2.355"],"id":"e355","kind":"event","lines":[15628,15628],"name":"§2.355","type":"node"}
-{"id":"seq_355","layer":"story","lines":[15628,15632],"object":"e354","predicate":"follows","subject":"e355","type":"edge"}
-{"id":"title_355","layer":"narrator","lines":[15628,15628],"predicate":"section_title","subject":"e355","type":"edge","value":"Day six, the sea trial"}
-{"aliases":["2.356"],"id":"e356","kind":"event","lines":[15634,15634],"name":"§2.356","type":"node"}
-{"id":"seq_356","layer":"story","lines":[15634,15638],"object":"e355","predicate":"follows","subject":"e356","type":"edge"}
-{"id":"title_356","layer":"narrator","lines":[15634,15634],"predicate":"section_title","subject":"e356","type":"edge","value":"A little wooden bucket"}
-{"aliases":["2.357"],"id":"e357","kind":"event","lines":[15640,15640],"name":"§2.357","type":"node"}
-{"id":"seq_357","layer":"story","lines":[15640,15644],"object":"e356","predicate":"follows","subject":"e357","type":"edge"}
-{"id":"title_357","layer":"narrator","lines":[15640,15640],"predicate":"section_title","subject":"e357","type":"edge","value":"Medical handover and the first shared dinner"}
-{"aliases":["2.358"],"id":"e358","kind":"event","lines":[15646,15646],"name":"§2.358","type":"node"}
-{"id":"seq_358","layer":"story","lines":[15646,15650],"object":"e357","predicate":"follows","subject":"e358","type":"edge"}
-{"id":"title_358","layer":"narrator","lines":[15646,15646],"predicate":"section_title","subject":"e358","type":"edge","value":"Day seven after dissolution, ready at the dock"}
-{"aliases":["2.359"],"id":"e359","kind":"event","lines":[15654,15654],"name":"§2.359","type":"node"}
-{"id":"seq_359","layer":"story","lines":[15654,15658],"object":"e358","predicate":"follows","subject":"e359","type":"edge"}
-{"id":"title_359","layer":"narrator","lines":[15654,15654],"predicate":"section_title","subject":"e359","type":"edge","value":"Voyage day one, leaving Japan"}
-{"aliases":["2.360"],"id":"e360","kind":"event","lines":[15660,15660],"name":"§2.360","type":"node"}
-{"id":"seq_360","layer":"story","lines":[15660,15669],"object":"e359","predicate":"follows","subject":"e360","type":"edge"}
-{"id":"title_360","layer":"narrator","lines":[15660,15660],"predicate":"section_title","subject":"e360","type":"edge","value":"A destination without a name, three changes of bearing"}
-{"aliases":["2.361"],"id":"e361","kind":"event","lines":[15671,15671],"name":"§2.361","type":"node"}
-{"id":"seq_361","layer":"story","lines":[15671,15675],"object":"e360","predicate":"follows","subject":"e361","type":"edge"}
-{"id":"title_361","layer":"narrator","lines":[15671,15671],"predicate":"section_title","subject":"e361","type":"edge","value":"The old map"}
-{"aliases":["2.362"],"id":"e362","kind":"event","lines":[15679,15679],"name":"§2.362","type":"node"}
-{"id":"seq_362","layer":"story","lines":[15679,15683],"object":"e361","predicate":"follows","subject":"e362","type":"edge"}
-{"id":"title_362","layer":"narrator","lines":[15679,15679],"predicate":"section_title","subject":"e362","type":"edge","value":"After breakfast, a world drawn for the whole ship"}
-{"aliases":["2.363"],"id":"e363","kind":"event","lines":[15685,15685],"name":"§2.363","type":"node"}
-{"id":"seq_363","layer":"story","lines":[15685,15689],"object":"e362","predicate":"follows","subject":"e363","type":"edge"}
-{"id":"title_363","layer":"narrator","lines":[15685,15685],"predicate":"section_title","subject":"e363","type":"edge","value":"Below the Red Line and the people of the sea"}
-{"aliases":["2.364"],"id":"e364","kind":"event","lines":[15691,15691],"name":"§2.364","type":"node"}
-{"id":"seq_364","layer":"story","lines":[15691,15695],"object":"e363","predicate":"follows","subject":"e364","type":"edge"}
-{"id":"title_364","layer":"narrator","lines":[15691,15691],"predicate":"section_title","subject":"e364","type":"edge","value":"Lunch, making a living and finding news"}
-{"aliases":["2.365"],"id":"e365","kind":"event","lines":[15697,15697],"name":"§2.365","type":"node"}
-{"id":"seq_365","layer":"story","lines":[15697,15701],"object":"e364","predicate":"follows","subject":"e365","type":"edge"}
-{"id":"title_365","layer":"narrator","lines":[15697,15697],"predicate":"section_title","subject":"e365","type":"edge","value":"Authority and whose protection it buys"}
-{"aliases":["2.366"],"id":"e366","kind":"event","lines":[15703,15703],"name":"§2.366","type":"node"}
-{"id":"seq_366","layer":"story","lines":[15703,15709],"object":"e365","predicate":"follows","subject":"e366","type":"edge"}
-{"id":"title_366","layer":"narrator","lines":[15703,15703],"predicate":"section_title","subject":"e366","type":"edge","value":"Pirates, titles and a sword Mitsuri recognized"}
-{"id":"index_366_mitsuri","layer":"narrator","lines":[15703,15703],"object":"ds:mitsuri","predicate":"title_mentions","subject":"e366","type":"edge"}
-{"aliases":["2.367"],"id":"e367","kind":"event","lines":[15711,15711],"name":"§2.367","type":"node"}
-{"id":"seq_367","layer":"story","lines":[15711,15715],"object":"e366","predicate":"follows","subject":"e367","type":"edge"}
-{"id":"title_367","layer":"narrator","lines":[15711,15711],"predicate":"section_title","subject":"e367","type":"edge","value":"What a price on a poster proves"}
-{"aliases":["2.368"],"id":"e368","kind":"event","lines":[15717,15717],"name":"§2.368","type":"node"}
-{"id":"seq_368","layer":"story","lines":[15717,15719],"object":"e367","predicate":"follows","subject":"e368","type":"edge"}
-{"id":"title_368","layer":"narrator","lines":[15717,15717],"predicate":"section_title","subject":"e368","type":"edge","value":"Fruit powers and a blade through smoke"}
-{"aliases":["2.369"],"id":"e369","kind":"event","lines":[15721,15721],"name":"§2.369","type":"node"}
-{"id":"seq_369","layer":"story","lines":[15721,15725],"object":"e368","predicate":"follows","subject":"e369","type":"edge"}
-{"id":"title_369","layer":"narrator","lines":[15721,15721],"predicate":"section_title","subject":"e369","type":"edge","value":"Will, the limits of a lesson and the end of the day"}
-{"aliases":["2.370"],"id":"e370","kind":"event","lines":[15729,15729],"name":"§2.370","type":"node"}
-{"id":"seq_370","layer":"story","lines":[15729,15731],"object":"e369","predicate":"follows","subject":"e370","type":"edge"}
-{"id":"title_370","layer":"narrator","lines":[15729,15729],"predicate":"section_title","subject":"e370","type":"edge","value":"The night watch"}
-{"lines":[15503,15503],"reason":"changed","target":"s16_047","type":"end"}
-{"id":"s17_061","layer":"narrator","lines":[15503,15503],"predicate":"mode","subject":"scene","type":"edge","value":"Narrative"}
-{"lines":[15503,15503],"reason":"changed","target":"s16_048","type":"end"}
-{"id":"s17_062","layer":"narrator","lines":[15503,15503],"predicate":"setting","subject":"scene","type":"edge","value":"Paused · Narrative Mode · Second night at sea · Muichiro’s watch · Arie’s turn"}
-{"lines":[15505,15509],"reason":"changed","target":"s16_049","type":"end"}
-{"extract":true,"id":"s17_063","layer":"narrator","lines":[15505,15509],"predicate":"handoff","subject":"scene","type":"edge"}
-{"lines":[15503,15509],"reason":"changed","target":"s16_050","type":"end"}
-{"id":"s17_064","layer":"narrator","lines":[15503,15509],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
-{"lines":[15729,15731],"reason":"changed","target":"s16_051","type":"end"}
-{"id":"s17_065","layer":"narrator","lines":[15729,15731],"object":"e370","predicate":"last_event","subject":"scene","type":"edge"}
-{"lines":[15503,15509],"reason":"changed","target":"s16_052","type":"end"}
-{"id":"s17_066","layer":"story","lines":[15503,15509],"object":"ship","predicate":"at","subject":"arie","type":"edge"}
-{"lines":[15598,15598],"reason":"changed","target":"s16_066","type":"end"}
-{"id":"s17_067","layer":"story","lines":[15598,15598],"object":"ds:kamado_home","overrides":"ds:tanjiro_returned_to_home_kamado_home","predicate":"returned_to_home","subject":"ds:tanjiro","type":"edge"}
-{"lines":[15598,15598],"reason":"changed","target":"s16_067","type":"end"}
-{"id":"s17_068","layer":"story","lines":[15598,15598],"object":"ds:kamado_home","overrides":"ds:nezuko_returned_to_home_kamado_home","predicate":"returned_to_home","subject":"ds:nezuko","type":"edge"}
-{"lines":[15570,15574],"reason":"resolved","target":"s11_078","type":"end"}
-{"lines":[15606,15608],"reason":"resolved","target":"s16_084","type":"end"}
-{"id":"s17_069","layer":"story","lines":[15574,15574],"object":"ship","predicate":"arranged_purchase_of","subject":"ds:kiriya","type":"edge"}
-{"id":"s17_070","layer":"story","lines":[15574,15574],"predicate":"ownership","subject":"ship","type":"edge","value":"Ubuyashiki family. Free use offered to the travelers."}
-{"id":"s17_071","layer":"story","lines":[15618,15620],"object":"ds:muichiro","predicate":"adjacent_cabin_to","subject":"arie","type":"edge"}
-{"id":"s17_072","layer":"story","lines":[17458,17458],"object":"ds:tanjiro","predicate":"visited_home_with","subject":"ds:nezuko","type":"edge"}
-{"id":"s17_073","layer":"story","lines":[15590,15594],"object":"ds:nezuko","predicate":"welcomed_back","subject":"ds:urokodaki","type":"edge"}
-{"id":"s17_074","layer":"story","lines":[15608,15608],"predicate":"departure_count","subject":"travelers","type":"edge","value":"Thirteen people plus Ginko and Kaburamaru."}
-{"id":"s17_075","layer":"story","lines":[15654,15658],"object":"ds:japan","predicate":"departed_from","subject":"travelers","type":"edge"}
-{"id":"s17_076","layer":"story","lines":[15503,15509],"object":"ship","predicate":"sailed_aboard","subject":"travelers","type":"edge"}
+{"lines":[10878,10885],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_11_to_20.md","project":"DMS - Arie","run":"main","save":17,"type":"save","v":1}
+{"aliases":["travel party"],"id":"travelers","kind":"group","lines":[11642,11684],"name":"Travelers from Japan","type":"node"}
+{"aliases":["two-master"],"id":"ship","kind":"ship","lines":[11086,11128],"name":"Ubuyashiki two-master","type":"node"}
+{"aliases":["2.343"],"id":"e343","kind":"event","lines":[10892,10892],"name":"§2.343","type":"node"}
+{"id":"seq_343","layer":"story","lines":[10892,10931],"object":"e342","predicate":"follows","subject":"e343","type":"edge"}
+{"id":"title_343","layer":"narrator","lines":[10892,10892],"predicate":"section_title","subject":"e343","type":"edge","value":"After the last meeting, a question about clothes"}
+{"aliases":["2.344"],"id":"e344","kind":"event","lines":[10934,10934],"name":"§2.344","type":"node"}
+{"id":"seq_344","layer":"story","lines":[11022,11084],"object":"e343","predicate":"follows","subject":"e344","type":"edge"}
+{"id":"title_344","layer":"narrator","lines":[10934,10934],"predicate":"section_title","subject":"e344","type":"edge","value":"The laugh, the message and the photographs"}
+{"aliases":["2.345"],"id":"e345","kind":"event","lines":[10939,10939],"name":"§2.345","type":"node"}
+{"id":"seq_345","layer":"story","lines":[11086,11128],"object":"e344","predicate":"follows","subject":"e345","type":"edge"}
+{"id":"title_345","layer":"narrator","lines":[10939,10939],"predicate":"section_title","subject":"e345","type":"edge","value":"What happened to Amane’s proposal"}
+{"id":"index_345_amane","layer":"narrator","lines":[10939,10939],"object":"ds:amane","predicate":"title_mentions","subject":"e345","type":"edge"}
+{"aliases":["2.346"],"id":"e346","kind":"event","lines":[10944,10944],"name":"§2.346","type":"node"}
+{"id":"seq_346","layer":"story","lines":[11130,11204],"object":"e345","predicate":"follows","subject":"e346","type":"edge"}
+{"id":"title_346","layer":"narrator","lines":[10944,10944],"predicate":"section_title","subject":"e346","type":"edge","value":"Gyomei asks what is still needed of him"}
+{"id":"index_346_gyomei","layer":"narrator","lines":[10944,10944],"object":"ds:gyomei","predicate":"title_mentions","subject":"e346","type":"edge"}
+{"aliases":["2.347"],"id":"e347","kind":"event","lines":[10949,10949],"name":"§2.347","type":"node"}
+{"id":"seq_347","layer":"story","lines":[11206,11366],"object":"e346","predicate":"follows","subject":"e347","type":"edge"}
+{"id":"title_347","layer":"narrator","lines":[10949,10949],"predicate":"section_title","subject":"e347","type":"edge","value":"The Kanroji household, the next morning"}
+{"aliases":["2.348"],"id":"e348","kind":"event","lines":[10954,10954],"name":"§2.348","type":"node"}
+{"id":"seq_348","layer":"story","lines":[11368,11450],"object":"e347","predicate":"follows","subject":"e348","type":"edge"}
+{"id":"title_348","layer":"narrator","lines":[10954,10954],"predicate":"section_title","subject":"e348","type":"edge","value":"Three pupils come up Mount Sagiri"}
+{"aliases":["2.349"],"id":"e349","kind":"event","lines":[10959,10959],"name":"§2.349","type":"node"}
+{"id":"seq_349","layer":"story","lines":[11452,11534],"object":"e348","predicate":"follows","subject":"e349","type":"edge"}
+{"id":"title_349","layer":"narrator","lines":[10959,10959],"predicate":"section_title","subject":"e349","type":"edge","value":"The two new marks on the post at home"}
+{"aliases":["2.350"],"id":"e350","kind":"event","lines":[10964,10964],"name":"§2.350","type":"node"}
+{"id":"seq_350","layer":"story","lines":[11536,11640],"object":"e349","predicate":"follows","subject":"e350","type":"edge"}
+{"id":"title_350","layer":"narrator","lines":[10964,10964],"predicate":"section_title","subject":"e350","type":"edge","value":"Kanao gives her own reason"}
+{"id":"index_350_kanao","layer":"narrator","lines":[10964,10964],"object":"ds:kanao","predicate":"title_mentions","subject":"e350","type":"edge"}
+{"aliases":["2.351"],"id":"e351","kind":"event","lines":[10969,10969],"name":"§2.351","type":"node"}
+{"id":"seq_351","layer":"story","lines":[11642,11684],"object":"e350","predicate":"follows","subject":"e351","type":"edge"}
+{"id":"title_351","layer":"narrator","lines":[10969,10969],"predicate":"section_title","subject":"e351","type":"edge","value":"Thirteen, fourteen, fifteen"}
+{"aliases":["2.352"],"id":"e352","kind":"event","lines":[10974,10974],"name":"§2.352","type":"node"}
+{"id":"seq_352","layer":"story","lines":[11686,11748],"object":"e351","predicate":"follows","subject":"e352","type":"edge"}
+{"id":"title_352","layer":"narrator","lines":[10974,10974],"predicate":"section_title","subject":"e352","type":"edge","value":"First sight of the harbor"}
+{"aliases":["2.353"],"id":"e353","kind":"event","lines":[10979,10979],"name":"§2.353","type":"node"}
+{"id":"seq_353","layer":"story","lines":[11750,11836],"object":"e352","predicate":"follows","subject":"e353","type":"edge"}
+{"id":"title_353","layer":"narrator","lines":[10979,10979],"predicate":"section_title","subject":"e353","type":"edge","value":"A place for everyone"}
+{"aliases":["2.354"],"id":"e354","kind":"event","lines":[10984,10984],"name":"§2.354","type":"node"}
+{"id":"seq_354","layer":"story","lines":[11838,11948],"object":"e353","predicate":"follows","subject":"e354","type":"edge"}
+{"id":"title_354","layer":"narrator","lines":[10984,10984],"predicate":"section_title","subject":"e354","type":"edge","value":"Three days of seamanship and a quieter lesson in brotherhood"}
+{"aliases":["2.355"],"id":"e355","kind":"event","lines":[10989,10989],"name":"§2.355","type":"node"}
+{"id":"seq_355","layer":"story","lines":[11950,12016],"object":"e354","predicate":"follows","subject":"e355","type":"edge"}
+{"id":"title_355","layer":"narrator","lines":[10989,10989],"predicate":"section_title","subject":"e355","type":"edge","value":"Day six, the sea trial"}
+{"aliases":["2.356"],"id":"e356","kind":"event","lines":[10994,10994],"name":"§2.356","type":"node"}
+{"id":"seq_356","layer":"story","lines":[12018,12126],"object":"e355","predicate":"follows","subject":"e356","type":"edge"}
+{"id":"title_356","layer":"narrator","lines":[10994,10994],"predicate":"section_title","subject":"e356","type":"edge","value":"A little wooden bucket"}
+{"aliases":["2.357"],"id":"e357","kind":"event","lines":[10999,10999],"name":"§2.357","type":"node"}
+{"id":"seq_357","layer":"story","lines":[12128,12196],"object":"e356","predicate":"follows","subject":"e357","type":"edge"}
+{"id":"title_357","layer":"narrator","lines":[10999,10999],"predicate":"section_title","subject":"e357","type":"edge","value":"Medical handover and the first shared dinner"}
+{"aliases":["2.358"],"id":"e358","kind":"event","lines":[11004,11004],"name":"§2.358","type":"node"}
+{"id":"seq_358","layer":"story","lines":[12198,12286],"object":"e357","predicate":"follows","subject":"e358","type":"edge"}
+{"id":"title_358","layer":"narrator","lines":[11004,11004],"predicate":"section_title","subject":"e358","type":"edge","value":"Day seven after dissolution, ready at the dock"}
+{"aliases":["2.359"],"id":"e359","kind":"event","lines":[12290,12290],"name":"§2.359","type":"node"}
+{"id":"seq_359","layer":"story","lines":[12375,12443],"object":"e358","predicate":"follows","subject":"e359","type":"edge"}
+{"id":"title_359","layer":"narrator","lines":[12290,12290],"predicate":"section_title","subject":"e359","type":"edge","value":"Voyage day one, leaving Japan"}
+{"aliases":["2.360"],"id":"e360","kind":"event","lines":[12295,12295],"name":"§2.360","type":"node"}
+{"id":"seq_360","layer":"story","lines":[12445,12555],"object":"e359","predicate":"follows","subject":"e360","type":"edge"}
+{"id":"title_360","layer":"narrator","lines":[12295,12295],"predicate":"section_title","subject":"e360","type":"edge","value":"A destination without a name, three changes of bearing"}
+{"aliases":["2.361"],"id":"e361","kind":"event","lines":[12300,12300],"name":"§2.361","type":"node"}
+{"id":"seq_361","layer":"story","lines":[12557,12627],"object":"e360","predicate":"follows","subject":"e361","type":"edge"}
+{"id":"title_361","layer":"narrator","lines":[12300,12300],"predicate":"section_title","subject":"e361","type":"edge","value":"The old map"}
+{"aliases":["2.362"],"id":"e362","kind":"event","lines":[12305,12305],"name":"§2.362","type":"node"}
+{"id":"seq_362","layer":"story","lines":[12629,12807],"object":"e361","predicate":"follows","subject":"e362","type":"edge"}
+{"id":"title_362","layer":"narrator","lines":[12305,12305],"predicate":"section_title","subject":"e362","type":"edge","value":"After breakfast, a world drawn for the whole ship"}
+{"aliases":["2.363"],"id":"e363","kind":"event","lines":[12310,12310],"name":"§2.363","type":"node"}
+{"id":"seq_363","layer":"story","lines":[12809,12935],"object":"e362","predicate":"follows","subject":"e363","type":"edge"}
+{"id":"title_363","layer":"narrator","lines":[12310,12310],"predicate":"section_title","subject":"e363","type":"edge","value":"Below the Red Line and the people of the sea"}
+{"aliases":["2.364"],"id":"e364","kind":"event","lines":[12315,12315],"name":"§2.364","type":"node"}
+{"id":"seq_364","layer":"story","lines":[12937,13105],"object":"e363","predicate":"follows","subject":"e364","type":"edge"}
+{"id":"title_364","layer":"narrator","lines":[12315,12315],"predicate":"section_title","subject":"e364","type":"edge","value":"Lunch, making a living and finding news"}
+{"aliases":["2.365"],"id":"e365","kind":"event","lines":[12320,12320],"name":"§2.365","type":"node"}
+{"id":"seq_365","layer":"story","lines":[13107,13249],"object":"e364","predicate":"follows","subject":"e365","type":"edge"}
+{"id":"title_365","layer":"narrator","lines":[12320,12320],"predicate":"section_title","subject":"e365","type":"edge","value":"Authority and whose protection it buys"}
+{"aliases":["2.366"],"id":"e366","kind":"event","lines":[12325,12325],"name":"§2.366","type":"node"}
+{"id":"seq_366","layer":"story","lines":[13251,13459],"object":"e365","predicate":"follows","subject":"e366","type":"edge"}
+{"id":"title_366","layer":"narrator","lines":[12325,12325],"predicate":"section_title","subject":"e366","type":"edge","value":"Pirates, titles and a sword Mitsuri recognized"}
+{"id":"index_366_mitsuri","layer":"narrator","lines":[12325,12325],"object":"ds:mitsuri","predicate":"title_mentions","subject":"e366","type":"edge"}
+{"aliases":["2.367"],"id":"e367","kind":"event","lines":[12330,12330],"name":"§2.367","type":"node"}
+{"id":"seq_367","layer":"story","lines":[13461,13515],"object":"e366","predicate":"follows","subject":"e367","type":"edge"}
+{"id":"title_367","layer":"narrator","lines":[12330,12330],"predicate":"section_title","subject":"e367","type":"edge","value":"What a price on a poster proves"}
+{"aliases":["2.368"],"id":"e368","kind":"event","lines":[12335,12335],"name":"§2.368","type":"node"}
+{"id":"seq_368","layer":"story","lines":[13517,13615],"object":"e367","predicate":"follows","subject":"e368","type":"edge"}
+{"id":"title_368","layer":"narrator","lines":[12335,12335],"predicate":"section_title","subject":"e368","type":"edge","value":"Fruit powers and a blade through smoke"}
+{"aliases":["2.369"],"id":"e369","kind":"event","lines":[12340,12340],"name":"§2.369","type":"node"}
+{"id":"seq_369","layer":"story","lines":[13617,13737],"object":"e368","predicate":"follows","subject":"e369","type":"edge"}
+{"id":"title_369","layer":"narrator","lines":[12340,12340],"predicate":"section_title","subject":"e369","type":"edge","value":"Will, the limits of a lesson and the end of the day"}
+{"aliases":["2.370"],"id":"e370","kind":"event","lines":[12345,12345],"name":"§2.370","type":"node"}
+{"id":"seq_370","layer":"story","lines":[13739,13799],"object":"e369","predicate":"follows","subject":"e370","type":"edge"}
+{"id":"title_370","layer":"narrator","lines":[12345,12345],"predicate":"section_title","subject":"e370","type":"edge","value":"The night watch"}
+{"lines":[10885,10885],"reason":"changed","target":"s16_047","type":"end"}
+{"id":"s17_061","layer":"narrator","lines":[10885,10885],"predicate":"mode","subject":"scene","type":"edge","value":"Narrative"}
+{"lines":[10885,10885],"reason":"changed","target":"s16_048","type":"end"}
+{"id":"s17_062","layer":"narrator","lines":[10885,10885],"predicate":"setting","subject":"scene","type":"edge","value":"Paused · Narrative Mode · Second night at sea · Muichiro’s watch · Arie’s turn"}
+{"lines":[10885,10885],"reason":"changed","target":"s16_049","type":"end"}
+{"id":"s17_063","layer":"narrator","lines":[10885,10885],"predicate":"handoff","subject":"scene","type":"edge","value":"> “When we get somewhere that makes them, can we have one made for each of us and exchange pieces?”\n>\n> “That way, if we ever get separated, I can come and find you, too.”\n\nMuichiro has finished speaking to his chosen older brother on deck. **Wait for the player.** Arie has supplied no response of any kind. Neither brother has made, obtained or exchanged a Vivre Card. The ship is already underway."}
+{"lines":[10885,10885],"reason":"changed","target":"s16_050","type":"end"}
+{"id":"s17_064","layer":"narrator","lines":[10885,10885],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
+{"lines":[13739,13799],"reason":"changed","target":"s16_051","type":"end"}
+{"id":"s17_065","layer":"narrator","lines":[13739,13799],"object":"e370","predicate":"last_event","subject":"scene","type":"edge"}
+{"lines":[10885,10885],"reason":"changed","target":"s16_052","type":"end"}
+{"id":"s17_066","layer":"story","lines":[10885,10885],"object":"ship","predicate":"at","subject":"arie","type":"edge"}
+{"lines":[11452,11534],"reason":"changed","target":"s16_066","type":"end"}
+{"id":"s17_067","layer":"story","lines":[11452,11534],"object":"ds:kamado_home","overrides":"ds:tanjiro_returned_to_home_kamado_home","predicate":"returned_to_home","subject":"ds:tanjiro","type":"edge"}
+{"lines":[11452,11534],"reason":"changed","target":"s16_067","type":"end"}
+{"id":"s17_068","layer":"story","lines":[11452,11534],"object":"ds:kamado_home","overrides":"ds:nezuko_returned_to_home_kamado_home","predicate":"returned_to_home","subject":"ds:nezuko","type":"edge"}
+{"lines":[11086,11128],"reason":"resolved","target":"s11_078","type":"end"}
+{"lines":[11642,11684],"reason":"resolved","target":"s16_084","type":"end"}
+{"id":"s17_069","layer":"story","lines":[11086,11128],"object":"ship","predicate":"arranged_purchase_of","subject":"ds:kiriya","type":"edge"}
+{"id":"s17_070","layer":"story","lines":[11086,11128],"predicate":"ownership","subject":"ship","type":"edge","value":"Ubuyashiki family. Free use offered to the travelers."}
+{"id":"s17_071","layer":"story","lines":[11750,11836],"object":"ds:muichiro","predicate":"adjacent_cabin_to","subject":"arie","type":"edge"}
+{"id":"s17_072","layer":"story","lines":[13808,13808],"object":"ds:tanjiro","predicate":"visited_home_with","subject":"ds:nezuko","type":"edge"}
+{"id":"s17_073","layer":"story","lines":[11368,11450],"object":"ds:nezuko","predicate":"welcomed_back","subject":"ds:urokodaki","type":"edge"}
+{"id":"s17_074","layer":"story","lines":[11642,11684],"predicate":"departure_count","subject":"travelers","type":"edge","value":"Thirteen people plus Ginko and Kaburamaru."}
+{"id":"s17_075","layer":"story","lines":[12375,12443],"object":"ds:japan","predicate":"departed_from","subject":"travelers","type":"edge"}
+{"id":"s17_076","layer":"story","lines":[10885,10885],"object":"ship","predicate":"sailed_aboard","subject":"travelers","type":"edge"}
 {"id":"s17_077","layer":"story","lines":[46,46],"object":"arie","path":"Projects/DMS - Arie/Saves/dms_arie_x_op_crew_01.md","predicate":"departure_member","subject":"travelers","type":"edge"}
 {"id":"s17_078","layer":"story","lines":[47,47],"object":"ds:muichiro","path":"Projects/DMS - Arie/Saves/dms_arie_x_op_crew_01.md","predicate":"departure_member","subject":"travelers","type":"edge"}
 {"id":"s17_079","layer":"story","lines":[48,48],"object":"ds:sanemi","path":"Projects/DMS - Arie/Saves/dms_arie_x_op_crew_01.md","predicate":"departure_member","subject":"travelers","type":"edge"}
@@ -231,17 +231,17 @@
 {"basis":"She proposed these leads herself and heard Gyomei approve.","holder":"ds:kanao","id":"crew17_kanao_search","layer":"pov","lines":[722,722],"path":"Projects/DMS - Arie/Saves/dms_arie_x_op_crew_01.md","predicate":"proposed_inquiry","stance":"knows","subject":"op:vegapunk","type":"edge","value":"Kanao recommended old newspapers, libraries and doctors familiar with Vegapunk's work."}
 {"id":"s17_092","layer":"story","lines":[21,21],"path":"Projects/DMS - Arie/dms_arie_ucc_appearance_and_profile_01.md","predicate":"full_name","subject":"arie","type":"edge","value":"Arie Arisaka"}
 {"id":"s17_093","layer":"story","lines":[28,28],"object":"op:dressrosa","path":"Projects/DMS - Arie/dms_arie_ucc_appearance_and_profile_01.md","predicate":"birthplace","subject":"arie","type":"edge"}
-{"id":"s17_094","layer":"story","lines":[17078,17078],"predicate":"family_history","subject":"arie","type":"edge","value":"Sole survivor in his family of a pirate attack in Dressrosa."}
-{"id":"s17_095","layer":"story","lines":[17079,17079],"predicate":"epithet","subject":"arie","type":"edge","value":"White Reaper (ยมทูตขาว)"}
-{"id":"s17_096","layer":"story","lines":[17079,17079],"predicate":"profession_history","subject":"arie","type":"edge","value":"Solo bounty hunter. Targets worth about 100–900 million berries."}
+{"id":"s17_094","layer":"story","lines":[13804,13804],"predicate":"family_history","subject":"arie","type":"edge","value":"Sole survivor in his family of a pirate attack in Dressrosa."}
+{"id":"s17_095","layer":"story","lines":[13804,13804],"predicate":"epithet","subject":"arie","type":"edge","value":"White Reaper (ยมทูตขาว)"}
+{"id":"s17_096","layer":"story","lines":[13804,13804],"predicate":"profession_history","subject":"arie","type":"edge","value":"Solo bounty hunter. Targets worth about 100–900 million berries."}
 {"id":"s17_097","layer":"story","lines":[29,30],"path":"Projects/DMS - Arie/dms_arie_ucc_appearance_and_profile_01.md","predicate":"devil_fruit","subject":"arie","type":"edge","value":"None. He can swim and dive."}
-{"id":"s17_098","layer":"story","lines":[17080,17080],"object":"op:onigashima","predicate":"raided_alone","subject":"arie","type":"edge"}
-{"id":"s17_099","layer":"story","lines":[17080,17080],"predicate":"raid_result","subject":"arie","type":"edge","value":"Escaped by swimming and diving. Kaidou was undefeated and no bounty collected."}
-{"id":"s17_100","layer":"narrator","lines":[17074,17074],"predicate":"disclosure_boundary","subject":"arie","type":"edge","value":"The geography lesson did not disclose his birthplace to everyone aboard."}
-{"id":"s17_101","layer":"story","lines":[17100,17100],"predicate":"copied_from","subject":"black_copy","type":"edge","value":"Yoru. A pirate had the copying power."}
-{"id":"s17_102","layer":"story","lines":[17100,17100],"predicate":"retained_original","subject":"op:mihawk","type":"edge","value":"Yoru"}
-{"id":"s17_103","layer":"story","lines":[17101,17101],"predicate":"dimensions","subject":"odachi","type":"edge","value":"197 cm overall, 137 cm blade, 60 cm grip assembly. About 18.5 kg."}
+{"id":"s17_098","layer":"story","lines":[13805,13805],"object":"op:onigashima","predicate":"raided_alone","subject":"arie","type":"edge"}
+{"id":"s17_099","layer":"story","lines":[13805,13805],"predicate":"raid_result","subject":"arie","type":"edge","value":"Escaped by swimming and diving. Kaidou was undefeated and no bounty collected."}
+{"id":"s17_100","layer":"narrator","lines":[13804,13804],"predicate":"disclosure_boundary","subject":"arie","type":"edge","value":"The geography lesson did not disclose his birthplace to everyone aboard."}
+{"id":"s17_101","layer":"story","lines":[13806,13806],"predicate":"copied_from","subject":"black_copy","type":"edge","value":"Yoru. A pirate had the copying power."}
+{"id":"s17_102","layer":"story","lines":[13806,13806],"predicate":"retained_original","subject":"op:mihawk","type":"edge","value":"Yoru"}
+{"id":"s17_103","layer":"story","lines":[13806,13806],"predicate":"dimensions","subject":"odachi","type":"edge","value":"197 cm overall, 137 cm blade, 60 cm grip assembly. About 18.5 kg."}
 {"id":"s17_104","layer":"story","lines":[88,107],"path":"Projects/DMS - Arie/dms_arie_ucc_appearance_and_profile_01.md","predicate":"finish","subject":"odachi","type":"edge","value":"Pearl-white Nichirin blade."}
 {"id":"s17_105","layer":"story","lines":[100,101],"path":"Projects/DMS - Arie/dms_arie_ucc_appearance_and_profile_01.md","predicate":"weapon_carry","subject":"arie","type":"edge","value":"By hand. Sheathed for ordinary travel unless established otherwise."}
-{"id":"s17_106","layer":"narrator","lines":[15729,15731],"predicate":"card_plan","subject":"ds:muichiro","type":"edge","value":"Asked to exchange Vivre Card pieces with Arie."}
-{"id":"s17_107","layer":"story","lines":[17080,17080],"object":"op:kaido","predicate":"fought","subject":"arie","type":"edge"}
+{"id":"s17_106","layer":"narrator","lines":[13739,13799],"predicate":"card_plan","subject":"ds:muichiro","type":"edge","value":"Asked to exchange Vivre Card pieces with Arie."}
+{"id":"s17_107","layer":"story","lines":[13805,13805],"object":"op:kaido","predicate":"fought","subject":"arie","type":"edge"}

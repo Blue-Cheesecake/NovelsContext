@@ -1,98 +1,98 @@
-{"lines":[12863,12865],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_07_to_12.md","project":"DMS - Arie","run":"main","save":12,"type":"save","v":1}
-{"aliases":["2.239"],"id":"e239","kind":"event","lines":[12928,12928],"name":"§2.239","type":"node"}
-{"id":"seq_239","layer":"story","lines":[12928,12934],"object":"e238","predicate":"follows","subject":"e239","type":"edge"}
-{"id":"title_239","layer":"narrator","lines":[12928,12928],"predicate":"section_title","subject":"e239","type":"edge","value":"The visit takes place"}
-{"aliases":["2.240"],"id":"e240","kind":"event","lines":[12938,12938],"name":"§2.240","type":"node"}
-{"id":"seq_240","layer":"story","lines":[12938,12944],"object":"e239","predicate":"follows","subject":"e240","type":"edge"}
-{"id":"title_240","layer":"narrator","lines":[12938,12938],"predicate":"section_title","subject":"e240","type":"edge","value":"The word that sent Nezuko back to the bedside"}
-{"id":"index_240_nezuko","layer":"narrator","lines":[12938,12938],"object":"ds:nezuko","predicate":"title_mentions","subject":"e240","type":"edge"}
-{"aliases":["2.241"],"id":"e241","kind":"event","lines":[12948,12948],"name":"§2.241","type":"node"}
-{"id":"seq_241","layer":"story","lines":[12948,12954],"object":"e240","predicate":"follows","subject":"e241","type":"edge"}
-{"id":"title_241","layer":"narrator","lines":[12948,12948],"predicate":"section_title","subject":"e241","type":"edge","value":"Two people thanked as Big Brother"}
-{"aliases":["2.242"],"id":"e242","kind":"event","lines":[12958,12958],"name":"§2.242","type":"node"}
-{"id":"seq_242","layer":"story","lines":[12958,12964],"object":"e241","predicate":"follows","subject":"e242","type":"edge"}
-{"id":"title_242","layer":"narrator","lines":[12958,12958],"predicate":"section_title","subject":"e242","type":"edge","value":"A successful lesson and a second Big Sister"}
-{"aliases":["2.243"],"id":"e243","kind":"event","lines":[12968,12968],"name":"§2.243","type":"node"}
-{"id":"seq_243","layer":"story","lines":[12968,12972],"object":"e242","predicate":"follows","subject":"e243","type":"edge"}
-{"id":"title_243","layer":"narrator","lines":[12968,12968],"predicate":"section_title","subject":"e243","type":"edge","value":"The offer explained"}
-{"aliases":["2.244"],"id":"e244","kind":"event","lines":[12976,12976],"name":"§2.244","type":"node"}
-{"id":"seq_244","layer":"story","lines":[12976,12980],"object":"e243","predicate":"follows","subject":"e244","type":"edge"}
-{"id":"title_244","layer":"narrator","lines":[12976,12976],"predicate":"section_title","subject":"e244","type":"edge","value":"Muichiro makes a case for equal treatment"}
-{"id":"index_244_muichiro","layer":"narrator","lines":[12976,12976],"object":"ds:muichiro","predicate":"title_mentions","subject":"e244","type":"edge"}
-{"aliases":["2.245"],"id":"e245","kind":"event","lines":[12984,12984],"name":"§2.245","type":"node"}
-{"id":"seq_245","layer":"story","lines":[12984,12988],"object":"e244","predicate":"follows","subject":"e245","type":"edge"}
-{"id":"title_245","layer":"narrator","lines":[12984,12984],"predicate":"section_title","subject":"e245","type":"edge","value":"The cheek pinch and the difference between them"}
-{"aliases":["2.246"],"id":"e246","kind":"event","lines":[12994,12994],"name":"§2.246","type":"node"}
-{"id":"seq_246","layer":"story","lines":[12994,13000],"object":"e245","predicate":"follows","subject":"e246","type":"edge"}
-{"id":"title_246","layer":"narrator","lines":[12994,12994],"predicate":"section_title","subject":"e246","type":"edge","value":"Rounds and a question left over from the council"}
-{"aliases":["2.247"],"id":"e247","kind":"event","lines":[13004,13004],"name":"§2.247","type":"node"}
-{"id":"seq_247","layer":"story","lines":[13004,13010],"object":"e246","predicate":"follows","subject":"e247","type":"edge"}
-{"id":"title_247","layer":"narrator","lines":[13004,13004],"predicate":"section_title","subject":"e247","type":"edge","value":"A question about blood flow, a message and an idea"}
-{"aliases":["2.248"],"id":"e248","kind":"event","lines":[13014,13014],"name":"§2.248","type":"node"}
-{"id":"seq_248","layer":"story","lines":[13014,13018],"object":"e247","predicate":"follows","subject":"e248","type":"edge"}
-{"id":"title_248","layer":"narrator","lines":[13014,13014],"predicate":"section_title","subject":"e248","type":"edge","value":"The sleeve that gave away an answer"}
-{"aliases":["2.249"],"id":"e249","kind":"event","lines":[13024,13024],"name":"§2.249","type":"node"}
-{"id":"seq_249","layer":"story","lines":[13024,13032],"object":"e248","predicate":"follows","subject":"e249","type":"edge"}
-{"id":"title_249","layer":"narrator","lines":[13024,13024],"predicate":"section_title","subject":"e249","type":"edge","value":"Provisions, the guests and the first introduction"}
-{"aliases":["2.250"],"id":"e250","kind":"event","lines":[13036,13036],"name":"§2.250","type":"node"}
-{"id":"seq_250","layer":"story","lines":[13036,13040],"object":"e249","predicate":"follows","subject":"e250","type":"edge"}
-{"id":"title_250","layer":"narrator","lines":[13036,13036],"predicate":"section_title","subject":"e250","type":"edge","value":"The trees are no longer needed"}
-{"aliases":["2.251"],"id":"e251","kind":"event","lines":[13044,13044],"name":"§2.251","type":"node"}
-{"id":"seq_251","layer":"story","lines":[13044,13048],"object":"e250","predicate":"follows","subject":"e251","type":"edge"}
-{"id":"title_251","layer":"narrator","lines":[13044,13044],"predicate":"section_title","subject":"e251","type":"edge","value":"The limits of naming a sound"}
-{"aliases":["2.252"],"id":"e252","kind":"event","lines":[13052,13052],"name":"§2.252","type":"node"}
-{"id":"seq_252","layer":"story","lines":[13052,13058],"object":"e251","predicate":"follows","subject":"e252","type":"edge"}
-{"id":"title_252","layer":"narrator","lines":[13052,13052],"predicate":"section_title","subject":"e252","type":"edge","value":"The missing explanation, a heartbeat and an elbow"}
-{"aliases":["2.253"],"id":"e253","kind":"event","lines":[13062,13062],"name":"§2.253","type":"node"}
-{"id":"seq_253","layer":"story","lines":[13062,13066],"object":"e252","predicate":"follows","subject":"e253","type":"edge"}
-{"id":"title_253","layer":"narrator","lines":[13062,13062],"predicate":"section_title","subject":"e253","type":"edge","value":"Seven misses and an excited Hashira"}
-{"aliases":["2.254"],"id":"e254","kind":"event","lines":[13070,13070],"name":"§2.254","type":"node"}
-{"id":"seq_254","layer":"story","lines":[13070,13074],"object":"e253","predicate":"follows","subject":"e254","type":"edge"}
-{"id":"title_254","layer":"narrator","lines":[13070,13070],"predicate":"section_title","subject":"e254","type":"edge","value":"Who could teach whom?"}
-{"aliases":["2.255"],"id":"e255","kind":"event","lines":[13080,13080],"name":"§2.255","type":"node"}
-{"id":"seq_255","layer":"story","lines":[13080,13084],"object":"e254","predicate":"follows","subject":"e255","type":"edge"}
-{"id":"title_255","layer":"narrator","lines":[13080,13080],"predicate":"section_title","subject":"e255","type":"edge","value":"An empty mind and a deliberate strike"}
-{"aliases":["2.256"],"id":"e256","kind":"event","lines":[13088,13088],"name":"§2.256","type":"node"}
-{"id":"seq_256","layer":"story","lines":[13088,13094],"object":"e255","predicate":"follows","subject":"e256","type":"edge"}
-{"id":"title_256","layer":"narrator","lines":[13088,13088],"predicate":"section_title","subject":"e256","type":"edge","value":"The drunk with a weapon and a new sparring idea"}
-{"aliases":["2.257"],"id":"e257","kind":"event","lines":[13098,13098],"name":"§2.257","type":"node"}
-{"id":"seq_257","layer":"story","lines":[13098,13106],"object":"e256","predicate":"follows","subject":"e257","type":"edge"}
-{"id":"title_257","layer":"narrator","lines":[13098,13098],"predicate":"section_title","subject":"e257","type":"edge","value":"Supper ends and the exercise begins"}
-{"aliases":["2.258"],"id":"e258","kind":"event","lines":[13112,13112],"name":"§2.258","type":"node"}
-{"id":"seq_258","layer":"story","lines":[13112,13118],"object":"e257","predicate":"follows","subject":"e258","type":"edge"}
-{"id":"title_258","layer":"narrator","lines":[13112,13112],"predicate":"section_title","subject":"e258","type":"edge","value":"The chest and the involuntary guard"}
-{"aliases":["2.259"],"id":"e259","kind":"event","lines":[13122,13122],"name":"§2.259","type":"node"}
-{"id":"seq_259","layer":"story","lines":[13122,13126],"object":"e258","predicate":"follows","subject":"e259","type":"edge"}
-{"id":"title_259","layer":"narrator","lines":[13122,13122],"predicate":"section_title","subject":"e259","type":"edge","value":"A different feeling before the explanation"}
-{"aliases":["2.260"],"id":"e260","kind":"event","lines":[13130,13130],"name":"§2.260","type":"node"}
-{"id":"seq_260","layer":"story","lines":[13130,13136],"object":"e259","predicate":"follows","subject":"e260","type":"edge"}
-{"id":"title_260","layer":"narrator","lines":[13130,13130],"predicate":"section_title","subject":"e260","type":"edge","value":"Gentle attempts and the problem of listening too hard"}
-{"aliases":["2.261"],"id":"e261","kind":"event","lines":[13142,13142],"name":"§2.261","type":"node"}
-{"id":"seq_261","layer":"story","lines":[13142,13146],"object":"e260","predicate":"follows","subject":"e261","type":"edge"}
-{"id":"title_261","layer":"narrator","lines":[13142,13142],"predicate":"section_title","subject":"e261","type":"edge","value":"Before the beads moved"}
-{"aliases":["2.262"],"id":"e262","kind":"event","lines":[13150,13150],"name":"§2.262","type":"node"}
-{"id":"seq_262","layer":"story","lines":[13150,13158],"object":"e261","predicate":"follows","subject":"e262","type":"edge"}
-{"id":"title_262","layer":"narrator","lines":[13150,13150],"predicate":"section_title","subject":"e262","type":"edge","value":"The report, attempted concealment and the request"}
-{"aliases":["2.263"],"id":"e263","kind":"event","lines":[13162,13162],"name":"§2.263","type":"node"}
-{"id":"seq_263","layer":"story","lines":[13162,13168],"object":"e262","predicate":"follows","subject":"e263","type":"edge"}
-{"id":"title_263","layer":"narrator","lines":[13162,13162],"predicate":"section_title","subject":"e263","type":"edge","value":"A novice teacher and an experienced instructor"}
-{"aliases":["2.264"],"id":"e264","kind":"event","lines":[13174,13174],"name":"§2.264","type":"node"}
-{"id":"seq_264","layer":"story","lines":[13174,13182],"object":"e263","predicate":"follows","subject":"e264","type":"edge"}
-{"id":"title_264","layer":"narrator","lines":[13174,13174],"predicate":"section_title","subject":"e264","type":"edge","value":"Two days of seniority, a forgotten sword and a first supper"}
-{"lines":[12865,12865],"reason":"changed","target":"s11_064","type":"end"}
-{"id":"s12_055","layer":"narrator","lines":[12865,12865],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
-{"lines":[12865,12865],"reason":"changed","target":"s11_065","type":"end"}
-{"id":"s12_056","layer":"narrator","lines":[12865,12865],"predicate":"setting","subject":"scene","type":"edge","value":"Interactive Mode · Paused late at night · Front gate of the Mist Hashira’s residence · First day of Hashira Training"}
-{"lines":[12867,12869],"reason":"changed","target":"s11_066","type":"end"}
-{"extract":true,"id":"s12_057","layer":"narrator","lines":[12867,12869],"predicate":"handoff","subject":"scene","type":"edge"}
-{"lines":[12865,12869],"reason":"changed","target":"s11_067","type":"end"}
-{"id":"s12_058","layer":"narrator","lines":[12865,12869],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
-{"lines":[13174,13182],"reason":"changed","target":"s11_068","type":"end"}
-{"id":"s12_059","layer":"narrator","lines":[13174,13182],"object":"e264","predicate":"last_event","subject":"scene","type":"edge"}
-{"lines":[12865,12869],"reason":"changed","target":"s11_069","type":"end"}
-{"id":"s12_060","layer":"story","lines":[12865,12869],"object":"mist_home","predicate":"at","subject":"arie","type":"edge"}
-{"id":"s12_061","layer":"story","lines":[12948,12954],"object":"arie","predicate":"thanked","subject":"ds:nezuko","type":"edge"}
-{"id":"s12_062","layer":"story","lines":[13150,13158],"object":"ds:gyomei","predicate":"anticipated_action_of","subject":"arie","type":"edge"}
-{"basis":"Tried concealing the intended action and heard Arie name it.","holder":"ds:gyomei","id":"s12_063","layer":"pov","lines":[13150,13158],"predicate":"intent_sensing","stance":"knows","subject":"arie","type":"edge","value":"Identified even which hand he meant to use for the pat."}
-{"id":"s12_064","layer":"story","lines":[13162,13168],"object":"ds:muichiro","predicate":"offered_joint_practice_with","subject":"ds:gyomei","type":"edge"}
-{"id":"s12_065","layer":"story","lines":[13174,13182],"predicate":"first_supper","subject":"ds:muichiro","type":"edge","value":"Said this was the first time he had invited other Hashira over for supper."}
+{"lines":[1711,1718],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_11_to_20.md","project":"DMS - Arie","run":"main","save":12,"type":"save","v":1}
+{"aliases":["2.239"],"id":"e239","kind":"event","lines":[1723,1723],"name":"§2.239","type":"node"}
+{"id":"seq_239","layer":"story","lines":[1723,1783],"object":"e238","predicate":"follows","subject":"e239","type":"edge"}
+{"id":"title_239","layer":"narrator","lines":[1723,1723],"predicate":"section_title","subject":"e239","type":"edge","value":"The visit takes place"}
+{"aliases":["2.240"],"id":"e240","kind":"event","lines":[1786,1786],"name":"§2.240","type":"node"}
+{"id":"seq_240","layer":"story","lines":[1786,1831],"object":"e239","predicate":"follows","subject":"e240","type":"edge"}
+{"id":"title_240","layer":"narrator","lines":[1786,1786],"predicate":"section_title","subject":"e240","type":"edge","value":"The word that sent Nezuko back to the bedside"}
+{"id":"index_240_nezuko","layer":"narrator","lines":[1786,1786],"object":"ds:nezuko","predicate":"title_mentions","subject":"e240","type":"edge"}
+{"aliases":["2.241"],"id":"e241","kind":"event","lines":[1834,1834],"name":"§2.241","type":"node"}
+{"id":"seq_241","layer":"story","lines":[1834,1877],"object":"e240","predicate":"follows","subject":"e241","type":"edge"}
+{"id":"title_241","layer":"narrator","lines":[1834,1834],"predicate":"section_title","subject":"e241","type":"edge","value":"Two people thanked as Big Brother"}
+{"aliases":["2.242"],"id":"e242","kind":"event","lines":[1880,1880],"name":"§2.242","type":"node"}
+{"id":"seq_242","layer":"story","lines":[1880,1954],"object":"e241","predicate":"follows","subject":"e242","type":"edge"}
+{"id":"title_242","layer":"narrator","lines":[1880,1880],"predicate":"section_title","subject":"e242","type":"edge","value":"A successful lesson and a second Big Sister"}
+{"aliases":["2.243"],"id":"e243","kind":"event","lines":[1957,1957],"name":"§2.243","type":"node"}
+{"id":"seq_243","layer":"story","lines":[1957,1984],"object":"e242","predicate":"follows","subject":"e243","type":"edge"}
+{"id":"title_243","layer":"narrator","lines":[1957,1957],"predicate":"section_title","subject":"e243","type":"edge","value":"The offer explained"}
+{"aliases":["2.244"],"id":"e244","kind":"event","lines":[1987,1987],"name":"§2.244","type":"node"}
+{"id":"seq_244","layer":"story","lines":[1987,2023],"object":"e243","predicate":"follows","subject":"e244","type":"edge"}
+{"id":"title_244","layer":"narrator","lines":[1987,1987],"predicate":"section_title","subject":"e244","type":"edge","value":"Muichiro makes a case for equal treatment"}
+{"id":"index_244_muichiro","layer":"narrator","lines":[1987,1987],"object":"ds:muichiro","predicate":"title_mentions","subject":"e244","type":"edge"}
+{"aliases":["2.245"],"id":"e245","kind":"event","lines":[2026,2026],"name":"§2.245","type":"node"}
+{"id":"seq_245","layer":"story","lines":[2026,2067],"object":"e244","predicate":"follows","subject":"e245","type":"edge"}
+{"id":"title_245","layer":"narrator","lines":[2026,2026],"predicate":"section_title","subject":"e245","type":"edge","value":"The cheek pinch and the difference between them"}
+{"aliases":["2.246"],"id":"e246","kind":"event","lines":[2070,2070],"name":"§2.246","type":"node"}
+{"id":"seq_246","layer":"story","lines":[2070,2109],"object":"e245","predicate":"follows","subject":"e246","type":"edge"}
+{"id":"title_246","layer":"narrator","lines":[2070,2070],"predicate":"section_title","subject":"e246","type":"edge","value":"Rounds and a question left over from the council"}
+{"aliases":["2.247"],"id":"e247","kind":"event","lines":[2112,2112],"name":"§2.247","type":"node"}
+{"id":"seq_247","layer":"story","lines":[2112,2155],"object":"e246","predicate":"follows","subject":"e247","type":"edge"}
+{"id":"title_247","layer":"narrator","lines":[2112,2112],"predicate":"section_title","subject":"e247","type":"edge","value":"A question about blood flow, a message and an idea"}
+{"aliases":["2.248"],"id":"e248","kind":"event","lines":[2158,2158],"name":"§2.248","type":"node"}
+{"id":"seq_248","layer":"story","lines":[2158,2193],"object":"e247","predicate":"follows","subject":"e248","type":"edge"}
+{"id":"title_248","layer":"narrator","lines":[2158,2158],"predicate":"section_title","subject":"e248","type":"edge","value":"The sleeve that gave away an answer"}
+{"aliases":["2.249"],"id":"e249","kind":"event","lines":[2196,2196],"name":"§2.249","type":"node"}
+{"id":"seq_249","layer":"story","lines":[2196,2272],"object":"e248","predicate":"follows","subject":"e249","type":"edge"}
+{"id":"title_249","layer":"narrator","lines":[2196,2196],"predicate":"section_title","subject":"e249","type":"edge","value":"Provisions, the guests and the first introduction"}
+{"aliases":["2.250"],"id":"e250","kind":"event","lines":[2275,2275],"name":"§2.250","type":"node"}
+{"id":"seq_250","layer":"story","lines":[2275,2316],"object":"e249","predicate":"follows","subject":"e250","type":"edge"}
+{"id":"title_250","layer":"narrator","lines":[2275,2275],"predicate":"section_title","subject":"e250","type":"edge","value":"The trees are no longer needed"}
+{"aliases":["2.251"],"id":"e251","kind":"event","lines":[2319,2319],"name":"§2.251","type":"node"}
+{"id":"seq_251","layer":"story","lines":[2319,2362],"object":"e250","predicate":"follows","subject":"e251","type":"edge"}
+{"id":"title_251","layer":"narrator","lines":[2319,2319],"predicate":"section_title","subject":"e251","type":"edge","value":"The limits of naming a sound"}
+{"aliases":["2.252"],"id":"e252","kind":"event","lines":[2365,2365],"name":"§2.252","type":"node"}
+{"id":"seq_252","layer":"story","lines":[2365,2418],"object":"e251","predicate":"follows","subject":"e252","type":"edge"}
+{"id":"title_252","layer":"narrator","lines":[2365,2365],"predicate":"section_title","subject":"e252","type":"edge","value":"The missing explanation, a heartbeat and an elbow"}
+{"aliases":["2.253"],"id":"e253","kind":"event","lines":[2421,2421],"name":"§2.253","type":"node"}
+{"id":"seq_253","layer":"story","lines":[2421,2470],"object":"e252","predicate":"follows","subject":"e253","type":"edge"}
+{"id":"title_253","layer":"narrator","lines":[2421,2421],"predicate":"section_title","subject":"e253","type":"edge","value":"Seven misses and an excited Hashira"}
+{"aliases":["2.254"],"id":"e254","kind":"event","lines":[2473,2473],"name":"§2.254","type":"node"}
+{"id":"seq_254","layer":"story","lines":[2473,2518],"object":"e253","predicate":"follows","subject":"e254","type":"edge"}
+{"id":"title_254","layer":"narrator","lines":[2473,2473],"predicate":"section_title","subject":"e254","type":"edge","value":"Who could teach whom?"}
+{"aliases":["2.255"],"id":"e255","kind":"event","lines":[2521,2521],"name":"§2.255","type":"node"}
+{"id":"seq_255","layer":"story","lines":[2521,2560],"object":"e254","predicate":"follows","subject":"e255","type":"edge"}
+{"id":"title_255","layer":"narrator","lines":[2521,2521],"predicate":"section_title","subject":"e255","type":"edge","value":"An empty mind and a deliberate strike"}
+{"aliases":["2.256"],"id":"e256","kind":"event","lines":[2563,2563],"name":"§2.256","type":"node"}
+{"id":"seq_256","layer":"story","lines":[2563,2606],"object":"e255","predicate":"follows","subject":"e256","type":"edge"}
+{"id":"title_256","layer":"narrator","lines":[2563,2563],"predicate":"section_title","subject":"e256","type":"edge","value":"The drunk with a weapon and a new sparring idea"}
+{"aliases":["2.257"],"id":"e257","kind":"event","lines":[2609,2609],"name":"§2.257","type":"node"}
+{"id":"seq_257","layer":"story","lines":[2609,2650],"object":"e256","predicate":"follows","subject":"e257","type":"edge"}
+{"id":"title_257","layer":"narrator","lines":[2609,2609],"predicate":"section_title","subject":"e257","type":"edge","value":"Supper ends and the exercise begins"}
+{"aliases":["2.258"],"id":"e258","kind":"event","lines":[2653,2653],"name":"§2.258","type":"node"}
+{"id":"seq_258","layer":"story","lines":[2653,2699],"object":"e257","predicate":"follows","subject":"e258","type":"edge"}
+{"id":"title_258","layer":"narrator","lines":[2653,2653],"predicate":"section_title","subject":"e258","type":"edge","value":"The chest and the involuntary guard"}
+{"aliases":["2.259"],"id":"e259","kind":"event","lines":[2702,2702],"name":"§2.259","type":"node"}
+{"id":"seq_259","layer":"story","lines":[2702,2751],"object":"e258","predicate":"follows","subject":"e259","type":"edge"}
+{"id":"title_259","layer":"narrator","lines":[2702,2702],"predicate":"section_title","subject":"e259","type":"edge","value":"A different feeling before the explanation"}
+{"aliases":["2.260"],"id":"e260","kind":"event","lines":[2754,2754],"name":"§2.260","type":"node"}
+{"id":"seq_260","layer":"story","lines":[2754,2812],"object":"e259","predicate":"follows","subject":"e260","type":"edge"}
+{"id":"title_260","layer":"narrator","lines":[2754,2754],"predicate":"section_title","subject":"e260","type":"edge","value":"Gentle attempts and the problem of listening too hard"}
+{"aliases":["2.261"],"id":"e261","kind":"event","lines":[2815,2815],"name":"§2.261","type":"node"}
+{"id":"seq_261","layer":"story","lines":[2815,2844],"object":"e260","predicate":"follows","subject":"e261","type":"edge"}
+{"id":"title_261","layer":"narrator","lines":[2815,2815],"predicate":"section_title","subject":"e261","type":"edge","value":"Before the beads moved"}
+{"aliases":["2.262"],"id":"e262","kind":"event","lines":[2847,2847],"name":"§2.262","type":"node"}
+{"id":"seq_262","layer":"story","lines":[2847,2921],"object":"e261","predicate":"follows","subject":"e262","type":"edge"}
+{"id":"title_262","layer":"narrator","lines":[2847,2847],"predicate":"section_title","subject":"e262","type":"edge","value":"The report, attempted concealment and the request"}
+{"aliases":["2.263"],"id":"e263","kind":"event","lines":[2924,2924],"name":"§2.263","type":"node"}
+{"id":"seq_263","layer":"story","lines":[2924,2978],"object":"e262","predicate":"follows","subject":"e263","type":"edge"}
+{"id":"title_263","layer":"narrator","lines":[2924,2924],"predicate":"section_title","subject":"e263","type":"edge","value":"A novice teacher and an experienced instructor"}
+{"aliases":["2.264"],"id":"e264","kind":"event","lines":[2981,2981],"name":"§2.264","type":"node"}
+{"id":"seq_264","layer":"story","lines":[2981,3057],"object":"e263","predicate":"follows","subject":"e264","type":"edge"}
+{"id":"title_264","layer":"narrator","lines":[2981,2981],"predicate":"section_title","subject":"e264","type":"edge","value":"Two days of seniority, a forgotten sword and a first supper"}
+{"lines":[1718,1718],"reason":"changed","target":"s11_064","type":"end"}
+{"id":"s12_055","layer":"narrator","lines":[1718,1718],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
+{"lines":[1718,1718],"reason":"changed","target":"s11_065","type":"end"}
+{"id":"s12_056","layer":"narrator","lines":[1718,1718],"predicate":"setting","subject":"scene","type":"edge","value":"Interactive Mode · Paused late at night · Front gate of the Mist Hashira’s residence · First day of Hashira Training"}
+{"lines":[1718,1718],"reason":"changed","target":"s11_066","type":"end"}
+{"id":"s12_057","layer":"narrator","lines":[1718,1718],"predicate":"handoff","subject":"scene","type":"edge","value":"> “Big Brother, would you believe me if I told you this was the first time I've ever invited the other Hashira over for supper?”\n\n**Muichiro is looking up at Arie. The player answers next.** Shinobu and Gyomei have said good night and gone down the tree-lined path. The sound of the prayer beads has faded. The brothers are still at the gate."}
+{"lines":[1718,1718],"reason":"changed","target":"s11_067","type":"end"}
+{"id":"s12_058","layer":"narrator","lines":[1718,1718],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
+{"lines":[2981,3057],"reason":"changed","target":"s11_068","type":"end"}
+{"id":"s12_059","layer":"narrator","lines":[2981,3057],"object":"e264","predicate":"last_event","subject":"scene","type":"edge"}
+{"lines":[1718,1718],"reason":"changed","target":"s11_069","type":"end"}
+{"id":"s12_060","layer":"story","lines":[1718,1718],"object":"mist_home","predicate":"at","subject":"arie","type":"edge"}
+{"id":"s12_061","layer":"story","lines":[1834,1877],"object":"arie","predicate":"thanked","subject":"ds:nezuko","type":"edge"}
+{"id":"s12_062","layer":"story","lines":[2847,2921],"object":"ds:gyomei","predicate":"anticipated_action_of","subject":"arie","type":"edge"}
+{"basis":"Tried concealing the intended action and heard Arie name it.","holder":"ds:gyomei","id":"s12_063","layer":"pov","lines":[2847,2921],"predicate":"intent_sensing","stance":"knows","subject":"arie","type":"edge","value":"Identified even which hand he meant to use for the pat."}
+{"id":"s12_064","layer":"story","lines":[2924,2978],"object":"ds:muichiro","predicate":"offered_joint_practice_with","subject":"ds:gyomei","type":"edge"}
+{"id":"s12_065","layer":"story","lines":[2981,3057],"predicate":"first_supper","subject":"ds:muichiro","type":"edge","value":"Said this was the first time he had invited other Hashira over for supper."}

@@ -1,64 +1,64 @@
-{"lines":[3388,3390],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_01_to_06.md","project":"DMS - Arie","run":"main","save":4,"type":"save","v":1}
-{"aliases":["2.59"],"id":"e059","kind":"event","lines":[3439,3439],"name":"§2.59","type":"node"}
-{"id":"seq_59","layer":"story","lines":[3439,3449],"object":"e058","predicate":"follows","subject":"e059","type":"edge"}
-{"id":"title_59","layer":"narrator","lines":[3439,3439],"predicate":"section_title","subject":"e059","type":"edge","value":"Breakfast continues"}
-{"aliases":["2.60"],"id":"e060","kind":"event","lines":[3451,3451],"name":"§2.60","type":"node"}
-{"id":"seq_60","layer":"story","lines":[3451,3465],"object":"e059","predicate":"follows","subject":"e060","type":"edge"}
-{"id":"title_60","layer":"narrator","lines":[3451,3451],"predicate":"section_title","subject":"e060","type":"edge","value":"Chopsticks and a sleeve in the soup"}
-{"aliases":["2.61"],"id":"e061","kind":"event","lines":[3467,3467],"name":"§2.61","type":"node"}
-{"id":"seq_61","layer":"story","lines":[3467,3475],"object":"e060","predicate":"follows","subject":"e061","type":"edge"}
-{"id":"title_61","layer":"narrator","lines":[3467,3467],"predicate":"section_title","subject":"e061","type":"edge","value":"A question about Nichirin"}
-{"aliases":["2.62"],"id":"e062","kind":"event","lines":[3477,3477],"name":"§2.62","type":"node"}
-{"id":"seq_62","layer":"story","lines":[3477,3489],"object":"e061","predicate":"follows","subject":"e062","type":"edge"}
-{"id":"title_62","layer":"narrator","lines":[3477,3477],"predicate":"section_title","subject":"e062","type":"edge","value":"The pirate, the copy and the original"}
-{"aliases":["2.63"],"id":"e063","kind":"event","lines":[3491,3491],"name":"§2.63","type":"node"}
-{"id":"seq_63","layer":"story","lines":[3491,3497],"object":"e062","predicate":"follows","subject":"e063","type":"edge"}
-{"id":"title_63","layer":"narrator","lines":[3491,3491],"predicate":"section_title","subject":"e063","type":"edge","value":"Why he left the sword on his back"}
-{"aliases":["2.64"],"id":"e064","kind":"event","lines":[3499,3499],"name":"§2.64","type":"node"}
-{"id":"seq_64","layer":"story","lines":[3499,3511],"object":"e063","predicate":"follows","subject":"e064","type":"edge"}
-{"id":"title_64","layer":"narrator","lines":[3499,3499],"predicate":"section_title","subject":"e064","type":"edge","value":"Can anyone learn Haki?"}
-{"id":"index_64_haki","layer":"narrator","lines":[3499,3499],"object":"op:haki","predicate":"title_mentions","subject":"e064","type":"edge"}
-{"aliases":["2.65"],"id":"e065","kind":"event","lines":[3513,3513],"name":"§2.65","type":"node"}
-{"id":"seq_65","layer":"story","lines":[3513,3521],"object":"e064","predicate":"follows","subject":"e065","type":"edge"}
-{"id":"title_65","layer":"narrator","lines":[3513,3513],"predicate":"section_title","subject":"e065","type":"edge","value":"The unfinished sentence"}
-{"aliases":["2.66"],"id":"e066","kind":"event","lines":[3523,3523],"name":"§2.66","type":"node"}
-{"id":"seq_66","layer":"story","lines":[3523,3535],"object":"e065","predicate":"follows","subject":"e066","type":"edge"}
-{"id":"title_66","layer":"narrator","lines":[3523,3523],"predicate":"section_title","subject":"e066","type":"edge","value":"“Now that?” and a missing introduction"}
-{"aliases":["2.67"],"id":"e067","kind":"event","lines":[3537,3537],"name":"§2.67","type":"node"}
-{"id":"seq_67","layer":"story","lines":[3537,3543],"object":"e066","predicate":"follows","subject":"e067","type":"edge"}
-{"id":"title_67","layer":"narrator","lines":[3537,3537],"predicate":"section_title","subject":"e067","type":"edge","value":"The visit while Muichiro slept"}
-{"id":"index_67_muichiro","layer":"narrator","lines":[3537,3537],"object":"ds:muichiro","predicate":"title_mentions","subject":"e067","type":"edge"}
-{"aliases":["2.68"],"id":"e068","kind":"event","lines":[3545,3545],"name":"§2.68","type":"node"}
-{"id":"seq_68","layer":"story","lines":[3545,3559],"object":"e067","predicate":"follows","subject":"e068","type":"edge"}
-{"id":"title_68","layer":"narrator","lines":[3545,3545],"predicate":"section_title","subject":"e068","type":"edge","value":"The name the Kakushi still needed"}
-{"aliases":["2.69"],"id":"e069","kind":"event","lines":[3561,3561],"name":"§2.69","type":"node"}
-{"id":"seq_69","layer":"story","lines":[3561,3567],"object":"e068","predicate":"follows","subject":"e069","type":"edge"}
-{"id":"title_69","layer":"narrator","lines":[3561,3561],"predicate":"section_title","subject":"e069","type":"edge","value":"The third pass"}
-{"aliases":["2.70"],"id":"e070","kind":"event","lines":[3569,3569],"name":"§2.70","type":"node"}
-{"id":"seq_70","layer":"story","lines":[3569,3575],"object":"e069","predicate":"follows","subject":"e070","type":"edge"}
-{"id":"title_70","layer":"narrator","lines":[3569,3569],"predicate":"section_title","subject":"e070","type":"edge","value":"The girl’s question and the hot springs"}
-{"aliases":["2.71"],"id":"e071","kind":"event","lines":[3577,3577],"name":"§2.71","type":"node"}
-{"id":"seq_71","layer":"story","lines":[3577,3579],"object":"e070","predicate":"follows","subject":"e071","type":"edge"}
-{"id":"title_71","layer":"narrator","lines":[3577,3577],"predicate":"section_title","subject":"e071","type":"edge","value":"The following morning"}
-{"aliases":["2.72"],"id":"e072","kind":"event","lines":[3583,3583],"name":"§2.72","type":"node"}
-{"id":"seq_72","layer":"story","lines":[3583,3597],"object":"e071","predicate":"follows","subject":"e072","type":"edge"}
-{"id":"title_72","layer":"narrator","lines":[3583,3583],"predicate":"section_title","subject":"e072","type":"edge","value":"The second morning after the attack"}
-{"lines":[3390,3390],"reason":"changed","target":"s03_060","type":"end"}
-{"id":"s04_031","layer":"narrator","lines":[3390,3390],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
-{"lines":[3390,3390],"reason":"changed","target":"s03_061","type":"end"}
-{"id":"s04_032","layer":"narrator","lines":[3390,3390],"predicate":"setting","subject":"scene","type":"edge","value":"Swordsmith Village · Second morning after the attack · Interactive Mode · Paused"}
-{"lines":[3392,3394],"reason":"changed","target":"s03_062","type":"end"}
-{"extract":true,"id":"s04_033","layer":"narrator","lines":[3392,3394],"predicate":"handoff","subject":"scene","type":"edge"}
-{"lines":[3390,3394],"reason":"changed","target":"s03_063","type":"end"}
-{"id":"s04_034","layer":"narrator","lines":[3390,3394],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
-{"lines":[3583,3597],"reason":"changed","target":"s03_064","type":"end"}
-{"id":"s04_035","layer":"narrator","lines":[3583,3597],"object":"e072","predicate":"last_event","subject":"scene","type":"edge"}
-{"lines":[3390,3394],"reason":"changed","target":"s03_065","type":"end"}
-{"id":"s04_036","layer":"story","lines":[3390,3394],"object":"ds:swordsmith_village","predicate":"at","subject":"arie","type":"edge"}
-{"id":"s04_037","layer":"story","lines":[3477,3489],"predicate":"obtained_black_sword","subject":"arie","type":"edge","value":"Took it by force from a pirate. The copier and original wielder were different people."}
-{"basis":"Listened to Arie answer the smiths at breakfast.","holder":"ds:mitsuri","id":"s04_038","layer":"pov","lines":[3477,3489],"predicate":"origin_account","stance":"knows","subject":"black_copy","type":"edge","value":"The weapon was a copy."}
-{"id":"s04_039","layer":"story","lines":[3561,3567],"predicate":"navigation_incident","subject":"arie","type":"edge","value":"Lost his way inside the village during a stroll."}
-{"lines":[3392,3392],"reason":"resolved","target":"s03_071","type":"end"}
-{"lines":[3577,3597],"reason":"changed","target":"s01_050","type":"end"}
-{"id":"s04_040","layer":"story","lines":[3577,3597],"predicate":"condition_record","subject":"ds:muichiro","type":"edge","value":"Awake and improving on the second morning."}
-{"basis":"Saw him at the open door.","holder":"ds:muichiro","id":"s04_041","layer":"pov","lines":[3392,3392],"predicate":"returned_as_promised","stance":"knows","subject":"arie","type":"edge","value":"Arie stayed until he woke."}
+{"lines":[1264,1277],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_01_to_10.md","project":"DMS - Arie","run":"main","save":4,"type":"save","v":1}
+{"aliases":["2.59"],"id":"e059","kind":"event","lines":[1284,1284],"name":"§2.59","type":"node"}
+{"id":"seq_59","layer":"story","lines":[1349,1362],"object":"e058","predicate":"follows","subject":"e059","type":"edge"}
+{"id":"title_59","layer":"narrator","lines":[1284,1284],"predicate":"section_title","subject":"e059","type":"edge","value":"Breakfast continues"}
+{"aliases":["2.60"],"id":"e060","kind":"event","lines":[1289,1289],"name":"§2.60","type":"node"}
+{"id":"seq_60","layer":"story","lines":[1363,1379],"object":"e059","predicate":"follows","subject":"e060","type":"edge"}
+{"id":"title_60","layer":"narrator","lines":[1289,1289],"predicate":"section_title","subject":"e060","type":"edge","value":"Chopsticks and a sleeve in the soup"}
+{"aliases":["2.61"],"id":"e061","kind":"event","lines":[1294,1294],"name":"§2.61","type":"node"}
+{"id":"seq_61","layer":"story","lines":[1380,1397],"object":"e060","predicate":"follows","subject":"e061","type":"edge"}
+{"id":"title_61","layer":"narrator","lines":[1294,1294],"predicate":"section_title","subject":"e061","type":"edge","value":"A question about Nichirin"}
+{"aliases":["2.62"],"id":"e062","kind":"event","lines":[1299,1299],"name":"§2.62","type":"node"}
+{"id":"seq_62","layer":"story","lines":[1398,1418],"object":"e061","predicate":"follows","subject":"e062","type":"edge"}
+{"id":"title_62","layer":"narrator","lines":[1299,1299],"predicate":"section_title","subject":"e062","type":"edge","value":"The pirate, the copy and the original"}
+{"aliases":["2.63"],"id":"e063","kind":"event","lines":[1304,1304],"name":"§2.63","type":"node"}
+{"id":"seq_63","layer":"story","lines":[1419,1431],"object":"e062","predicate":"follows","subject":"e063","type":"edge"}
+{"id":"title_63","layer":"narrator","lines":[1304,1304],"predicate":"section_title","subject":"e063","type":"edge","value":"Why he left the sword on his back"}
+{"aliases":["2.64"],"id":"e064","kind":"event","lines":[1309,1309],"name":"§2.64","type":"node"}
+{"id":"seq_64","layer":"story","lines":[1432,1461],"object":"e063","predicate":"follows","subject":"e064","type":"edge"}
+{"id":"title_64","layer":"narrator","lines":[1309,1309],"predicate":"section_title","subject":"e064","type":"edge","value":"Can anyone learn Haki?"}
+{"id":"index_64_haki","layer":"narrator","lines":[1309,1309],"object":"op:haki","predicate":"title_mentions","subject":"e064","type":"edge"}
+{"aliases":["2.65"],"id":"e065","kind":"event","lines":[1314,1314],"name":"§2.65","type":"node"}
+{"id":"seq_65","layer":"story","lines":[1462,1485],"object":"e064","predicate":"follows","subject":"e065","type":"edge"}
+{"id":"title_65","layer":"narrator","lines":[1314,1314],"predicate":"section_title","subject":"e065","type":"edge","value":"The unfinished sentence"}
+{"aliases":["2.66"],"id":"e066","kind":"event","lines":[1319,1319],"name":"§2.66","type":"node"}
+{"id":"seq_66","layer":"story","lines":[1486,1502],"object":"e065","predicate":"follows","subject":"e066","type":"edge"}
+{"id":"title_66","layer":"narrator","lines":[1319,1319],"predicate":"section_title","subject":"e066","type":"edge","value":"“Now that?” and a missing introduction"}
+{"aliases":["2.67"],"id":"e067","kind":"event","lines":[1324,1324],"name":"§2.67","type":"node"}
+{"id":"seq_67","layer":"story","lines":[1503,1515],"object":"e066","predicate":"follows","subject":"e067","type":"edge"}
+{"id":"title_67","layer":"narrator","lines":[1324,1324],"predicate":"section_title","subject":"e067","type":"edge","value":"The visit while Muichiro slept"}
+{"id":"index_67_muichiro","layer":"narrator","lines":[1324,1324],"object":"ds:muichiro","predicate":"title_mentions","subject":"e067","type":"edge"}
+{"aliases":["2.68"],"id":"e068","kind":"event","lines":[1329,1329],"name":"§2.68","type":"node"}
+{"id":"seq_68","layer":"story","lines":[1516,1536],"object":"e067","predicate":"follows","subject":"e068","type":"edge"}
+{"id":"title_68","layer":"narrator","lines":[1329,1329],"predicate":"section_title","subject":"e068","type":"edge","value":"The name the Kakushi still needed"}
+{"aliases":["2.69"],"id":"e069","kind":"event","lines":[1334,1334],"name":"§2.69","type":"node"}
+{"id":"seq_69","layer":"story","lines":[1537,1561],"object":"e068","predicate":"follows","subject":"e069","type":"edge"}
+{"id":"title_69","layer":"narrator","lines":[1334,1334],"predicate":"section_title","subject":"e069","type":"edge","value":"The third pass"}
+{"aliases":["2.70"],"id":"e070","kind":"event","lines":[1339,1339],"name":"§2.70","type":"node"}
+{"id":"seq_70","layer":"story","lines":[1562,1606],"object":"e069","predicate":"follows","subject":"e070","type":"edge"}
+{"id":"title_70","layer":"narrator","lines":[1339,1339],"predicate":"section_title","subject":"e070","type":"edge","value":"The girl’s question and the hot springs"}
+{"aliases":["2.71"],"id":"e071","kind":"event","lines":[1568,1568],"name":"§2.71","type":"node"}
+{"id":"seq_71","layer":"story","lines":[1607,1617],"object":"e070","predicate":"follows","subject":"e071","type":"edge"}
+{"id":"title_71","layer":"narrator","lines":[1568,1568],"predicate":"section_title","subject":"e071","type":"edge","value":"The following morning"}
+{"aliases":["2.72"],"id":"e072","kind":"event","lines":[1573,1573],"name":"§2.72","type":"node"}
+{"id":"seq_72","layer":"story","lines":[1618,1634],"object":"e071","predicate":"follows","subject":"e072","type":"edge"}
+{"id":"title_72","layer":"narrator","lines":[1573,1573],"predicate":"section_title","subject":"e072","type":"edge","value":"The second morning after the attack"}
+{"lines":[1271,1271],"reason":"changed","target":"s03_060","type":"end"}
+{"id":"s04_031","layer":"narrator","lines":[1271,1271],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
+{"lines":[1271,1271],"reason":"changed","target":"s03_061","type":"end"}
+{"id":"s04_032","layer":"narrator","lines":[1271,1271],"predicate":"setting","subject":"scene","type":"edge","value":"Swordsmith Village · Second morning after the attack · Interactive Mode · Paused"}
+{"lines":[1273,1275],"reason":"changed","target":"s03_062","type":"end"}
+{"extract":true,"id":"s04_033","layer":"narrator","lines":[1273,1275],"predicate":"handoff","subject":"scene","type":"edge"}
+{"lines":[1271,1275],"reason":"changed","target":"s03_063","type":"end"}
+{"id":"s04_034","layer":"narrator","lines":[1271,1275],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
+{"lines":[1618,1634],"reason":"changed","target":"s03_064","type":"end"}
+{"id":"s04_035","layer":"narrator","lines":[1618,1634],"object":"e072","predicate":"last_event","subject":"scene","type":"edge"}
+{"lines":[1271,1275],"reason":"changed","target":"s03_065","type":"end"}
+{"id":"s04_036","layer":"story","lines":[1271,1275],"object":"ds:swordsmith_village","predicate":"at","subject":"arie","type":"edge"}
+{"id":"s04_037","layer":"story","lines":[1398,1418],"predicate":"obtained_black_sword","subject":"arie","type":"edge","value":"Took it by force from a pirate. The copier and original wielder were different people."}
+{"basis":"Listened to Arie answer the smiths at breakfast.","holder":"ds:mitsuri","id":"s04_038","layer":"pov","lines":[1398,1418],"predicate":"origin_account","stance":"knows","subject":"black_copy","type":"edge","value":"The weapon was a copy."}
+{"id":"s04_039","layer":"story","lines":[1537,1561],"predicate":"navigation_incident","subject":"arie","type":"edge","value":"Lost his way inside the village during a stroll."}
+{"lines":[1273,1273],"reason":"resolved","target":"s03_071","type":"end"}
+{"lines":[1607,1634],"reason":"changed","target":"s01_050","type":"end"}
+{"id":"s04_040","layer":"story","lines":[1607,1634],"predicate":"condition_record","subject":"ds:muichiro","type":"edge","value":"Awake and improving on the second morning."}
+{"basis":"Saw him at the open door.","holder":"ds:muichiro","id":"s04_041","layer":"pov","lines":[1273,1273],"predicate":"returned_as_promised","stance":"knows","subject":"arie","type":"edge","value":"Arie stayed until he woke."}
