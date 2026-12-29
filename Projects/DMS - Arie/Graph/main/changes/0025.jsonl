@@ -1,87 +1,87 @@
-{"lines":[25639,25641],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","project":"DMS - Arie","run":"main","save":25,"type":"save","v":1}
-{"id":"survey","kind":"place","lines":[25641,25641],"name":"Uninhabited survey island","type":"node"}
-{"id":"warship","kind":"ship","lines":[25654,25654],"name":"Garp’s dog-prowed warship","type":"node"}
-{"aliases":["2.499"],"id":"e499","kind":"event","lines":[25704,25704],"name":"§2.499","type":"node"}
-{"id":"seq_499","layer":"story","lines":[25704,25710],"object":"e498","predicate":"follows","subject":"e499","type":"edge"}
-{"id":"title_499","layer":"narrator","lines":[25704,25704],"predicate":"section_title","subject":"e499","type":"edge","value":"What Garp had left out"}
-{"id":"index_499_garp","layer":"narrator","lines":[25704,25704],"object":"op:garp","predicate":"title_mentions","subject":"e499","type":"edge"}
-{"aliases":["2.500"],"id":"e500","kind":"event","lines":[25714,25714],"name":"§2.500","type":"node"}
-{"id":"seq_500","layer":"story","lines":[25714,25720],"object":"e499","predicate":"follows","subject":"e500","type":"edge"}
-{"id":"title_500","layer":"narrator","lines":[25714,25714],"predicate":"section_title","subject":"e500","type":"edge","value":"The child gets the first answer"}
-{"aliases":["2.501"],"id":"e501","kind":"event","lines":[25724,25724],"name":"§2.501","type":"node"}
-{"id":"seq_501","layer":"story","lines":[25724,25732],"object":"e500","predicate":"follows","subject":"e501","type":"edge"}
-{"id":"title_501","layer":"narrator","lines":[25724,25724],"predicate":"section_title","subject":"e501","type":"edge","value":"Who may be challenged"}
-{"aliases":["2.502"],"id":"e502","kind":"event","lines":[25736,25736],"name":"§2.502","type":"node"}
-{"id":"seq_502","layer":"story","lines":[25736,25742],"object":"e501","predicate":"follows","subject":"e502","type":"edge"}
-{"id":"title_502","layer":"narrator","lines":[25736,25736],"predicate":"section_title","subject":"e502","type":"edge","value":"The interview ends with an insult Garp enjoys"}
-{"id":"index_502_garp","layer":"narrator","lines":[25736,25736],"object":"op:garp","predicate":"title_mentions","subject":"e502","type":"edge"}
-{"aliases":["2.503"],"id":"e503","kind":"event","lines":[25746,25746],"name":"§2.503","type":"node"}
-{"id":"seq_503","layer":"story","lines":[25746,25818],"object":"e502","predicate":"follows","subject":"e503","type":"edge"}
-{"id":"title_503","layer":"narrator","lines":[25746,25746],"predicate":"section_title","subject":"e503","type":"edge","value":"Out into the corridor, then back a few minutes"}
-{"aliases":["2.504"],"id":"e504","kind":"event","lines":[25822,25822],"name":"§2.504","type":"node"}
-{"id":"seq_504","layer":"story","lines":[25822,25826],"object":"e503","predicate":"follows","subject":"e504","type":"edge"}
-{"id":"title_504","layer":"narrator","lines":[25822,25822],"predicate":"section_title","subject":"e504","type":"edge","value":"Two brothers, one first impression"}
-{"aliases":["2.505"],"id":"e505","kind":"event","lines":[25830,25830],"name":"§2.505","type":"node"}
-{"id":"seq_505","layer":"story","lines":[25830,25832],"object":"e504","predicate":"follows","subject":"e505","type":"edge"}
-{"id":"title_505","layer":"narrator","lines":[25830,25830],"predicate":"section_title","subject":"e505","type":"edge","value":"How far inland?"}
-{"aliases":["2.506"],"id":"e506","kind":"event","lines":[25836,25836],"name":"§2.506","type":"node"}
-{"id":"seq_506","layer":"story","lines":[25836,25840],"object":"e505","predicate":"follows","subject":"e506","type":"edge"}
-{"id":"title_506","layer":"narrator","lines":[25836,25836],"predicate":"section_title","subject":"e506","type":"edge","value":"Through the gates"}
-{"aliases":["2.507"],"id":"e507","kind":"event","lines":[25844,25844],"name":"§2.507","type":"node"}
-{"id":"seq_507","layer":"story","lines":[25844,25850],"object":"e506","predicate":"follows","subject":"e507","type":"edge"}
-{"id":"title_507","layer":"narrator","lines":[25844,25844],"predicate":"section_title","subject":"e507","type":"edge","value":"Who would answer for the warship"}
-{"aliases":["2.508"],"id":"e508","kind":"event","lines":[25854,25854],"name":"§2.508","type":"node"}
-{"id":"seq_508","layer":"story","lines":[25854,25858],"object":"e507","predicate":"follows","subject":"e508","type":"edge"}
-{"id":"title_508","layer":"narrator","lines":[25854,25854],"predicate":"section_title","subject":"e508","type":"edge","value":"A rank high enough to give the order"}
-{"aliases":["2.509"],"id":"e509","kind":"event","lines":[25862,25862],"name":"§2.509","type":"node"}
-{"id":"seq_509","layer":"story","lines":[25862,25868],"object":"e508","predicate":"follows","subject":"e509","type":"edge"}
-{"id":"title_509","layer":"narrator","lines":[25862,25862],"predicate":"section_title","subject":"e509","type":"edge","value":"Which harbor?"}
-{"aliases":["2.510"],"id":"e510","kind":"event","lines":[25872,25872],"name":"§2.510","type":"node"}
-{"id":"seq_510","layer":"story","lines":[25872,25880],"object":"e509","predicate":"follows","subject":"e510","type":"edge"}
-{"id":"title_510","layer":"narrator","lines":[25872,25872],"predicate":"section_title","subject":"e510","type":"edge","value":"The group chooses one ship"}
-{"aliases":["2.511"],"id":"e511","kind":"event","lines":[25884,25884],"name":"§2.511","type":"node"}
-{"id":"seq_511","layer":"story","lines":[25884,25888],"object":"e510","predicate":"follows","subject":"e511","type":"edge"}
-{"id":"title_511","layer":"narrator","lines":[25884,25884],"predicate":"section_title","subject":"e511","type":"edge","value":"Garp inspects Tecchin's work"}
-{"id":"index_511_garp","layer":"narrator","lines":[25884,25884],"object":"op:garp","predicate":"title_mentions","subject":"e511","type":"edge"}
-{"aliases":["2.512"],"id":"e512","kind":"event","lines":[25892,25892],"name":"§2.512","type":"node"}
-{"id":"seq_512","layer":"story","lines":[25892,25896],"object":"e511","predicate":"follows","subject":"e512","type":"edge"}
-{"id":"title_512","layer":"narrator","lines":[25892,25892],"predicate":"section_title","subject":"e512","type":"edge","value":"The chief's part in the fable"}
-{"aliases":["2.513"],"id":"e513","kind":"event","lines":[25900,25900],"name":"§2.513","type":"node"}
-{"id":"seq_513","layer":"story","lines":[25900,25906],"object":"e512","predicate":"follows","subject":"e513","type":"edge"}
-{"id":"title_513","layer":"narrator","lines":[25900,25900],"predicate":"section_title","subject":"e513","type":"edge","value":"A golden goose aboard"}
-{"aliases":["2.514"],"id":"e514","kind":"event","lines":[25910,25910],"name":"§2.514","type":"node"}
-{"id":"seq_514","layer":"story","lines":[25910,25916],"object":"e513","predicate":"follows","subject":"e514","type":"edge"}
-{"id":"title_514","layer":"narrator","lines":[25910,25910],"predicate":"section_title","subject":"e514","type":"edge","value":"The point at which they stop"}
-{"aliases":["2.515"],"id":"e515","kind":"event","lines":[25920,25920],"name":"§2.515","type":"node"}
-{"id":"seq_515","layer":"story","lines":[25920,25926],"object":"e514","predicate":"follows","subject":"e515","type":"edge"}
-{"id":"title_515","layer":"narrator","lines":[25920,25920],"predicate":"section_title","subject":"e515","type":"edge","value":"The promise to defend"}
-{"aliases":["2.516"],"id":"e516","kind":"event","lines":[25930,25930],"name":"§2.516","type":"node"}
-{"id":"seq_516","layer":"story","lines":[25930,25942],"object":"e515","predicate":"follows","subject":"e516","type":"edge"}
-{"id":"title_516","layer":"narrator","lines":[25930,25930],"predicate":"section_title","subject":"e516","type":"edge","value":"The island and the invitation"}
-{"lines":[25641,25641],"reason":"changed","target":"s24_036","type":"end"}
-{"id":"s25_040","layer":"narrator","lines":[25641,25641],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
-{"lines":[25641,25641],"reason":"changed","target":"s24_037","type":"end"}
-{"id":"s25_041","layer":"narrator","lines":[25641,25641],"predicate":"setting","subject":"scene","type":"edge","value":"Paused in Interactive Mode · Day 74 of the Egghead stay · Uninhabited survey island · Arie’s turn"}
-{"lines":[25643,25645],"reason":"changed","target":"s24_038","type":"end"}
-{"extract":true,"id":"s25_042","layer":"narrator","lines":[25643,25645],"predicate":"handoff","subject":"scene","type":"edge"}
-{"lines":[25641,25645],"reason":"changed","target":"s24_039","type":"end"}
-{"id":"s25_043","layer":"narrator","lines":[25641,25645],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
-{"lines":[25930,25942],"reason":"changed","target":"s24_040","type":"end"}
-{"id":"s25_044","layer":"narrator","lines":[25930,25942],"object":"e516","predicate":"last_event","subject":"scene","type":"edge"}
-{"lines":[25641,25645],"reason":"changed","target":"s24_041","type":"end"}
-{"id":"s25_045","layer":"story","lines":[25641,25645],"object":"survey","predicate":"at","subject":"arie","type":"edge"}
-{"lines":[25704,25720],"reason":"resolved","target":"s24_043","type":"end"}
-{"basis":"Heard Arie respond to his hypothetical example.","holder":"op:garp","id":"s25_046","layer":"pov","lines":[25704,25720],"predicate":"hypothetical_answer","stance":"knows","subject":"arie","type":"edge","value":"Would refuse an order contrary to the Marines’ purpose, allow a call to the girl’s father and investigate slavers."}
-{"id":"s25_047","layer":"story","lines":[25654,25654],"object":"warship","predicate":"traveled_to_survey_aboard","subject":"travelers","type":"edge"}
-{"id":"s25_048","layer":"story","lines":[25654,25654],"object":"op:garp","predicate":"commanded_by","subject":"warship","type":"edge"}
-{"id":"s25_049","layer":"story","lines":[25654,25654],"object":"survey","predicate":"at","subject":"warship","type":"edge"}
-{"id":"s25_050","layer":"story","lines":[25651,25651],"predicate":"observers","subject":"assessment","type":"edge","value":"On the western ridge."}
-{"id":"s25_051","layer":"story","lines":[25653,25653],"predicate":"spar_rules","subject":"assessment","type":"edge","value":"Either can stop. Stop if unable to defend. Break and move if spectators are at risk. No winner required."}
-{"id":"s25_052","layer":"story","lines":[25884,25888],"object":"odachi","predicate":"inspected","subject":"op:garp","type":"edge"}
-{"id":"s25_053","layer":"story","lines":[25930,25942],"predicate":"stage","subject":"assessment","type":"edge","value":"At the survey island. Challenge issued."}
-{"basis":"Helmeppo reviewed the message and Obanai's drawing and added Zenitsu's name.","holder":"op:helmeppo","id":"late_yellow","layer":"pov","lines":[25758,25758],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"rescue_inquiry","stance":"knows","subject":"ds:zenitsu","type":"edge","value":"The man pulled from the rubble had asked for a yellow-haired boy. Helmeppo understood that he meant Zenitsu."}
-{"basis":"Kanao asked him to stop moving his fingers and saw him carried away.","holder":"ds:kanao","id":"late_patient","layer":"pov","lines":[25774,25776],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"patient_memory","stance":"knows","subject":"ds:kanao","type":"edge","value":"Kanao's patient, distinct from the man under the wall, had a wound below his left elbow and a burn on the left of his neck. He kept asking if he would be able to grip things."}
-{"basis":"Kanao asked about the embroidery and recorded the detail after comparing recollections.","holder":"ds:kanao","id":"late_pouch","layer":"pov","lines":[25778,25778],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"patient_clue","stance":"believes","subject":"ds:tanjiro","type":"edge","value":"Tanjiro's description of a patient's red pouch, possibly embroidered with a white flower, matched Kanao's memory. They still lacked a name."}
-{"basis":"He examined the weapon himself. Muichiro and Mitsuri explained the joke after Arie named the fable.","holder":"op:garp","id":"late_blade","layer":"pov","lines":[26145,26145],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"inspection","stance":"knows","subject":"odachi","type":"edge","value":"Garp learned the white blade's heft and balance and the joke behind the goose ornament."}
-{"basis":"Koby described arriving on a ship people hoped to see.","holder":"ds:muichiro","id":"late_harbor","layer":"pov","lines":[26155,26155],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"appeal_of_service","stance":"thought","subject":"op:koby","type":"edge","value":"Being welcomed by people waiting for help appealed to Muichiro and recalled a grandmother who thought he was lost."}
-{"basis":"Garp's concern for the next person to receive an order prompted the memory.","holder":"ds:gyomei","id":"late_pupils","layer":"pov","lines":[26167,26167],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"prayer","stance":"thought","subject":"op:garp","type":"edge","value":"Gyomei silently prayed for Garp and his pupils, recalling his own fear for a student who found another way to fight."}
+{"lines":[6650,6663],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_30.md","project":"DMS - Arie","run":"main","save":25,"type":"save","v":1}
+{"id":"survey","kind":"place","lines":[6657,6657],"name":"Uninhabited survey island","type":"node"}
+{"id":"warship","kind":"ship","lines":[7135,7135],"name":"Garp’s dog-prowed warship","type":"node"}
+{"aliases":["2.499"],"id":"e499","kind":"event","lines":[6670,6670],"name":"§2.499","type":"node"}
+{"id":"seq_499","layer":"story","lines":[6670,6686],"object":"e498","predicate":"follows","subject":"e499","type":"edge"}
+{"id":"title_499","layer":"narrator","lines":[6670,6670],"predicate":"section_title","subject":"e499","type":"edge","value":"What Garp had left out"}
+{"id":"index_499_garp","layer":"narrator","lines":[6670,6670],"object":"op:garp","predicate":"title_mentions","subject":"e499","type":"edge"}
+{"aliases":["2.500"],"id":"e500","kind":"event","lines":[6689,6689],"name":"§2.500","type":"node"}
+{"id":"seq_500","layer":"story","lines":[6689,6704],"object":"e499","predicate":"follows","subject":"e500","type":"edge"}
+{"id":"title_500","layer":"narrator","lines":[6689,6689],"predicate":"section_title","subject":"e500","type":"edge","value":"The child gets the first answer"}
+{"aliases":["2.501"],"id":"e501","kind":"event","lines":[6707,6707],"name":"§2.501","type":"node"}
+{"id":"seq_501","layer":"story","lines":[6707,6724],"object":"e500","predicate":"follows","subject":"e501","type":"edge"}
+{"id":"title_501","layer":"narrator","lines":[6707,6707],"predicate":"section_title","subject":"e501","type":"edge","value":"Who may be challenged"}
+{"aliases":["2.502"],"id":"e502","kind":"event","lines":[6727,6727],"name":"§2.502","type":"node"}
+{"id":"seq_502","layer":"story","lines":[6727,6744],"object":"e501","predicate":"follows","subject":"e502","type":"edge"}
+{"id":"title_502","layer":"narrator","lines":[6727,6727],"predicate":"section_title","subject":"e502","type":"edge","value":"The interview ends with an insult Garp enjoys"}
+{"id":"index_502_garp","layer":"narrator","lines":[6727,6727],"object":"op:garp","predicate":"title_mentions","subject":"e502","type":"edge"}
+{"aliases":["2.503"],"id":"e503","kind":"event","lines":[6747,6747],"name":"§2.503","type":"node"}
+{"id":"seq_503","layer":"story","lines":[6747,6833],"object":"e502","predicate":"follows","subject":"e503","type":"edge"}
+{"id":"title_503","layer":"narrator","lines":[6747,6747],"predicate":"section_title","subject":"e503","type":"edge","value":"Out into the corridor, then back a few minutes"}
+{"aliases":["2.504"],"id":"e504","kind":"event","lines":[6836,6836],"name":"§2.504","type":"node"}
+{"id":"seq_504","layer":"story","lines":[6836,6849],"object":"e503","predicate":"follows","subject":"e504","type":"edge"}
+{"id":"title_504","layer":"narrator","lines":[6836,6836],"predicate":"section_title","subject":"e504","type":"edge","value":"Two brothers, one first impression"}
+{"aliases":["2.505"],"id":"e505","kind":"event","lines":[6852,6852],"name":"§2.505","type":"node"}
+{"id":"seq_505","layer":"story","lines":[6852,6863],"object":"e504","predicate":"follows","subject":"e505","type":"edge"}
+{"id":"title_505","layer":"narrator","lines":[6852,6852],"predicate":"section_title","subject":"e505","type":"edge","value":"How far inland?"}
+{"aliases":["2.506"],"id":"e506","kind":"event","lines":[6866,6866],"name":"§2.506","type":"node"}
+{"id":"seq_506","layer":"story","lines":[6866,6878],"object":"e505","predicate":"follows","subject":"e506","type":"edge"}
+{"id":"title_506","layer":"narrator","lines":[6866,6866],"predicate":"section_title","subject":"e506","type":"edge","value":"Through the gates"}
+{"aliases":["2.507"],"id":"e507","kind":"event","lines":[6881,6881],"name":"§2.507","type":"node"}
+{"id":"seq_507","layer":"story","lines":[6881,6895],"object":"e506","predicate":"follows","subject":"e507","type":"edge"}
+{"id":"title_507","layer":"narrator","lines":[6881,6881],"predicate":"section_title","subject":"e507","type":"edge","value":"Who would answer for the warship"}
+{"aliases":["2.508"],"id":"e508","kind":"event","lines":[6898,6898],"name":"§2.508","type":"node"}
+{"id":"seq_508","layer":"story","lines":[6898,6910],"object":"e507","predicate":"follows","subject":"e508","type":"edge"}
+{"id":"title_508","layer":"narrator","lines":[6898,6898],"predicate":"section_title","subject":"e508","type":"edge","value":"A rank high enough to give the order"}
+{"aliases":["2.509"],"id":"e509","kind":"event","lines":[6913,6913],"name":"§2.509","type":"node"}
+{"id":"seq_509","layer":"story","lines":[6913,6929],"object":"e508","predicate":"follows","subject":"e509","type":"edge"}
+{"id":"title_509","layer":"narrator","lines":[6913,6913],"predicate":"section_title","subject":"e509","type":"edge","value":"Which harbor?"}
+{"aliases":["2.510"],"id":"e510","kind":"event","lines":[6932,6932],"name":"§2.510","type":"node"}
+{"id":"seq_510","layer":"story","lines":[6932,6950],"object":"e509","predicate":"follows","subject":"e510","type":"edge"}
+{"id":"title_510","layer":"narrator","lines":[6932,6932],"predicate":"section_title","subject":"e510","type":"edge","value":"The group chooses one ship"}
+{"aliases":["2.511"],"id":"e511","kind":"event","lines":[6953,6953],"name":"§2.511","type":"node"}
+{"id":"seq_511","layer":"story","lines":[6953,6965],"object":"e510","predicate":"follows","subject":"e511","type":"edge"}
+{"id":"title_511","layer":"narrator","lines":[6953,6953],"predicate":"section_title","subject":"e511","type":"edge","value":"Garp inspects Tecchin's work"}
+{"id":"index_511_garp","layer":"narrator","lines":[6953,6953],"object":"op:garp","predicate":"title_mentions","subject":"e511","type":"edge"}
+{"aliases":["2.512"],"id":"e512","kind":"event","lines":[6968,6968],"name":"§2.512","type":"node"}
+{"id":"seq_512","layer":"story","lines":[6968,6981],"object":"e511","predicate":"follows","subject":"e512","type":"edge"}
+{"id":"title_512","layer":"narrator","lines":[6968,6968],"predicate":"section_title","subject":"e512","type":"edge","value":"The chief's part in the fable"}
+{"aliases":["2.513"],"id":"e513","kind":"event","lines":[6984,6984],"name":"§2.513","type":"node"}
+{"id":"seq_513","layer":"story","lines":[6984,6999],"object":"e512","predicate":"follows","subject":"e513","type":"edge"}
+{"id":"title_513","layer":"narrator","lines":[6984,6984],"predicate":"section_title","subject":"e513","type":"edge","value":"A golden goose aboard"}
+{"aliases":["2.514"],"id":"e514","kind":"event","lines":[7002,7002],"name":"§2.514","type":"node"}
+{"id":"seq_514","layer":"story","lines":[7002,7018],"object":"e513","predicate":"follows","subject":"e514","type":"edge"}
+{"id":"title_514","layer":"narrator","lines":[7002,7002],"predicate":"section_title","subject":"e514","type":"edge","value":"The point at which they stop"}
+{"aliases":["2.515"],"id":"e515","kind":"event","lines":[7021,7021],"name":"§2.515","type":"node"}
+{"id":"seq_515","layer":"story","lines":[7021,7037],"object":"e514","predicate":"follows","subject":"e515","type":"edge"}
+{"id":"title_515","layer":"narrator","lines":[7021,7021],"predicate":"section_title","subject":"e515","type":"edge","value":"The promise to defend"}
+{"aliases":["2.516"],"id":"e516","kind":"event","lines":[7040,7040],"name":"§2.516","type":"node"}
+{"id":"seq_516","layer":"story","lines":[7040,7128],"object":"e515","predicate":"follows","subject":"e516","type":"edge"}
+{"id":"title_516","layer":"narrator","lines":[7040,7040],"predicate":"section_title","subject":"e516","type":"edge","value":"The island and the invitation"}
+{"lines":[6657,6657],"reason":"changed","target":"s24_036","type":"end"}
+{"id":"s25_040","layer":"narrator","lines":[6657,6657],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
+{"lines":[6657,6657],"reason":"changed","target":"s24_037","type":"end"}
+{"id":"s25_041","layer":"narrator","lines":[6657,6657],"predicate":"setting","subject":"scene","type":"edge","value":"Paused in Interactive Mode · Day 74 of the Egghead stay · Uninhabited survey island · Arie’s turn"}
+{"lines":[6659,6661],"reason":"changed","target":"s24_038","type":"end"}
+{"extract":true,"id":"s25_042","layer":"narrator","lines":[6659,6661],"predicate":"handoff","subject":"scene","type":"edge"}
+{"lines":[6657,6661],"reason":"changed","target":"s24_039","type":"end"}
+{"id":"s25_043","layer":"narrator","lines":[6657,6661],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
+{"lines":[7040,7128],"reason":"changed","target":"s24_040","type":"end"}
+{"id":"s25_044","layer":"narrator","lines":[7040,7128],"object":"e516","predicate":"last_event","subject":"scene","type":"edge"}
+{"lines":[6657,6661],"reason":"changed","target":"s24_041","type":"end"}
+{"id":"s25_045","layer":"story","lines":[6657,6661],"object":"survey","predicate":"at","subject":"arie","type":"edge"}
+{"lines":[6670,6704],"reason":"resolved","target":"s24_043","type":"end"}
+{"basis":"Heard Arie respond to his hypothetical example.","holder":"op:garp","id":"s25_046","layer":"pov","lines":[6670,6704],"predicate":"hypothetical_answer","stance":"knows","subject":"arie","type":"edge","value":"Would refuse an order contrary to the Marines’ purpose, allow a call to the girl’s father and investigate slavers."}
+{"id":"s25_047","layer":"story","lines":[7135,7135],"object":"warship","predicate":"traveled_to_survey_aboard","subject":"travelers","type":"edge"}
+{"id":"s25_048","layer":"story","lines":[7135,7135],"object":"op:garp","predicate":"commanded_by","subject":"warship","type":"edge"}
+{"id":"s25_049","layer":"story","lines":[7135,7135],"object":"survey","predicate":"at","subject":"warship","type":"edge"}
+{"id":"s25_050","layer":"story","lines":[7135,7135],"predicate":"observers","subject":"assessment","type":"edge","value":"On the western ridge."}
+{"id":"s25_051","layer":"story","lines":[7136,7136],"predicate":"spar_rules","subject":"assessment","type":"edge","value":"Either can stop. Stop if unable to defend. Break and move if spectators are at risk. No winner required."}
+{"id":"s25_052","layer":"story","lines":[6953,6965],"object":"odachi","predicate":"inspected","subject":"op:garp","type":"edge"}
+{"id":"s25_053","layer":"story","lines":[7040,7128],"predicate":"stage","subject":"assessment","type":"edge","value":"At the survey island. Challenge issued."}
+{"basis":"Helmeppo reviewed the message and Obanai's drawing and added Zenitsu's name.","holder":"op:helmeppo","id":"late_yellow","layer":"pov","lines":[6773,6773],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_30.md","predicate":"rescue_inquiry","stance":"knows","subject":"ds:zenitsu","type":"edge","value":"The man pulled from the rubble had asked for a yellow-haired boy. Helmeppo understood that he meant Zenitsu."}
+{"basis":"Kanao asked him to stop moving his fingers and saw him carried away.","holder":"ds:kanao","id":"late_patient","layer":"pov","lines":[6789,6791],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_30.md","predicate":"patient_memory","stance":"knows","subject":"ds:kanao","type":"edge","value":"Kanao's patient, distinct from the man under the wall, had a wound below his left elbow and a burn on the left of his neck. He kept asking if he would be able to grip things."}
+{"basis":"Kanao asked about the embroidery and recorded the detail after comparing recollections.","holder":"ds:kanao","id":"late_pouch","layer":"pov","lines":[6793,6793],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_30.md","predicate":"patient_clue","stance":"believes","subject":"ds:tanjiro","type":"edge","value":"Tanjiro's description of a patient's red pouch, possibly embroidered with a white flower, matched Kanao's memory. They still lacked a name."}
+{"basis":"He examined the weapon himself. Muichiro and Mitsuri explained the joke after Arie named the fable.","holder":"op:garp","id":"late_blade","layer":"pov","lines":[7134,7134],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_30.md","predicate":"inspection","stance":"knows","subject":"odachi","type":"edge","value":"Garp learned the white blade's heft and balance and the joke behind the goose ornament."}
+{"basis":"Koby described arriving on a ship people hoped to see.","holder":"ds:muichiro","id":"late_harbor","layer":"pov","lines":[7133,7133],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_30.md","predicate":"appeal_of_service","stance":"thought","subject":"op:koby","type":"edge","value":"Being welcomed by people waiting for help appealed to Muichiro and recalled a grandmother who thought he was lost."}
+{"basis":"Garp's concern for the next person to receive an order prompted the memory.","holder":"ds:gyomei","id":"late_pupils","layer":"pov","lines":[7133,7133],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_30.md","predicate":"prayer","stance":"thought","subject":"op:garp","type":"edge","value":"Gyomei silently prayed for Garp and his pupils, recalling his own fear for a student who found another way to fight."}

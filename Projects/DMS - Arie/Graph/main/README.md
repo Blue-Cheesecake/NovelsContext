@@ -1,6 +1,6 @@
 # DMS - Arie story graph
 
-Project `DMS - Arie`, run `main`. [graph.jsonl](graph.jsonl) covers **Saves 1–30**. Read [Save 29](../../Saves/dms_arie_save_point_29.md) followed by the [Save 30 increment](../../Saves/dms_arie_save_point_30.md) and any later play or player corrections.
+Project `DMS - Arie`, run `main`. [graph.jsonl](graph.jsonl) covers **Saves 1–30**. Resume from the [SP30 handoff](../../Saves/dms_arie_save_points_21_to_30.md#sp30-stop) and [§2.587](../../Saves/dms_arie_save_points_21_to_30.md#e587), then apply any later increments, play and player corrections.
 
 **Interactive Mode · Egghead Day 75 · 07:10.** Muichiro has asked whether Arie has finished packing and offered to help carry his things to Garp’s ship. Arie has the next turn. He has taken the gifts for Koby and Helmeppo. Delivery is pending. The larger parcel beside him is for Arie himself.
 
@@ -58,7 +58,17 @@ A cutoff selects an author reference. It cannot establish who witnessed an event
 
 ## Source coverage
 
-The import follows the original save boundaries in [1–6](../../Saves/dms_arie_save_points_01_to_06.md), [7–12](../../Saves/dms_arie_save_points_07_to_12.md), [13–20](../../Saves/dms_arie_save_points_13_to_20.md) and [21–27](../../Saves/dms_arie_save_points_21_to_27.md), followed by [28](../../Saves/dms_arie_save_point_28.md) and [29](../../Saves/dms_arie_save_point_29.md). [Save 30](../../Saves/dms_arie_save_point_30.md) starts the incremental record immediately after §2.582. Its [reviewed changes](changes/0030.jsonl) add five exchanges, §2.583–§2.587. The [profile](../../dms_arie_ucc_appearance_and_profile_01.md) supplies identity and equipment details. The [crew reference](../../Saves/dms_arie_x_op_crew_01.md) fixes the departure roster and selected knowledge at 17. The blank project templates supply no facts.
+| Volume | Sections | Checkpoints |
+| --- | --- | --- |
+| [SP01–10](../../Saves/dms_arie_save_points_01_to_10.md) | §2.1–§2.211 | [01](../../Saves/dms_arie_save_points_01_to_10.md#sp01) · [02](../../Saves/dms_arie_save_points_01_to_10.md#sp02) · [03](../../Saves/dms_arie_save_points_01_to_10.md#sp03) · [04](../../Saves/dms_arie_save_points_01_to_10.md#sp04) · [05](../../Saves/dms_arie_save_points_01_to_10.md#sp05) · [06](../../Saves/dms_arie_save_points_01_to_10.md#sp06) · [07](../../Saves/dms_arie_save_points_01_to_10.md#sp07) · [08](../../Saves/dms_arie_save_points_01_to_10.md#sp08) · [09](../../Saves/dms_arie_save_points_01_to_10.md#sp09) · [10](../../Saves/dms_arie_save_points_01_to_10.md#sp10) |
+| [SP11–20](../../Saves/dms_arie_save_points_11_to_20.md) | §2.212–§2.429 | [11](../../Saves/dms_arie_save_points_11_to_20.md#sp11) · [12](../../Saves/dms_arie_save_points_11_to_20.md#sp12) · [13](../../Saves/dms_arie_save_points_11_to_20.md#sp13) · [14](../../Saves/dms_arie_save_points_11_to_20.md#sp14) · [15](../../Saves/dms_arie_save_points_11_to_20.md#sp15) · [16](../../Saves/dms_arie_save_points_11_to_20.md#sp16) · [17](../../Saves/dms_arie_save_points_11_to_20.md#sp17) · [18](../../Saves/dms_arie_save_points_11_to_20.md#sp18) · [19](../../Saves/dms_arie_save_points_11_to_20.md#sp19) · [20](../../Saves/dms_arie_save_points_11_to_20.md#sp20) |
+| [SP21–30](../../Saves/dms_arie_save_points_21_to_30.md) | §2.430–§2.587 | [21](../../Saves/dms_arie_save_points_21_to_30.md#sp21) · [22](../../Saves/dms_arie_save_points_21_to_30.md#sp22) · [23](../../Saves/dms_arie_save_points_21_to_30.md#sp23) · [24](../../Saves/dms_arie_save_points_21_to_30.md#sp24) · [25](../../Saves/dms_arie_save_points_21_to_30.md#sp25) · [26](../../Saves/dms_arie_save_points_21_to_30.md#sp26) · [27](../../Saves/dms_arie_save_points_21_to_30.md#sp27) · [28](../../Saves/dms_arie_save_points_21_to_30.md#sp28) · [29](../../Saves/dms_arie_save_points_21_to_30.md#sp29) · [30](../../Saves/dms_arie_save_points_21_to_30.md#sp30) |
+
+SP01 establishes the baseline. Reconstruct a stop by applying each checkpoint once through the selected save, including earlier volumes. An omission carries state forward. A missing checkpoint is a gap. Only the latest applicable handoff is current. Stop there for a historical query, even if later exchanges share the same file.
+
+Use the save number with `--at` for every view. Follow the returned path and inclusive lines to the source, including qualifications on joined passages. For example, compare [SP29 §2.582](../../Saves/dms_arie_save_points_21_to_30.md#e582) with [SP30 §2.583](../../Saves/dms_arie_save_points_21_to_30.md#e583) using the two parcel queries above. Acceptance and taking custody are first supported at SP30. The [reviewed changes](changes/0030.jsonl) cover five exchanges through §2.587. Earlier handoff quotations retain their original wording, including historical link text. Use the table above for current navigation. The [originals](../../Archive/PreIncremental/README.md) are for source recovery only.
+
+The [profile](../../dms_arie_ucc_appearance_and_profile_01.md) supplies identity and equipment details. The [crew reference](../../Saves/dms_arie_x_op_crew_01.md) fixes the departure roster and selected knowledge at 17. The blank project templates supply no facts.
 
 - `e001` through `e587` index the first occurrence of each numbered story section. The `follows` links give reading order, including flashbacks and parallel scenes. A link’s citation spans the passage. For example, `story --entity e583 --predicate follows` links Arie’s acceptance to Zenitsu’s request in `e582`.
 - `story --layer narrator --entity e587` retrieves the section heading and the link from the active scene. A heading mention alone establishes neither attendance nor knowledge.
@@ -67,7 +77,7 @@ The import follows the original save boundaries in [1–6](../../Saves/dms_arie_
 
 ## Add the next save
 
-Complete the Markdown first. Follow the [save workflow](../../../../Utilities/KnowledgeGraph/PROMPTS.md#after-each-save) and [JSONL specification](../../../../Utilities/KnowledgeGraph/SPEC.md). For Save 31, start after §2.587 and create `changes/0031.jsonl` with the new source path and save number. Reuse established IDs, end replaced states and record only newly supported claims. Keep the previous pins unless the story has crossed another approved boundary.
+Use the [incremental prompt](../../Utilities/dms_arie_incremental_save_point_prompt.md) and complete the Markdown first. From SP31 onward write one standalone increment per requested save until the next separately requested consolidation. Follow the [save workflow](../../../../Utilities/KnowledgeGraph/PROMPTS.md#after-each-save) and [JSONL specification](../../../../Utilities/KnowledgeGraph/SPEC.md). For Save 31, start after §2.587 and create `changes/0031.jsonl` with the new source path and save number. The next new exchange would be §2.588, with `e588` following `e587`. Reuse established IDs, end replaced states and record only newly supported claims. Keep the previous pins unless the story has crossed another approved boundary.
 
 ```sh
 python3 -B "$kg" update "$graph" "$dir/changes/0031.jsonl" --dry-run

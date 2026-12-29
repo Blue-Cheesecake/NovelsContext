@@ -1,102 +1,102 @@
-{"lines":[46037,46039],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","project":"DMS - Arie","run":"main","save":27,"type":"save","v":1}
-{"id":"cream_snail","kind":"item","lines":[46238,46242],"name":"Cream Den Den Mushi","type":"node"}
-{"id":"blue_snail","kind":"item","lines":[46238,46242],"name":"Light-blue Den Den Mushi","type":"node"}
-{"aliases":["2.525"],"id":"e525","kind":"event","lines":[46093,46093],"name":"§2.525","type":"node"}
-{"id":"seq_525","layer":"story","lines":[46093,46095],"object":"e524","predicate":"follows","subject":"e525","type":"edge"}
-{"id":"title_525","layer":"narrator","lines":[46093,46093],"predicate":"section_title","subject":"e525","type":"edge","value":"A short jump leaves Garp in reach"}
-{"id":"index_525_garp","layer":"narrator","lines":[46093,46093],"object":"op:garp","predicate":"title_mentions","subject":"e525","type":"edge"}
-{"aliases":["2.526"],"id":"e526","kind":"event","lines":[46099,46099],"name":"§2.526","type":"node"}
-{"id":"seq_526","layer":"story","lines":[46099,46101],"object":"e525","predicate":"follows","subject":"e526","type":"edge"}
-{"id":"title_526","layer":"narrator","lines":[46099,46099],"predicate":"section_title","subject":"e526","type":"edge","value":"Both shins take damage"}
-{"aliases":["2.527"],"id":"e527","kind":"event","lines":[46105,46105],"name":"§2.527","type":"node"}
-{"id":"seq_527","layer":"story","lines":[46105,46109],"object":"e526","predicate":"follows","subject":"e527","type":"edge"}
-{"id":"title_527","layer":"narrator","lines":[46105,46105],"predicate":"section_title","subject":"e527","type":"edge","value":"The wrong thing to admire"}
-{"aliases":["2.528"],"id":"e528","kind":"event","lines":[46113,46113],"name":"§2.528","type":"node"}
-{"id":"seq_528","layer":"story","lines":[46113,46127],"object":"e527","predicate":"follows","subject":"e528","type":"edge"}
-{"id":"title_528","layer":"narrator","lines":[46113,46113],"predicate":"section_title","subject":"e528","type":"edge","value":"One scabbard and four teachers"}
-{"aliases":["2.529"],"id":"e529","kind":"event","lines":[46131,46131],"name":"§2.529","type":"node"}
-{"id":"seq_529","layer":"story","lines":[46131,46135],"object":"e528","predicate":"follows","subject":"e529","type":"edge"}
-{"id":"title_529","layer":"narrator","lines":[46131,46131],"predicate":"section_title","subject":"e529","type":"edge","value":"The blade and scabbard change places"}
-{"aliases":["2.530"],"id":"e530","kind":"event","lines":[46139,46139],"name":"§2.530","type":"node"}
-{"id":"seq_530","layer":"story","lines":[46139,46145],"object":"e529","predicate":"follows","subject":"e530","type":"edge"}
-{"id":"title_530","layer":"narrator","lines":[46139,46139],"predicate":"section_title","subject":"e530","type":"edge","value":"“Arie's Style ...” / “Divine Departure”"}
-{"id":"index_530_arie","layer":"narrator","lines":[46139,46139],"object":"arie","predicate":"title_mentions","subject":"e530","type":"edge"}
-{"aliases":["2.531"],"id":"e531","kind":"event","lines":[46149,46149],"name":"§2.531","type":"node"}
-{"id":"seq_531","layer":"story","lines":[46149,46151],"object":"e530","predicate":"follows","subject":"e531","type":"edge"}
-{"id":"title_531","layer":"narrator","lines":[46149,46149],"predicate":"section_title","subject":"e531","type":"edge","value":"A story on Sabaody"}
-{"id":"index_531_sabaody","layer":"narrator","lines":[46149,46149],"object":"op:sabaody","predicate":"title_mentions","subject":"e531","type":"edge"}
-{"aliases":["2.532"],"id":"e532","kind":"event","lines":[46155,46155],"name":"§2.532","type":"node"}
-{"id":"seq_532","layer":"story","lines":[46155,46184],"object":"e531","predicate":"follows","subject":"e532","type":"edge"}
-{"id":"title_532","layer":"narrator","lines":[46155,46155],"predicate":"section_title","subject":"e532","type":"edge","value":"The Dark King and the end of the assessment"}
-{"aliases":["2.533"],"id":"e533","kind":"event","lines":[46188,46188],"name":"§2.533","type":"node"}
-{"id":"seq_533","layer":"story","lines":[46188,46192],"object":"e532","predicate":"follows","subject":"e533","type":"edge"}
-{"id":"title_533","layer":"narrator","lines":[46188,46188],"predicate":"section_title","subject":"e533","type":"edge","value":"Two assessments on the western ridge"}
-{"aliases":["2.534"],"id":"e534","kind":"event","lines":[46196,46196],"name":"§2.534","type":"node"}
-{"id":"seq_534","layer":"story","lines":[46196,46198],"object":"e533","predicate":"follows","subject":"e534","type":"edge"}
-{"id":"title_534","layer":"narrator","lines":[46196,46196],"predicate":"section_title","subject":"e534","type":"edge","value":"The second offer of a massage"}
-{"aliases":["2.535"],"id":"e535","kind":"event","lines":[46202,46202],"name":"§2.535","type":"node"}
-{"id":"seq_535","layer":"story","lines":[46202,46216],"object":"e534","predicate":"follows","subject":"e535","type":"edge"}
-{"id":"title_535","layer":"narrator","lines":[46202,46202],"predicate":"section_title","subject":"e535","type":"edge","value":"Whose voyage?"}
-{"aliases":["2.536"],"id":"e536","kind":"event","lines":[46220,46220],"name":"§2.536","type":"node"}
-{"id":"seq_536","layer":"story","lines":[46220,46228],"object":"e535","predicate":"follows","subject":"e536","type":"edge"}
-{"id":"title_536","layer":"narrator","lines":[46220,46220],"predicate":"section_title","subject":"e536","type":"edge","value":"The part of the answer Muichiro had not expected"}
-{"id":"index_536_muichiro","layer":"narrator","lines":[46220,46220],"object":"ds:muichiro","predicate":"title_mentions","subject":"e536","type":"edge"}
-{"aliases":["2.537"],"id":"e537","kind":"event","lines":[46232,46232],"name":"§2.537","type":"node"}
-{"id":"seq_537","layer":"story","lines":[46232,46234],"object":"e536","predicate":"follows","subject":"e537","type":"edge"}
-{"id":"title_537","layer":"narrator","lines":[46232,46232],"predicate":"section_title","subject":"e537","type":"edge","value":"The promise and two taps"}
-{"aliases":["2.538"],"id":"e538","kind":"event","lines":[46238,46238],"name":"§2.538","type":"node"}
-{"id":"seq_538","layer":"story","lines":[46238,46242],"object":"e537","predicate":"follows","subject":"e538","type":"edge"}
-{"id":"title_538","layer":"narrator","lines":[46238,46238],"predicate":"section_title","subject":"e538","type":"edge","value":"Two civilian Den Den Mushi"}
-{"aliases":["2.539"],"id":"e539","kind":"event","lines":[46246,46246],"name":"§2.539","type":"node"}
-{"id":"seq_539","layer":"story","lines":[46246,46254],"object":"e538","predicate":"follows","subject":"e539","type":"edge"}
-{"id":"title_539","layer":"narrator","lines":[46246,46246],"predicate":"section_title","subject":"e539","type":"edge","value":"A working line, the next port and two boxes of choices"}
-{"lines":[46039,46039],"reason":"changed","target":"s26_019","type":"end"}
-{"id":"s27_035","layer":"narrator","lines":[46039,46039],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
-{"lines":[46039,46039],"reason":"changed","target":"s26_020","type":"end"}
-{"id":"s27_036","layer":"narrator","lines":[46039,46039],"predicate":"setting","subject":"scene","type":"edge","value":"Paused · Interactive Mode · Day 74 by the Egghead count · Garp’s warship, returning to Egghead · Arie’s turn"}
-{"lines":[46041,46045],"reason":"changed","target":"s26_021","type":"end"}
-{"extract":true,"id":"s27_037","layer":"narrator","lines":[46041,46045],"predicate":"handoff","subject":"scene","type":"edge"}
-{"lines":[46039,46045],"reason":"changed","target":"s26_022","type":"end"}
-{"id":"s27_038","layer":"narrator","lines":[46039,46045],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
-{"lines":[46246,46254],"reason":"changed","target":"s26_023","type":"end"}
-{"id":"s27_039","layer":"narrator","lines":[46246,46254],"object":"e539","predicate":"last_event","subject":"scene","type":"edge"}
-{"lines":[46039,46045],"reason":"changed","target":"s26_024","type":"end"}
-{"id":"s27_040","layer":"story","lines":[46039,46045],"object":"warship","predicate":"at","subject":"arie","type":"edge"}
-{"lines":[46051,46051],"reason":"changed","target":"s26_025","type":"end"}
-{"id":"s27_041","layer":"story","lines":[46051,46051],"predicate":"stage","subject":"assessment","type":"edge","value":"Garp stopped the spar with both able to continue. No winner declared."}
-{"lines":[46051,46051],"reason":"changed","target":"s19_056","type":"end"}
-{"id":"s27_042","layer":"story","lines":[46051,46051],"predicate":"marine_status","subject":"arie","type":"edge","value":"Civilian applicant. Garp promised a recommendation for Headquarters Vice Admiral."}
-{"lines":[46052,46052],"reason":"changed","target":"s25_049","type":"end"}
-{"id":"s27_043","layer":"story","lines":[46052,46052],"predicate":"at","subject":"warship","type":"edge","value":"Returning to Egghead."}
-{"id":"s27_044","layer":"story","lines":[46151,46157],"object":"op:rayleigh","predicate":"heard_technique_story_from","subject":"arie","type":"edge"}
-{"id":"s27_045","layer":"story","lines":[46139,46157],"predicate":"technique_origin","subject":"arie","type":"edge","value":"Developed his own version from a story while playing with Rayleigh on Sabaody."}
-{"id":"s27_046","layer":"story","lines":[46053,46053],"predicate":"visit_promise","subject":"arie","type":"edge","value":"Declined the proposed sightseeing trip. Will seek Muichiro out when free."}
-{"id":"s27_047","layer":"story","lines":[46053,46053],"object":"arie","predicate":"has_life_paper_of","subject":"ds:muichiro","type":"edge"}
-{"id":"s27_048","layer":"story","lines":[46053,46053],"object":"ds:muichiro","predicate":"has_life_paper_of","subject":"arie","type":"edge"}
-{"id":"s27_049","layer":"story","lines":[46054,46054],"predicate":"route_after_separation","subject":"travelers","type":"edge","value":"Next route and captain undecided."}
-{"id":"s27_050","layer":"story","lines":[46240,46240],"object":"cream_snail","predicate":"supplied","subject":"op:koby","type":"edge"}
-{"id":"s27_051","layer":"story","lines":[46242,46242],"object":"cream_snail","predicate":"holds","subject":"arie","type":"edge"}
-{"id":"s27_052","layer":"story","lines":[46238,46242],"object":"op:den_den_mushi","predicate":"instance_of","subject":"cream_snail","type":"edge"}
-{"id":"s27_053","layer":"story","lines":[46240,46240],"object":"blue_snail","predicate":"supplied","subject":"op:koby","type":"edge"}
-{"id":"s27_054","layer":"story","lines":[46242,46242],"object":"blue_snail","predicate":"holds","subject":"ds:muichiro","type":"edge"}
-{"id":"s27_055","layer":"story","lines":[46238,46242],"object":"op:den_den_mushi","predicate":"instance_of","subject":"blue_snail","type":"edge"}
-{"id":"s27_056","layer":"story","lines":[46246,46254],"object":"blue_snail","predicate":"tested_locally_with","subject":"cream_snail","type":"edge"}
-{"id":"s27_057","layer":"story","lines":[46525,46525],"object":"op:new_marineford","overrides":"op:marines.headquarters.marineford","predicate":"headquarters","subject":"op:marines","type":"edge"}
-{"id":"s27_058","layer":"story","lines":[46250,46250],"object":"op:new_marineford","predicate":"announced_destination","subject":"op:garp","type":"edge"}
-{"basis":"Mitsuri spotted it through the telescope, then pointed to her own mouth.","holder":"ds:mitsuri","id":"late_blood","layer":"pov","lines":[46190,46190],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"visible_injury","stance":"knows","subject":"arie","type":"edge","value":"Mitsuri saw blood at Arie's mouth after the spar and offered a cloth."}
-{"basis":"Muichiro answered Garp's question about the slow walk at the reunion.","holder":"op:garp","id":"late_mist","layer":"pov","lines":[46192,46192],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"mist_seventh","stance":"knows","subject":"ds:muichiro","type":"edge","value":"Muichiro identified Mist Seventh as his own creation."}
-{"basis":"He saw the black lightning and compared it with his own combat memories.","holder":"op:garp","id":"late_crescent","layer":"pov","lines":[46411,46411],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"crescent","stance":"knows","subject":"arie","type":"edge","value":"Garp recognized Haki infusion and saw that the crescent differed from attacks he remembered facing against Roger."}
-{"basis":"He combined his own observation with Garp's account afterward.","holder":"ds:muichiro","id":"late_wait","layer":"pov","lines":[46413,46413],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"final_pass","stance":"knows","subject":"arie","type":"edge","value":"Muichiro saw how waiting made the final pass work. Garp said he sensed Arie and still missed twice."}
-{"basis":"He watched the exchange after Muichiro asked for observations.","holder":"ds:inosuke","id":"late_recognition","layer":"pov","lines":[46421,46421],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"familiar_movement","stance":"knows","subject":"arie","type":"edge","value":"Inosuke recognized Muichiro's movement in Arie's sparring despite getting Muichiro's name wrong."}
-{"basis":"He compared the spar with his own lessons and kept his recollection to himself.","holder":"ds:giyu","id":"late_water","layer":"pov","lines":[46429,46429],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"water_transition","stance":"knows","subject":"arie","type":"edge","value":"Giyu recognized an improvement in Arie's Water transition."}
-{"basis":"Arie's request for Poses gave him the clue while he arranged supplies.","holder":"op:koby","id":"late_split","layer":"pov","lines":[46439,46439],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"separate_travel","stance":"believes","subject":"travelers","type":"edge","value":"Koby inferred that the travelers would split up."}
-{"id":"s27_059","layer":"story","lines":[46117,46117],"object":"ds:wind_breathing","predicate":"used_in_assessment","subject":"arie","type":"edge"}
-{"id":"s27_060","layer":"story","lines":[46117,46117],"object":"ds:water_breathing","predicate":"used_in_assessment","subject":"arie","type":"edge"}
-{"id":"s27_061","layer":"story","lines":[46119,46119],"object":"ds:serpent_breathing","predicate":"used_in_assessment","subject":"arie","type":"edge"}
-{"id":"s27_062","layer":"story","lines":[46123,46123],"object":"ds:mist_breathing","predicate":"used_in_assessment","subject":"arie","type":"edge"}
-{"id":"s27_063","layer":"story","lines":[46139,46145],"predicate":"divine_departure","subject":"arie","type":"edge","value":"Concentrated Supreme King’s Haki in a cutting crescent. Garp evaded the edge except for his shirttail."}
-{"id":"s27_064","layer":"narrator","lines":[46184,46184],"predicate":"combat_display","subject":"assessment","type":"edge","value":"Retired by the player after the spar. Keep the injuries in continuity."}
-{"lines":[46266,46266],"reason":"changed","target":"s26_026","type":"end"}
-{"id":"s27_065","layer":"story","lines":[46266,46266],"predicate":"condition_record","subject":"arie","type":"edge","value":"Bruising to back, solar plexus and shin. One shoulder injured. Both arms usable. Side unspecified."}
-{"lines":[46350,46350],"reason":"changed","target":"s26_027","type":"end"}
-{"id":"s27_066","layer":"story","lines":[46350,46350],"predicate":"condition_record","subject":"op:garp","type":"edge","value":"Multiple impacts including right ribs and shin, left hand and forearm. Resumed duty despite pain."}
+{"lines":[7713,7728],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_30.md","project":"DMS - Arie","run":"main","save":27,"type":"save","v":1}
+{"id":"cream_snail","kind":"item","lines":[9081,9141],"name":"Cream Den Den Mushi","type":"node"}
+{"id":"blue_snail","kind":"item","lines":[9081,9141],"name":"Light-blue Den Den Mushi","type":"node"}
+{"aliases":["2.525"],"id":"e525","kind":"event","lines":[7733,7733],"name":"§2.525","type":"node"}
+{"id":"seq_525","layer":"story","lines":[7733,7776],"object":"e524","predicate":"follows","subject":"e525","type":"edge"}
+{"id":"title_525","layer":"narrator","lines":[7733,7733],"predicate":"section_title","subject":"e525","type":"edge","value":"A short jump leaves Garp in reach"}
+{"id":"index_525_garp","layer":"narrator","lines":[7733,7733],"object":"op:garp","predicate":"title_mentions","subject":"e525","type":"edge"}
+{"aliases":["2.526"],"id":"e526","kind":"event","lines":[7779,7779],"name":"§2.526","type":"node"}
+{"id":"seq_526","layer":"story","lines":[7779,7838],"object":"e525","predicate":"follows","subject":"e526","type":"edge"}
+{"id":"title_526","layer":"narrator","lines":[7779,7779],"predicate":"section_title","subject":"e526","type":"edge","value":"Both shins take damage"}
+{"aliases":["2.527"],"id":"e527","kind":"event","lines":[7841,7841],"name":"§2.527","type":"node"}
+{"id":"seq_527","layer":"story","lines":[7841,7917],"object":"e526","predicate":"follows","subject":"e527","type":"edge"}
+{"id":"title_527","layer":"narrator","lines":[7841,7841],"predicate":"section_title","subject":"e527","type":"edge","value":"The wrong thing to admire"}
+{"aliases":["2.528"],"id":"e528","kind":"event","lines":[7920,7920],"name":"§2.528","type":"node"}
+{"id":"seq_528","layer":"story","lines":[7920,8281],"object":"e527","predicate":"follows","subject":"e528","type":"edge"}
+{"id":"title_528","layer":"narrator","lines":[7920,7920],"predicate":"section_title","subject":"e528","type":"edge","value":"One scabbard and four teachers"}
+{"aliases":["2.529"],"id":"e529","kind":"event","lines":[8284,8284],"name":"§2.529","type":"node"}
+{"id":"seq_529","layer":"story","lines":[8284,8354],"object":"e528","predicate":"follows","subject":"e529","type":"edge"}
+{"id":"title_529","layer":"narrator","lines":[8284,8284],"predicate":"section_title","subject":"e529","type":"edge","value":"The blade and scabbard change places"}
+{"aliases":["2.530"],"id":"e530","kind":"event","lines":[8357,8357],"name":"§2.530","type":"node"}
+{"id":"seq_530","layer":"story","lines":[8357,8500],"object":"e529","predicate":"follows","subject":"e530","type":"edge"}
+{"id":"title_530","layer":"narrator","lines":[8357,8357],"predicate":"section_title","subject":"e530","type":"edge","value":"“Arie's Style ...” / “Divine Departure”"}
+{"id":"index_530_arie","layer":"narrator","lines":[8357,8357],"object":"arie","predicate":"title_mentions","subject":"e530","type":"edge"}
+{"aliases":["2.531"],"id":"e531","kind":"event","lines":[8503,8503],"name":"§2.531","type":"node"}
+{"id":"seq_531","layer":"story","lines":[8503,8565],"object":"e530","predicate":"follows","subject":"e531","type":"edge"}
+{"id":"title_531","layer":"narrator","lines":[8503,8503],"predicate":"section_title","subject":"e531","type":"edge","value":"A story on Sabaody"}
+{"id":"index_531_sabaody","layer":"narrator","lines":[8503,8503],"object":"op:sabaody","predicate":"title_mentions","subject":"e531","type":"edge"}
+{"aliases":["2.532"],"id":"e532","kind":"event","lines":[8568,8568],"name":"§2.532","type":"node"}
+{"id":"seq_532","layer":"story","lines":[8568,8654],"object":"e531","predicate":"follows","subject":"e532","type":"edge"}
+{"id":"title_532","layer":"narrator","lines":[8568,8568],"predicate":"section_title","subject":"e532","type":"edge","value":"The Dark King and the end of the assessment"}
+{"aliases":["2.533"],"id":"e533","kind":"event","lines":[8657,8657],"name":"§2.533","type":"node"}
+{"id":"seq_533","layer":"story","lines":[8657,8767],"object":"e532","predicate":"follows","subject":"e533","type":"edge"}
+{"id":"title_533","layer":"narrator","lines":[8657,8657],"predicate":"section_title","subject":"e533","type":"edge","value":"Two assessments on the western ridge"}
+{"aliases":["2.534"],"id":"e534","kind":"event","lines":[8770,8770],"name":"§2.534","type":"node"}
+{"id":"seq_534","layer":"story","lines":[8770,8823],"object":"e533","predicate":"follows","subject":"e534","type":"edge"}
+{"id":"title_534","layer":"narrator","lines":[8770,8770],"predicate":"section_title","subject":"e534","type":"edge","value":"The second offer of a massage"}
+{"aliases":["2.535"],"id":"e535","kind":"event","lines":[8826,8826],"name":"§2.535","type":"node"}
+{"id":"seq_535","layer":"story","lines":[8826,8963],"object":"e534","predicate":"follows","subject":"e535","type":"edge"}
+{"id":"title_535","layer":"narrator","lines":[8826,8826],"predicate":"section_title","subject":"e535","type":"edge","value":"Whose voyage?"}
+{"aliases":["2.536"],"id":"e536","kind":"event","lines":[8966,8966],"name":"§2.536","type":"node"}
+{"id":"seq_536","layer":"story","lines":[8966,9020],"object":"e535","predicate":"follows","subject":"e536","type":"edge"}
+{"id":"title_536","layer":"narrator","lines":[8966,8966],"predicate":"section_title","subject":"e536","type":"edge","value":"The part of the answer Muichiro had not expected"}
+{"id":"index_536_muichiro","layer":"narrator","lines":[8966,8966],"object":"ds:muichiro","predicate":"title_mentions","subject":"e536","type":"edge"}
+{"aliases":["2.537"],"id":"e537","kind":"event","lines":[9023,9023],"name":"§2.537","type":"node"}
+{"id":"seq_537","layer":"story","lines":[9023,9078],"object":"e536","predicate":"follows","subject":"e537","type":"edge"}
+{"id":"title_537","layer":"narrator","lines":[9023,9023],"predicate":"section_title","subject":"e537","type":"edge","value":"The promise and two taps"}
+{"aliases":["2.538"],"id":"e538","kind":"event","lines":[9081,9081],"name":"§2.538","type":"node"}
+{"id":"seq_538","layer":"story","lines":[9081,9141],"object":"e537","predicate":"follows","subject":"e538","type":"edge"}
+{"id":"title_538","layer":"narrator","lines":[9081,9081],"predicate":"section_title","subject":"e538","type":"edge","value":"Two civilian Den Den Mushi"}
+{"aliases":["2.539"],"id":"e539","kind":"event","lines":[9144,9144],"name":"§2.539","type":"node"}
+{"id":"seq_539","layer":"story","lines":[9144,9273],"object":"e538","predicate":"follows","subject":"e539","type":"edge"}
+{"id":"title_539","layer":"narrator","lines":[9144,9144],"predicate":"section_title","subject":"e539","type":"edge","value":"A working line, the next port and two boxes of choices"}
+{"lines":[7720,7720],"reason":"changed","target":"s26_019","type":"end"}
+{"id":"s27_035","layer":"narrator","lines":[7720,7720],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
+{"lines":[7720,7720],"reason":"changed","target":"s26_020","type":"end"}
+{"id":"s27_036","layer":"narrator","lines":[7720,7720],"predicate":"setting","subject":"scene","type":"edge","value":"Paused · Interactive Mode · Day 74 by the Egghead count · Garp’s warship, returning to Egghead · Arie’s turn"}
+{"lines":[7722,7726],"reason":"changed","target":"s26_021","type":"end"}
+{"extract":true,"id":"s27_037","layer":"narrator","lines":[7722,7726],"predicate":"handoff","subject":"scene","type":"edge"}
+{"lines":[7720,7726],"reason":"changed","target":"s26_022","type":"end"}
+{"id":"s27_038","layer":"narrator","lines":[7720,7726],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
+{"lines":[9144,9273],"reason":"changed","target":"s26_023","type":"end"}
+{"id":"s27_039","layer":"narrator","lines":[9144,9273],"object":"e539","predicate":"last_event","subject":"scene","type":"edge"}
+{"lines":[7720,7726],"reason":"changed","target":"s26_024","type":"end"}
+{"id":"s27_040","layer":"story","lines":[7720,7726],"object":"warship","predicate":"at","subject":"arie","type":"edge"}
+{"lines":[9279,9279],"reason":"changed","target":"s26_025","type":"end"}
+{"id":"s27_041","layer":"story","lines":[9279,9279],"predicate":"stage","subject":"assessment","type":"edge","value":"Garp stopped the spar with both able to continue. No winner declared."}
+{"lines":[9279,9279],"reason":"changed","target":"s19_056","type":"end"}
+{"id":"s27_042","layer":"story","lines":[9279,9279],"predicate":"marine_status","subject":"arie","type":"edge","value":"Civilian applicant. Garp promised a recommendation for Headquarters Vice Admiral."}
+{"lines":[9283,9283],"reason":"changed","target":"s25_049","type":"end"}
+{"id":"s27_043","layer":"story","lines":[9283,9283],"predicate":"at","subject":"warship","type":"edge","value":"Returning to Egghead."}
+{"id":"s27_044","layer":"story","lines":[8503,8654],"object":"op:rayleigh","predicate":"heard_technique_story_from","subject":"arie","type":"edge"}
+{"id":"s27_045","layer":"story","lines":[8357,8654],"predicate":"technique_origin","subject":"arie","type":"edge","value":"Developed his own version from a story while playing with Rayleigh on Sabaody."}
+{"id":"s27_046","layer":"story","lines":[9281,9281],"predicate":"visit_promise","subject":"arie","type":"edge","value":"Declined the proposed sightseeing trip. Will seek Muichiro out when free."}
+{"id":"s27_047","layer":"story","lines":[9281,9281],"object":"arie","predicate":"has_life_paper_of","subject":"ds:muichiro","type":"edge"}
+{"id":"s27_048","layer":"story","lines":[9281,9281],"object":"ds:muichiro","predicate":"has_life_paper_of","subject":"arie","type":"edge"}
+{"id":"s27_049","layer":"story","lines":[9283,9283],"predicate":"route_after_separation","subject":"travelers","type":"edge","value":"Next route and captain undecided."}
+{"id":"s27_050","layer":"story","lines":[9282,9282],"object":"cream_snail","predicate":"supplied","subject":"op:koby","type":"edge"}
+{"id":"s27_051","layer":"story","lines":[9282,9282],"object":"cream_snail","predicate":"holds","subject":"arie","type":"edge"}
+{"id":"s27_052","layer":"story","lines":[9081,9141],"object":"op:den_den_mushi","predicate":"instance_of","subject":"cream_snail","type":"edge"}
+{"id":"s27_053","layer":"story","lines":[9282,9282],"object":"blue_snail","predicate":"supplied","subject":"op:koby","type":"edge"}
+{"id":"s27_054","layer":"story","lines":[9282,9282],"object":"blue_snail","predicate":"holds","subject":"ds:muichiro","type":"edge"}
+{"id":"s27_055","layer":"story","lines":[9081,9141],"object":"op:den_den_mushi","predicate":"instance_of","subject":"blue_snail","type":"edge"}
+{"id":"s27_056","layer":"story","lines":[9144,9273],"object":"blue_snail","predicate":"tested_locally_with","subject":"cream_snail","type":"edge"}
+{"id":"s27_057","layer":"story","lines":[9283,9283],"object":"op:new_marineford","overrides":"op:marines.headquarters.marineford","predicate":"headquarters","subject":"op:marines","type":"edge"}
+{"id":"s27_058","layer":"story","lines":[9283,9283],"object":"op:new_marineford","predicate":"announced_destination","subject":"op:garp","type":"edge"}
+{"basis":"Mitsuri spotted it through the telescope, then pointed to her own mouth.","holder":"ds:mitsuri","id":"late_blood","layer":"pov","lines":[9280,9280],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_30.md","predicate":"visible_injury","stance":"knows","subject":"arie","type":"edge","value":"Mitsuri saw blood at Arie's mouth after the spar and offered a cloth."}
+{"basis":"Muichiro answered Garp's question about the slow walk at the reunion.","holder":"op:garp","id":"late_mist","layer":"pov","lines":[9278,9278],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_30.md","predicate":"mist_seventh","stance":"knows","subject":"ds:muichiro","type":"edge","value":"Muichiro identified Mist Seventh as his own creation."}
+{"basis":"He saw the black lightning and compared it with his own combat memories.","holder":"op:garp","id":"late_crescent","layer":"pov","lines":[9278,9278],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_30.md","predicate":"crescent","stance":"knows","subject":"arie","type":"edge","value":"Garp recognized Haki infusion and saw that the crescent differed from attacks he remembered facing against Roger."}
+{"basis":"He combined his own observation with Garp's account afterward.","holder":"ds:muichiro","id":"late_wait","layer":"pov","lines":[9277,9277],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_30.md","predicate":"final_pass","stance":"knows","subject":"arie","type":"edge","value":"Muichiro saw how waiting made the final pass work. Garp said he sensed Arie and still missed twice."}
+{"basis":"He watched the exchange after Muichiro asked for observations.","holder":"ds:inosuke","id":"late_recognition","layer":"pov","lines":[9277,9277],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_30.md","predicate":"familiar_movement","stance":"knows","subject":"arie","type":"edge","value":"Inosuke recognized Muichiro's movement in Arie's sparring despite getting Muichiro's name wrong."}
+{"basis":"He compared the spar with his own lessons and kept his recollection to himself.","holder":"ds:giyu","id":"late_water","layer":"pov","lines":[9277,9277],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_30.md","predicate":"water_transition","stance":"knows","subject":"arie","type":"edge","value":"Giyu recognized an improvement in Arie's Water transition."}
+{"basis":"Arie's request for Poses gave him the clue while he arranged supplies.","holder":"op:koby","id":"late_split","layer":"pov","lines":[9283,9283],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_30.md","predicate":"separate_travel","stance":"believes","subject":"travelers","type":"edge","value":"Koby inferred that the travelers would split up."}
+{"id":"s27_059","layer":"story","lines":[9277,9277],"object":"ds:wind_breathing","predicate":"used_in_assessment","subject":"arie","type":"edge"}
+{"id":"s27_060","layer":"story","lines":[9277,9277],"object":"ds:water_breathing","predicate":"used_in_assessment","subject":"arie","type":"edge"}
+{"id":"s27_061","layer":"story","lines":[9277,9277],"object":"ds:serpent_breathing","predicate":"used_in_assessment","subject":"arie","type":"edge"}
+{"id":"s27_062","layer":"story","lines":[9277,9277],"object":"ds:mist_breathing","predicate":"used_in_assessment","subject":"arie","type":"edge"}
+{"id":"s27_063","layer":"story","lines":[8357,8500],"predicate":"divine_departure","subject":"arie","type":"edge","value":"Concentrated Supreme King’s Haki in a cutting crescent. Garp evaded the edge except for his shirttail."}
+{"id":"s27_064","layer":"narrator","lines":[9279,9279],"predicate":"combat_display","subject":"assessment","type":"edge","value":"Retired by the player after the spar. Keep the injuries in continuity."}
+{"lines":[9280,9280],"reason":"changed","target":"s26_026","type":"end"}
+{"id":"s27_065","layer":"story","lines":[9280,9280],"predicate":"condition_record","subject":"arie","type":"edge","value":"Bruising to back, solar plexus and shin. One shoulder injured. Both arms usable. Side unspecified."}
+{"lines":[9280,9280],"reason":"changed","target":"s26_027","type":"end"}
+{"id":"s27_066","layer":"story","lines":[9280,9280],"predicate":"condition_record","subject":"op:garp","type":"edge","value":"Multiple impacts including right ribs and shin, left hand and forearm. Resumed duty despite pain."}

@@ -1,97 +1,97 @@
-{"lines":[23177,23179],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_13_to_20.md","project":"DMS - Arie","run":"main","save":19,"type":"save","v":1}
-{"id":"peg","kind":"character","lines":[23460,23460],"name":"Peg","type":"node"}
-{"id":"proposal","kind":"agreement","lines":[23189,23193],"name":"Conditional Headquarters Vice Admiral proposal","type":"node"}
-{"aliases":["2.397"],"id":"e397","kind":"event","lines":[23232,23232],"name":"§2.397","type":"node"}
-{"id":"seq_397","layer":"story","lines":[23232,23248],"object":"e396","predicate":"follows","subject":"e397","type":"edge"}
-{"id":"title_397","layer":"narrator","lines":[23232,23232],"predicate":"section_title","subject":"e397","type":"edge","value":"Muichiro comes along"}
-{"id":"index_397_muichiro","layer":"narrator","lines":[23232,23232],"object":"ds:muichiro","predicate":"title_mentions","subject":"e397","type":"edge"}
-{"aliases":["2.398"],"id":"e398","kind":"event","lines":[23252,23252],"name":"§2.398","type":"node"}
-{"id":"seq_398","layer":"story","lines":[23252,23271],"object":"e397","predicate":"follows","subject":"e398","type":"edge"}
-{"id":"title_398","layer":"narrator","lines":[23252,23252],"predicate":"section_title","subject":"e398","type":"edge","value":"The name, the boy's age and the limits of discretion"}
-{"aliases":["2.399"],"id":"e399","kind":"event","lines":[23275,23275],"name":"§2.399","type":"node"}
-{"id":"seq_399","layer":"story","lines":[23275,23295],"object":"e398","predicate":"follows","subject":"e399","type":"edge"}
-{"id":"title_399","layer":"narrator","lines":[23275,23275],"predicate":"section_title","subject":"e399","type":"edge","value":"One question answered with two, and the example of Impel Down"}
-{"aliases":["2.400"],"id":"e400","kind":"event","lines":[23299,23299],"name":"§2.400","type":"node"}
-{"id":"seq_400","layer":"story","lines":[23299,23312],"object":"e399","predicate":"follows","subject":"e400","type":"edge"}
-{"id":"title_400","layer":"narrator","lines":[23299,23299],"predicate":"section_title","subject":"e400","type":"edge","value":"A private call, paid hunting and the favor Tsuru wanted"}
-{"id":"index_400_tsuru","layer":"narrator","lines":[23299,23299],"object":"op:tsuru","predicate":"title_mentions","subject":"e400","type":"edge"}
-{"aliases":["2.401"],"id":"e401","kind":"event","lines":[23316,23316],"name":"§2.401","type":"node"}
-{"id":"seq_401","layer":"story","lines":[23316,23334],"object":"e400","predicate":"follows","subject":"e401","type":"edge"}
-{"id":"title_401","layer":"narrator","lines":[23316,23316],"predicate":"section_title","subject":"e401","type":"edge","value":"The alternative Tsuru preferred"}
-{"id":"index_401_tsuru","layer":"narrator","lines":[23316,23316],"object":"op:tsuru","predicate":"title_mentions","subject":"e401","type":"edge"}
-{"aliases":["2.402"],"id":"e402","kind":"event","lines":[23338,23338],"name":"§2.402","type":"node"}
-{"id":"seq_402","layer":"story","lines":[23338,23362],"object":"e401","predicate":"follows","subject":"e402","type":"edge"}
-{"id":"title_402","layer":"narrator","lines":[23338,23338],"predicate":"section_title","subject":"e402","type":"edge","value":"“At the very least” and a question before committing"}
-{"aliases":["2.403"],"id":"e403","kind":"event","lines":[23366,23366],"name":"§2.403","type":"node"}
-{"id":"seq_403","layer":"story","lines":[23366,23383],"object":"e402","predicate":"follows","subject":"e403","type":"edge"}
-{"id":"title_403","layer":"narrator","lines":[23366,23366],"predicate":"section_title","subject":"e403","type":"edge","value":"Arie gives his word, and Muichiro asks for a copy"}
-{"id":"index_403_arie","layer":"narrator","lines":[23366,23366],"object":"arie","predicate":"title_mentions","subject":"e403","type":"edge"}
-{"id":"index_403_muichiro","layer":"narrator","lines":[23366,23366],"object":"ds:muichiro","predicate":"title_mentions","subject":"e403","type":"edge"}
-{"aliases":["2.404"],"id":"e404","kind":"event","lines":[23387,23387],"name":"§2.404","type":"node"}
-{"id":"seq_404","layer":"story","lines":[23387,23404],"object":"e403","predicate":"follows","subject":"e404","type":"edge"}
-{"id":"title_404","layer":"narrator","lines":[23387,23387],"predicate":"section_title","subject":"e404","type":"edge","value":"The whole zoo"}
-{"aliases":["2.405"],"id":"e405","kind":"event","lines":[23408,23408],"name":"§2.405","type":"node"}
-{"id":"seq_405","layer":"story","lines":[23408,23426],"object":"e404","predicate":"follows","subject":"e405","type":"edge"}
-{"id":"title_405","layer":"narrator","lines":[23408,23408],"predicate":"section_title","subject":"e405","type":"edge","value":"Captured ships and a real tow"}
-{"aliases":["2.406"],"id":"e406","kind":"event","lines":[23430,23430],"name":"§2.406","type":"node"}
-{"id":"seq_406","layer":"story","lines":[23430,23443],"object":"e405","predicate":"follows","subject":"e406","type":"edge"}
-{"id":"title_406","layer":"narrator","lines":[23430,23430],"predicate":"section_title","subject":"e406","type":"edge","value":"A hypothetical second knockout"}
-{"aliases":["2.407"],"id":"e407","kind":"event","lines":[23447,23447],"name":"§2.407","type":"node"}
-{"id":"seq_407","layer":"story","lines":[23447,23460],"object":"e406","predicate":"follows","subject":"e407","type":"edge"}
-{"id":"title_407","layer":"narrator","lines":[23447,23447],"predicate":"section_title","subject":"e407","type":"edge","value":"“About halfway” and the sailor who tried to help"}
-{"aliases":["2.408"],"id":"e408","kind":"event","lines":[23464,23464],"name":"§2.408","type":"node"}
-{"id":"seq_408","layer":"story","lines":[23464,23477],"object":"e407","predicate":"follows","subject":"e408","type":"edge"}
-{"id":"title_408","layer":"narrator","lines":[23464,23464],"predicate":"section_title","subject":"e408","type":"edge","value":"An estimate of cuts deep enough to scar"}
-{"aliases":["2.409"],"id":"e409","kind":"event","lines":[23481,23481],"name":"§2.409","type":"node"}
-{"id":"seq_409","layer":"story","lines":[23481,23494],"object":"e408","predicate":"follows","subject":"e409","type":"edge"}
-{"id":"title_409","layer":"narrator","lines":[23481,23481],"predicate":"section_title","subject":"e409","type":"edge","value":"Dragon scales and a problem with directions"}
-{"aliases":["2.410"],"id":"e410","kind":"event","lines":[23498,23498],"name":"§2.410","type":"node"}
-{"id":"seq_410","layer":"story","lines":[23498,23513],"object":"e409","predicate":"follows","subject":"e410","type":"edge"}
-{"id":"title_410","layer":"narrator","lines":[23498,23498],"predicate":"section_title","subject":"e410","type":"edge","value":"Two kinds of Haki and a possible second sponsor"}
-{"id":"index_410_haki","layer":"narrator","lines":[23498,23498],"object":"op:haki","predicate":"title_mentions","subject":"e410","type":"edge"}
-{"aliases":["2.411"],"id":"e411","kind":"event","lines":[23517,23517],"name":"§2.411","type":"node"}
-{"id":"seq_411","layer":"story","lines":[23517,23532],"object":"e410","predicate":"follows","subject":"e411","type":"edge"}
-{"id":"title_411","layer":"narrator","lines":[23517,23517],"predicate":"section_title","subject":"e411","type":"edge","value":"A spar accepted, a day left to Garp and a visit from Kizaru"}
-{"id":"index_411_garp","layer":"narrator","lines":[23517,23517],"object":"op:garp","predicate":"title_mentions","subject":"e411","type":"edge"}
-{"id":"index_411_borsalino","layer":"narrator","lines":[23517,23517],"object":"op:borsalino","predicate":"title_mentions","subject":"e411","type":"edge"}
-{"aliases":["2.412"],"id":"e412","kind":"event","lines":[23536,23536],"name":"§2.412","type":"node"}
-{"id":"seq_412","layer":"story","lines":[23536,23550],"object":"e411","predicate":"follows","subject":"e412","type":"edge"}
-{"id":"title_412","layer":"narrator","lines":[23536,23536],"predicate":"section_title","subject":"e412","type":"edge","value":"A doctor's absence and the papers she left behind"}
-{"aliases":["2.413"],"id":"e413","kind":"event","lines":[23554,23554],"name":"§2.413","type":"node"}
-{"id":"seq_413","layer":"story","lines":[23554,23568],"object":"e412","predicate":"follows","subject":"e413","type":"edge"}
-{"id":"title_413","layer":"narrator","lines":[23554,23554],"predicate":"section_title","subject":"e413","type":"edge","value":"The first call to Dr. Vegapunk"}
-{"id":"index_413_vegapunk","layer":"narrator","lines":[23554,23554],"object":"op:vegapunk","predicate":"title_mentions","subject":"e413","type":"edge"}
-{"aliases":["2.414"],"id":"e414","kind":"event","lines":[23572,23572],"name":"§2.414","type":"node"}
-{"id":"seq_414","layer":"story","lines":[23572,23588],"object":"e413","predicate":"follows","subject":"e414","type":"edge"}
-{"id":"title_414","layer":"narrator","lines":[23572,23572],"predicate":"section_title","subject":"e414","type":"edge","value":"Muichiro speaks for himself and Vegapunk asks to meet them"}
-{"id":"index_414_muichiro","layer":"narrator","lines":[23572,23572],"object":"ds:muichiro","predicate":"title_mentions","subject":"e414","type":"edge"}
-{"id":"index_414_vegapunk","layer":"narrator","lines":[23572,23572],"object":"op:vegapunk","predicate":"title_mentions","subject":"e414","type":"edge"}
-{"aliases":["2.415"],"id":"e415","kind":"event","lines":[23592,23592],"name":"§2.415","type":"node"}
-{"id":"seq_415","layer":"story","lines":[23592,23602],"object":"e414","predicate":"follows","subject":"e415","type":"edge"}
-{"id":"title_415","layer":"narrator","lines":[23592,23592],"predicate":"section_title","subject":"e415","type":"edge","value":"A yes to the visit and a question about the voyage"}
-{"lines":[23179,23179],"reason":"changed","target":"s18_056","type":"end"}
-{"id":"s19_050","layer":"narrator","lines":[23179,23179],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
-{"lines":[23179,23179],"reason":"changed","target":"s18_057","type":"end"}
-{"id":"s19_051","layer":"narrator","lines":[23179,23179],"predicate":"setting","subject":"scene","type":"edge","value":"Paused in Interactive Mode · Marineford · Officers’ meeting room · Arie’s turn"}
-{"lines":[23181,23183],"reason":"changed","target":"s18_058","type":"end"}
-{"extract":true,"id":"s19_052","layer":"narrator","lines":[23181,23183],"predicate":"handoff","subject":"scene","type":"edge"}
-{"lines":[23179,23183],"reason":"changed","target":"s18_059","type":"end"}
-{"id":"s19_053","layer":"narrator","lines":[23179,23183],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
-{"lines":[23592,23602],"reason":"changed","target":"s18_060","type":"end"}
-{"id":"s19_054","layer":"narrator","lines":[23592,23602],"object":"e415","predicate":"last_event","subject":"scene","type":"edge"}
-{"lines":[23179,23183],"reason":"changed","target":"s18_061","type":"end"}
-{"id":"s19_055","layer":"story","lines":[23179,23183],"object":"op:marineford","predicate":"at","subject":"arie","type":"edge"}
-{"id":"s19_056","layer":"story","lines":[23192,23192],"predicate":"marine_status","subject":"arie","type":"edge","value":"Civilian, conditionally willing to enter service."}
-{"id":"s19_057","layer":"story","lines":[23192,23192],"predicate":"terms","subject":"proposal","type":"edge","value":"Visit Vegapunk in person first. Tsuru must obtain Vice Admiral and the requested command."}
-{"id":"s19_058","layer":"story","lines":[23192,23192],"object":"proposal","predicate":"applicant_for","subject":"arie","type":"edge"}
-{"id":"s19_059","layer":"story","lines":[23192,23192],"object":"proposal","predicate":"pursued","subject":"op:tsuru","type":"edge"}
-{"id":"s19_060","layer":"story","lines":[23193,23193],"object":"op:garp","predicate":"accepted_proposed_spar_with","subject":"arie","type":"edge"}
-{"basis":"Was present with Tsuru and requested a copy.","holder":"ds:muichiro","id":"s19_061","layer":"pov","lines":[23366,23383],"predicate":"conditional_agreement","stance":"knows","subject":"arie","type":"edge","value":"Agreed to join only if the conditions were met."}
-{"id":"s19_062","layer":"story","lines":[23460,23460],"object":"arie","predicate":"attempted_rescue_of","subject":"peg","type":"edge"}
-{"basis":"Tsuru told him the man’s name and what he tried to do.","holder":"arie","id":"s19_063","layer":"pov","lines":[23460,23460],"predicate":"rescue_attempt","stance":"knows","subject":"peg","type":"edge","value":"A merchant sailor tried to get him a rope while he was swimming."}
-{"basis":"Heard Arie answer her question about his cuts.","holder":"op:tsuru","id":"s19_064","layer":"pov","lines":[23498,23513],"predicate":"kaido_coating_account","stance":"knows","subject":"arie","type":"edge","value":"Reported using Armament and Supreme King’s Haki together."}
-{"id":"s19_065","layer":"story","lines":[23554,23568],"object":"op:vegapunk","predicate":"contacted","subject":"op:borsalino","type":"edge"}
-{"id":"s19_066","layer":"story","lines":[23572,23588],"object":"op:vegapunk","predicate":"spoke_by_phone_to","subject":"ds:muichiro","type":"edge"}
-{"lines":[23189,23189],"reason":"resolved","target":"s16_079","type":"end"}
-{"id":"s19_067","layer":"story","lines":[23190,23190],"predicate":"medical_visit","subject":"travelers","type":"edge","value":"Laboratory visit accepted. Records and marked and unmarked practitioners of interest."}
-{"id":"s19_068","layer":"narrator","lines":[23194,23194],"predicate":"privacy_at_interview","subject":"ds:japan","type":"edge","value":"The Marines and scientist were not given Japan’s name and position in this interview."}
+{"lines":[14492,14499],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_11_to_20.md","project":"DMS - Arie","run":"main","save":19,"type":"save","v":1}
+{"id":"peg","kind":"character","lines":[14742,14742],"name":"Peg","type":"node"}
+{"id":"proposal","kind":"agreement","lines":[14965,14965],"name":"Conditional Headquarters Vice Admiral proposal","type":"node"}
+{"aliases":["2.397"],"id":"e397","kind":"event","lines":[14504,14504],"name":"§2.397","type":"node"}
+{"id":"seq_397","layer":"story","lines":[14504,14520],"object":"e396","predicate":"follows","subject":"e397","type":"edge"}
+{"id":"title_397","layer":"narrator","lines":[14504,14504],"predicate":"section_title","subject":"e397","type":"edge","value":"Muichiro comes along"}
+{"id":"index_397_muichiro","layer":"narrator","lines":[14504,14504],"object":"ds:muichiro","predicate":"title_mentions","subject":"e397","type":"edge"}
+{"aliases":["2.398"],"id":"e398","kind":"event","lines":[14523,14523],"name":"§2.398","type":"node"}
+{"id":"seq_398","layer":"story","lines":[14523,14544],"object":"e397","predicate":"follows","subject":"e398","type":"edge"}
+{"id":"title_398","layer":"narrator","lines":[14523,14523],"predicate":"section_title","subject":"e398","type":"edge","value":"The name, the boy's age and the limits of discretion"}
+{"aliases":["2.399"],"id":"e399","kind":"event","lines":[14547,14547],"name":"§2.399","type":"node"}
+{"id":"seq_399","layer":"story","lines":[14547,14569],"object":"e398","predicate":"follows","subject":"e399","type":"edge"}
+{"id":"title_399","layer":"narrator","lines":[14547,14547],"predicate":"section_title","subject":"e399","type":"edge","value":"One question answered with two, and the example of Impel Down"}
+{"aliases":["2.400"],"id":"e400","kind":"event","lines":[14572,14572],"name":"§2.400","type":"node"}
+{"id":"seq_400","layer":"story","lines":[14572,14587],"object":"e399","predicate":"follows","subject":"e400","type":"edge"}
+{"id":"title_400","layer":"narrator","lines":[14572,14572],"predicate":"section_title","subject":"e400","type":"edge","value":"A private call, paid hunting and the favor Tsuru wanted"}
+{"id":"index_400_tsuru","layer":"narrator","lines":[14572,14572],"object":"op:tsuru","predicate":"title_mentions","subject":"e400","type":"edge"}
+{"aliases":["2.401"],"id":"e401","kind":"event","lines":[14590,14590],"name":"§2.401","type":"node"}
+{"id":"seq_401","layer":"story","lines":[14590,14610],"object":"e400","predicate":"follows","subject":"e401","type":"edge"}
+{"id":"title_401","layer":"narrator","lines":[14590,14590],"predicate":"section_title","subject":"e401","type":"edge","value":"The alternative Tsuru preferred"}
+{"id":"index_401_tsuru","layer":"narrator","lines":[14590,14590],"object":"op:tsuru","predicate":"title_mentions","subject":"e401","type":"edge"}
+{"aliases":["2.402"],"id":"e402","kind":"event","lines":[14613,14613],"name":"§2.402","type":"node"}
+{"id":"seq_402","layer":"story","lines":[14613,14639],"object":"e401","predicate":"follows","subject":"e402","type":"edge"}
+{"id":"title_402","layer":"narrator","lines":[14613,14613],"predicate":"section_title","subject":"e402","type":"edge","value":"“At the very least” and a question before committing"}
+{"aliases":["2.403"],"id":"e403","kind":"event","lines":[14642,14642],"name":"§2.403","type":"node"}
+{"id":"seq_403","layer":"story","lines":[14642,14661],"object":"e402","predicate":"follows","subject":"e403","type":"edge"}
+{"id":"title_403","layer":"narrator","lines":[14642,14642],"predicate":"section_title","subject":"e403","type":"edge","value":"Arie gives his word, and Muichiro asks for a copy"}
+{"id":"index_403_arie","layer":"narrator","lines":[14642,14642],"object":"arie","predicate":"title_mentions","subject":"e403","type":"edge"}
+{"id":"index_403_muichiro","layer":"narrator","lines":[14642,14642],"object":"ds:muichiro","predicate":"title_mentions","subject":"e403","type":"edge"}
+{"aliases":["2.404"],"id":"e404","kind":"event","lines":[14664,14664],"name":"§2.404","type":"node"}
+{"id":"seq_404","layer":"story","lines":[14664,14683],"object":"e403","predicate":"follows","subject":"e404","type":"edge"}
+{"id":"title_404","layer":"narrator","lines":[14664,14664],"predicate":"section_title","subject":"e404","type":"edge","value":"The whole zoo"}
+{"aliases":["2.405"],"id":"e405","kind":"event","lines":[14686,14686],"name":"§2.405","type":"node"}
+{"id":"seq_405","layer":"story","lines":[14686,14706],"object":"e404","predicate":"follows","subject":"e405","type":"edge"}
+{"id":"title_405","layer":"narrator","lines":[14686,14686],"predicate":"section_title","subject":"e405","type":"edge","value":"Captured ships and a real tow"}
+{"aliases":["2.406"],"id":"e406","kind":"event","lines":[14709,14709],"name":"§2.406","type":"node"}
+{"id":"seq_406","layer":"story","lines":[14709,14724],"object":"e405","predicate":"follows","subject":"e406","type":"edge"}
+{"id":"title_406","layer":"narrator","lines":[14709,14709],"predicate":"section_title","subject":"e406","type":"edge","value":"A hypothetical second knockout"}
+{"aliases":["2.407"],"id":"e407","kind":"event","lines":[14727,14727],"name":"§2.407","type":"node"}
+{"id":"seq_407","layer":"story","lines":[14727,14742],"object":"e406","predicate":"follows","subject":"e407","type":"edge"}
+{"id":"title_407","layer":"narrator","lines":[14727,14727],"predicate":"section_title","subject":"e407","type":"edge","value":"“About halfway” and the sailor who tried to help"}
+{"aliases":["2.408"],"id":"e408","kind":"event","lines":[14745,14745],"name":"§2.408","type":"node"}
+{"id":"seq_408","layer":"story","lines":[14745,14760],"object":"e407","predicate":"follows","subject":"e408","type":"edge"}
+{"id":"title_408","layer":"narrator","lines":[14745,14745],"predicate":"section_title","subject":"e408","type":"edge","value":"An estimate of cuts deep enough to scar"}
+{"aliases":["2.409"],"id":"e409","kind":"event","lines":[14763,14763],"name":"§2.409","type":"node"}
+{"id":"seq_409","layer":"story","lines":[14763,14778],"object":"e408","predicate":"follows","subject":"e409","type":"edge"}
+{"id":"title_409","layer":"narrator","lines":[14763,14763],"predicate":"section_title","subject":"e409","type":"edge","value":"Dragon scales and a problem with directions"}
+{"aliases":["2.410"],"id":"e410","kind":"event","lines":[14781,14781],"name":"§2.410","type":"node"}
+{"id":"seq_410","layer":"story","lines":[14781,14798],"object":"e409","predicate":"follows","subject":"e410","type":"edge"}
+{"id":"title_410","layer":"narrator","lines":[14781,14781],"predicate":"section_title","subject":"e410","type":"edge","value":"Two kinds of Haki and a possible second sponsor"}
+{"id":"index_410_haki","layer":"narrator","lines":[14781,14781],"object":"op:haki","predicate":"title_mentions","subject":"e410","type":"edge"}
+{"aliases":["2.411"],"id":"e411","kind":"event","lines":[14801,14801],"name":"§2.411","type":"node"}
+{"id":"seq_411","layer":"story","lines":[14801,14818],"object":"e410","predicate":"follows","subject":"e411","type":"edge"}
+{"id":"title_411","layer":"narrator","lines":[14801,14801],"predicate":"section_title","subject":"e411","type":"edge","value":"A spar accepted, a day left to Garp and a visit from Kizaru"}
+{"id":"index_411_garp","layer":"narrator","lines":[14801,14801],"object":"op:garp","predicate":"title_mentions","subject":"e411","type":"edge"}
+{"id":"index_411_borsalino","layer":"narrator","lines":[14801,14801],"object":"op:borsalino","predicate":"title_mentions","subject":"e411","type":"edge"}
+{"aliases":["2.412"],"id":"e412","kind":"event","lines":[14821,14821],"name":"§2.412","type":"node"}
+{"id":"seq_412","layer":"story","lines":[14821,14837],"object":"e411","predicate":"follows","subject":"e412","type":"edge"}
+{"id":"title_412","layer":"narrator","lines":[14821,14821],"predicate":"section_title","subject":"e412","type":"edge","value":"A doctor's absence and the papers she left behind"}
+{"aliases":["2.413"],"id":"e413","kind":"event","lines":[14840,14840],"name":"§2.413","type":"node"}
+{"id":"seq_413","layer":"story","lines":[14840,14856],"object":"e412","predicate":"follows","subject":"e413","type":"edge"}
+{"id":"title_413","layer":"narrator","lines":[14840,14840],"predicate":"section_title","subject":"e413","type":"edge","value":"The first call to Dr. Vegapunk"}
+{"id":"index_413_vegapunk","layer":"narrator","lines":[14840,14840],"object":"op:vegapunk","predicate":"title_mentions","subject":"e413","type":"edge"}
+{"aliases":["2.414"],"id":"e414","kind":"event","lines":[14859,14859],"name":"§2.414","type":"node"}
+{"id":"seq_414","layer":"story","lines":[14859,14877],"object":"e413","predicate":"follows","subject":"e414","type":"edge"}
+{"id":"title_414","layer":"narrator","lines":[14859,14859],"predicate":"section_title","subject":"e414","type":"edge","value":"Muichiro speaks for himself and Vegapunk asks to meet them"}
+{"id":"index_414_muichiro","layer":"narrator","lines":[14859,14859],"object":"ds:muichiro","predicate":"title_mentions","subject":"e414","type":"edge"}
+{"id":"index_414_vegapunk","layer":"narrator","lines":[14859,14859],"object":"op:vegapunk","predicate":"title_mentions","subject":"e414","type":"edge"}
+{"aliases":["2.415"],"id":"e415","kind":"event","lines":[14880,14880],"name":"§2.415","type":"node"}
+{"id":"seq_415","layer":"story","lines":[14880,14961],"object":"e414","predicate":"follows","subject":"e415","type":"edge"}
+{"id":"title_415","layer":"narrator","lines":[14880,14880],"predicate":"section_title","subject":"e415","type":"edge","value":"A yes to the visit and a question about the voyage"}
+{"lines":[14499,14499],"reason":"changed","target":"s18_056","type":"end"}
+{"id":"s19_050","layer":"narrator","lines":[14499,14499],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
+{"lines":[14499,14499],"reason":"changed","target":"s18_057","type":"end"}
+{"id":"s19_051","layer":"narrator","lines":[14499,14499],"predicate":"setting","subject":"scene","type":"edge","value":"Paused in Interactive Mode · Marineford · Officers’ meeting room · Arie’s turn"}
+{"lines":[14499,14499],"reason":"changed","target":"s18_058","type":"end"}
+{"id":"s19_052","layer":"narrator","lines":[14499,14499],"predicate":"handoff","subject":"scene","type":"edge","value":"> “There's one thing I'd like to settle in advance, though. Would you prefer to travel aboard a Marine warship, or would you rather bring that lovely little ship of yours along?”\n\n**Admiral Borsalino (Kizaru) has just asked Arie.** He is looking toward the harbor. The Den Den Mushi is back in his suit. Muichiro is beside Arie, last seen gripping the sleeve of his white Hanfu. Vice Admiral Tsuru is opposite them, with Kizaru beside her. No one has answered. Keep the four in the room and the ship at its berth."}
+{"lines":[14499,14499],"reason":"changed","target":"s18_059","type":"end"}
+{"id":"s19_053","layer":"narrator","lines":[14499,14499],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
+{"lines":[14880,14961],"reason":"changed","target":"s18_060","type":"end"}
+{"id":"s19_054","layer":"narrator","lines":[14880,14961],"object":"e415","predicate":"last_event","subject":"scene","type":"edge"}
+{"lines":[14499,14499],"reason":"changed","target":"s18_061","type":"end"}
+{"id":"s19_055","layer":"story","lines":[14499,14499],"object":"op:marineford","predicate":"at","subject":"arie","type":"edge"}
+{"id":"s19_056","layer":"story","lines":[14965,14965],"predicate":"marine_status","subject":"arie","type":"edge","value":"Civilian, conditionally willing to enter service."}
+{"id":"s19_057","layer":"story","lines":[14965,14965],"predicate":"terms","subject":"proposal","type":"edge","value":"Visit Vegapunk in person first. Tsuru must obtain Vice Admiral and the requested command."}
+{"id":"s19_058","layer":"story","lines":[14965,14965],"object":"proposal","predicate":"applicant_for","subject":"arie","type":"edge"}
+{"id":"s19_059","layer":"story","lines":[14965,14965],"object":"proposal","predicate":"pursued","subject":"op:tsuru","type":"edge"}
+{"id":"s19_060","layer":"story","lines":[14966,14966],"object":"op:garp","predicate":"accepted_proposed_spar_with","subject":"arie","type":"edge"}
+{"basis":"Was present with Tsuru and requested a copy.","holder":"ds:muichiro","id":"s19_061","layer":"pov","lines":[14642,14661],"predicate":"conditional_agreement","stance":"knows","subject":"arie","type":"edge","value":"Agreed to join only if the conditions were met."}
+{"id":"s19_062","layer":"story","lines":[14742,14742],"object":"arie","predicate":"attempted_rescue_of","subject":"peg","type":"edge"}
+{"basis":"Tsuru told him the man’s name and what he tried to do.","holder":"arie","id":"s19_063","layer":"pov","lines":[14742,14742],"predicate":"rescue_attempt","stance":"knows","subject":"peg","type":"edge","value":"A merchant sailor tried to get him a rope while he was swimming."}
+{"basis":"Heard Arie answer her question about his cuts.","holder":"op:tsuru","id":"s19_064","layer":"pov","lines":[14781,14798],"predicate":"kaido_coating_account","stance":"knows","subject":"arie","type":"edge","value":"Reported using Armament and Supreme King’s Haki together."}
+{"id":"s19_065","layer":"story","lines":[14840,14856],"object":"op:vegapunk","predicate":"contacted","subject":"op:borsalino","type":"edge"}
+{"id":"s19_066","layer":"story","lines":[14859,14877],"object":"op:vegapunk","predicate":"spoke_by_phone_to","subject":"ds:muichiro","type":"edge"}
+{"lines":[14967,14967],"reason":"resolved","target":"s16_079","type":"end"}
+{"id":"s19_067","layer":"story","lines":[14967,14968],"predicate":"medical_visit","subject":"travelers","type":"edge","value":"Laboratory visit accepted. Records and marked and unmarked practitioners of interest."}
+{"id":"s19_068","layer":"narrator","lines":[14967,14967],"predicate":"privacy_at_interview","subject":"ds:japan","type":"edge","value":"The Marines and scientist were not given Japan’s name and position in this interview."}

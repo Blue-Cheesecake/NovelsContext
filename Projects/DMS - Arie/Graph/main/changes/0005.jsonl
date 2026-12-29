@@ -1,77 +1,77 @@
-{"lines":[4215,4217],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_01_to_06.md","project":"DMS - Arie","run":"main","save":5,"type":"save","v":1}
-{"aliases":["2.73"],"id":"e073","kind":"event","lines":[4266,4266],"name":"§2.73","type":"node"}
-{"id":"seq_73","layer":"story","lines":[4266,4272],"object":"e072","predicate":"follows","subject":"e073","type":"edge"}
-{"id":"title_73","layer":"narrator","lines":[4266,4266],"predicate":"section_title","subject":"e073","type":"edge","value":"Out of bed and along the veranda"}
-{"aliases":["2.74"],"id":"e074","kind":"event","lines":[4274,4274],"name":"§2.74","type":"node"}
-{"id":"seq_74","layer":"story","lines":[4274,4278],"object":"e073","predicate":"follows","subject":"e074","type":"edge"}
-{"id":"title_74","layer":"narrator","lines":[4274,4274],"predicate":"section_title","subject":"e074","type":"edge","value":"A walk from the sea"}
-{"aliases":["2.75"],"id":"e075","kind":"event","lines":[4280,4280],"name":"§2.75","type":"node"}
-{"id":"seq_75","layer":"story","lines":[4280,4284],"object":"e074","predicate":"follows","subject":"e075","type":"edge"}
-{"id":"title_75","layer":"narrator","lines":[4280,4280],"predicate":"section_title","subject":"e075","type":"edge","value":"Upper left, and the first comparison"}
-{"aliases":["2.76"],"id":"e076","kind":"event","lines":[4286,4286],"name":"§2.76","type":"node"}
-{"id":"seq_76","layer":"story","lines":[4286,4290],"object":"e075","predicate":"follows","subject":"e076","type":"edge"}
-{"id":"title_76","layer":"narrator","lines":[4286,4286],"predicate":"section_title","subject":"e076","type":"edge","value":"Two people start wondering about the map"}
-{"aliases":["2.77"],"id":"e077","kind":"event","lines":[4292,4292],"name":"§2.77","type":"node"}
-{"id":"seq_77","layer":"story","lines":[4292,4296],"object":"e076","predicate":"follows","subject":"e077","type":"edge"}
-{"id":"title_77","layer":"narrator","lines":[4292,4292],"predicate":"section_title","subject":"e077","type":"edge","value":"A place for the sword and a request for meat"}
-{"aliases":["2.78"],"id":"e078","kind":"event","lines":[4298,4298],"name":"§2.78","type":"node"}
-{"id":"seq_78","layer":"story","lines":[4298,4306],"object":"e077","predicate":"follows","subject":"e078","type":"edge"}
-{"id":"title_78","layer":"narrator","lines":[4298,4298],"predicate":"section_title","subject":"e078","type":"edge","value":"The shadow"}
-{"aliases":["2.79"],"id":"e079","kind":"event","lines":[4308,4308],"name":"§2.79","type":"node"}
-{"id":"seq_79","layer":"story","lines":[4308,4322],"object":"e078","predicate":"follows","subject":"e079","type":"edge"}
-{"id":"title_79","layer":"narrator","lines":[4308,4308],"predicate":"section_title","subject":"e079","type":"edge","value":"The first map and the diagonal problem"}
-{"aliases":["2.80"],"id":"e080","kind":"event","lines":[4324,4324],"name":"§2.80","type":"node"}
-{"id":"seq_80","layer":"story","lines":[4324,4328],"object":"e079","predicate":"follows","subject":"e080","type":"edge"}
-{"id":"title_80","layer":"narrator","lines":[4324,4324],"predicate":"section_title","subject":"e080","type":"edge","value":"A correction and a familiar whisper"}
-{"aliases":["2.81"],"id":"e081","kind":"event","lines":[4330,4330],"name":"§2.81","type":"node"}
-{"id":"seq_81","layer":"story","lines":[4330,4340],"object":"e080","predicate":"follows","subject":"e081","type":"edge"}
-{"id":"title_81","layer":"narrator","lines":[4330,4330],"predicate":"section_title","subject":"e081","type":"edge","value":"Muichiro needs another sheet"}
-{"id":"index_81_muichiro","layer":"narrator","lines":[4330,4330],"object":"ds:muichiro","predicate":"title_mentions","subject":"e081","type":"edge"}
-{"aliases":["2.82"],"id":"e082","kind":"event","lines":[4342,4342],"name":"§2.82","type":"node"}
-{"id":"seq_82","layer":"story","lines":[4342,4348],"object":"e081","predicate":"follows","subject":"e082","type":"edge"}
-{"id":"title_82","layer":"narrator","lines":[4342,4342],"predicate":"section_title","subject":"e082","type":"edge","value":"One world in one corner"}
-{"aliases":["2.83"],"id":"e083","kind":"event","lines":[4350,4350],"name":"§2.83","type":"node"}
-{"id":"seq_83","layer":"story","lines":[4350,4356],"object":"e082","predicate":"follows","subject":"e083","type":"edge"}
-{"id":"title_83","layer":"narrator","lines":[4350,4350],"predicate":"section_title","subject":"e083","type":"edge","value":"How large is an island?"}
-{"aliases":["2.84"],"id":"e084","kind":"event","lines":[4358,4358],"name":"§2.84","type":"node"}
-{"id":"seq_84","layer":"story","lines":[4358,4368],"object":"e083","predicate":"follows","subject":"e084","type":"edge"}
-{"id":"title_84","layer":"narrator","lines":[4358,4358],"predicate":"section_title","subject":"e084","type":"edge","value":"Two kinds of compass, one in the room"}
-{"aliases":["2.85"],"id":"e085","kind":"event","lines":[4372,4372],"name":"§2.85","type":"node"}
-{"id":"seq_85","layer":"story","lines":[4372,4376],"object":"e084","predicate":"follows","subject":"e085","type":"edge"}
-{"id":"title_85","layer":"narrator","lines":[4372,4372],"predicate":"section_title","subject":"e085","type":"edge","value":"The voyage, the walk and the doctor"}
-{"aliases":["2.86"],"id":"e086","kind":"event","lines":[4378,4378],"name":"§2.86","type":"node"}
-{"id":"seq_86","layer":"story","lines":[4378,4386],"object":"e085","predicate":"follows","subject":"e086","type":"edge"}
-{"id":"title_86","layer":"narrator","lines":[4378,4378],"predicate":"section_title","subject":"e086","type":"edge","value":"A second opinion begins with the back of a hand"}
-{"aliases":["2.87"],"id":"e087","kind":"event","lines":[4388,4388],"name":"§2.87","type":"node"}
-{"id":"seq_87","layer":"story","lines":[4388,4394],"object":"e086","predicate":"follows","subject":"e087","type":"edge"}
-{"id":"title_87","layer":"narrator","lines":[4388,4388],"predicate":"section_title","subject":"e087","type":"edge","value":"Plans after breakfast and a voice through the wall"}
-{"aliases":["2.88"],"id":"e088","kind":"event","lines":[4396,4396],"name":"§2.88","type":"node"}
-{"id":"seq_88","layer":"story","lines":[4396,4404],"object":"e087","predicate":"follows","subject":"e088","type":"edge"}
-{"id":"title_88","layer":"narrator","lines":[4396,4396],"predicate":"section_title","subject":"e088","type":"edge","value":"Rice for three"}
-{"aliases":["2.89"],"id":"e089","kind":"event","lines":[4406,4406],"name":"§2.89","type":"node"}
-{"id":"seq_89","layer":"story","lines":[4406,4414],"object":"e088","predicate":"follows","subject":"e089","type":"edge"}
-{"id":"title_89","layer":"narrator","lines":[4406,4406],"predicate":"section_title","subject":"e089","type":"edge","value":"The size of the boat"}
-{"aliases":["2.90"],"id":"e090","kind":"event","lines":[4416,4416],"name":"§2.90","type":"node"}
-{"id":"seq_90","layer":"story","lines":[4416,4420],"object":"e089","predicate":"follows","subject":"e090","type":"edge"}
-{"id":"title_90","layer":"narrator","lines":[4416,4416],"predicate":"section_title","subject":"e090","type":"edge","value":"What “alive” sounded like"}
-{"aliases":["2.91"],"id":"e091","kind":"event","lines":[4422,4422],"name":"§2.91","type":"node"}
-{"id":"seq_91","layer":"story","lines":[4422,4428],"object":"e090","predicate":"follows","subject":"e091","type":"edge"}
-{"id":"title_91","layer":"narrator","lines":[4422,4422],"predicate":"section_title","subject":"e091","type":"edge","value":"The distinction that brings back Gyokko"}
-{"id":"index_91_gyokko","layer":"narrator","lines":[4422,4422],"object":"ds:gyokko","predicate":"title_mentions","subject":"e091","type":"edge"}
-{"lines":[4217,4217],"reason":"changed","target":"s04_031","type":"end"}
-{"id":"s05_041","layer":"narrator","lines":[4217,4217],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
-{"lines":[4217,4217],"reason":"changed","target":"s04_032","type":"end"}
-{"id":"s05_042","layer":"narrator","lines":[4217,4217],"predicate":"setting","subject":"scene","type":"edge","value":"Swordsmith Village · Second morning after the attack · Interactive Mode · Paused"}
-{"lines":[4219,4221],"reason":"changed","target":"s04_033","type":"end"}
-{"extract":true,"id":"s05_043","layer":"narrator","lines":[4219,4221],"predicate":"handoff","subject":"scene","type":"edge"}
-{"lines":[4217,4221],"reason":"changed","target":"s04_034","type":"end"}
-{"id":"s05_044","layer":"narrator","lines":[4217,4221],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
-{"lines":[4422,4428],"reason":"changed","target":"s04_035","type":"end"}
-{"id":"s05_045","layer":"narrator","lines":[4422,4428],"object":"e091","predicate":"last_event","subject":"scene","type":"edge"}
-{"lines":[4217,4221],"reason":"changed","target":"s04_036","type":"end"}
-{"id":"s05_046","layer":"story","lines":[4217,4221],"object":"ds:swordsmith_village","predicate":"at","subject":"arie","type":"edge"}
-{"id":"s05_047","layer":"story","lines":[4274,4284],"object":"op:north_blue","predicate":"reported_departure_sea","subject":"arie","type":"edge"}
-{"id":"s05_048","layer":"story","lines":[4308,4348],"object":"arie","predicate":"compared_maps_with","subject":"ds:muichiro","type":"edge"}
-{"id":"s05_049","layer":"narrator","lines":[4308,4348],"predicate":"map_disagreement","subject":"ds:japan","type":"edge","value":"Fitting a local map inside North Blue was a conjecture. The drawings do not establish coordinates."}
-{"id":"s05_050","layer":"story","lines":[4358,4368],"predicate":"explained_navigation","subject":"arie","type":"edge","value":"Log Poses record an island field. An Eternal Pose keeps one bearing."}
-{"basis":"Arie explained the two instruments at breakfast.","holder":"ds:muichiro","id":"s05_051","layer":"pov","lines":[4358,4368],"predicate":"navigation_lesson","stance":"knows","subject":"arie","type":"edge","value":"He uses special compasses for the Grand Line."}
+{"lines":[1647,1660],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_01_to_10.md","project":"DMS - Arie","run":"main","save":5,"type":"save","v":1}
+{"aliases":["2.73"],"id":"e073","kind":"event","lines":[1667,1667],"name":"§2.73","type":"node"}
+{"id":"seq_73","layer":"story","lines":[1667,1725],"object":"e072","predicate":"follows","subject":"e073","type":"edge"}
+{"id":"title_73","layer":"narrator","lines":[1667,1667],"predicate":"section_title","subject":"e073","type":"edge","value":"Out of bed and along the veranda"}
+{"aliases":["2.74"],"id":"e074","kind":"event","lines":[1728,1728],"name":"§2.74","type":"node"}
+{"id":"seq_74","layer":"story","lines":[1728,1767],"object":"e073","predicate":"follows","subject":"e074","type":"edge"}
+{"id":"title_74","layer":"narrator","lines":[1728,1728],"predicate":"section_title","subject":"e074","type":"edge","value":"A walk from the sea"}
+{"aliases":["2.75"],"id":"e075","kind":"event","lines":[1770,1770],"name":"§2.75","type":"node"}
+{"id":"seq_75","layer":"story","lines":[1770,1817],"object":"e074","predicate":"follows","subject":"e075","type":"edge"}
+{"id":"title_75","layer":"narrator","lines":[1770,1770],"predicate":"section_title","subject":"e075","type":"edge","value":"Upper left, and the first comparison"}
+{"aliases":["2.76"],"id":"e076","kind":"event","lines":[1820,1820],"name":"§2.76","type":"node"}
+{"id":"seq_76","layer":"story","lines":[1820,1865],"object":"e075","predicate":"follows","subject":"e076","type":"edge"}
+{"id":"title_76","layer":"narrator","lines":[1820,1820],"predicate":"section_title","subject":"e076","type":"edge","value":"Two people start wondering about the map"}
+{"aliases":["2.77"],"id":"e077","kind":"event","lines":[1868,1868],"name":"§2.77","type":"node"}
+{"id":"seq_77","layer":"story","lines":[1868,1913],"object":"e076","predicate":"follows","subject":"e077","type":"edge"}
+{"id":"title_77","layer":"narrator","lines":[1868,1868],"predicate":"section_title","subject":"e077","type":"edge","value":"A place for the sword and a request for meat"}
+{"aliases":["2.78"],"id":"e078","kind":"event","lines":[1916,1916],"name":"§2.78","type":"node"}
+{"id":"seq_78","layer":"story","lines":[1916,1948],"object":"e077","predicate":"follows","subject":"e078","type":"edge"}
+{"id":"title_78","layer":"narrator","lines":[1916,1916],"predicate":"section_title","subject":"e078","type":"edge","value":"The shadow"}
+{"aliases":["2.79"],"id":"e079","kind":"event","lines":[1951,1951],"name":"§2.79","type":"node"}
+{"id":"seq_79","layer":"story","lines":[1951,2012],"object":"e078","predicate":"follows","subject":"e079","type":"edge"}
+{"id":"title_79","layer":"narrator","lines":[1951,1951],"predicate":"section_title","subject":"e079","type":"edge","value":"The first map and the diagonal problem"}
+{"aliases":["2.80"],"id":"e080","kind":"event","lines":[2015,2015],"name":"§2.80","type":"node"}
+{"id":"seq_80","layer":"story","lines":[2015,2050],"object":"e079","predicate":"follows","subject":"e080","type":"edge"}
+{"id":"title_80","layer":"narrator","lines":[2015,2015],"predicate":"section_title","subject":"e080","type":"edge","value":"A correction and a familiar whisper"}
+{"aliases":["2.81"],"id":"e081","kind":"event","lines":[2053,2053],"name":"§2.81","type":"node"}
+{"id":"seq_81","layer":"story","lines":[2053,2126],"object":"e080","predicate":"follows","subject":"e081","type":"edge"}
+{"id":"title_81","layer":"narrator","lines":[2053,2053],"predicate":"section_title","subject":"e081","type":"edge","value":"Muichiro needs another sheet"}
+{"id":"index_81_muichiro","layer":"narrator","lines":[2053,2053],"object":"ds:muichiro","predicate":"title_mentions","subject":"e081","type":"edge"}
+{"aliases":["2.82"],"id":"e082","kind":"event","lines":[2129,2129],"name":"§2.82","type":"node"}
+{"id":"seq_82","layer":"story","lines":[2129,2178],"object":"e081","predicate":"follows","subject":"e082","type":"edge"}
+{"id":"title_82","layer":"narrator","lines":[2129,2129],"predicate":"section_title","subject":"e082","type":"edge","value":"One world in one corner"}
+{"aliases":["2.83"],"id":"e083","kind":"event","lines":[2181,2181],"name":"§2.83","type":"node"}
+{"id":"seq_83","layer":"story","lines":[2181,2236],"object":"e082","predicate":"follows","subject":"e083","type":"edge"}
+{"id":"title_83","layer":"narrator","lines":[2181,2181],"predicate":"section_title","subject":"e083","type":"edge","value":"How large is an island?"}
+{"aliases":["2.84"],"id":"e084","kind":"event","lines":[2239,2239],"name":"§2.84","type":"node"}
+{"id":"seq_84","layer":"story","lines":[2239,2309],"object":"e083","predicate":"follows","subject":"e084","type":"edge"}
+{"id":"title_84","layer":"narrator","lines":[2239,2239],"predicate":"section_title","subject":"e084","type":"edge","value":"Two kinds of compass, one in the room"}
+{"aliases":["2.85"],"id":"e085","kind":"event","lines":[2312,2312],"name":"§2.85","type":"node"}
+{"id":"seq_85","layer":"story","lines":[2312,2357],"object":"e084","predicate":"follows","subject":"e085","type":"edge"}
+{"id":"title_85","layer":"narrator","lines":[2312,2312],"predicate":"section_title","subject":"e085","type":"edge","value":"The voyage, the walk and the doctor"}
+{"aliases":["2.86"],"id":"e086","kind":"event","lines":[2360,2360],"name":"§2.86","type":"node"}
+{"id":"seq_86","layer":"story","lines":[2360,2405],"object":"e085","predicate":"follows","subject":"e086","type":"edge"}
+{"id":"title_86","layer":"narrator","lines":[2360,2360],"predicate":"section_title","subject":"e086","type":"edge","value":"A second opinion begins with the back of a hand"}
+{"aliases":["2.87"],"id":"e087","kind":"event","lines":[2408,2408],"name":"§2.87","type":"node"}
+{"id":"seq_87","layer":"story","lines":[2408,2471],"object":"e086","predicate":"follows","subject":"e087","type":"edge"}
+{"id":"title_87","layer":"narrator","lines":[2408,2408],"predicate":"section_title","subject":"e087","type":"edge","value":"Plans after breakfast and a voice through the wall"}
+{"aliases":["2.88"],"id":"e088","kind":"event","lines":[2474,2474],"name":"§2.88","type":"node"}
+{"id":"seq_88","layer":"story","lines":[2474,2550],"object":"e087","predicate":"follows","subject":"e088","type":"edge"}
+{"id":"title_88","layer":"narrator","lines":[2474,2474],"predicate":"section_title","subject":"e088","type":"edge","value":"Rice for three"}
+{"aliases":["2.89"],"id":"e089","kind":"event","lines":[2553,2553],"name":"§2.89","type":"node"}
+{"id":"seq_89","layer":"story","lines":[2553,2592],"object":"e088","predicate":"follows","subject":"e089","type":"edge"}
+{"id":"title_89","layer":"narrator","lines":[2553,2553],"predicate":"section_title","subject":"e089","type":"edge","value":"The size of the boat"}
+{"aliases":["2.90"],"id":"e090","kind":"event","lines":[2595,2595],"name":"§2.90","type":"node"}
+{"id":"seq_90","layer":"story","lines":[2595,2630],"object":"e089","predicate":"follows","subject":"e090","type":"edge"}
+{"id":"title_90","layer":"narrator","lines":[2595,2595],"predicate":"section_title","subject":"e090","type":"edge","value":"What “alive” sounded like"}
+{"aliases":["2.91"],"id":"e091","kind":"event","lines":[2633,2633],"name":"§2.91","type":"node"}
+{"id":"seq_91","layer":"story","lines":[2633,2670],"object":"e090","predicate":"follows","subject":"e091","type":"edge"}
+{"id":"title_91","layer":"narrator","lines":[2633,2633],"predicate":"section_title","subject":"e091","type":"edge","value":"The distinction that brings back Gyokko"}
+{"id":"index_91_gyokko","layer":"narrator","lines":[2633,2633],"object":"ds:gyokko","predicate":"title_mentions","subject":"e091","type":"edge"}
+{"lines":[1654,1654],"reason":"changed","target":"s04_031","type":"end"}
+{"id":"s05_041","layer":"narrator","lines":[1654,1654],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
+{"lines":[1654,1654],"reason":"changed","target":"s04_032","type":"end"}
+{"id":"s05_042","layer":"narrator","lines":[1654,1654],"predicate":"setting","subject":"scene","type":"edge","value":"Swordsmith Village · Second morning after the attack · Interactive Mode · Paused"}
+{"lines":[1656,1658],"reason":"changed","target":"s04_033","type":"end"}
+{"extract":true,"id":"s05_043","layer":"narrator","lines":[1656,1658],"predicate":"handoff","subject":"scene","type":"edge"}
+{"lines":[1654,1658],"reason":"changed","target":"s04_034","type":"end"}
+{"id":"s05_044","layer":"narrator","lines":[1654,1658],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
+{"lines":[2633,2670],"reason":"changed","target":"s04_035","type":"end"}
+{"id":"s05_045","layer":"narrator","lines":[2633,2670],"object":"e091","predicate":"last_event","subject":"scene","type":"edge"}
+{"lines":[1654,1658],"reason":"changed","target":"s04_036","type":"end"}
+{"id":"s05_046","layer":"story","lines":[1654,1658],"object":"ds:swordsmith_village","predicate":"at","subject":"arie","type":"edge"}
+{"id":"s05_047","layer":"story","lines":[1728,1817],"object":"op:north_blue","predicate":"reported_departure_sea","subject":"arie","type":"edge"}
+{"id":"s05_048","layer":"story","lines":[1951,2178],"object":"arie","predicate":"compared_maps_with","subject":"ds:muichiro","type":"edge"}
+{"id":"s05_049","layer":"narrator","lines":[1951,2178],"predicate":"map_disagreement","subject":"ds:japan","type":"edge","value":"Fitting a local map inside North Blue was a conjecture. The drawings do not establish coordinates."}
+{"id":"s05_050","layer":"story","lines":[2239,2309],"predicate":"explained_navigation","subject":"arie","type":"edge","value":"Log Poses record an island field. An Eternal Pose keeps one bearing."}
+{"basis":"Arie explained the two instruments at breakfast.","holder":"ds:muichiro","id":"s05_051","layer":"pov","lines":[2239,2309],"predicate":"navigation_lesson","stance":"knows","subject":"arie","type":"edge","value":"He uses special compasses for the Grand Line."}

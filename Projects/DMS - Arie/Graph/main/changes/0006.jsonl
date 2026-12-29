@@ -1,109 +1,109 @@
-{"lines":[5861,5863],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_01_to_06.md","project":"DMS - Arie","run":"main","save":6,"type":"save","v":1}
-{"aliases":["2.92"],"id":"e092","kind":"event","lines":[5914,5914],"name":"§2.92","type":"node"}
-{"id":"seq_92","layer":"story","lines":[5914,5916],"object":"e091","predicate":"follows","subject":"e092","type":"edge"}
-{"id":"title_92","layer":"narrator","lines":[5914,5914],"predicate":"section_title","subject":"e092","type":"edge","value":"Who would treat the fish demon?"}
-{"aliases":["2.93"],"id":"e093","kind":"event","lines":[5920,5920],"name":"§2.93","type":"node"}
-{"id":"seq_93","layer":"story","lines":[5920,5924],"object":"e092","predicate":"follows","subject":"e093","type":"edge"}
-{"id":"title_93","layer":"narrator","lines":[5920,5920],"predicate":"section_title","subject":"e093","type":"edge","value":"The promised meal ends"}
-{"aliases":["2.94"],"id":"e094","kind":"event","lines":[5928,5928],"name":"§2.94","type":"node"}
-{"id":"seq_94","layer":"story","lines":[5928,5934],"object":"e093","predicate":"follows","subject":"e094","type":"edge"}
-{"id":"title_94","layer":"narrator","lines":[5928,5928],"predicate":"section_title","subject":"e094","type":"edge","value":"Back along the veranda"}
-{"aliases":["2.95"],"id":"e095","kind":"event","lines":[5938,5938],"name":"§2.95","type":"node"}
-{"id":"seq_95","layer":"story","lines":[5938,5942],"object":"e094","predicate":"follows","subject":"e095","type":"edge"}
-{"id":"title_95","layer":"narrator","lines":[5938,5938],"predicate":"section_title","subject":"e095","type":"edge","value":"“Arie… warm!”"}
-{"id":"index_95_arie","layer":"narrator","lines":[5938,5938],"object":"arie","predicate":"title_mentions","subject":"e095","type":"edge"}
-{"aliases":["2.96"],"id":"e096","kind":"event","lines":[5946,5946],"name":"§2.96","type":"node"}
-{"id":"seq_96","layer":"story","lines":[5946,5950],"object":"e095","predicate":"follows","subject":"e096","type":"edge"}
-{"id":"title_96","layer":"narrator","lines":[5946,5946],"predicate":"section_title","subject":"e096","type":"edge","value":"A second way to check"}
-{"aliases":["2.97"],"id":"e097","kind":"event","lines":[5954,5954],"name":"§2.97","type":"node"}
-{"id":"seq_97","layer":"story","lines":[5954,5958],"object":"e096","predicate":"follows","subject":"e097","type":"edge"}
-{"id":"title_97","layer":"narrator","lines":[5954,5954],"predicate":"section_title","subject":"e097","type":"edge","value":"She copies that part too"}
-{"aliases":["2.98"],"id":"e098","kind":"event","lines":[5962,5962],"name":"§2.98","type":"node"}
-{"id":"seq_98","layer":"story","lines":[5962,5964],"object":"e097","predicate":"follows","subject":"e098","type":"edge"}
-{"id":"title_98","layer":"narrator","lines":[5962,5962],"predicate":"section_title","subject":"e098","type":"edge","value":"The meaning of the gesture"}
-{"aliases":["2.99"],"id":"e099","kind":"event","lines":[5968,5968],"name":"§2.99","type":"node"}
-{"id":"seq_99","layer":"story","lines":[5968,5974],"object":"e098","predicate":"follows","subject":"e099","type":"edge"}
-{"id":"title_99","layer":"narrator","lines":[5968,5968],"predicate":"section_title","subject":"e099","type":"edge","value":"Reassurance and thanks"}
-{"aliases":["2.100"],"id":"e100","kind":"event","lines":[5978,5978],"name":"§2.100","type":"node"}
-{"id":"seq_100","layer":"story","lines":[5978,5982],"object":"e099","predicate":"follows","subject":"e100","type":"edge"}
-{"id":"title_100","layer":"narrator","lines":[5978,5978],"predicate":"section_title","subject":"e100","type":"edge","value":"Genya receives visitors"}
-{"id":"index_100_genya","layer":"narrator","lines":[5978,5978],"object":"ds:genya","predicate":"title_mentions","subject":"e100","type":"edge"}
-{"aliases":["2.101"],"id":"e101","kind":"event","lines":[5986,5986],"name":"§2.101","type":"node"}
-{"id":"seq_101","layer":"story","lines":[5986,5988],"object":"e100","predicate":"follows","subject":"e101","type":"edge"}
-{"id":"title_101","layer":"narrator","lines":[5986,5986],"predicate":"section_title","subject":"e101","type":"edge","value":"Membership settled, recruitment raised"}
-{"aliases":["2.102"],"id":"e102","kind":"event","lines":[5992,5992],"name":"§2.102","type":"node"}
-{"id":"seq_102","layer":"story","lines":[5992,5996],"object":"e101","predicate":"follows","subject":"e102","type":"edge"}
-{"id":"title_102","layer":"narrator","lines":[5992,5992],"predicate":"section_title","subject":"e102","type":"edge","value":"A salary that would cover breakfast"}
-{"aliases":["2.103"],"id":"e103","kind":"event","lines":[6000,6000],"name":"§2.103","type":"node"}
-{"id":"seq_103","layer":"story","lines":[6000,6002],"object":"e102","predicate":"follows","subject":"e103","type":"edge"}
-{"id":"title_103","layer":"narrator","lines":[6000,6000],"predicate":"section_title","subject":"e103","type":"edge","value":"How long is “a while”?"}
-{"aliases":["2.104"],"id":"e104","kind":"event","lines":[6006,6006],"name":"§2.104","type":"node"}
-{"id":"seq_104","layer":"story","lines":[6006,6012],"object":"e103","predicate":"follows","subject":"e104","type":"edge"}
-{"id":"title_104","layer":"narrator","lines":[6006,6006],"predicate":"section_title","subject":"e104","type":"edge","value":"A place on the voyage"}
-{"aliases":["2.105"],"id":"e105","kind":"event","lines":[6024,6024],"name":"§2.105","type":"node"}
-{"id":"seq_105","layer":"story","lines":[6024,6028],"object":"e104","predicate":"follows","subject":"e105","type":"edge"}
-{"id":"title_105","layer":"narrator","lines":[6024,6024],"predicate":"section_title","subject":"e105","type":"edge","value":"The promise and the immediate proposal"}
-{"aliases":["2.106"],"id":"e106","kind":"event","lines":[6032,6032],"name":"§2.106","type":"node"}
-{"id":"seq_106","layer":"story","lines":[6032,6036],"object":"e105","predicate":"follows","subject":"e106","type":"edge"}
-{"id":"title_106","layer":"narrator","lines":[6032,6032],"predicate":"section_title","subject":"e106","type":"edge","value":"A compass for people?"}
-{"aliases":["2.107"],"id":"e107","kind":"event","lines":[6040,6040],"name":"§2.107","type":"node"}
-{"id":"seq_107","layer":"story","lines":[6040,6044],"object":"e106","predicate":"follows","subject":"e107","type":"edge"}
-{"id":"title_107","layer":"narrator","lines":[6040,6040],"predicate":"section_title","subject":"e107","type":"edge","value":"A walk, a patrol and an anthill"}
-{"aliases":["2.108"],"id":"e108","kind":"event","lines":[6048,6048],"name":"§2.108","type":"node"}
-{"id":"seq_108","layer":"story","lines":[6048,6052],"object":"e107","predicate":"follows","subject":"e108","type":"edge"}
-{"id":"title_108","layer":"narrator","lines":[6048,6048],"predicate":"section_title","subject":"e108","type":"edge","value":"What Arie has never tried"}
-{"id":"index_108_arie","layer":"narrator","lines":[6048,6048],"object":"arie","predicate":"title_mentions","subject":"e108","type":"edge"}
-{"aliases":["2.109"],"id":"e109","kind":"event","lines":[6056,6056],"name":"§2.109","type":"node"}
-{"id":"seq_109","layer":"story","lines":[6056,6060],"object":"e108","predicate":"follows","subject":"e109","type":"edge"}
-{"id":"title_109","layer":"narrator","lines":[6056,6056],"predicate":"section_title","subject":"e109","type":"edge","value":"Willpower and control"}
-{"aliases":["2.110"],"id":"e110","kind":"event","lines":[6064,6064],"name":"§2.110","type":"node"}
-{"id":"seq_110","layer":"story","lines":[6064,6070],"object":"e109","predicate":"follows","subject":"e110","type":"edge"}
-{"id":"title_110","layer":"narrator","lines":[6064,6064],"predicate":"section_title","subject":"e110","type":"edge","value":"Three names and one visible demonstration"}
-{"aliases":["2.111"],"id":"e111","kind":"event","lines":[6074,6074],"name":"§2.111","type":"node"}
-{"id":"seq_111","layer":"story","lines":[6074,6080],"object":"e110","predicate":"follows","subject":"e111","type":"edge"}
-{"id":"title_111","layer":"narrator","lines":[6074,6074],"predicate":"section_title","subject":"e111","type":"edge","value":"A feeling, a sound and a blind swordsman"}
-{"aliases":["2.112"],"id":"e112","kind":"event","lines":[6084,6084],"name":"§2.112","type":"node"}
-{"id":"seq_112","layer":"story","lines":[6084,6088],"object":"e111","predicate":"follows","subject":"e112","type":"edge"}
-{"id":"title_112","layer":"narrator","lines":[6084,6084],"predicate":"section_title","subject":"e112","type":"edge","value":"Genya’s hypothetical person"}
-{"id":"index_112_genya","layer":"narrator","lines":[6084,6084],"object":"ds:genya","predicate":"title_mentions","subject":"e112","type":"edge"}
-{"aliases":["2.113"],"id":"e113","kind":"event","lines":[6092,6092],"name":"§2.113","type":"node"}
-{"id":"seq_113","layer":"story","lines":[6092,6096],"object":"e112","predicate":"follows","subject":"e113","type":"edge"}
-{"id":"title_113","layer":"narrator","lines":[6092,6092],"predicate":"section_title","subject":"e113","type":"edge","value":"The question that gives Genya hope"}
-{"id":"index_113_genya","layer":"narrator","lines":[6092,6092],"object":"ds:genya","predicate":"title_mentions","subject":"e113","type":"edge"}
-{"aliases":["2.114"],"id":"e114","kind":"event","lines":[6100,6100],"name":"§2.114","type":"node"}
-{"id":"seq_114","layer":"story","lines":[6100,6104],"object":"e113","predicate":"follows","subject":"e114","type":"edge"}
-{"id":"title_114","layer":"narrator","lines":[6100,6100],"predicate":"section_title","subject":"e114","type":"edge","value":"“How many times?”"}
-{"aliases":["2.115"],"id":"e115","kind":"event","lines":[6108,6108],"name":"§2.115","type":"node"}
-{"id":"seq_115","layer":"story","lines":[6108,6112],"object":"e114","predicate":"follows","subject":"e115","type":"edge"}
-{"id":"title_115","layer":"narrator","lines":[6108,6108],"predicate":"section_title","subject":"e115","type":"edge","value":"The difference between hearing of a method and living through it"}
-{"aliases":["2.116"],"id":"e116","kind":"event","lines":[6116,6116],"name":"§2.116","type":"node"}
-{"id":"seq_116","layer":"story","lines":[6116,6120],"object":"e115","predicate":"follows","subject":"e116","type":"edge"}
-{"id":"title_116","layer":"narrator","lines":[6116,6116],"predicate":"section_title","subject":"e116","type":"edge","value":"“Nine, maybe?”"}
-{"aliases":["2.117"],"id":"e117","kind":"event","lines":[6124,6124],"name":"§2.117","type":"node"}
-{"id":"seq_117","layer":"story","lines":[6124,6128],"object":"e116","predicate":"follows","subject":"e117","type":"edge"}
-{"id":"title_117","layer":"narrator","lines":[6124,6124],"predicate":"section_title","subject":"e117","type":"edge","value":"What had already happened"}
-{"lines":[5863,5863],"reason":"changed","target":"s05_041","type":"end"}
-{"id":"s06_058","layer":"narrator","lines":[5863,5863],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
-{"lines":[5863,5863],"reason":"changed","target":"s05_042","type":"end"}
-{"id":"s06_059","layer":"narrator","lines":[5863,5863],"predicate":"setting","subject":"scene","type":"edge","value":"Paused in Interactive Mode · Swordsmith Village · Second morning after the attack · Genya’s room"}
-{"lines":[5865,5867],"reason":"changed","target":"s05_043","type":"end"}
-{"extract":true,"id":"s06_060","layer":"narrator","lines":[5865,5867],"predicate":"handoff","subject":"scene","type":"edge"}
-{"lines":[5863,5867],"reason":"changed","target":"s05_044","type":"end"}
-{"id":"s06_061","layer":"narrator","lines":[5863,5867],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
-{"lines":[6124,6128],"reason":"changed","target":"s05_045","type":"end"}
-{"id":"s06_062","layer":"narrator","lines":[6124,6128],"object":"e117","predicate":"last_event","subject":"scene","type":"edge"}
-{"lines":[5863,5867],"reason":"changed","target":"s05_046","type":"end"}
-{"id":"s06_063","layer":"story","lines":[5863,5867],"object":"ds:swordsmith_village","predicate":"at","subject":"arie","type":"edge"}
-{"id":"s06_064","layer":"story","lines":[5938,5942],"object":"arie","predicate":"recognized","subject":"ds:nezuko","type":"edge"}
-{"id":"s06_065","layer":"story","lines":[6006,6012],"object":"ds:muichiro","predicate":"invited_to_sail","subject":"arie","type":"edge"}
-{"id":"s06_066","layer":"story","lines":[6006,6012],"object":"op:red_line","predicate":"wanted_to_see","subject":"ds:muichiro","type":"edge"}
-{"id":"s06_067","layer":"story","lines":[6012,6020],"predicate":"deferred_departure_until","subject":"ds:muichiro","type":"edge","value":"Muzan’s defeat, to continue protecting people as a Hashira."}
-{"id":"s06_068","layer":"story","lines":[6016,6020],"predicate":"voyage_promise","subject":"arie","type":"edge","value":"Come back for Muichiro after Muzan falls."}
-{"id":"s06_069","layer":"story","lines":[6064,6070],"object":"op:armament","predicate":"demonstrated","subject":"arie","type":"edge"}
-{"basis":"Heard Arie describe the three types in the sickroom.","holder":"ds:genya","id":"s06_070","layer":"pov","lines":[6064,6070],"object":"op:armament","predicate":"explained","stance":"knows","subject":"arie","type":"edge"}
-{"basis":"Heard Arie describe the three types in the sickroom.","holder":"ds:genya","id":"s06_071","layer":"pov","lines":[6064,6070],"object":"op:observation","predicate":"explained","stance":"knows","subject":"arie","type":"edge"}
-{"basis":"Heard Arie describe the three types in the sickroom.","holder":"ds:genya","id":"s06_072","layer":"pov","lines":[6064,6070],"object":"op:conquerors","predicate":"explained","stance":"knows","subject":"arie","type":"edge"}
-{"basis":"Asked about a hypothetical person who cannot use Breathing.","holder":"ds:genya","id":"s06_073","layer":"pov","lines":[6084,6088],"predicate":"breathing_requirement","stance":"believes","subject":"op:haki","type":"edge","value":"Someone who cannot use Breathing may still have a route to strength."}
-{"basis":"Heard Arie’s disclosure in Genya’s room.","holder":"ds:muichiro","id":"s06_074","layer":"pov","lines":[6124,6128],"predicate":"family_loss","stance":"knows","subject":"arie","type":"edge","value":"Pirates killed his family before his early training."}
-{"basis":"Heard Arie’s disclosure in Genya’s room.","holder":"ds:mitsuri","id":"s06_075","layer":"pov","lines":[6124,6128],"predicate":"family_loss","stance":"knows","subject":"arie","type":"edge","value":"Pirates killed his family before his early training."}
-{"basis":"Heard Arie’s disclosure in Genya’s room.","holder":"ds:genya","id":"s06_076","layer":"pov","lines":[6124,6128],"predicate":"family_loss","stance":"knows","subject":"arie","type":"edge","value":"Pirates killed his family before his early training."}
+{"lines":[2683,2696],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_01_to_10.md","project":"DMS - Arie","run":"main","save":6,"type":"save","v":1}
+{"aliases":["2.92"],"id":"e092","kind":"event","lines":[2703,2703],"name":"§2.92","type":"node"}
+{"id":"seq_92","layer":"story","lines":[2703,2726],"object":"e091","predicate":"follows","subject":"e092","type":"edge"}
+{"id":"title_92","layer":"narrator","lines":[2703,2703],"predicate":"section_title","subject":"e092","type":"edge","value":"Who would treat the fish demon?"}
+{"aliases":["2.93"],"id":"e093","kind":"event","lines":[2729,2729],"name":"§2.93","type":"node"}
+{"id":"seq_93","layer":"story","lines":[2729,2793],"object":"e092","predicate":"follows","subject":"e093","type":"edge"}
+{"id":"title_93","layer":"narrator","lines":[2729,2729],"predicate":"section_title","subject":"e093","type":"edge","value":"The promised meal ends"}
+{"aliases":["2.94"],"id":"e094","kind":"event","lines":[2796,2796],"name":"§2.94","type":"node"}
+{"id":"seq_94","layer":"story","lines":[2796,2859],"object":"e093","predicate":"follows","subject":"e094","type":"edge"}
+{"id":"title_94","layer":"narrator","lines":[2796,2796],"predicate":"section_title","subject":"e094","type":"edge","value":"Back along the veranda"}
+{"aliases":["2.95"],"id":"e095","kind":"event","lines":[2862,2862],"name":"§2.95","type":"node"}
+{"id":"seq_95","layer":"story","lines":[2862,2908],"object":"e094","predicate":"follows","subject":"e095","type":"edge"}
+{"id":"title_95","layer":"narrator","lines":[2862,2862],"predicate":"section_title","subject":"e095","type":"edge","value":"“Arie… warm!”"}
+{"id":"index_95_arie","layer":"narrator","lines":[2862,2862],"object":"arie","predicate":"title_mentions","subject":"e095","type":"edge"}
+{"aliases":["2.96"],"id":"e096","kind":"event","lines":[2911,2911],"name":"§2.96","type":"node"}
+{"id":"seq_96","layer":"story","lines":[2911,2972],"object":"e095","predicate":"follows","subject":"e096","type":"edge"}
+{"id":"title_96","layer":"narrator","lines":[2911,2911],"predicate":"section_title","subject":"e096","type":"edge","value":"A second way to check"}
+{"aliases":["2.97"],"id":"e097","kind":"event","lines":[2975,2975],"name":"§2.97","type":"node"}
+{"id":"seq_97","layer":"story","lines":[2975,3024],"object":"e096","predicate":"follows","subject":"e097","type":"edge"}
+{"id":"title_97","layer":"narrator","lines":[2975,2975],"predicate":"section_title","subject":"e097","type":"edge","value":"She copies that part too"}
+{"aliases":["2.98"],"id":"e098","kind":"event","lines":[3027,3027],"name":"§2.98","type":"node"}
+{"id":"seq_98","layer":"story","lines":[3027,3064],"object":"e097","predicate":"follows","subject":"e098","type":"edge"}
+{"id":"title_98","layer":"narrator","lines":[3027,3027],"predicate":"section_title","subject":"e098","type":"edge","value":"The meaning of the gesture"}
+{"aliases":["2.99"],"id":"e099","kind":"event","lines":[3067,3067],"name":"§2.99","type":"node"}
+{"id":"seq_99","layer":"story","lines":[3067,3113],"object":"e098","predicate":"follows","subject":"e099","type":"edge"}
+{"id":"title_99","layer":"narrator","lines":[3067,3067],"predicate":"section_title","subject":"e099","type":"edge","value":"Reassurance and thanks"}
+{"aliases":["2.100"],"id":"e100","kind":"event","lines":[3116,3116],"name":"§2.100","type":"node"}
+{"id":"seq_100","layer":"story","lines":[3116,3180],"object":"e099","predicate":"follows","subject":"e100","type":"edge"}
+{"id":"title_100","layer":"narrator","lines":[3116,3116],"predicate":"section_title","subject":"e100","type":"edge","value":"Genya receives visitors"}
+{"id":"index_100_genya","layer":"narrator","lines":[3116,3116],"object":"ds:genya","predicate":"title_mentions","subject":"e100","type":"edge"}
+{"aliases":["2.101"],"id":"e101","kind":"event","lines":[3183,3183],"name":"§2.101","type":"node"}
+{"id":"seq_101","layer":"story","lines":[3183,3234],"object":"e100","predicate":"follows","subject":"e101","type":"edge"}
+{"id":"title_101","layer":"narrator","lines":[3183,3183],"predicate":"section_title","subject":"e101","type":"edge","value":"Membership settled, recruitment raised"}
+{"aliases":["2.102"],"id":"e102","kind":"event","lines":[3237,3237],"name":"§2.102","type":"node"}
+{"id":"seq_102","layer":"story","lines":[3237,3280],"object":"e101","predicate":"follows","subject":"e102","type":"edge"}
+{"id":"title_102","layer":"narrator","lines":[3237,3237],"predicate":"section_title","subject":"e102","type":"edge","value":"A salary that would cover breakfast"}
+{"aliases":["2.103"],"id":"e103","kind":"event","lines":[3283,3283],"name":"§2.103","type":"node"}
+{"id":"seq_103","layer":"story","lines":[3283,3324],"object":"e102","predicate":"follows","subject":"e103","type":"edge"}
+{"id":"title_103","layer":"narrator","lines":[3283,3283],"predicate":"section_title","subject":"e103","type":"edge","value":"How long is “a while”?"}
+{"aliases":["2.104"],"id":"e104","kind":"event","lines":[3327,3327],"name":"§2.104","type":"node"}
+{"id":"seq_104","layer":"story","lines":[3327,3392],"object":"e103","predicate":"follows","subject":"e104","type":"edge"}
+{"id":"title_104","layer":"narrator","lines":[3327,3327],"predicate":"section_title","subject":"e104","type":"edge","value":"A place on the voyage"}
+{"aliases":["2.105"],"id":"e105","kind":"event","lines":[3395,3395],"name":"§2.105","type":"node"}
+{"id":"seq_105","layer":"story","lines":[3395,3440],"object":"e104","predicate":"follows","subject":"e105","type":"edge"}
+{"id":"title_105","layer":"narrator","lines":[3395,3395],"predicate":"section_title","subject":"e105","type":"edge","value":"The promise and the immediate proposal"}
+{"aliases":["2.106"],"id":"e106","kind":"event","lines":[3443,3443],"name":"§2.106","type":"node"}
+{"id":"seq_106","layer":"story","lines":[3443,3498],"object":"e105","predicate":"follows","subject":"e106","type":"edge"}
+{"id":"title_106","layer":"narrator","lines":[3443,3443],"predicate":"section_title","subject":"e106","type":"edge","value":"A compass for people?"}
+{"aliases":["2.107"],"id":"e107","kind":"event","lines":[3501,3501],"name":"§2.107","type":"node"}
+{"id":"seq_107","layer":"story","lines":[3501,3564],"object":"e106","predicate":"follows","subject":"e107","type":"edge"}
+{"id":"title_107","layer":"narrator","lines":[3501,3501],"predicate":"section_title","subject":"e107","type":"edge","value":"A walk, a patrol and an anthill"}
+{"aliases":["2.108"],"id":"e108","kind":"event","lines":[3567,3567],"name":"§2.108","type":"node"}
+{"id":"seq_108","layer":"story","lines":[3567,3612],"object":"e107","predicate":"follows","subject":"e108","type":"edge"}
+{"id":"title_108","layer":"narrator","lines":[3567,3567],"predicate":"section_title","subject":"e108","type":"edge","value":"What Arie has never tried"}
+{"id":"index_108_arie","layer":"narrator","lines":[3567,3567],"object":"arie","predicate":"title_mentions","subject":"e108","type":"edge"}
+{"aliases":["2.109"],"id":"e109","kind":"event","lines":[3615,3615],"name":"§2.109","type":"node"}
+{"id":"seq_109","layer":"story","lines":[3615,3658],"object":"e108","predicate":"follows","subject":"e109","type":"edge"}
+{"id":"title_109","layer":"narrator","lines":[3615,3615],"predicate":"section_title","subject":"e109","type":"edge","value":"Willpower and control"}
+{"aliases":["2.110"],"id":"e110","kind":"event","lines":[3661,3661],"name":"§2.110","type":"node"}
+{"id":"seq_110","layer":"story","lines":[3661,3745],"object":"e109","predicate":"follows","subject":"e110","type":"edge"}
+{"id":"title_110","layer":"narrator","lines":[3661,3661],"predicate":"section_title","subject":"e110","type":"edge","value":"Three names and one visible demonstration"}
+{"aliases":["2.111"],"id":"e111","kind":"event","lines":[3748,3748],"name":"§2.111","type":"node"}
+{"id":"seq_111","layer":"story","lines":[3748,3815],"object":"e110","predicate":"follows","subject":"e111","type":"edge"}
+{"id":"title_111","layer":"narrator","lines":[3748,3748],"predicate":"section_title","subject":"e111","type":"edge","value":"A feeling, a sound and a blind swordsman"}
+{"aliases":["2.112"],"id":"e112","kind":"event","lines":[3818,3818],"name":"§2.112","type":"node"}
+{"id":"seq_112","layer":"story","lines":[3818,3859],"object":"e111","predicate":"follows","subject":"e112","type":"edge"}
+{"id":"title_112","layer":"narrator","lines":[3818,3818],"predicate":"section_title","subject":"e112","type":"edge","value":"Genya’s hypothetical person"}
+{"id":"index_112_genya","layer":"narrator","lines":[3818,3818],"object":"ds:genya","predicate":"title_mentions","subject":"e112","type":"edge"}
+{"aliases":["2.113"],"id":"e113","kind":"event","lines":[3862,3862],"name":"§2.113","type":"node"}
+{"id":"seq_113","layer":"story","lines":[3862,3927],"object":"e112","predicate":"follows","subject":"e113","type":"edge"}
+{"id":"title_113","layer":"narrator","lines":[3862,3862],"predicate":"section_title","subject":"e113","type":"edge","value":"The question that gives Genya hope"}
+{"id":"index_113_genya","layer":"narrator","lines":[3862,3862],"object":"ds:genya","predicate":"title_mentions","subject":"e113","type":"edge"}
+{"aliases":["2.114"],"id":"e114","kind":"event","lines":[3930,3930],"name":"§2.114","type":"node"}
+{"id":"seq_114","layer":"story","lines":[3930,3977],"object":"e113","predicate":"follows","subject":"e114","type":"edge"}
+{"id":"title_114","layer":"narrator","lines":[3930,3930],"predicate":"section_title","subject":"e114","type":"edge","value":"“How many times?”"}
+{"aliases":["2.115"],"id":"e115","kind":"event","lines":[3980,3980],"name":"§2.115","type":"node"}
+{"id":"seq_115","layer":"story","lines":[3980,4029],"object":"e114","predicate":"follows","subject":"e115","type":"edge"}
+{"id":"title_115","layer":"narrator","lines":[3980,3980],"predicate":"section_title","subject":"e115","type":"edge","value":"The difference between hearing of a method and living through it"}
+{"aliases":["2.116"],"id":"e116","kind":"event","lines":[4032,4032],"name":"§2.116","type":"node"}
+{"id":"seq_116","layer":"story","lines":[4032,4075],"object":"e115","predicate":"follows","subject":"e116","type":"edge"}
+{"id":"title_116","layer":"narrator","lines":[4032,4032],"predicate":"section_title","subject":"e116","type":"edge","value":"“Nine, maybe?”"}
+{"aliases":["2.117"],"id":"e117","kind":"event","lines":[4078,4078],"name":"§2.117","type":"node"}
+{"id":"seq_117","layer":"story","lines":[4078,4123],"object":"e116","predicate":"follows","subject":"e117","type":"edge"}
+{"id":"title_117","layer":"narrator","lines":[4078,4078],"predicate":"section_title","subject":"e117","type":"edge","value":"What had already happened"}
+{"lines":[2690,2690],"reason":"changed","target":"s05_041","type":"end"}
+{"id":"s06_058","layer":"narrator","lines":[2690,2690],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
+{"lines":[2690,2690],"reason":"changed","target":"s05_042","type":"end"}
+{"id":"s06_059","layer":"narrator","lines":[2690,2690],"predicate":"setting","subject":"scene","type":"edge","value":"Paused in Interactive Mode · Swordsmith Village · Second morning after the attack · Genya’s room"}
+{"lines":[2692,2694],"reason":"changed","target":"s05_043","type":"end"}
+{"extract":true,"id":"s06_060","layer":"narrator","lines":[2692,2694],"predicate":"handoff","subject":"scene","type":"edge"}
+{"lines":[2690,2694],"reason":"changed","target":"s05_044","type":"end"}
+{"id":"s06_061","layer":"narrator","lines":[2690,2694],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
+{"lines":[4078,4123],"reason":"changed","target":"s05_045","type":"end"}
+{"id":"s06_062","layer":"narrator","lines":[4078,4123],"object":"e117","predicate":"last_event","subject":"scene","type":"edge"}
+{"lines":[2690,2694],"reason":"changed","target":"s05_046","type":"end"}
+{"id":"s06_063","layer":"story","lines":[2690,2694],"object":"ds:swordsmith_village","predicate":"at","subject":"arie","type":"edge"}
+{"id":"s06_064","layer":"story","lines":[2862,2908],"object":"arie","predicate":"recognized","subject":"ds:nezuko","type":"edge"}
+{"id":"s06_065","layer":"story","lines":[3327,3392],"object":"ds:muichiro","predicate":"invited_to_sail","subject":"arie","type":"edge"}
+{"id":"s06_066","layer":"story","lines":[3327,3392],"object":"op:red_line","predicate":"wanted_to_see","subject":"ds:muichiro","type":"edge"}
+{"id":"s06_067","layer":"story","lines":[3327,3392],"predicate":"deferred_departure_until","subject":"ds:muichiro","type":"edge","value":"Muzan’s defeat, to continue protecting people as a Hashira."}
+{"id":"s06_068","layer":"story","lines":[3387,3409],"predicate":"voyage_promise","subject":"arie","type":"edge","value":"Come back for Muichiro after Muzan falls."}
+{"id":"s06_069","layer":"story","lines":[3661,3745],"object":"op:armament","predicate":"demonstrated","subject":"arie","type":"edge"}
+{"basis":"Heard Arie describe the three types in the sickroom.","holder":"ds:genya","id":"s06_070","layer":"pov","lines":[3661,3745],"object":"op:armament","predicate":"explained","stance":"knows","subject":"arie","type":"edge"}
+{"basis":"Heard Arie describe the three types in the sickroom.","holder":"ds:genya","id":"s06_071","layer":"pov","lines":[3661,3745],"object":"op:observation","predicate":"explained","stance":"knows","subject":"arie","type":"edge"}
+{"basis":"Heard Arie describe the three types in the sickroom.","holder":"ds:genya","id":"s06_072","layer":"pov","lines":[3661,3745],"object":"op:conquerors","predicate":"explained","stance":"knows","subject":"arie","type":"edge"}
+{"basis":"Asked about a hypothetical person who cannot use Breathing.","holder":"ds:genya","id":"s06_073","layer":"pov","lines":[3818,3859],"predicate":"breathing_requirement","stance":"believes","subject":"op:haki","type":"edge","value":"Someone who cannot use Breathing may still have a route to strength."}
+{"basis":"Heard Arie’s disclosure in Genya’s room.","holder":"ds:muichiro","id":"s06_074","layer":"pov","lines":[4078,4123],"predicate":"family_loss","stance":"knows","subject":"arie","type":"edge","value":"Pirates killed his family before his early training."}
+{"basis":"Heard Arie’s disclosure in Genya’s room.","holder":"ds:mitsuri","id":"s06_075","layer":"pov","lines":[4078,4123],"predicate":"family_loss","stance":"knows","subject":"arie","type":"edge","value":"Pirates killed his family before his early training."}
+{"basis":"Heard Arie’s disclosure in Genya’s room.","holder":"ds:genya","id":"s06_076","layer":"pov","lines":[4078,4123],"predicate":"family_loss","stance":"knows","subject":"arie","type":"edge","value":"Pirates killed his family before his early training."}

@@ -1,6 +1,6 @@
 # DMS – Arie | Incremental save point prompt
 
-Use this prompt to create **one** save point from SP30 onward. Run it only when the player requests a save. Keep the story paused throughout. Never advance time, resolve a pending choice or supply a response for Arie.
+Use this prompt to create **one** save point from SP31 onward. Run it only when the player requests a save. Keep the story paused throughout. Never advance time, resolve a pending choice or supply a response for Arie.
 
 **A normal save includes a GitHub pull request.** Save the incremental Markdown first, extend the DMS - Arie story graph and open one PR containing both. Return links to the file and the PR. The destination [Blue-Cheesecake/NovelsContext](https://github.com/Blue-Cheesecake/NovelsContext) is **public**. Executing this prompt for a save authorizes publication of the requested story record and its graph files there. Keep unrelated chat, private account information, credentials and working files out of the commit and PR.
 
@@ -8,25 +8,23 @@ Reviewing or editing this prompt, looking up continuity and continuing play are 
 
 ## How to run
 
-For the first increment, send the following request in the story conversation.
+After the grouped history is merged and new play has occurred, send this request in the story conversation.
 
 ```text
-(Request — Create Save Point 30)
-Execute @dms_arie_incremental_save_point_prompt.md using @dms_arie_save_point_29.md as the previous checkpoint.
+(Request — Create Save Point 31)
+Execute Projects/DMS - Arie/Utilities/dms_arie_incremental_save_point_prompt.md from Blue-Cheesecake/NovelsContext on main. Use Save Point 30 inside Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_30.md as the previous checkpoint.
 ```
 
-For later saves, change the two numbers. If the previous checkpoint is in a consolidated archive, name the archive and the checkpoint inside it. Examples in this prompt establish no story events and never override the current request.
+For later saves, name the requested number and the preceding standalone file. If separately consolidated, name the volume and the checkpoint inside it. Examples in this prompt establish no story events and never override the current request.
 
 ## 1. Identify the interval
 
 - **Project** — `DMS - Arie` (exact GitHub folder name). Arie Arisaka is the sole user-controlled character.
-- **Target** — Use the requested number N, with a minimum of 30. The predecessor is N−1. When only the predecessor is supplied, derive N by adding one.
+- **Target** — Use the requested number N, with a minimum of 31. The predecessor is N−1. When only the predecessor is supplied, derive N by adding one.
 - **Output** — `dms_arie_save_point_{N}.md`, with at least two digits. Preserve all existing saves and archives.
-- **Baseline** — `dms_arie_save_point_29.md` through §2.582. Keep SP01–28 available for original details that SP29 condensed. Leave the legacy files unchanged.
+- **History** — Follow the [project index](../INDEX.md#reading-order). Apply SP01–10, SP11–20 and SP21–30 in order, then every standalone increment through N−1. Each checkpoint depends on the preceding chain.
 
-Locate the predecessor’s own final handoff and last covered exchange. In SP29, §8 contains the final exchange outside Appendix A. Ignore historical pauses nested inside Appendix B. In a consolidated file, use the requested checkpoint’s original section.
-
-**SP30 begins immediately after §2.582.** At that boundary, Zenitsu has asked Arie to deliver the parcels. Arie has yet to answer. The first new story exchange is §2.583. Exclude the breakfast exchange already saved. Use only subsequent play to determine what happens next.
+For SP31, locate [SP30](../Saves/dms_arie_save_points_21_to_30.md#sp30) within `dms_arie_save_points_21_to_30.md`. Its [handoff](../Saves/dms_arie_save_points_21_to_30.md#sp30-stop) and [§2.587](../Saves/dms_arie_save_points_21_to_30.md#e587) end at 07:10 on Egghead Day 75. Muichiro has asked about packing and offered help. Arie has the next turn in Interactive Mode. He has the two gifts, with delivery pending. The larger parcel for Arie is separate. Do not repeat the exchange or decide his response. The next new exchange would be §2.588.
 
 For every later save, continue the verified numbering from its predecessor. Review the entire interval through the latest actual contribution before the save request, including play across sessions, parallel scenes, corrections and explicit directions. Identify the boundary by the exchange itself, even if it is quoted again later. A save request, discussion about saving or draft prompt adds no story time.
 
@@ -56,8 +54,8 @@ Use the following structure. Replace every placeholder. Write concise reference 
 ```markdown
 # DMS – Arie | Save Point {N}
 
-**Incremental save · Requires SP29 and all intervening increments**
-**Previous** — {predecessor filename or archive and checkpoint}
+**Incremental save · Requires SP01 through SP{N−1}**
+**Previous** — {predecessor filename or volume and checkpoint anchor}
 **Coverage** — {first through last new exchange IDs and count, or correction only}
 **Last covered exchange** — {ID}
 
@@ -95,19 +93,19 @@ Save the verified Markdown and keep its downloadable link. Keep graph records, v
 
 Use the repository’s “After each save” procedure. Use a local checkout at the selected commit. If a checkout is unavailable, use the GitHub connector to assemble a working copy at that commit. Preserve repository paths for the Python utility and its modules, the story graph, the two inherited graphs and all cited Markdown. Use the connector for branch, commit and PR operations when needed. Paths below are relative to `Projects/DMS - Arie/`.
 
-| File | Action for SP30 and later |
+| File | Action for SP31 and later |
 | --- | --- |
 | `Saves/dms_arie_save_point_{N}.md` | Add the exact file from §4. |
-| `Graph/main/changes/{NNNN}.jsonl` | Write one reviewed change file. Pad the save number to four digits, e.g. `0030.jsonl`. |
+| `Graph/main/changes/{NNNN}.jsonl` | Write one reviewed change file. Pad the save number to four digits, e.g. `0031.jsonl`. |
 | `Graph/main/graph.jsonl` | Compile the new block with `kg.py`. Preserve all earlier blocks. |
 | `Graph/main/README.md` | Refresh coverage, latest save link, handoff, cutoff ranges, event index and next-save example where affected. |
 
 Begin the UTF-8 JSONL with one v1 `save` header for the exact project, run, integer N and full repository-relative Markdown path. Cite one-based inclusive physical Markdown lines on **every** row, including the header and closures. Check those passages after the last edit. Let the compiler supply hashes.
 
-- Follow the preceding reviewed change file. Reference existing entities by their established IDs. Assign fresh IDs to new nodes and edges. For each new numbered exchange, add its event, a story `follows` link to the previous event and a narrator `section_title`. The first new event after §2.582 is `e583` and follows `e582`. A correction alone adds no exchange. A response completing an indexed input keeps that event ID.
+- Follow the preceding reviewed change file. Reference existing entities by their established IDs. Assign fresh IDs to new nodes and edges. For each new numbered exchange, add its event, a story `follows` link to the previous event and a narrator `section_title`. The first new event after §2.587 would be `e588` and would follow `e587`. A correction alone adds no exchange. A response completing an indexed input keeps that event ID.
 - Index supported changes to played events, obligations, ownership, relationships, off-screen developments and divergences. Use `end` on superseded active local edges before replacements. Update each affected POV independently with holder, stance and basis. Keep private thoughts separate. A request, acceptance, transfer and delivery each need evidence.
 - Update the narrator’s `scene` to match §1 of the new save, including time, setting, mode, viewpoint, last event, next actor and pending exchange. Close stale handoffs and carry unchanged claims forward. A correction with no changed claims may use a header alone.
-- Preserve the active `ds` and `op` pins by omitting unchanged `inherits` entries. At SP29 the cutoffs were 14 and 8 respectively. Advance only at an approved boundary reached in play. Use qualified IDs and local story overrides. Leave both shared canon graphs and all older saves unchanged.
+- Preserve the active `ds` and `op` pins by omitting unchanged `inherits` entries. At SP30 the cutoffs were 14 and 8 respectively. Advance only at an approved boundary reached in play. Use qualified IDs and local story overrides. Leave both shared canon graphs and all older saves unchanged.
 
 ## 6. Validate before publishing
 
@@ -136,7 +134,7 @@ Require verified evidence, latest save N, unchanged earlier history and **zero n
 ## 7. Open and verify one pull request
 
 1. Recheck the base and target. If the base moved, reconcile against the new commit and repeat validation. Review the diff for only the files in §5. Confirm the Markdown matches the delivered file byte for byte.
-2. Create a dedicated branch from the verified base commit, such as `save/dms-arie-sp30` for SP30. Commit the verified files together, push the branch and **open a GitHub PR** titled `DMS - Arie | Save Point {N} and story graph`. Target `main` unless the predecessor requires the dependent PR described in §1. Give the previous and new checkpoint, exchange range, validation results and any dependency in the PR body.
+2. Create a dedicated branch from the verified base commit, such as `save/dms-arie-sp31` for SP31. Commit the verified files together, push the branch and **open a GitHub PR** titled `DMS - Arie | Save Point {N} and story graph`. Target `main` unless the predecessor requires the dependent PR described in §1. Give the previous and new checkpoint, exchange range, validation results and any dependency in the PR body.
 3. Verify the open PR’s URL, base, head commit and changed files on GitHub. Compare the committed files with the validated copies. Leave the PR open for review.
 
 **Retries and conflicts** — For a retry of the same checkpoint, reuse the verified Markdown, branch and matching PR. If already merged and complete, return the existing links. If publication was interrupted, finish only the missing steps, even without additional play. Never overwrite conflicting content, force-push, silently renumber or open a duplicate PR. If nothing new needs saving and there is no interrupted save, make no changes.
@@ -145,6 +143,6 @@ Require verified evidence, latest save N, unchanged earlier history and **zero n
 
 ## 8. How future sessions use these files
 
-For continuity through SP{N}, start with SP29, apply SP30 through SP{N} in numerical order, then apply any later conversation and explicit corrections. Consult older originals for details absent from SP29. Use the latest applicable handoff for the next turn. Earlier pauses remain historical.
+For continuity through SP{N}, use the [three active volumes](../INDEX.md#reading-order) followed by each standalone increment from SP31 through SP{N}. Apply each checkpoint once, then any subsequent play and explicit corrections. For focused retrieval, use the [graph guide](../Graph/main/README.md) and read the cited passages in their original intervals. Only the latest applicable handoff governs play.
 
-A verified consolidated archive can supply the increments it contains. Apply each checkpoint exactly once, even when both the archive and individual files are available. Check for gaps or conflicting versions. Never treat a missing increment as an empty interval. Consolidation is a separate request and never runs during an ordinary save.
+Never combine the active chain with its pre-migration backups. Use the [recovery notes](../Archive/PreIncremental/README.md) only to investigate source discrepancies. If later increments have been consolidated, use the verified volume once in place of those individual files. Check for gaps or conflicting versions. Never treat a missing increment as an empty interval. Consolidation is a separate request and never runs during an ordinary save.

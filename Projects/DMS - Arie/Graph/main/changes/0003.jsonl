@@ -1,103 +1,103 @@
-{"lines":[1849,1851],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_01_to_06.md","project":"DMS - Arie","run":"main","save":3,"type":"save","v":1}
-{"aliases":["2.35"],"id":"e035","kind":"event","lines":[2453,2453],"name":"§2.35","type":"node"}
-{"id":"seq_35","layer":"story","lines":[2453,2469],"object":"e034","predicate":"follows","subject":"e035","type":"edge"}
-{"id":"title_35","layer":"narrator","lines":[2453,2453],"predicate":"section_title","subject":"e035","type":"edge","value":"Two boys coming down the hill"}
-{"aliases":["2.36"],"id":"e036","kind":"event","lines":[2471,2471],"name":"§2.36","type":"node"}
-{"id":"seq_36","layer":"story","lines":[2471,2483],"object":"e035","predicate":"follows","subject":"e036","type":"edge"}
-{"id":"title_36","layer":"narrator","lines":[2471,2471],"predicate":"section_title","subject":"e036","type":"edge","value":"The claim and the test"}
-{"aliases":["2.37"],"id":"e037","kind":"event","lines":[2485,2485],"name":"§2.37","type":"node"}
-{"id":"seq_37","layer":"story","lines":[2485,2495],"object":"e036","predicate":"follows","subject":"e037","type":"edge"}
-{"id":"title_37","layer":"narrator","lines":[2485,2485],"predicate":"section_title","subject":"e037","type":"edge","value":"The whisper everyone could hear"}
-{"aliases":["2.38"],"id":"e038","kind":"event","lines":[2497,2497],"name":"§2.38","type":"node"}
-{"id":"seq_38","layer":"story","lines":[2497,2515],"object":"e037","predicate":"follows","subject":"e038","type":"edge"}
-{"id":"title_38","layer":"narrator","lines":[2497,2497],"predicate":"section_title","subject":"e038","type":"edge","value":"A correct answer and a debt of thanks"}
-{"aliases":["2.39"],"id":"e039","kind":"event","lines":[2519,2519],"name":"§2.39","type":"node"}
-{"id":"seq_39","layer":"story","lines":[2519,2533],"object":"e038","predicate":"follows","subject":"e039","type":"edge"}
-{"id":"title_39","layer":"narrator","lines":[2519,2519],"predicate":"section_title","subject":"e039","type":"edge","value":"What Muichiro got back"}
-{"id":"index_39_muichiro","layer":"narrator","lines":[2519,2519],"object":"ds:muichiro","predicate":"title_mentions","subject":"e039","type":"edge"}
-{"aliases":["2.40"],"id":"e040","kind":"event","lines":[2535,2535],"name":"§2.40","type":"node"}
-{"id":"seq_40","layer":"story","lines":[2535,2545],"object":"e039","predicate":"follows","subject":"e040","type":"edge"}
-{"id":"title_40","layer":"narrator","lines":[2535,2535],"predicate":"section_title","subject":"e040","type":"edge","value":"Looking for Yuichiro"}
-{"aliases":["2.41"],"id":"e041","kind":"event","lines":[2547,2547],"name":"§2.41","type":"node"}
-{"id":"seq_41","layer":"story","lines":[2547,2561],"object":"e040","predicate":"follows","subject":"e041","type":"edge"}
-{"id":"title_41","layer":"narrator","lines":[2547,2547],"predicate":"section_title","subject":"e041","type":"edge","value":"The tears and the boy behind the mask"}
-{"aliases":["2.42"],"id":"e042","kind":"event","lines":[2563,2563],"name":"§2.42","type":"node"}
-{"id":"seq_42","layer":"story","lines":[2563,2581],"object":"e041","predicate":"follows","subject":"e042","type":"edge"}
-{"id":"title_42","layer":"narrator","lines":[2563,2563],"predicate":"section_title","subject":"e042","type":"edge","value":"The noise comes to them"}
-{"aliases":["2.43"],"id":"e043","kind":"event","lines":[2583,2583],"name":"§2.43","type":"node"}
-{"id":"seq_43","layer":"story","lines":[2583,2599],"object":"e042","predicate":"follows","subject":"e043","type":"edge"}
-{"id":"title_43","layer":"narrator","lines":[2583,2583],"predicate":"section_title","subject":"e043","type":"edge","value":"Mitsuri reaches the meadow"}
-{"id":"index_43_mitsuri","layer":"narrator","lines":[2583,2583],"object":"ds:mitsuri","predicate":"title_mentions","subject":"e043","type":"edge"}
-{"aliases":["2.44"],"id":"e044","kind":"event","lines":[2603,2603],"name":"§2.44","type":"node"}
-{"id":"seq_44","layer":"story","lines":[2603,2615],"object":"e043","predicate":"follows","subject":"e044","type":"edge"}
-{"id":"title_44","layer":"narrator","lines":[2603,2603],"predicate":"section_title","subject":"e044","type":"edge","value":"Mitsuri finally gets a name, then hears a pronoun"}
-{"id":"index_44_mitsuri","layer":"narrator","lines":[2603,2603],"object":"ds:mitsuri","predicate":"title_mentions","subject":"e044","type":"edge"}
-{"aliases":["2.45"],"id":"e045","kind":"event","lines":[2617,2617],"name":"§2.45","type":"node"}
-{"id":"seq_45","layer":"story","lines":[2617,2633],"object":"e044","predicate":"follows","subject":"e045","type":"edge"}
-{"id":"title_45","layer":"narrator","lines":[2617,2617],"predicate":"section_title","subject":"e045","type":"edge","value":"The correction and the apology that kept getting longer"}
-{"aliases":["2.46"],"id":"e046","kind":"event","lines":[2635,2635],"name":"§2.46","type":"node"}
-{"id":"seq_46","layer":"story","lines":[2635,2653],"object":"e045","predicate":"follows","subject":"e046","type":"edge"}
-{"id":"title_46","layer":"narrator","lines":[2635,2635],"predicate":"section_title","subject":"e046","type":"edge","value":"Beauty, breakfast and the need to move"}
-{"aliases":["2.47"],"id":"e047","kind":"event","lines":[2655,2655],"name":"§2.47","type":"node"}
-{"id":"seq_47","layer":"story","lines":[2655,2673],"object":"e046","predicate":"follows","subject":"e047","type":"edge"}
-{"id":"title_47","layer":"narrator","lines":[2655,2655],"predicate":"section_title","subject":"e047","type":"edge","value":"A different doctor this time"}
-{"aliases":["2.48"],"id":"e048","kind":"event","lines":[2677,2677],"name":"§2.48","type":"node"}
-{"id":"seq_48","layer":"story","lines":[2677,2691],"object":"e047","predicate":"follows","subject":"e048","type":"edge"}
-{"id":"title_48","layer":"narrator","lines":[2677,2677],"predicate":"section_title","subject":"e048","type":"edge","value":"Nezuko copies Arie’s way of carrying Muichiro"}
-{"id":"index_48_arie","layer":"narrator","lines":[2677,2677],"object":"arie","predicate":"title_mentions","subject":"e048","type":"edge"}
-{"id":"index_48_muichiro","layer":"narrator","lines":[2677,2677],"object":"ds:muichiro","predicate":"title_mentions","subject":"e048","type":"edge"}
-{"id":"index_48_nezuko","layer":"narrator","lines":[2677,2677],"object":"ds:nezuko","predicate":"title_mentions","subject":"e048","type":"edge"}
-{"aliases":["2.49"],"id":"e049","kind":"event","lines":[2693,2693],"name":"§2.49","type":"node"}
-{"id":"seq_49","layer":"story","lines":[2693,2707],"object":"e048","predicate":"follows","subject":"e049","type":"edge"}
-{"id":"title_49","layer":"narrator","lines":[2693,2693],"predicate":"section_title","subject":"e049","type":"edge","value":"Tanjiro falls unconscious and Genya finds them"}
-{"id":"index_49_tanjiro","layer":"narrator","lines":[2693,2693],"object":"ds:tanjiro","predicate":"title_mentions","subject":"e049","type":"edge"}
-{"id":"index_49_genya","layer":"narrator","lines":[2693,2693],"object":"ds:genya","predicate":"title_mentions","subject":"e049","type":"edge"}
-{"aliases":["2.50"],"id":"e050","kind":"event","lines":[2709,2709],"name":"§2.50","type":"node"}
-{"id":"seq_50","layer":"story","lines":[2709,2725],"object":"e049","predicate":"follows","subject":"e050","type":"edge"}
-{"id":"title_50","layer":"narrator","lines":[2709,2709],"predicate":"section_title","subject":"e050","type":"edge","value":"Kotetsu supplies the introduction"}
-{"id":"index_50_kotetsu","layer":"narrator","lines":[2709,2709],"object":"ds:kotetsu","predicate":"title_mentions","subject":"e050","type":"edge"}
-{"aliases":["2.51"],"id":"e051","kind":"event","lines":[2729,2729],"name":"§2.51","type":"node"}
-{"id":"seq_51","layer":"story","lines":[2729,2751],"object":"e050","predicate":"follows","subject":"e051","type":"edge"}
-{"id":"title_51","layer":"narrator","lines":[2729,2729],"predicate":"section_title","subject":"e051","type":"edge","value":"The sword, the Corps and the timing of the first meeting"}
-{"aliases":["2.52"],"id":"e052","kind":"event","lines":[2753,2753],"name":"§2.52","type":"node"}
-{"id":"seq_52","layer":"story","lines":[2753,2771],"object":"e051","predicate":"follows","subject":"e052","type":"edge"}
-{"id":"title_52","layer":"narrator","lines":[2753,2753],"predicate":"section_title","subject":"e052","type":"edge","value":"A question about bounties and an unexpected lesson about salaries"}
-{"aliases":["2.53"],"id":"e053","kind":"event","lines":[2773,2773],"name":"§2.53","type":"node"}
-{"id":"seq_53","layer":"story","lines":[2773,2791],"object":"e052","predicate":"follows","subject":"e053","type":"edge"}
-{"id":"title_53","layer":"narrator","lines":[2773,2773],"predicate":"section_title","subject":"e053","type":"edge","value":"The child with the drums, as Arie told it"}
-{"id":"index_53_arie","layer":"narrator","lines":[2773,2773],"object":"arie","predicate":"title_mentions","subject":"e053","type":"edge"}
-{"aliases":["2.54"],"id":"e054","kind":"event","lines":[2793,2793],"name":"§2.54","type":"node"}
-{"id":"seq_54","layer":"story","lines":[2793,2813],"object":"e053","predicate":"follows","subject":"e054","type":"edge"}
-{"id":"title_54","layer":"narrator","lines":[2793,2793],"predicate":"section_title","subject":"e054","type":"edge","value":"The punch, the village and the stretcher"}
-{"aliases":["2.55"],"id":"e055","kind":"event","lines":[2817,2817],"name":"§2.55","type":"node"}
-{"id":"seq_55","layer":"story","lines":[2817,2835],"object":"e054","predicate":"follows","subject":"e055","type":"edge"}
-{"id":"title_55","layer":"narrator","lines":[2817,2817],"predicate":"section_title","subject":"e055","type":"edge","value":"An answer to the question from the woods"}
-{"aliases":["2.56"],"id":"e056","kind":"event","lines":[2837,2837],"name":"§2.56","type":"node"}
-{"id":"seq_56","layer":"story","lines":[2837,2847],"object":"e055","predicate":"follows","subject":"e056","type":"edge"}
-{"id":"title_56","layer":"narrator","lines":[2837,2837],"predicate":"section_title","subject":"e056","type":"edge","value":"The promise and Mitsuri’s second look"}
-{"id":"index_56_mitsuri","layer":"narrator","lines":[2837,2837],"object":"ds:mitsuri","predicate":"title_mentions","subject":"e056","type":"edge"}
-{"aliases":["2.57"],"id":"e057","kind":"event","lines":[2851,2851],"name":"§2.57","type":"node"}
-{"id":"seq_57","layer":"story","lines":[2851,2859],"object":"e056","predicate":"follows","subject":"e057","type":"edge"}
-{"id":"title_57","layer":"narrator","lines":[2851,2851],"predicate":"section_title","subject":"e057","type":"edge","value":"The other rumbling stomach"}
-{"aliases":["2.58"],"id":"e058","kind":"event","lines":[2861,2861],"name":"§2.58","type":"node"}
-{"id":"seq_58","layer":"story","lines":[2861,2873],"object":"e057","predicate":"follows","subject":"e058","type":"edge"}
-{"id":"title_58","layer":"narrator","lines":[2861,2861],"predicate":"section_title","subject":"e058","type":"edge","value":"Two places at the low table"}
-{"lines":[1851,1851],"reason":"changed","target":"s02_054","type":"end"}
-{"id":"s03_060","layer":"narrator","lines":[1851,1851],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
-{"lines":[1851,1851],"reason":"changed","target":"s02_055","type":"end"}
-{"id":"s03_061","layer":"narrator","lines":[1851,1851],"predicate":"setting","subject":"scene","type":"edge","value":"Swordsmith Village · Breakfast on the morning after the raid · Interactive Mode · Play paused"}
-{"lines":[1853,1853],"reason":"changed","target":"s02_056","type":"end"}
-{"extract":true,"id":"s03_062","layer":"narrator","lines":[1853,1853],"predicate":"handoff","subject":"scene","type":"edge"}
-{"lines":[1851,1853],"reason":"changed","target":"s02_057","type":"end"}
-{"id":"s03_063","layer":"narrator","lines":[1851,1853],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
-{"lines":[2861,2873],"reason":"changed","target":"s02_058","type":"end"}
-{"id":"s03_064","layer":"narrator","lines":[2861,2873],"object":"e058","predicate":"last_event","subject":"scene","type":"edge"}
-{"lines":[1851,1853],"reason":"changed","target":"s02_059","type":"end"}
-{"id":"s03_065","layer":"story","lines":[1851,1853],"object":"ds:swordsmith_village","predicate":"at","subject":"arie","type":"edge"}
-{"id":"s03_066","layer":"story","lines":[2519,2533],"predicate":"memory_return","subject":"ds:muichiro","type":"edge","value":"Dated the return of memories to the previous night."}
-{"id":"s03_067","layer":"story","lines":[2535,2545],"object":"arie","predicate":"told_about_twin","subject":"ds:muichiro","type":"edge"}
-{"basis":"Arie corrected her after her arrival at the meadow.","holder":"ds:mitsuri","id":"s03_068","layer":"pov","lines":[2603,2633],"predicate":"sex","stance":"knows","subject":"arie","type":"edge","value":"Male"}
-{"id":"s03_069","layer":"story","lines":[2677,2691],"object":"arie","predicate":"imitated","subject":"ds:nezuko","type":"edge"}
-{"id":"s03_070","layer":"story","lines":[2817,2835],"object":"arie","predicate":"asked_to_stay","subject":"ds:muichiro","type":"edge"}
-{"id":"s03_071","layer":"story","lines":[2841,2841],"predicate":"promise_to_stay","subject":"arie","type":"edge","value":"Stay for Muichiro to wake up."}
-{"basis":"Watched the brothers from beside the stretcher.","holder":"ds:kotetsu","id":"s03_072","layer":"pov","lines":[2817,2835],"predicate":"request_at_stretcher","stance":"knows","subject":"ds:muichiro","type":"edge","value":"Wanted Arie there when he woke."}
+{"lines":[745,756],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_01_to_10.md","project":"DMS - Arie","run":"main","save":3,"type":"save","v":1}
+{"aliases":["2.35"],"id":"e035","kind":"event","lines":[763,763],"name":"§2.35","type":"node"}
+{"id":"seq_35","layer":"story","lines":[763,779],"object":"e034","predicate":"follows","subject":"e035","type":"edge"}
+{"id":"title_35","layer":"narrator","lines":[763,763],"predicate":"section_title","subject":"e035","type":"edge","value":"Two boys coming down the hill"}
+{"aliases":["2.36"],"id":"e036","kind":"event","lines":[782,782],"name":"§2.36","type":"node"}
+{"id":"seq_36","layer":"story","lines":[782,794],"object":"e035","predicate":"follows","subject":"e036","type":"edge"}
+{"id":"title_36","layer":"narrator","lines":[782,782],"predicate":"section_title","subject":"e036","type":"edge","value":"The claim and the test"}
+{"aliases":["2.37"],"id":"e037","kind":"event","lines":[797,797],"name":"§2.37","type":"node"}
+{"id":"seq_37","layer":"story","lines":[797,807],"object":"e036","predicate":"follows","subject":"e037","type":"edge"}
+{"id":"title_37","layer":"narrator","lines":[797,797],"predicate":"section_title","subject":"e037","type":"edge","value":"The whisper everyone could hear"}
+{"aliases":["2.38"],"id":"e038","kind":"event","lines":[810,810],"name":"§2.38","type":"node"}
+{"id":"seq_38","layer":"story","lines":[810,828],"object":"e037","predicate":"follows","subject":"e038","type":"edge"}
+{"id":"title_38","layer":"narrator","lines":[810,810],"predicate":"section_title","subject":"e038","type":"edge","value":"A correct answer and a debt of thanks"}
+{"aliases":["2.39"],"id":"e039","kind":"event","lines":[831,831],"name":"§2.39","type":"node"}
+{"id":"seq_39","layer":"story","lines":[831,845],"object":"e038","predicate":"follows","subject":"e039","type":"edge"}
+{"id":"title_39","layer":"narrator","lines":[831,831],"predicate":"section_title","subject":"e039","type":"edge","value":"What Muichiro got back"}
+{"id":"index_39_muichiro","layer":"narrator","lines":[831,831],"object":"ds:muichiro","predicate":"title_mentions","subject":"e039","type":"edge"}
+{"aliases":["2.40"],"id":"e040","kind":"event","lines":[848,848],"name":"§2.40","type":"node"}
+{"id":"seq_40","layer":"story","lines":[848,858],"object":"e039","predicate":"follows","subject":"e040","type":"edge"}
+{"id":"title_40","layer":"narrator","lines":[848,848],"predicate":"section_title","subject":"e040","type":"edge","value":"Looking for Yuichiro"}
+{"aliases":["2.41"],"id":"e041","kind":"event","lines":[861,861],"name":"§2.41","type":"node"}
+{"id":"seq_41","layer":"story","lines":[861,875],"object":"e040","predicate":"follows","subject":"e041","type":"edge"}
+{"id":"title_41","layer":"narrator","lines":[861,861],"predicate":"section_title","subject":"e041","type":"edge","value":"The tears and the boy behind the mask"}
+{"aliases":["2.42"],"id":"e042","kind":"event","lines":[878,878],"name":"§2.42","type":"node"}
+{"id":"seq_42","layer":"story","lines":[878,896],"object":"e041","predicate":"follows","subject":"e042","type":"edge"}
+{"id":"title_42","layer":"narrator","lines":[878,878],"predicate":"section_title","subject":"e042","type":"edge","value":"The noise comes to them"}
+{"aliases":["2.43"],"id":"e043","kind":"event","lines":[899,899],"name":"§2.43","type":"node"}
+{"id":"seq_43","layer":"story","lines":[899,915],"object":"e042","predicate":"follows","subject":"e043","type":"edge"}
+{"id":"title_43","layer":"narrator","lines":[899,899],"predicate":"section_title","subject":"e043","type":"edge","value":"Mitsuri reaches the meadow"}
+{"id":"index_43_mitsuri","layer":"narrator","lines":[899,899],"object":"ds:mitsuri","predicate":"title_mentions","subject":"e043","type":"edge"}
+{"aliases":["2.44"],"id":"e044","kind":"event","lines":[918,918],"name":"§2.44","type":"node"}
+{"id":"seq_44","layer":"story","lines":[918,930],"object":"e043","predicate":"follows","subject":"e044","type":"edge"}
+{"id":"title_44","layer":"narrator","lines":[918,918],"predicate":"section_title","subject":"e044","type":"edge","value":"Mitsuri finally gets a name, then hears a pronoun"}
+{"id":"index_44_mitsuri","layer":"narrator","lines":[918,918],"object":"ds:mitsuri","predicate":"title_mentions","subject":"e044","type":"edge"}
+{"aliases":["2.45"],"id":"e045","kind":"event","lines":[933,933],"name":"§2.45","type":"node"}
+{"id":"seq_45","layer":"story","lines":[933,949],"object":"e044","predicate":"follows","subject":"e045","type":"edge"}
+{"id":"title_45","layer":"narrator","lines":[933,933],"predicate":"section_title","subject":"e045","type":"edge","value":"The correction and the apology that kept getting longer"}
+{"aliases":["2.46"],"id":"e046","kind":"event","lines":[952,952],"name":"§2.46","type":"node"}
+{"id":"seq_46","layer":"story","lines":[952,970],"object":"e045","predicate":"follows","subject":"e046","type":"edge"}
+{"id":"title_46","layer":"narrator","lines":[952,952],"predicate":"section_title","subject":"e046","type":"edge","value":"Beauty, breakfast and the need to move"}
+{"aliases":["2.47"],"id":"e047","kind":"event","lines":[973,973],"name":"§2.47","type":"node"}
+{"id":"seq_47","layer":"story","lines":[973,991],"object":"e046","predicate":"follows","subject":"e047","type":"edge"}
+{"id":"title_47","layer":"narrator","lines":[973,973],"predicate":"section_title","subject":"e047","type":"edge","value":"A different doctor this time"}
+{"aliases":["2.48"],"id":"e048","kind":"event","lines":[994,994],"name":"§2.48","type":"node"}
+{"id":"seq_48","layer":"story","lines":[994,1008],"object":"e047","predicate":"follows","subject":"e048","type":"edge"}
+{"id":"title_48","layer":"narrator","lines":[994,994],"predicate":"section_title","subject":"e048","type":"edge","value":"Nezuko copies Arie’s way of carrying Muichiro"}
+{"id":"index_48_arie","layer":"narrator","lines":[994,994],"object":"arie","predicate":"title_mentions","subject":"e048","type":"edge"}
+{"id":"index_48_muichiro","layer":"narrator","lines":[994,994],"object":"ds:muichiro","predicate":"title_mentions","subject":"e048","type":"edge"}
+{"id":"index_48_nezuko","layer":"narrator","lines":[994,994],"object":"ds:nezuko","predicate":"title_mentions","subject":"e048","type":"edge"}
+{"aliases":["2.49"],"id":"e049","kind":"event","lines":[1011,1011],"name":"§2.49","type":"node"}
+{"id":"seq_49","layer":"story","lines":[1011,1025],"object":"e048","predicate":"follows","subject":"e049","type":"edge"}
+{"id":"title_49","layer":"narrator","lines":[1011,1011],"predicate":"section_title","subject":"e049","type":"edge","value":"Tanjiro falls unconscious and Genya finds them"}
+{"id":"index_49_tanjiro","layer":"narrator","lines":[1011,1011],"object":"ds:tanjiro","predicate":"title_mentions","subject":"e049","type":"edge"}
+{"id":"index_49_genya","layer":"narrator","lines":[1011,1011],"object":"ds:genya","predicate":"title_mentions","subject":"e049","type":"edge"}
+{"aliases":["2.50"],"id":"e050","kind":"event","lines":[1028,1028],"name":"§2.50","type":"node"}
+{"id":"seq_50","layer":"story","lines":[1028,1044],"object":"e049","predicate":"follows","subject":"e050","type":"edge"}
+{"id":"title_50","layer":"narrator","lines":[1028,1028],"predicate":"section_title","subject":"e050","type":"edge","value":"Kotetsu supplies the introduction"}
+{"id":"index_50_kotetsu","layer":"narrator","lines":[1028,1028],"object":"ds:kotetsu","predicate":"title_mentions","subject":"e050","type":"edge"}
+{"aliases":["2.51"],"id":"e051","kind":"event","lines":[1047,1047],"name":"§2.51","type":"node"}
+{"id":"seq_51","layer":"story","lines":[1047,1069],"object":"e050","predicate":"follows","subject":"e051","type":"edge"}
+{"id":"title_51","layer":"narrator","lines":[1047,1047],"predicate":"section_title","subject":"e051","type":"edge","value":"The sword, the Corps and the timing of the first meeting"}
+{"aliases":["2.52"],"id":"e052","kind":"event","lines":[1072,1072],"name":"§2.52","type":"node"}
+{"id":"seq_52","layer":"story","lines":[1072,1090],"object":"e051","predicate":"follows","subject":"e052","type":"edge"}
+{"id":"title_52","layer":"narrator","lines":[1072,1072],"predicate":"section_title","subject":"e052","type":"edge","value":"A question about bounties and an unexpected lesson about salaries"}
+{"aliases":["2.53"],"id":"e053","kind":"event","lines":[1093,1093],"name":"§2.53","type":"node"}
+{"id":"seq_53","layer":"story","lines":[1093,1111],"object":"e052","predicate":"follows","subject":"e053","type":"edge"}
+{"id":"title_53","layer":"narrator","lines":[1093,1093],"predicate":"section_title","subject":"e053","type":"edge","value":"The child with the drums, as Arie told it"}
+{"id":"index_53_arie","layer":"narrator","lines":[1093,1093],"object":"arie","predicate":"title_mentions","subject":"e053","type":"edge"}
+{"aliases":["2.54"],"id":"e054","kind":"event","lines":[1114,1114],"name":"§2.54","type":"node"}
+{"id":"seq_54","layer":"story","lines":[1114,1134],"object":"e053","predicate":"follows","subject":"e054","type":"edge"}
+{"id":"title_54","layer":"narrator","lines":[1114,1114],"predicate":"section_title","subject":"e054","type":"edge","value":"The punch, the village and the stretcher"}
+{"aliases":["2.55"],"id":"e055","kind":"event","lines":[1137,1137],"name":"§2.55","type":"node"}
+{"id":"seq_55","layer":"story","lines":[1137,1155],"object":"e054","predicate":"follows","subject":"e055","type":"edge"}
+{"id":"title_55","layer":"narrator","lines":[1137,1137],"predicate":"section_title","subject":"e055","type":"edge","value":"An answer to the question from the woods"}
+{"aliases":["2.56"],"id":"e056","kind":"event","lines":[1158,1158],"name":"§2.56","type":"node"}
+{"id":"seq_56","layer":"story","lines":[1158,1168],"object":"e055","predicate":"follows","subject":"e056","type":"edge"}
+{"id":"title_56","layer":"narrator","lines":[1158,1158],"predicate":"section_title","subject":"e056","type":"edge","value":"The promise and Mitsuri’s second look"}
+{"id":"index_56_mitsuri","layer":"narrator","lines":[1158,1158],"object":"ds:mitsuri","predicate":"title_mentions","subject":"e056","type":"edge"}
+{"aliases":["2.57"],"id":"e057","kind":"event","lines":[1171,1171],"name":"§2.57","type":"node"}
+{"id":"seq_57","layer":"story","lines":[1171,1179],"object":"e056","predicate":"follows","subject":"e057","type":"edge"}
+{"id":"title_57","layer":"narrator","lines":[1171,1171],"predicate":"section_title","subject":"e057","type":"edge","value":"The other rumbling stomach"}
+{"aliases":["2.58"],"id":"e058","kind":"event","lines":[1182,1182],"name":"§2.58","type":"node"}
+{"id":"seq_58","layer":"story","lines":[1182,1251],"object":"e057","predicate":"follows","subject":"e058","type":"edge"}
+{"id":"title_58","layer":"narrator","lines":[1182,1182],"predicate":"section_title","subject":"e058","type":"edge","value":"Two places at the low table"}
+{"lines":[752,752],"reason":"changed","target":"s02_054","type":"end"}
+{"id":"s03_060","layer":"narrator","lines":[752,752],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
+{"lines":[752,752],"reason":"changed","target":"s02_055","type":"end"}
+{"id":"s03_061","layer":"narrator","lines":[752,752],"predicate":"setting","subject":"scene","type":"edge","value":"Swordsmith Village · Breakfast on the morning after the raid · Interactive Mode · Play paused"}
+{"lines":[754,754],"reason":"changed","target":"s02_056","type":"end"}
+{"extract":true,"id":"s03_062","layer":"narrator","lines":[754,754],"predicate":"handoff","subject":"scene","type":"edge"}
+{"lines":[752,754],"reason":"changed","target":"s02_057","type":"end"}
+{"id":"s03_063","layer":"narrator","lines":[752,754],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
+{"lines":[1182,1251],"reason":"changed","target":"s02_058","type":"end"}
+{"id":"s03_064","layer":"narrator","lines":[1182,1251],"object":"e058","predicate":"last_event","subject":"scene","type":"edge"}
+{"lines":[752,754],"reason":"changed","target":"s02_059","type":"end"}
+{"id":"s03_065","layer":"story","lines":[752,754],"object":"ds:swordsmith_village","predicate":"at","subject":"arie","type":"edge"}
+{"id":"s03_066","layer":"story","lines":[831,845],"predicate":"memory_return","subject":"ds:muichiro","type":"edge","value":"Dated the return of memories to the previous night."}
+{"id":"s03_067","layer":"story","lines":[848,858],"object":"arie","predicate":"told_about_twin","subject":"ds:muichiro","type":"edge"}
+{"basis":"Arie corrected her after her arrival at the meadow.","holder":"ds:mitsuri","id":"s03_068","layer":"pov","lines":[918,949],"predicate":"sex","stance":"knows","subject":"arie","type":"edge","value":"Male"}
+{"id":"s03_069","layer":"story","lines":[994,1008],"object":"arie","predicate":"imitated","subject":"ds:nezuko","type":"edge"}
+{"id":"s03_070","layer":"story","lines":[1137,1155],"object":"arie","predicate":"asked_to_stay","subject":"ds:muichiro","type":"edge"}
+{"id":"s03_071","layer":"story","lines":[1162,1162],"predicate":"promise_to_stay","subject":"arie","type":"edge","value":"Stay for Muichiro to wake up."}
+{"basis":"Watched the brothers from beside the stretcher.","holder":"ds:kotetsu","id":"s03_072","layer":"pov","lines":[1137,1155],"predicate":"request_at_stretcher","stance":"knows","subject":"ds:muichiro","type":"edge","value":"Wanted Arie there when he woke."}

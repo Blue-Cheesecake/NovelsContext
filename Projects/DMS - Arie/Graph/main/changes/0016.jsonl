@@ -1,115 +1,115 @@
-{"inherits":[{"as":"ds","at":14,"path":"DemonSlayer/Graph/manga/graph.jsonl","project":"DemonSlayer","run":"manga"}],"lines":[11417,11419],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_13_to_20.md","project":"DMS - Arie","run":"main","save":16,"type":"save","v":1}
-{"aliases":["2.324"],"id":"e324","kind":"event","lines":[11481,11481],"name":"§2.324","type":"node"}
-{"id":"seq_324","layer":"story","lines":[11481,11489],"object":"e323","predicate":"follows","subject":"e324","type":"edge"}
-{"id":"title_324","layer":"narrator","lines":[11481,11481],"predicate":"section_title","subject":"e324","type":"edge","value":"The promised ride and a change of destination"}
-{"aliases":["2.325"],"id":"e325","kind":"event","lines":[11493,11493],"name":"§2.325","type":"node"}
-{"id":"seq_325","layer":"story","lines":[11493,11501],"object":"e324","predicate":"follows","subject":"e325","type":"edge"}
-{"id":"title_325","layer":"narrator","lines":[11493,11493],"predicate":"section_title","subject":"e325","type":"edge","value":"Street treatment, the siblings’ reunion and three days of recovery"}
-{"aliases":["2.326"],"id":"e326","kind":"event","lines":[11505,11505],"name":"§2.326","type":"node"}
-{"id":"seq_326","layer":"story","lines":[11505,11513],"object":"e325","predicate":"follows","subject":"e326","type":"edge"}
-{"id":"title_326","layer":"narrator","lines":[11505,11505],"predicate":"section_title","subject":"e326","type":"edge","value":"A direct answer, bedside news and the question Muichiro had been avoiding"}
-{"id":"index_326_muichiro","layer":"narrator","lines":[11505,11505],"object":"ds:muichiro","predicate":"title_mentions","subject":"e326","type":"edge"}
-{"aliases":["2.327"],"id":"e327","kind":"event","lines":[11517,11517],"name":"§2.327","type":"node"}
-{"id":"seq_327","layer":"story","lines":[11517,11525],"object":"e326","predicate":"follows","subject":"e327","type":"edge"}
-{"id":"title_327","layer":"narrator","lines":[11517,11517],"predicate":"section_title","subject":"e327","type":"edge","value":"A little longer, five named marks and two unknowns"}
-{"aliases":["2.328"],"id":"e328","kind":"event","lines":[11529,11529],"name":"§2.328","type":"node"}
-{"id":"seq_328","layer":"story","lines":[11529,11537],"object":"e327","predicate":"follows","subject":"e328","type":"edge"}
-{"id":"title_328","layer":"narrator","lines":[11529,11529],"predicate":"section_title","subject":"e328","type":"edge","value":"A reason to leave together"}
-{"aliases":["2.329"],"id":"e329","kind":"event","lines":[11541,11541],"name":"§2.329","type":"node"}
-{"id":"seq_329","layer":"story","lines":[11541,11547],"object":"e328","predicate":"follows","subject":"e329","type":"edge"}
-{"id":"title_329","layer":"narrator","lines":[11541,11541],"predicate":"section_title","subject":"e329","type":"edge","value":"A scientist who will have to be found"}
-{"aliases":["2.330"],"id":"e330","kind":"event","lines":[11551,11551],"name":"§2.330","type":"node"}
-{"id":"seq_330","layer":"story","lines":[11551,11559],"object":"e329","predicate":"follows","subject":"e330","type":"edge"}
-{"id":"title_330","layer":"narrator","lines":[11551,11551],"predicate":"section_title","subject":"e330","type":"edge","value":"Vegapunk’s name and the visitors from the village"}
-{"id":"index_330_vegapunk","layer":"narrator","lines":[11551,11551],"object":"op:vegapunk","predicate":"title_mentions","subject":"e330","type":"edge"}
-{"aliases":["2.331"],"id":"e331","kind":"event","lines":[11563,11563],"name":"§2.331","type":"node"}
-{"id":"seq_331","layer":"story","lines":[11563,11569],"object":"e330","predicate":"follows","subject":"e331","type":"edge"}
-{"id":"title_331","layer":"narrator","lines":[11563,11563],"predicate":"section_title","subject":"e331","type":"edge","value":"What became of the black blade"}
-{"aliases":["2.332"],"id":"e332","kind":"event","lines":[11573,11573],"name":"§2.332","type":"node"}
-{"id":"seq_332","layer":"story","lines":[11573,11581],"object":"e331","predicate":"follows","subject":"e332","type":"edge"}
-{"id":"title_332","layer":"narrator","lines":[11573,11573],"predicate":"section_title","subject":"e332","type":"edge","value":"The chief’s sword becomes the main weapon"}
-{"aliases":["2.333"],"id":"e333","kind":"event","lines":[11585,11585],"name":"§2.333","type":"node"}
-{"id":"seq_333","layer":"story","lines":[11585,11595],"object":"e332","predicate":"follows","subject":"e333","type":"edge"}
-{"id":"title_333","layer":"narrator","lines":[11585,11585],"predicate":"section_title","subject":"e333","type":"edge","value":"Flattery, an honest verdict and a message for the Ubuyashiki family"}
-{"aliases":["2.334"],"id":"e334","kind":"event","lines":[11599,11599],"name":"§2.334","type":"node"}
-{"id":"seq_334","layer":"story","lines":[11599,11607],"object":"e333","predicate":"follows","subject":"e334","type":"edge"}
-{"id":"title_334","layer":"narrator","lines":[11599,11599],"predicate":"section_title","subject":"e334","type":"edge","value":"The list, Ginko’s house and the first letter"}
-{"id":"index_334_ginko","layer":"narrator","lines":[11599,11599],"object":"ds:ginko","predicate":"title_mentions","subject":"e334","type":"edge"}
-{"aliases":["2.335"],"id":"e335","kind":"event","lines":[11611,11611],"name":"§2.335","type":"node"}
-{"id":"seq_335","layer":"story","lines":[11611,11623],"object":"e334","predicate":"follows","subject":"e335","type":"edge"}
-{"id":"title_335","layer":"narrator","lines":[11611,11611],"predicate":"section_title","subject":"e335","type":"edge","value":"Apples, work at sea and an offer to Mitsuri and Obanai"}
-{"id":"index_335_mitsuri","layer":"narrator","lines":[11611,11611],"object":"ds:mitsuri","predicate":"title_mentions","subject":"e335","type":"edge"}
-{"id":"index_335_obanai","layer":"narrator","lines":[11611,11611],"object":"ds:obanai","predicate":"title_mentions","subject":"e335","type":"edge"}
-{"aliases":["2.336"],"id":"e336","kind":"event","lines":[11627,11627],"name":"§2.336","type":"node"}
-{"id":"seq_336","layer":"story","lines":[11627,11635],"object":"e335","predicate":"follows","subject":"e336","type":"edge"}
-{"id":"title_336","layer":"narrator","lines":[11627,11627],"predicate":"section_title","subject":"e336","type":"edge","value":"A comparison of strength and the price of a Serpent lesson"}
-{"aliases":["2.337"],"id":"e337","kind":"event","lines":[11639,11639],"name":"§2.337","type":"node"}
-{"id":"seq_337","layer":"story","lines":[11639,11649],"object":"e336","predicate":"follows","subject":"e337","type":"edge"}
-{"id":"title_337","layer":"narrator","lines":[11639,11639],"predicate":"section_title","subject":"e337","type":"edge","value":"Iguro answers first, then Kanroji. The next invitation reaches Kanao"}
-{"id":"index_337_kanao","layer":"narrator","lines":[11639,11639],"object":"ds:kanao","predicate":"title_mentions","subject":"e337","type":"edge"}
-{"aliases":["2.338"],"id":"e338","kind":"event","lines":[11653,11653],"name":"§2.338","type":"node"}
-{"id":"seq_338","layer":"story","lines":[11653,11659],"object":"e337","predicate":"follows","subject":"e338","type":"edge"}
-{"id":"title_338","layer":"narrator","lines":[11653,11653],"predicate":"section_title","subject":"e338","type":"edge","value":"Giyu’s condition and his supposed duties"}
-{"id":"index_338_giyu","layer":"narrator","lines":[11653,11653],"object":"ds:giyu","predicate":"title_mentions","subject":"e338","type":"edge"}
-{"aliases":["2.339"],"id":"e339","kind":"event","lines":[11663,11663],"name":"§2.339","type":"node"}
-{"id":"seq_339","layer":"story","lines":[11663,11671],"object":"e338","predicate":"follows","subject":"e339","type":"edge"}
-{"id":"title_339","layer":"narrator","lines":[11663,11663],"predicate":"section_title","subject":"e339","type":"edge","value":"A roof, two quick answers and the pear"}
-{"aliases":["2.340"],"id":"e340","kind":"event","lines":[11675,11675],"name":"§2.340","type":"node"}
-{"id":"seq_340","layer":"story","lines":[11675,11683],"object":"e339","predicate":"follows","subject":"e340","type":"edge"}
-{"id":"title_340","layer":"narrator","lines":[11675,11675],"predicate":"section_title","subject":"e340","type":"edge","value":"The word “yet” and what Genya still wants"}
-{"id":"index_340_genya","layer":"narrator","lines":[11675,11675],"object":"ds:genya","predicate":"title_mentions","subject":"e340","type":"edge"}
-{"aliases":["2.341"],"id":"e341","kind":"event","lines":[11687,11687],"name":"§2.341","type":"node"}
-{"id":"seq_341","layer":"story","lines":[11687,11697],"object":"e340","predicate":"follows","subject":"e341","type":"edge"}
-{"id":"title_341","layer":"narrator","lines":[11687,11687],"predicate":"section_title","subject":"e341","type":"edge","value":"A pencil changes hands. A teacher has his own request"}
-{"aliases":["2.342"],"id":"e342","kind":"event","lines":[11701,11701],"name":"§2.342","type":"node"}
-{"id":"seq_342","layer":"story","lines":[11701,11713],"object":"e341","predicate":"follows","subject":"e342","type":"edge"}
-{"id":"title_342","layer":"narrator","lines":[11701,11701],"predicate":"section_title","subject":"e342","type":"edge","value":"Permission to ask, the dissolution and a brother free to leave"}
-{"lines":[11419,11419],"reason":"changed","target":"s15_039","type":"end"}
-{"id":"s16_047","layer":"narrator","lines":[11419,11419],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
-{"lines":[11419,11419],"reason":"changed","target":"s15_040","type":"end"}
-{"id":"s16_048","layer":"narrator","lines":[11419,11419],"predicate":"setting","subject":"scene","type":"edge","value":"Interactive Mode · Paused · Several weeks after Muzan’s death · Later on the day the Demon Slayer Corps disbanded"}
-{"lines":[11421,11423],"reason":"changed","target":"s15_041","type":"end"}
-{"extract":true,"id":"s16_049","layer":"narrator","lines":[11421,11423],"predicate":"handoff","subject":"scene","type":"edge"}
-{"lines":[11419,11423],"reason":"changed","target":"s15_042","type":"end"}
-{"id":"s16_050","layer":"narrator","lines":[11419,11423],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
-{"lines":[11701,11713],"reason":"changed","target":"s15_043","type":"end"}
-{"id":"s16_051","layer":"narrator","lines":[11701,11713],"object":"e342","predicate":"last_event","subject":"scene","type":"edge"}
-{"lines":[11419,11423],"reason":"changed","target":"s15_044","type":"end"}
-{"id":"s16_052","layer":"story","lines":[11419,11423],"object":"ds:japan","predicate":"at","subject":"arie","type":"edge"}
-{"lines":[15057,15057],"reason":"resolved","target":"s15_059","type":"end"}
-{"lines":[15057,15057],"reason":"resolved","target":"s15_060","type":"end"}
-{"lines":[15057,15057],"reason":"resolved","target":"s15_057","type":"end"}
-{"lines":[11499,11499],"reason":"resolved","target":"s15_058","type":"end"}
-{"lines":[11429,11429],"reason":"resolved","target":"s11_071","type":"end"}
-{"id":"s16_053","layer":"story","lines":[11481,11489],"object":"ds:muichiro","predicate":"carried_after_battle","subject":"arie","type":"edge"}
-{"id":"s16_054","layer":"story","lines":[15057,15057],"overrides":"ds:muzan_last_transfer_to_tanjiro","predicate":"last_transfer_to","subject":"ds:muzan","type":"edge","value":"No completed transfer of Muzan’s will or blood to a successor."}
-{"id":"s16_055","layer":"story","lines":[15057,15057],"overrides":"ds:tanjiro_demon","predicate":"became","subject":"ds:tanjiro","type":"edge","value":"Remained human after the interrupted engulfment."}
-{"id":"s16_056","layer":"story","lines":[15057,15057],"overrides":"ds:tanjiro_rejected_muzan","predicate":"rejected","subject":"ds:tanjiro","type":"edge","value":"No inner battle with Muzan was played."}
-{"id":"s16_057","layer":"story","lines":[15057,15057],"overrides":"ds:tanjiro_returned_to","predicate":"returned_to","subject":"ds:tanjiro","type":"edge","value":"Recovered as a human without a transformation or reversal."}
-{"id":"s16_058","layer":"story","lines":[15057,15057],"overrides":"ds:tanjiro_daylight_as_demon","predicate":"daylight_as_demon","subject":"ds:tanjiro","type":"edge","value":"No demon form or corresponding daylight test."}
-{"id":"s16_059","layer":"story","lines":[15057,15057],"overrides":"ds:kanao_administered_last_dose_to_tanjiro","predicate":"administered_last_dose_to","subject":"ds:kanao","type":"edge","value":"No final rescue injection was needed for Tanjiro."}
-{"id":"s16_060","layer":"story","lines":[15055,15058],"overrides":"ds:tanjiro_lasting_impairment","predicate":"lasting_impairment","subject":"ds:tanjiro","type":"edge","value":"Right-eye sight lost in battle. He kept both arms."}
-{"id":"s16_061","layer":"story","lines":[15059,15060],"overrides":"ds:corps_disposition","predicate":"disposition","subject":"ds:corps","type":"edge","value":"Dissolved by Kiriya several weeks after sunrise. Six surviving Hashira attended."}
-{"id":"s16_062","layer":"story","lines":[15061,15061],"overrides":"ds:kaburamaru_entrusted_to_kanao","predicate":"entrusted_to","subject":"ds:kaburamaru","type":"edge","value":"Stayed with the surviving Obanai. No transfer to Kanao."}
-{"id":"s16_063","layer":"story","lines":[15061,15061],"overrides":"ds:sanemi_apologized_to_nezuko","predicate":"apologized_to","subject":"ds:sanemi","type":"edge","value":"No apology to Nezuko established at the final meeting."}
-{"id":"s16_064","layer":"story","lines":[15061,15061],"overrides":"ds:zenitsu_returned_to_home_kamado_home","predicate":"returned_to_home","subject":"ds:zenitsu","type":"edge","value":"No shared household of four established at dissolution."}
-{"id":"s16_065","layer":"story","lines":[15061,15061],"overrides":"ds:inosuke_returned_to_home_kamado_home","predicate":"returned_to_home","subject":"ds:inosuke","type":"edge","value":"No shared household of four established at dissolution."}
-{"id":"s16_066","layer":"story","lines":[15061,15061],"overrides":"ds:tanjiro_returned_to_home_kamado_home","predicate":"returned_to_home","subject":"ds:tanjiro","type":"edge","value":"No shared household of four established at dissolution."}
-{"id":"s16_067","layer":"story","lines":[15061,15061],"overrides":"ds:nezuko_returned_to_home_kamado_home","predicate":"returned_to_home","subject":"ds:nezuko","type":"edge","value":"No shared household of four established at dissolution."}
-{"id":"s16_068","layer":"story","lines":[15060,15060],"object":"ds:corps","predicate":"attended_final_meeting_of","subject":"ds:muichiro","type":"edge"}
-{"id":"s16_069","layer":"story","lines":[15060,15060],"object":"ds:corps","predicate":"attended_final_meeting_of","subject":"ds:sanemi","type":"edge"}
-{"id":"s16_070","layer":"story","lines":[15060,15060],"object":"ds:corps","predicate":"attended_final_meeting_of","subject":"ds:giyu","type":"edge"}
-{"id":"s16_071","layer":"story","lines":[15060,15060],"object":"ds:corps","predicate":"attended_final_meeting_of","subject":"ds:gyomei","type":"edge"}
-{"id":"s16_072","layer":"story","lines":[15060,15060],"object":"ds:corps","predicate":"attended_final_meeting_of","subject":"ds:obanai","type":"edge"}
-{"id":"s16_073","layer":"story","lines":[15060,15060],"object":"ds:corps","predicate":"attended_final_meeting_of","subject":"ds:mitsuri","type":"edge"}
-{"id":"s16_074","layer":"story","lines":[11429,11429],"predicate":"former_position","subject":"ds:muichiro","type":"edge","value":"Mist Hashira"}
-{"id":"s16_075","layer":"story","lines":[15057,15057],"object":"ds:tanjiro","predicate":"reunited_as_human_with","subject":"ds:nezuko","type":"edge"}
-{"id":"s16_076","layer":"story","lines":[15058,15058],"predicate":"injured_eye","subject":"ds:kanao","type":"edge","value":"Right eye. Lost sight, no established removal."}
-{"id":"s16_077","layer":"story","lines":[15058,15058],"predicate":"injured_eye","subject":"ds:tanjiro","type":"edge","value":"Right eye. Lost sight, no established removal."}
-{"id":"s16_078","layer":"story","lines":[11551,11559],"object":"op:vegapunk","predicate":"identified_research_lead","subject":"arie","type":"edge"}
-{"id":"s16_079","layer":"story","lines":[11434,11434],"predicate":"search_for_vegapunk","subject":"arie","type":"edge","value":"Knows his reputation, lacks his location and has no promise of a cure."}
-{"id":"s16_080","layer":"story","lines":[11435,11435],"object":"odachi","predicate":"primary_weapon","subject":"arie","type":"edge"}
-{"id":"s16_081","layer":"story","lines":[11573,11581],"object":"odachi","predicate":"offered_maintenance_for","subject":"ds:tecchin","type":"edge"}
-{"id":"s16_082","layer":"story","lines":[11599,11607],"predicate":"organized","subject":"ds:muichiro","type":"edge","value":"Invitations to the voyage, with Arie welcoming anyone who wanted to join."}
-{"id":"s16_083","layer":"story","lines":[11687,11697],"predicate":"requested","subject":"ds:gyomei","type":"edge","value":"Permission to seek copies of the Ubuyashiki family’s medical records."}
-{"id":"s16_084","layer":"story","lines":[11432,11432],"predicate":"voyage_roster","subject":"arie","type":"edge","value":"Eleven counted. Gyomei conditional and Kanao undecided."}
+{"inherits":[{"as":"ds","at":14,"path":"DemonSlayer/Graph/manga/graph.jsonl","project":"DemonSlayer","run":"manga"}],"lines":[8995,9002],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_11_to_20.md","project":"DMS - Arie","run":"main","save":16,"type":"save","v":1}
+{"aliases":["2.324"],"id":"e324","kind":"event","lines":[9007,9007],"name":"§2.324","type":"node"}
+{"id":"seq_324","layer":"story","lines":[9007,9088],"object":"e323","predicate":"follows","subject":"e324","type":"edge"}
+{"id":"title_324","layer":"narrator","lines":[9007,9007],"predicate":"section_title","subject":"e324","type":"edge","value":"The promised ride and a change of destination"}
+{"aliases":["2.325"],"id":"e325","kind":"event","lines":[9091,9091],"name":"§2.325","type":"node"}
+{"id":"seq_325","layer":"story","lines":[9091,9217],"object":"e324","predicate":"follows","subject":"e325","type":"edge"}
+{"id":"title_325","layer":"narrator","lines":[9091,9091],"predicate":"section_title","subject":"e325","type":"edge","value":"Street treatment, the siblings’ reunion and three days of recovery"}
+{"aliases":["2.326"],"id":"e326","kind":"event","lines":[9220,9220],"name":"§2.326","type":"node"}
+{"id":"seq_326","layer":"story","lines":[9220,9294],"object":"e325","predicate":"follows","subject":"e326","type":"edge"}
+{"id":"title_326","layer":"narrator","lines":[9220,9220],"predicate":"section_title","subject":"e326","type":"edge","value":"A direct answer, bedside news and the question Muichiro had been avoiding"}
+{"id":"index_326_muichiro","layer":"narrator","lines":[9220,9220],"object":"ds:muichiro","predicate":"title_mentions","subject":"e326","type":"edge"}
+{"aliases":["2.327"],"id":"e327","kind":"event","lines":[9297,9297],"name":"§2.327","type":"node"}
+{"id":"seq_327","layer":"story","lines":[9297,9362],"object":"e326","predicate":"follows","subject":"e327","type":"edge"}
+{"id":"title_327","layer":"narrator","lines":[9297,9297],"predicate":"section_title","subject":"e327","type":"edge","value":"A little longer, five named marks and two unknowns"}
+{"aliases":["2.328"],"id":"e328","kind":"event","lines":[9365,9365],"name":"§2.328","type":"node"}
+{"id":"seq_328","layer":"story","lines":[9365,9444],"object":"e327","predicate":"follows","subject":"e328","type":"edge"}
+{"id":"title_328","layer":"narrator","lines":[9365,9365],"predicate":"section_title","subject":"e328","type":"edge","value":"A reason to leave together"}
+{"aliases":["2.329"],"id":"e329","kind":"event","lines":[9447,9447],"name":"§2.329","type":"node"}
+{"id":"seq_329","layer":"story","lines":[9447,9516],"object":"e328","predicate":"follows","subject":"e329","type":"edge"}
+{"id":"title_329","layer":"narrator","lines":[9447,9447],"predicate":"section_title","subject":"e329","type":"edge","value":"A scientist who will have to be found"}
+{"aliases":["2.330"],"id":"e330","kind":"event","lines":[9519,9519],"name":"§2.330","type":"node"}
+{"id":"seq_330","layer":"story","lines":[9519,9629],"object":"e329","predicate":"follows","subject":"e330","type":"edge"}
+{"id":"title_330","layer":"narrator","lines":[9519,9519],"predicate":"section_title","subject":"e330","type":"edge","value":"Vegapunk’s name and the visitors from the village"}
+{"id":"index_330_vegapunk","layer":"narrator","lines":[9519,9519],"object":"op:vegapunk","predicate":"title_mentions","subject":"e330","type":"edge"}
+{"aliases":["2.331"],"id":"e331","kind":"event","lines":[9632,9632],"name":"§2.331","type":"node"}
+{"id":"seq_331","layer":"story","lines":[9632,9714],"object":"e330","predicate":"follows","subject":"e331","type":"edge"}
+{"id":"title_331","layer":"narrator","lines":[9632,9632],"predicate":"section_title","subject":"e331","type":"edge","value":"What became of the black blade"}
+{"aliases":["2.332"],"id":"e332","kind":"event","lines":[9717,9717],"name":"§2.332","type":"node"}
+{"id":"seq_332","layer":"story","lines":[9717,9778],"object":"e331","predicate":"follows","subject":"e332","type":"edge"}
+{"id":"title_332","layer":"narrator","lines":[9717,9717],"predicate":"section_title","subject":"e332","type":"edge","value":"The chief’s sword becomes the main weapon"}
+{"aliases":["2.333"],"id":"e333","kind":"event","lines":[9781,9781],"name":"§2.333","type":"node"}
+{"id":"seq_333","layer":"story","lines":[9781,9874],"object":"e332","predicate":"follows","subject":"e333","type":"edge"}
+{"id":"title_333","layer":"narrator","lines":[9781,9781],"predicate":"section_title","subject":"e333","type":"edge","value":"Flattery, an honest verdict and a message for the Ubuyashiki family"}
+{"aliases":["2.334"],"id":"e334","kind":"event","lines":[9877,9877],"name":"§2.334","type":"node"}
+{"id":"seq_334","layer":"story","lines":[9877,9948],"object":"e333","predicate":"follows","subject":"e334","type":"edge"}
+{"id":"title_334","layer":"narrator","lines":[9877,9877],"predicate":"section_title","subject":"e334","type":"edge","value":"The list, Ginko’s house and the first letter"}
+{"id":"index_334_ginko","layer":"narrator","lines":[9877,9877],"object":"ds:ginko","predicate":"title_mentions","subject":"e334","type":"edge"}
+{"aliases":["2.335"],"id":"e335","kind":"event","lines":[9951,9951],"name":"§2.335","type":"node"}
+{"id":"seq_335","layer":"story","lines":[9951,10100],"object":"e334","predicate":"follows","subject":"e335","type":"edge"}
+{"id":"title_335","layer":"narrator","lines":[9951,9951],"predicate":"section_title","subject":"e335","type":"edge","value":"Apples, work at sea and an offer to Mitsuri and Obanai"}
+{"id":"index_335_mitsuri","layer":"narrator","lines":[9951,9951],"object":"ds:mitsuri","predicate":"title_mentions","subject":"e335","type":"edge"}
+{"id":"index_335_obanai","layer":"narrator","lines":[9951,9951],"object":"ds:obanai","predicate":"title_mentions","subject":"e335","type":"edge"}
+{"aliases":["2.336"],"id":"e336","kind":"event","lines":[10103,10103],"name":"§2.336","type":"node"}
+{"id":"seq_336","layer":"story","lines":[10103,10183],"object":"e335","predicate":"follows","subject":"e336","type":"edge"}
+{"id":"title_336","layer":"narrator","lines":[10103,10103],"predicate":"section_title","subject":"e336","type":"edge","value":"A comparison of strength and the price of a Serpent lesson"}
+{"aliases":["2.337"],"id":"e337","kind":"event","lines":[10186,10186],"name":"§2.337","type":"node"}
+{"id":"seq_337","layer":"story","lines":[10186,10305],"object":"e336","predicate":"follows","subject":"e337","type":"edge"}
+{"id":"title_337","layer":"narrator","lines":[10186,10186],"predicate":"section_title","subject":"e337","type":"edge","value":"Iguro answers first, then Kanroji. The next invitation reaches Kanao"}
+{"id":"index_337_kanao","layer":"narrator","lines":[10186,10186],"object":"ds:kanao","predicate":"title_mentions","subject":"e337","type":"edge"}
+{"aliases":["2.338"],"id":"e338","kind":"event","lines":[10308,10308],"name":"§2.338","type":"node"}
+{"id":"seq_338","layer":"story","lines":[10308,10372],"object":"e337","predicate":"follows","subject":"e338","type":"edge"}
+{"id":"title_338","layer":"narrator","lines":[10308,10308],"predicate":"section_title","subject":"e338","type":"edge","value":"Giyu’s condition and his supposed duties"}
+{"id":"index_338_giyu","layer":"narrator","lines":[10308,10308],"object":"ds:giyu","predicate":"title_mentions","subject":"e338","type":"edge"}
+{"aliases":["2.339"],"id":"e339","kind":"event","lines":[10375,10375],"name":"§2.339","type":"node"}
+{"id":"seq_339","layer":"story","lines":[10375,10480],"object":"e338","predicate":"follows","subject":"e339","type":"edge"}
+{"id":"title_339","layer":"narrator","lines":[10375,10375],"predicate":"section_title","subject":"e339","type":"edge","value":"A roof, two quick answers and the pear"}
+{"aliases":["2.340"],"id":"e340","kind":"event","lines":[10483,10483],"name":"§2.340","type":"node"}
+{"id":"seq_340","layer":"story","lines":[10483,10570],"object":"e339","predicate":"follows","subject":"e340","type":"edge"}
+{"id":"title_340","layer":"narrator","lines":[10483,10483],"predicate":"section_title","subject":"e340","type":"edge","value":"The word “yet” and what Genya still wants"}
+{"id":"index_340_genya","layer":"narrator","lines":[10483,10483],"object":"ds:genya","predicate":"title_mentions","subject":"e340","type":"edge"}
+{"aliases":["2.341"],"id":"e341","kind":"event","lines":[10573,10573],"name":"§2.341","type":"node"}
+{"id":"seq_341","layer":"story","lines":[10573,10698],"object":"e340","predicate":"follows","subject":"e341","type":"edge"}
+{"id":"title_341","layer":"narrator","lines":[10573,10573],"predicate":"section_title","subject":"e341","type":"edge","value":"A pencil changes hands. A teacher has his own request"}
+{"aliases":["2.342"],"id":"e342","kind":"event","lines":[10701,10701],"name":"§2.342","type":"node"}
+{"id":"seq_342","layer":"story","lines":[10701,10865],"object":"e341","predicate":"follows","subject":"e342","type":"edge"}
+{"id":"title_342","layer":"narrator","lines":[10701,10701],"predicate":"section_title","subject":"e342","type":"edge","value":"Permission to ask, the dissolution and a brother free to leave"}
+{"lines":[9002,9002],"reason":"changed","target":"s15_039","type":"end"}
+{"id":"s16_047","layer":"narrator","lines":[9002,9002],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
+{"lines":[9002,9002],"reason":"changed","target":"s15_040","type":"end"}
+{"id":"s16_048","layer":"narrator","lines":[9002,9002],"predicate":"setting","subject":"scene","type":"edge","value":"Interactive Mode · Paused · Several weeks after Muzan’s death · Later on the day the Demon Slayer Corps disbanded"}
+{"lines":[9002,9002],"reason":"changed","target":"s15_041","type":"end"}
+{"id":"s16_049","layer":"narrator","lines":[9002,9002],"predicate":"handoff","subject":"scene","type":"edge","value":"> “I can go with you now, Big Brother.”\n\nMuichiro has turned toward Arie, smiling more broadly. He is sitting beside him, still in uniform with his Nichirin at his waist. **Arie’s response belongs to the player.** No reply, touch, departure or further report has followed."}
+{"lines":[9002,9002],"reason":"changed","target":"s15_042","type":"end"}
+{"id":"s16_050","layer":"narrator","lines":[9002,9002],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
+{"lines":[10701,10865],"reason":"changed","target":"s15_043","type":"end"}
+{"id":"s16_051","layer":"narrator","lines":[10701,10865],"object":"e342","predicate":"last_event","subject":"scene","type":"edge"}
+{"lines":[9002,9002],"reason":"changed","target":"s15_044","type":"end"}
+{"id":"s16_052","layer":"story","lines":[9002,9002],"object":"ds:japan","predicate":"at","subject":"arie","type":"edge"}
+{"lines":[10869,10869],"reason":"resolved","target":"s15_059","type":"end"}
+{"lines":[10869,10869],"reason":"resolved","target":"s15_060","type":"end"}
+{"lines":[10869,10869],"reason":"resolved","target":"s15_057","type":"end"}
+{"lines":[9091,9217],"reason":"resolved","target":"s15_058","type":"end"}
+{"lines":[10873,10873],"reason":"resolved","target":"s11_071","type":"end"}
+{"id":"s16_053","layer":"story","lines":[9007,9088],"object":"ds:muichiro","predicate":"carried_after_battle","subject":"arie","type":"edge"}
+{"id":"s16_054","layer":"story","lines":[10869,10869],"overrides":"ds:muzan_last_transfer_to_tanjiro","predicate":"last_transfer_to","subject":"ds:muzan","type":"edge","value":"No completed transfer of Muzan’s will or blood to a successor."}
+{"id":"s16_055","layer":"story","lines":[10869,10869],"overrides":"ds:tanjiro_demon","predicate":"became","subject":"ds:tanjiro","type":"edge","value":"Remained human after the interrupted engulfment."}
+{"id":"s16_056","layer":"story","lines":[10869,10869],"overrides":"ds:tanjiro_rejected_muzan","predicate":"rejected","subject":"ds:tanjiro","type":"edge","value":"No inner battle with Muzan was played."}
+{"id":"s16_057","layer":"story","lines":[10869,10869],"overrides":"ds:tanjiro_returned_to","predicate":"returned_to","subject":"ds:tanjiro","type":"edge","value":"Recovered as a human without a transformation or reversal."}
+{"id":"s16_058","layer":"story","lines":[10869,10869],"overrides":"ds:tanjiro_daylight_as_demon","predicate":"daylight_as_demon","subject":"ds:tanjiro","type":"edge","value":"No demon form or corresponding daylight test."}
+{"id":"s16_059","layer":"story","lines":[10869,10869],"overrides":"ds:kanao_administered_last_dose_to_tanjiro","predicate":"administered_last_dose_to","subject":"ds:kanao","type":"edge","value":"No final rescue injection was needed for Tanjiro."}
+{"id":"s16_060","layer":"story","lines":[10869,10869],"overrides":"ds:tanjiro_lasting_impairment","predicate":"lasting_impairment","subject":"ds:tanjiro","type":"edge","value":"Right-eye sight lost in battle. He kept both arms."}
+{"id":"s16_061","layer":"story","lines":[10873,10873],"overrides":"ds:corps_disposition","predicate":"disposition","subject":"ds:corps","type":"edge","value":"Dissolved by Kiriya several weeks after sunrise. Six surviving Hashira attended."}
+{"id":"s16_062","layer":"story","lines":[10873,10873],"overrides":"ds:kaburamaru_entrusted_to_kanao","predicate":"entrusted_to","subject":"ds:kaburamaru","type":"edge","value":"Stayed with the surviving Obanai. No transfer to Kanao."}
+{"id":"s16_063","layer":"story","lines":[10873,10873],"overrides":"ds:sanemi_apologized_to_nezuko","predicate":"apologized_to","subject":"ds:sanemi","type":"edge","value":"No apology to Nezuko established at the final meeting."}
+{"id":"s16_064","layer":"story","lines":[10873,10873],"overrides":"ds:zenitsu_returned_to_home_kamado_home","predicate":"returned_to_home","subject":"ds:zenitsu","type":"edge","value":"No shared household of four established at dissolution."}
+{"id":"s16_065","layer":"story","lines":[10873,10873],"overrides":"ds:inosuke_returned_to_home_kamado_home","predicate":"returned_to_home","subject":"ds:inosuke","type":"edge","value":"No shared household of four established at dissolution."}
+{"id":"s16_066","layer":"story","lines":[10873,10873],"overrides":"ds:tanjiro_returned_to_home_kamado_home","predicate":"returned_to_home","subject":"ds:tanjiro","type":"edge","value":"No shared household of four established at dissolution."}
+{"id":"s16_067","layer":"story","lines":[10873,10873],"overrides":"ds:nezuko_returned_to_home_kamado_home","predicate":"returned_to_home","subject":"ds:nezuko","type":"edge","value":"No shared household of four established at dissolution."}
+{"id":"s16_068","layer":"story","lines":[10873,10873],"object":"ds:corps","predicate":"attended_final_meeting_of","subject":"ds:muichiro","type":"edge"}
+{"id":"s16_069","layer":"story","lines":[10873,10873],"object":"ds:corps","predicate":"attended_final_meeting_of","subject":"ds:sanemi","type":"edge"}
+{"id":"s16_070","layer":"story","lines":[10873,10873],"object":"ds:corps","predicate":"attended_final_meeting_of","subject":"ds:giyu","type":"edge"}
+{"id":"s16_071","layer":"story","lines":[10873,10873],"object":"ds:corps","predicate":"attended_final_meeting_of","subject":"ds:gyomei","type":"edge"}
+{"id":"s16_072","layer":"story","lines":[10873,10873],"object":"ds:corps","predicate":"attended_final_meeting_of","subject":"ds:obanai","type":"edge"}
+{"id":"s16_073","layer":"story","lines":[10873,10873],"object":"ds:corps","predicate":"attended_final_meeting_of","subject":"ds:mitsuri","type":"edge"}
+{"id":"s16_074","layer":"story","lines":[10873,10873],"predicate":"former_position","subject":"ds:muichiro","type":"edge","value":"Mist Hashira"}
+{"id":"s16_075","layer":"story","lines":[10869,10869],"object":"ds:tanjiro","predicate":"reunited_as_human_with","subject":"ds:nezuko","type":"edge"}
+{"id":"s16_076","layer":"story","lines":[10869,10869],"predicate":"injured_eye","subject":"ds:kanao","type":"edge","value":"Right eye. Lost sight, no established removal."}
+{"id":"s16_077","layer":"story","lines":[10869,10869],"predicate":"injured_eye","subject":"ds:tanjiro","type":"edge","value":"Right eye. Lost sight, no established removal."}
+{"id":"s16_078","layer":"story","lines":[9519,9629],"object":"op:vegapunk","predicate":"identified_research_lead","subject":"arie","type":"edge"}
+{"id":"s16_079","layer":"story","lines":[10870,10870],"predicate":"search_for_vegapunk","subject":"arie","type":"edge","value":"Knows his reputation, lacks his location and has no promise of a cure."}
+{"id":"s16_080","layer":"story","lines":[10871,10871],"object":"odachi","predicate":"primary_weapon","subject":"arie","type":"edge"}
+{"id":"s16_081","layer":"story","lines":[9717,9778],"object":"odachi","predicate":"offered_maintenance_for","subject":"ds:tecchin","type":"edge"}
+{"id":"s16_082","layer":"story","lines":[9877,9948],"predicate":"organized","subject":"ds:muichiro","type":"edge","value":"Invitations to the voyage, with Arie welcoming anyone who wanted to join."}
+{"id":"s16_083","layer":"story","lines":[10573,10698],"predicate":"requested","subject":"ds:gyomei","type":"edge","value":"Permission to seek copies of the Ubuyashiki family’s medical records."}
+{"id":"s16_084","layer":"story","lines":[10872,10872],"predicate":"voyage_roster","subject":"arie","type":"edge","value":"Eleven counted. Gyomei conditional and Kanao undecided."}

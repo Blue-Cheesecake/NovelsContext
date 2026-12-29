@@ -1,105 +1,105 @@
-{"lines":[1,6],"path":"Projects/DMS - Arie/Saves/dms_arie_save_point_30.md","project":"DMS - Arie","run":"main","save":30,"type":"save","v":1}
-{"aliases":["2.583"],"id":"e583","kind":"event","lines":[20,20],"name":"§2.583","type":"node"}
-{"id":"seq_583","layer":"story","lines":[20,63],"object":"e582","predicate":"follows","subject":"e583","type":"edge"}
-{"id":"title_583","layer":"narrator","lines":[20,20],"predicate":"section_title","subject":"e583","type":"edge","value":"Arie takes both parcels"}
-{"aliases":["2.584"],"id":"e584","kind":"event","lines":[68,68],"name":"§2.584","type":"node"}
-{"id":"seq_584","layer":"story","lines":[68,113],"object":"e583","predicate":"follows","subject":"e584","type":"edge"}
-{"id":"title_584","layer":"narrator","lines":[68,68],"predicate":"section_title","subject":"e584","type":"edge","value":"Three fillings for Arie"}
-{"aliases":["2.585"],"id":"e585","kind":"event","lines":[118,118],"name":"§2.585","type":"node"}
-{"id":"seq_585","layer":"story","lines":[118,166],"object":"e584","predicate":"follows","subject":"e585","type":"edge"}
-{"id":"title_585","layer":"narrator","lines":[118,118],"predicate":"section_title","subject":"e585","type":"edge","value":"A few days to Headquarters and a choice of islands"}
-{"aliases":["2.586"],"id":"e586","kind":"event","lines":[171,171],"name":"§2.586","type":"node"}
-{"id":"seq_586","layer":"story","lines":[171,275],"object":"e585","predicate":"follows","subject":"e586","type":"edge"}
-{"id":"title_586","layer":"narrator","lines":[171,171],"predicate":"section_title","subject":"e586","type":"edge","value":"What Arie tells the table about Dressrosa and Prodence"}
-{"aliases":["2.587"],"id":"e587","kind":"event","lines":[280,280],"name":"§2.587","type":"node"}
-{"id":"seq_587","layer":"story","lines":[280,375],"object":"e586","predicate":"follows","subject":"e587","type":"edge"}
-{"id":"title_587","layer":"narrator","lines":[280,280],"predicate":"section_title","subject":"e587","type":"edge","value":"The flower fields, six rice balls and twenty minutes left"}
-{"lines":[10,10],"reason":"changed","target":"s29_054","type":"end"}
-{"lines":[10,12],"reason":"changed","target":"s29_055","type":"end"}
-{"lines":[31,37],"reason":"resolved","target":"s29_056","type":"end"}
-{"lines":[25,35],"reason":"resolved","target":"s29_057","type":"end"}
-{"lines":[4,6],"reason":"changed","target":"s29_058","type":"end"}
-{"lines":[357,357],"reason":"changed","target":"s29_060","type":"end"}
-{"id":"s30_mode","layer":"narrator","lines":[10,10],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
-{"id":"s30_setting","layer":"narrator","lines":[10,12],"predicate":"setting","subject":"scene","type":"edge","value":"After breakfast aboard the Ubuyashiki two-master, moored in Egghead harbor. Muichiro and Arie are still at the table."}
-{"id":"s30_clock","layer":"narrator","lines":[10,12],"predicate":"clock","subject":"scene","type":"edge","value":"Egghead Day 75, 07:10. Twenty minutes to the 07:30 boarding deadline."}
-{"id":"s30_view","layer":"narrator","lines":[363,375],"predicate":"viewpoint","subject":"scene","type":"edge","value":"Close to Muichiro for his private thought, then back to his words to Arie."}
-{"id":"s30_last","layer":"narrator","lines":[6,6],"object":"e587","predicate":"last_event","subject":"scene","type":"edge"}
-{"extract":true,"id":"s30_handoff","layer":"narrator","lines":[14,14],"predicate":"handoff","subject":"scene","type":"edge"}
-{"extract":true,"id":"s30_line","layer":"narrator","lines":[375,375],"predicate":"pending_reply","subject":"scene","type":"edge"}
-{"id":"s30_turn","layer":"narrator","lines":[14,14],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
-{"lines":[25,37],"reason":"changed","target":"s29_073","type":"end"}
-{"lines":[31,53],"reason":"resolved","target":"late_parcels","type":"end"}
-{"id":"s30_accept","layer":"story","lines":[25,37],"object":"parcels","predicate":"accepted_delivery_of","subject":"arie","type":"edge"}
-{"id":"s30_took","layer":"story","lines":[31,35],"object":"parcels","predicate":"took_custody_of","subject":"arie","type":"edge"}
-{"id":"s30_gift_state","layer":"story","lines":[380,380],"predicate":"status","subject":"parcels","type":"edge","value":"Arie has taken both gifts. Delivery to Koby and Helmeppo is still pending."}
-{"id":"s30_gift_due","layer":"story","lines":[380,380],"predicate":"pending","subject":"parcels","type":"edge","value":"Arie is to give the two gifts to Koby and Helmeppo."}
-{"basis":"Arie personally answered Zenitsu and took both bundles.","holder":"arie","id":"s30_a_gift","layer":"pov","lines":[380,380],"predicate":"errand","stance":"knows","subject":"parcels","type":"edge","value":"He agreed to take both gifts to Koby and Helmeppo."}
-{"basis":"Zenitsu thanked Arie at the handoff.","holder":"ds:zenitsu","id":"s30_z_gift","layer":"pov","lines":[31,41],"predicate":"gift_request","stance":"knows","subject":"arie","type":"edge","value":"Arie agreed and took both parcels."}
-{"basis":"Nezuko was beside him and looked at the parcels he held.","holder":"ds:nezuko","id":"s30_n_gift","layer":"pov","lines":[31,55],"predicate":"gift_request","stance":"knows","subject":"ds:zenitsu","type":"edge","value":"Arie agreed to carry the gifts and had both parcels in hand."}
-{"id":"s30_repay","layer":"story","lines":[41,51],"object":"ds:tanjiro","predicate":"repaid_meat_to","subject":"ds:zenitsu","type":"edge"}
-{"aliases":["Arie’s travel food"],"id":"arie_lunch","kind":"item","lines":[345,353],"name":"Arie’s six rice balls","type":"node"}
-{"id":"s30_volunteer","layer":"story","lines":[53,63],"object":"arie_lunch","predicate":"volunteered_to_make","subject":"ds:muichiro","type":"edge"}
-{"id":"s30_request","layer":"story","lines":[73,87],"predicate":"requested_fillings","subject":"arie","type":"edge","value":"Several kinds of meat for his own rice balls."}
-{"basis":"He heard Arie’s answer and offered three kinds.","holder":"ds:muichiro","id":"s30_m_meat","layer":"pov","lines":[79,87],"predicate":"requested_fillings","stance":"knows","subject":"arie","type":"edge","value":"Arie wanted a variety of meat."}
-{"basis":"Muichiro told him whose food it was. Inosuke checked the underside and suggested a different piece.","holder":"ds:inosuke","id":"s30_i_meat","layer":"pov","lines":[93,105],"predicate":"intended_recipient","stance":"knows","subject":"arie_lunch","type":"edge","value":"Muichiro was choosing meat for Arie."}
-{"id":"s30_made","layer":"story","lines":[331,349],"object":"arie_lunch","predicate":"prepared","subject":"ds:muichiro","type":"edge"}
-{"id":"s30_for","layer":"story","lines":[381,381],"object":"arie","predicate":"intended_for","subject":"arie_lunch","type":"edge"}
-{"id":"s30_contents","layer":"story","lines":[345,349],"predicate":"contents","subject":"arie_lunch","type":"edge","value":"Six rice balls. Two each with grilled meat, stewed meat and chicken."}
-{"id":"s30_placed","layer":"story","lines":[345,353],"predicate":"status","subject":"arie_lunch","type":"edge","value":"One larger cloth bundle placed beside Arie, separate from the two gifts."}
-{"id":"s30_caution","layer":"story","lines":[345,353],"predicate":"food_warning","subject":"ds:muichiro","type":"edge","value":"Keep Arie’s parcel away from Garp. Sanemi warned about requests for a taste."}
-{"basis":"They went into the kitchen together and discussed how to close it.","holder":"ds:nezuko","id":"s30_n_meat","layer":"pov","lines":[331,343],"predicate":"preparation","stance":"knows","subject":"arie_lunch","type":"edge","value":"Muichiro was packing a lot of meat into a rice ball for his brother."}
-{"basis":"Sanemi added his own warning about Garp asking for a taste.","holder":"ds:sanemi","id":"s30_s_meat","layer":"pov","lines":[345,353],"predicate":"warning","stance":"knows","subject":"arie_lunch","type":"edge","value":"Muichiro did not want Garp to have any."}
-{"id":"s30_estimate","layer":"story","lines":[113,132],"predicate":"travel_estimate","subject":"arie","type":"edge","value":"Probably a few days to New Marineford from Egghead."}
-{"basis":"He asked his brother how long the trip would take and heard the reply.","holder":"ds:muichiro","id":"s30_m_estimate","layer":"pov","lines":[113,132],"predicate":"travel_estimate","stance":"knows","subject":"arie","type":"edge","value":"Arie estimated a few days to New Marineford."}
-{"id":"s30_railway","layer":"story","lines":[138,138],"object":"op:water_seven","predicate":"wanted_to_see","subject":"ds:muichiro","type":"edge"}
-{"id":"s30_rail_drawing","layer":"story","lines":[138,138],"object":"ds:kotetsu","predicate":"wanted_to_draw_for","subject":"ds:muichiro","type":"edge"}
-{"basis":"Muichiro explained his own interest at breakfast.","holder":"ds:muichiro","id":"s30_m_tracks","layer":"pov","lines":[138,138],"predicate":"railway_interest","stance":"knows","subject":"op:water_seven","type":"edge","value":"He wanted to study the sea railway and draw its tracks for Kotetsu."}
-{"id":"s30_water","layer":"story","lines":[138,146],"object":"op:water_seven","predicate":"wanted_to_see","subject":"ds:zenitsu","type":"edge"}
-{"basis":"He recognized the destination and Muichiro reminded him of the request to write it down.","holder":"ds:zenitsu","id":"s30_z_note","layer":"pov","lines":[138,146],"predicate":"remembered_request","stance":"knows","subject":"ds:muichiro","type":"edge","value":"Muichiro remembered Water Seven."}
-{"id":"s30_dinosaurs","layer":"story","lines":[148,150],"predicate":"wanted_to_see","subject":"ds:inosuke","type":"edge","value":"An island with dinosaurs."}
-{"id":"s30_list","layer":"story","lines":[138,150],"predicate":"destination_notes","subject":"ds:muichiro","type":"edge","value":"He recalled Zenitsu’s request about Water Seven and said he had written down Inosuke’s dinosaur island too."}
-{"id":"s30_stay","layer":"story","lines":[152,152],"predicate":"route_preference","subject":"ds:obanai","type":"edge","value":"Explore this side of the Red Line first."}
-{"basis":"Obanai gave this as his reason to stay on this side of the Red Line.","holder":"ds:obanai","id":"s30_o_route","layer":"pov","lines":[152,152],"predicate":"return_to_paradise","stance":"believes","subject":"ship","type":"edge","value":"They would need fresh coating and another crossing via Fish-Man Island."}
-{"basis":"He recalled the Eternal Pose labels while discussing the route.","holder":"ds:muichiro","id":"s30_m_poses","layer":"pov","lines":[156,158],"predicate":"possible_destinations","stance":"knows","subject":"travelers","type":"edge","value":"Dressrosa and Prodence were on the labels he read yesterday."}
-{"basis":"Tanjiro raised it as a question.","holder":"ds:tanjiro","id":"s30_t_ruler","layer":"pov","lines":[160,162],"predicate":"ruler","stance":"believes","subject":"op:dressrosa","type":"edge","value":"He recalled a Warlord ruling Dressrosa and sought confirmation."}
-{"basis":"He supplied the name in answer to Tanjiro.","holder":"ds:muichiro","id":"s30_m_ruler","layer":"pov","lines":[160,162],"predicate":"ruler","stance":"knows","subject":"op:dressrosa","type":"edge","value":"Muichiro identified Donquixote Doflamingo as the ruler."}
-{"id":"prodence","kind":"place","lines":[156,166],"name":"Prodence","type":"node"}
-{"id":"s30_account","layer":"story","lines":[166,191],"predicate":"travel_account","subject":"arie","type":"edge","value":"Answered yes to visiting either country and offered public descriptions of both to the group."}
-{"id":"s30_dressrosa","layer":"story","lines":[183,189],"object":"op:dressrosa","predicate":"described","subject":"e586","type":"edge"}
-{"id":"s30_prodence","layer":"story","lines":[191,191],"object":"prodence","predicate":"described","subject":"e586","type":"edge"}
-{"id":"s30_scope","layer":"narrator","lines":[176,176],"predicate":"disclosure_limit","subject":"e586","type":"edge","value":"The player limited this account to public information about the two kingdoms."}
-{"id":"s30_personal","layer":"narrator","lines":[383,383],"predicate":"disclosure_boundary","subject":"e586","type":"edge","value":"This conversation disclosed neither Arie’s birthplace nor the hidden circumstances behind the sights."}
-{"basis":"Muichiro asked whether he had been to either and heard the account.","holder":"ds:muichiro","id":"s30_m_account","layer":"pov","lines":[166,191],"predicate":"travel_account","stance":"knows","subject":"arie","type":"edge","value":"Arie answered yes and described both countries."}
-{"id":"s30_rumor","layer":"story","lines":[191,191],"predicate":"reported_claim","subject":"e586","type":"edge","value":"Arie related the rumor that a clean King Punch from Elizabello II could fell even an Emperor. Its preparation takes about an hour in his account."}
-{"basis":"Inosuke challenged the time and admitted he would wait to see it.","holder":"ds:inosuke","id":"s30_i_hour","layer":"pov","lines":[191,205],"predicate":"king_punch","stance":"knows","subject":"prodence","type":"edge","value":"Arie described an hour of preparation for the king’s punch."}
-{"basis":"After hearing about the technique, he studied his fist and asked aloud.","holder":"ds:genya","id":"s30_g_haki","layer":"pov","lines":[191,209],"predicate":"king_punch","stance":"suspects","subject":"prodence","type":"edge","value":"Genya wondered whether the king used Haki."}
-{"basis":"He explained his interest when Sanemi questioned him.","holder":"ds:giyu","id":"s30_gi_hour","layer":"pov","lines":[207,217],"predicate":"king_punch","stance":"knows","subject":"prodence","type":"edge","value":"Giyu wanted to observe the first fifty-nine minutes of preparation."}
-{"basis":"Sanemi asked Giyu about watching for the full hour and received an explanation.","holder":"ds:sanemi","id":"s30_s_hour","layer":"pov","lines":[211,217],"predicate":"king_punch_interest","stance":"knows","subject":"ds:giyu","type":"edge","value":"Giyu wanted to watch the preparation."}
-{"basis":"He joined the discussion after Giyu explained his interest.","holder":"ds:gyomei","id":"s30_gy_hour","layer":"pov","lines":[211,221],"predicate":"king_punch","stance":"knows","subject":"prodence","type":"edge","value":"Gyomei was curious about the preparation too."}
-{"basis":"She brought the image up with Nezuko.","holder":"ds:mitsuri","id":"s30_mi_toys","layer":"pov","lines":[223,229],"predicate":"living_toys","stance":"knows","subject":"op:dressrosa","type":"edge","value":"The account of living toys led her to imagine a stuffed bear ordering lunch."}
-{"basis":"She raised the possibility with Kanao.","holder":"ds:nezuko","id":"s30_n_toys","layer":"pov","lines":[225,235],"predicate":"toy_clothes","stance":"knows","subject":"op:dressrosa","type":"edge","value":"Nezuko suggested bringing back toy clothes for the girls if they were made there."}
-{"basis":"Kanao predicted this in answer to Nezuko.","holder":"ds:kanao","id":"s30_k_toys","layer":"pov","lines":[231,239],"predicate":"toy_clothes","stance":"believes","subject":"ds:sumi","type":"edge","value":"Sumi would probably want a matching outfit."}
-{"id":"s30_k_flowers","layer":"story","lines":[241,241],"predicate":"wanted_to_see","subject":"ds:kanao","type":"edge","value":"The flower fields of Dressrosa."}
-{"id":"s30_mi_visit","layer":"story","lines":[243,243],"object":"op:dressrosa","predicate":"proposed_first_stop","subject":"ds:mitsuri","type":"edge"}
-{"id":"s30_king","layer":"story","lines":[245,249],"predicate":"wanted_to_see","subject":"ds:inosuke","type":"edge","value":"The king of Prodence as well as dinosaurs."}
-{"id":"s30_t_visit","layer":"story","lines":[255,255],"object":"op:dressrosa","predicate":"wanted_to_see","subject":"ds:tanjiro","type":"edge"}
-{"basis":"Tanjiro gave his reason when supporting the newspaper plan.","holder":"ds:tanjiro","id":"s30_t_dance","layer":"pov","lines":[255,255],"predicate":"street_dancing","stance":"knows","subject":"op:dressrosa","type":"edge","value":"He wanted to visit and said he had never seen anyone dance in a street."}
-{"id":"s30_m_visit","layer":"story","lines":[269,275],"object":"op:dressrosa","predicate":"preferred_first_stop","subject":"ds:muichiro","type":"edge"}
-{"id":"s30_news_proposal","layer":"story","lines":[251,253],"predicate":"proposed_route_check","subject":"ds:obanai","type":"edge","value":"Check a newspaper for current events in both kingdoms before deciding."}
-{"id":"s30_news_plan","layer":"story","lines":[329,329],"predicate":"pending","subject":"travelers","type":"edge","value":"Find and read the latest newspaper before choosing a first destination."}
-{"basis":"It was his proposal and the group agreed at breakfast.","holder":"ds:obanai","id":"s30_o_news","layer":"pov","lines":[329,329],"predicate":"route_check","stance":"knows","subject":"travelers","type":"edge","value":"The group agreed to seek the latest newspaper before deciding."}
-{"basis":"Arie asked and Muichiro answered him directly.","holder":"arie","id":"s30_a_route","layer":"pov","lines":[132,138],"predicate":"first_destination","stance":"knows","subject":"travelers","type":"edge","value":"The group had yet to pick its first stop."}
-{"id":"s30_flowers","layer":"story","lines":[291,293],"predicate":"stated_preference","subject":"arie","type":"edge","value":"The flower fields in the morning or evening when no one else is around."}
-{"basis":"Muichiro asked him, heard his answer and recalled the preference aloud.","holder":"ds:muichiro","id":"s30_m_flowers","layer":"pov","lines":[291,313],"predicate":"stated_preference","stance":"knows","subject":"arie","type":"edge","value":"Arie likes the flower fields in the morning or evening without a crowd."}
-{"id":"s30_two_visits","layer":"story","lines":[293,299],"predicate":"visit_intention","subject":"ds:muichiro","type":"edge","value":"See the flower fields both morning and evening for the different colors."}
-{"id":"s30_agreed","layer":"story","lines":[295,303],"object":"ds:kanao","predicate":"agreed_to_company_of","subject":"ds:muichiro","type":"edge"}
-{"basis":"Kanao asked him and he said yes.","holder":"ds:kanao","id":"s30_k_invite","layer":"pov","lines":[295,303],"predicate":"field_visit","stance":"knows","subject":"ds:muichiro","type":"edge","value":"Muichiro agreed she could join him in the fields."}
-{"id":"s30_mi_fields","layer":"story","lines":[301,305],"predicate":"visit_intention","subject":"ds:mitsuri","type":"edge","value":"Join the proposed visit to the flower fields."}
-{"id":"s30_n_fields","layer":"story","lines":[301,307],"predicate":"visit_intention","subject":"ds:nezuko","type":"edge","value":"Join the proposed visit to the flower fields."}
-{"id":"s30_z_fields","layer":"story","lines":[301,309],"predicate":"visit_intention","subject":"ds:zenitsu","type":"edge","value":"The untagged reply about going with Nezuko is attributed to Zenitsu by context."}
-{"id":"s30_sketch","layer":"story","lines":[311,321],"predicate":"drawing_suggestion","subject":"ds:giyu","type":"edge","value":"Muichiro could leave the visitors out of the drawing."}
-{"id":"s30_breakfast","layer":"story","lines":[357,361],"predicate":"breakfast_ended","subject":"e587","type":"edge","value":"Most dishes cleared by 07:10. A whistle sounded from the harbor."}
-{"basis":"He checked the clock and recalled last night’s expectation.","holder":"ds:muichiro","id":"s30_m_time","layer":"pov","lines":[363,369],"predicate":"time_together","stance":"thought","subject":"scene","type":"edge","value":"Twenty minutes remained. Last night he had thought getting up early would give them much longer together."}
-{"id":"s30_offer","layer":"story","lines":[371,375],"object":"arie","predicate":"offered_to_help_carry_for","subject":"ds:muichiro","type":"edge"}
-{"basis":"Muichiro addressed him directly.","holder":"arie","id":"s30_a_offer","layer":"pov","lines":[371,375],"predicate":"packing_offer","stance":"knows","subject":"ds:muichiro","type":"edge","value":"Muichiro asked about packing and offered to help carry Arie’s belongings to Garp’s ship."}
+{"lines":[11940,11951],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_30.md","project":"DMS - Arie","run":"main","save":30,"type":"save","v":1}
+{"aliases":["2.583"],"id":"e583","kind":"event","lines":[11956,11956],"name":"§2.583","type":"node"}
+{"id":"seq_583","layer":"story","lines":[11956,12000],"object":"e582","predicate":"follows","subject":"e583","type":"edge"}
+{"id":"title_583","layer":"narrator","lines":[11956,11956],"predicate":"section_title","subject":"e583","type":"edge","value":"Arie takes both parcels"}
+{"aliases":["2.584"],"id":"e584","kind":"event","lines":[12003,12003],"name":"§2.584","type":"node"}
+{"id":"seq_584","layer":"story","lines":[12003,12049],"object":"e583","predicate":"follows","subject":"e584","type":"edge"}
+{"id":"title_584","layer":"narrator","lines":[12003,12003],"predicate":"section_title","subject":"e584","type":"edge","value":"Three fillings for Arie"}
+{"aliases":["2.585"],"id":"e585","kind":"event","lines":[12052,12052],"name":"§2.585","type":"node"}
+{"id":"seq_585","layer":"story","lines":[12052,12101],"object":"e584","predicate":"follows","subject":"e585","type":"edge"}
+{"id":"title_585","layer":"narrator","lines":[12052,12052],"predicate":"section_title","subject":"e585","type":"edge","value":"A few days to Headquarters and a choice of islands"}
+{"aliases":["2.586"],"id":"e586","kind":"event","lines":[12104,12104],"name":"§2.586","type":"node"}
+{"id":"seq_586","layer":"story","lines":[12104,12209],"object":"e585","predicate":"follows","subject":"e586","type":"edge"}
+{"id":"title_586","layer":"narrator","lines":[12104,12104],"predicate":"section_title","subject":"e586","type":"edge","value":"What Arie tells the table about Dressrosa and Prodence"}
+{"aliases":["2.587"],"id":"e587","kind":"event","lines":[12212,12212],"name":"§2.587","type":"node"}
+{"id":"seq_587","layer":"story","lines":[12212,12308],"object":"e586","predicate":"follows","subject":"e587","type":"edge"}
+{"id":"title_587","layer":"narrator","lines":[12212,12212],"predicate":"section_title","subject":"e587","type":"edge","value":"The flower fields, six rice balls and twenty minutes left"}
+{"lines":[11947,11947],"reason":"changed","target":"s29_054","type":"end"}
+{"lines":[11947,11949],"reason":"changed","target":"s29_055","type":"end"}
+{"lines":[11967,11973],"reason":"resolved","target":"s29_056","type":"end"}
+{"lines":[11961,11971],"reason":"resolved","target":"s29_057","type":"end"}
+{"lines":[11942,11951],"reason":"changed","target":"s29_058","type":"end"}
+{"lines":[12289,12289],"reason":"changed","target":"s29_060","type":"end"}
+{"id":"s30_mode","layer":"narrator","lines":[11947,11947],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
+{"id":"s30_setting","layer":"narrator","lines":[11947,11949],"predicate":"setting","subject":"scene","type":"edge","value":"After breakfast aboard the Ubuyashiki two-master, moored in Egghead harbor. Muichiro and Arie are still at the table."}
+{"id":"s30_clock","layer":"narrator","lines":[11947,11949],"predicate":"clock","subject":"scene","type":"edge","value":"Egghead Day 75, 07:10. Twenty minutes to the 07:30 boarding deadline."}
+{"id":"s30_view","layer":"narrator","lines":[12295,12307],"predicate":"viewpoint","subject":"scene","type":"edge","value":"Close to Muichiro for his private thought, then back to his words to Arie."}
+{"id":"s30_last","layer":"narrator","lines":[12212,12308],"object":"e587","predicate":"last_event","subject":"scene","type":"edge"}
+{"id":"s30_handoff","layer":"narrator","lines":[11947,11951],"predicate":"handoff","subject":"scene","type":"edge","value":"**Arie has the next turn.** Muichiro has looked up at him, smiling. His packing question and offer to carry Arie’s things to Garp’s ship close [§2.587](#pair587). Arie has yet to reply. Packing, accepting help, carrying anything across and boarding remain unconfirmed."}
+{"extract":true,"id":"s30_line","layer":"narrator","lines":[12307,12307],"predicate":"pending_reply","subject":"scene","type":"edge"}
+{"id":"s30_turn","layer":"narrator","lines":[11947,11951],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
+{"lines":[11961,11973],"reason":"changed","target":"s29_073","type":"end"}
+{"lines":[11967,11989],"reason":"resolved","target":"late_parcels","type":"end"}
+{"id":"s30_accept","layer":"story","lines":[11961,11973],"object":"parcels","predicate":"accepted_delivery_of","subject":"arie","type":"edge"}
+{"id":"s30_took","layer":"story","lines":[11967,11971],"object":"parcels","predicate":"took_custody_of","subject":"arie","type":"edge"}
+{"id":"s30_gift_state","layer":"story","lines":[12312,12312],"predicate":"status","subject":"parcels","type":"edge","value":"Arie has taken both gifts. Delivery to Koby and Helmeppo is still pending."}
+{"id":"s30_gift_due","layer":"story","lines":[12312,12312],"predicate":"pending","subject":"parcels","type":"edge","value":"Arie is to give the two gifts to Koby and Helmeppo."}
+{"basis":"Arie personally answered Zenitsu and took both bundles.","holder":"arie","id":"s30_a_gift","layer":"pov","lines":[12312,12312],"predicate":"errand","stance":"knows","subject":"parcels","type":"edge","value":"He agreed to take both gifts to Koby and Helmeppo."}
+{"basis":"Zenitsu thanked Arie at the handoff.","holder":"ds:zenitsu","id":"s30_z_gift","layer":"pov","lines":[11967,11977],"predicate":"gift_request","stance":"knows","subject":"arie","type":"edge","value":"Arie agreed and took both parcels."}
+{"basis":"Nezuko was beside him and looked at the parcels he held.","holder":"ds:nezuko","id":"s30_n_gift","layer":"pov","lines":[11967,11991],"predicate":"gift_request","stance":"knows","subject":"ds:zenitsu","type":"edge","value":"Arie agreed to carry the gifts and had both parcels in hand."}
+{"id":"s30_repay","layer":"story","lines":[11977,11987],"object":"ds:tanjiro","predicate":"repaid_meat_to","subject":"ds:zenitsu","type":"edge"}
+{"aliases":["Arie’s travel food"],"id":"arie_lunch","kind":"item","lines":[12277,12285],"name":"Arie’s six rice balls","type":"node"}
+{"id":"s30_volunteer","layer":"story","lines":[11989,11999],"object":"arie_lunch","predicate":"volunteered_to_make","subject":"ds:muichiro","type":"edge"}
+{"id":"s30_request","layer":"story","lines":[12008,12022],"predicate":"requested_fillings","subject":"arie","type":"edge","value":"Several kinds of meat for his own rice balls."}
+{"basis":"He heard Arie’s answer and offered three kinds.","holder":"ds:muichiro","id":"s30_m_meat","layer":"pov","lines":[12014,12022],"predicate":"requested_fillings","stance":"knows","subject":"arie","type":"edge","value":"Arie wanted a variety of meat."}
+{"basis":"Muichiro told him whose food it was. Inosuke checked the underside and suggested a different piece.","holder":"ds:inosuke","id":"s30_i_meat","layer":"pov","lines":[12028,12040],"predicate":"intended_recipient","stance":"knows","subject":"arie_lunch","type":"edge","value":"Muichiro was choosing meat for Arie."}
+{"id":"s30_made","layer":"story","lines":[12263,12281],"object":"arie_lunch","predicate":"prepared","subject":"ds:muichiro","type":"edge"}
+{"id":"s30_for","layer":"story","lines":[12313,12313],"object":"arie","predicate":"intended_for","subject":"arie_lunch","type":"edge"}
+{"id":"s30_contents","layer":"story","lines":[12277,12281],"predicate":"contents","subject":"arie_lunch","type":"edge","value":"Six rice balls. Two each with grilled meat, stewed meat and chicken."}
+{"id":"s30_placed","layer":"story","lines":[12277,12285],"predicate":"status","subject":"arie_lunch","type":"edge","value":"One larger cloth bundle placed beside Arie, separate from the two gifts."}
+{"id":"s30_caution","layer":"story","lines":[12277,12285],"predicate":"food_warning","subject":"ds:muichiro","type":"edge","value":"Keep Arie’s parcel away from Garp. Sanemi warned about requests for a taste."}
+{"basis":"They went into the kitchen together and discussed how to close it.","holder":"ds:nezuko","id":"s30_n_meat","layer":"pov","lines":[12263,12275],"predicate":"preparation","stance":"knows","subject":"arie_lunch","type":"edge","value":"Muichiro was packing a lot of meat into a rice ball for his brother."}
+{"basis":"Sanemi added his own warning about Garp asking for a taste.","holder":"ds:sanemi","id":"s30_s_meat","layer":"pov","lines":[12277,12285],"predicate":"warning","stance":"knows","subject":"arie_lunch","type":"edge","value":"Muichiro did not want Garp to have any."}
+{"id":"s30_estimate","layer":"story","lines":[12048,12066],"predicate":"travel_estimate","subject":"arie","type":"edge","value":"Probably a few days to New Marineford from Egghead."}
+{"basis":"He asked his brother how long the trip would take and heard the reply.","holder":"ds:muichiro","id":"s30_m_estimate","layer":"pov","lines":[12048,12066],"predicate":"travel_estimate","stance":"knows","subject":"arie","type":"edge","value":"Arie estimated a few days to New Marineford."}
+{"id":"s30_railway","layer":"story","lines":[12072,12072],"object":"op:water_seven","predicate":"wanted_to_see","subject":"ds:muichiro","type":"edge"}
+{"id":"s30_rail_drawing","layer":"story","lines":[12072,12072],"object":"ds:kotetsu","predicate":"wanted_to_draw_for","subject":"ds:muichiro","type":"edge"}
+{"basis":"Muichiro explained his own interest at breakfast.","holder":"ds:muichiro","id":"s30_m_tracks","layer":"pov","lines":[12072,12072],"predicate":"railway_interest","stance":"knows","subject":"op:water_seven","type":"edge","value":"He wanted to study the sea railway and draw its tracks for Kotetsu."}
+{"id":"s30_water","layer":"story","lines":[12072,12080],"object":"op:water_seven","predicate":"wanted_to_see","subject":"ds:zenitsu","type":"edge"}
+{"basis":"He recognized the destination and Muichiro reminded him of the request to write it down.","holder":"ds:zenitsu","id":"s30_z_note","layer":"pov","lines":[12072,12080],"predicate":"remembered_request","stance":"knows","subject":"ds:muichiro","type":"edge","value":"Muichiro remembered Water Seven."}
+{"id":"s30_dinosaurs","layer":"story","lines":[12082,12084],"predicate":"wanted_to_see","subject":"ds:inosuke","type":"edge","value":"An island with dinosaurs."}
+{"id":"s30_list","layer":"story","lines":[12072,12084],"predicate":"destination_notes","subject":"ds:muichiro","type":"edge","value":"He recalled Zenitsu’s request about Water Seven and said he had written down Inosuke’s dinosaur island too."}
+{"id":"s30_stay","layer":"story","lines":[12086,12086],"predicate":"route_preference","subject":"ds:obanai","type":"edge","value":"Explore this side of the Red Line first."}
+{"basis":"Obanai gave this as his reason to stay on this side of the Red Line.","holder":"ds:obanai","id":"s30_o_route","layer":"pov","lines":[12086,12086],"predicate":"return_to_paradise","stance":"believes","subject":"ship","type":"edge","value":"They would need fresh coating and another crossing via Fish-Man Island."}
+{"basis":"He recalled the Eternal Pose labels while discussing the route.","holder":"ds:muichiro","id":"s30_m_poses","layer":"pov","lines":[12090,12092],"predicate":"possible_destinations","stance":"knows","subject":"travelers","type":"edge","value":"Dressrosa and Prodence were on the labels he read yesterday."}
+{"basis":"Tanjiro raised it as a question.","holder":"ds:tanjiro","id":"s30_t_ruler","layer":"pov","lines":[12094,12096],"predicate":"ruler","stance":"believes","subject":"op:dressrosa","type":"edge","value":"He recalled a Warlord ruling Dressrosa and sought confirmation."}
+{"basis":"He supplied the name in answer to Tanjiro.","holder":"ds:muichiro","id":"s30_m_ruler","layer":"pov","lines":[12094,12096],"predicate":"ruler","stance":"knows","subject":"op:dressrosa","type":"edge","value":"Muichiro identified Donquixote Doflamingo as the ruler."}
+{"id":"prodence","kind":"place","lines":[12090,12100],"name":"Prodence","type":"node"}
+{"id":"s30_account","layer":"story","lines":[12100,12124],"predicate":"travel_account","subject":"arie","type":"edge","value":"Answered yes to visiting either country and offered public descriptions of both to the group."}
+{"id":"s30_dressrosa","layer":"story","lines":[12116,12122],"object":"op:dressrosa","predicate":"described","subject":"e586","type":"edge"}
+{"id":"s30_prodence","layer":"story","lines":[12124,12124],"object":"prodence","predicate":"described","subject":"e586","type":"edge"}
+{"id":"s30_scope","layer":"narrator","lines":[12109,12109],"predicate":"disclosure_limit","subject":"e586","type":"edge","value":"The player limited this account to public information about the two kingdoms."}
+{"id":"s30_personal","layer":"narrator","lines":[12315,12315],"predicate":"disclosure_boundary","subject":"e586","type":"edge","value":"This conversation disclosed neither Arie’s birthplace nor the hidden circumstances behind the sights."}
+{"basis":"Muichiro asked whether he had been to either and heard the account.","holder":"ds:muichiro","id":"s30_m_account","layer":"pov","lines":[12100,12124],"predicate":"travel_account","stance":"knows","subject":"arie","type":"edge","value":"Arie answered yes and described both countries."}
+{"id":"s30_rumor","layer":"story","lines":[12124,12124],"predicate":"reported_claim","subject":"e586","type":"edge","value":"Arie related the rumor that a clean King Punch from Elizabello II could fell even an Emperor. Its preparation takes about an hour in his account."}
+{"basis":"Inosuke challenged the time and admitted he would wait to see it.","holder":"ds:inosuke","id":"s30_i_hour","layer":"pov","lines":[12124,12138],"predicate":"king_punch","stance":"knows","subject":"prodence","type":"edge","value":"Arie described an hour of preparation for the king’s punch."}
+{"basis":"After hearing about the technique, he studied his fist and asked aloud.","holder":"ds:genya","id":"s30_g_haki","layer":"pov","lines":[12124,12142],"predicate":"king_punch","stance":"suspects","subject":"prodence","type":"edge","value":"Genya wondered whether the king used Haki."}
+{"basis":"He explained his interest when Sanemi questioned him.","holder":"ds:giyu","id":"s30_gi_hour","layer":"pov","lines":[12140,12150],"predicate":"king_punch","stance":"knows","subject":"prodence","type":"edge","value":"Giyu wanted to observe the first fifty-nine minutes of preparation."}
+{"basis":"Sanemi asked Giyu about watching for the full hour and received an explanation.","holder":"ds:sanemi","id":"s30_s_hour","layer":"pov","lines":[12144,12150],"predicate":"king_punch_interest","stance":"knows","subject":"ds:giyu","type":"edge","value":"Giyu wanted to watch the preparation."}
+{"basis":"He joined the discussion after Giyu explained his interest.","holder":"ds:gyomei","id":"s30_gy_hour","layer":"pov","lines":[12144,12154],"predicate":"king_punch","stance":"knows","subject":"prodence","type":"edge","value":"Gyomei was curious about the preparation too."}
+{"basis":"She brought the image up with Nezuko.","holder":"ds:mitsuri","id":"s30_mi_toys","layer":"pov","lines":[12156,12162],"predicate":"living_toys","stance":"knows","subject":"op:dressrosa","type":"edge","value":"The account of living toys led her to imagine a stuffed bear ordering lunch."}
+{"basis":"She raised the possibility with Kanao.","holder":"ds:nezuko","id":"s30_n_toys","layer":"pov","lines":[12158,12168],"predicate":"toy_clothes","stance":"knows","subject":"op:dressrosa","type":"edge","value":"Nezuko suggested bringing back toy clothes for the girls if they were made there."}
+{"basis":"Kanao predicted this in answer to Nezuko.","holder":"ds:kanao","id":"s30_k_toys","layer":"pov","lines":[12164,12172],"predicate":"toy_clothes","stance":"believes","subject":"ds:sumi","type":"edge","value":"Sumi would probably want a matching outfit."}
+{"id":"s30_k_flowers","layer":"story","lines":[12174,12174],"predicate":"wanted_to_see","subject":"ds:kanao","type":"edge","value":"The flower fields of Dressrosa."}
+{"id":"s30_mi_visit","layer":"story","lines":[12176,12176],"object":"op:dressrosa","predicate":"proposed_first_stop","subject":"ds:mitsuri","type":"edge"}
+{"id":"s30_king","layer":"story","lines":[12178,12182],"predicate":"wanted_to_see","subject":"ds:inosuke","type":"edge","value":"The king of Prodence as well as dinosaurs."}
+{"id":"s30_t_visit","layer":"story","lines":[12188,12188],"object":"op:dressrosa","predicate":"wanted_to_see","subject":"ds:tanjiro","type":"edge"}
+{"basis":"Tanjiro gave his reason when supporting the newspaper plan.","holder":"ds:tanjiro","id":"s30_t_dance","layer":"pov","lines":[12188,12188],"predicate":"street_dancing","stance":"knows","subject":"op:dressrosa","type":"edge","value":"He wanted to visit and said he had never seen anyone dance in a street."}
+{"id":"s30_m_visit","layer":"story","lines":[12202,12208],"object":"op:dressrosa","predicate":"preferred_first_stop","subject":"ds:muichiro","type":"edge"}
+{"id":"s30_news_proposal","layer":"story","lines":[12184,12186],"predicate":"proposed_route_check","subject":"ds:obanai","type":"edge","value":"Check a newspaper for current events in both kingdoms before deciding."}
+{"id":"s30_news_plan","layer":"story","lines":[12261,12261],"predicate":"pending","subject":"travelers","type":"edge","value":"Find and read the latest newspaper before choosing a first destination."}
+{"basis":"It was his proposal and the group agreed at breakfast.","holder":"ds:obanai","id":"s30_o_news","layer":"pov","lines":[12261,12261],"predicate":"route_check","stance":"knows","subject":"travelers","type":"edge","value":"The group agreed to seek the latest newspaper before deciding."}
+{"basis":"Arie asked and Muichiro answered him directly.","holder":"arie","id":"s30_a_route","layer":"pov","lines":[12066,12072],"predicate":"first_destination","stance":"knows","subject":"travelers","type":"edge","value":"The group had yet to pick its first stop."}
+{"id":"s30_flowers","layer":"story","lines":[12223,12225],"predicate":"stated_preference","subject":"arie","type":"edge","value":"The flower fields in the morning or evening when no one else is around."}
+{"basis":"Muichiro asked him, heard his answer and recalled the preference aloud.","holder":"ds:muichiro","id":"s30_m_flowers","layer":"pov","lines":[12223,12245],"predicate":"stated_preference","stance":"knows","subject":"arie","type":"edge","value":"Arie likes the flower fields in the morning or evening without a crowd."}
+{"id":"s30_two_visits","layer":"story","lines":[12225,12231],"predicate":"visit_intention","subject":"ds:muichiro","type":"edge","value":"See the flower fields both morning and evening for the different colors."}
+{"id":"s30_agreed","layer":"story","lines":[12227,12235],"object":"ds:kanao","predicate":"agreed_to_company_of","subject":"ds:muichiro","type":"edge"}
+{"basis":"Kanao asked him and he said yes.","holder":"ds:kanao","id":"s30_k_invite","layer":"pov","lines":[12227,12235],"predicate":"field_visit","stance":"knows","subject":"ds:muichiro","type":"edge","value":"Muichiro agreed she could join him in the fields."}
+{"id":"s30_mi_fields","layer":"story","lines":[12233,12237],"predicate":"visit_intention","subject":"ds:mitsuri","type":"edge","value":"Join the proposed visit to the flower fields."}
+{"id":"s30_n_fields","layer":"story","lines":[12233,12239],"predicate":"visit_intention","subject":"ds:nezuko","type":"edge","value":"Join the proposed visit to the flower fields."}
+{"id":"s30_z_fields","layer":"story","lines":[12233,12241],"predicate":"visit_intention","subject":"ds:zenitsu","type":"edge","value":"The untagged reply about going with Nezuko is attributed to Zenitsu by context."}
+{"id":"s30_sketch","layer":"story","lines":[12243,12253],"predicate":"drawing_suggestion","subject":"ds:giyu","type":"edge","value":"Muichiro could leave the visitors out of the drawing."}
+{"id":"s30_breakfast","layer":"story","lines":[12289,12293],"predicate":"breakfast_ended","subject":"e587","type":"edge","value":"Most dishes cleared by 07:10. A whistle sounded from the harbor."}
+{"basis":"He checked the clock and recalled last night’s expectation.","holder":"ds:muichiro","id":"s30_m_time","layer":"pov","lines":[12295,12301],"predicate":"time_together","stance":"thought","subject":"scene","type":"edge","value":"Twenty minutes remained. Last night he had thought getting up early would give them much longer together."}
+{"id":"s30_offer","layer":"story","lines":[12303,12307],"object":"arie","predicate":"offered_to_help_carry_for","subject":"ds:muichiro","type":"edge"}
+{"basis":"Muichiro addressed him directly.","holder":"arie","id":"s30_a_offer","layer":"pov","lines":[12303,12307],"predicate":"packing_offer","stance":"knows","subject":"ds:muichiro","type":"edge","value":"Muichiro asked about packing and offered to help carry Arie’s belongings to Garp’s ship."}

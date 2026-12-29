@@ -1,91 +1,91 @@
-{"lines":[183,185],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_13_to_20.md","project":"DMS - Arie","run":"main","save":13,"type":"save","v":1}
-{"aliases":["2.265"],"id":"e265","kind":"event","lines":[255,255],"name":"§2.265","type":"node"}
-{"id":"seq_265","layer":"story","lines":[255,265],"object":"e264","predicate":"follows","subject":"e265","type":"edge"}
-{"id":"title_265","layer":"narrator","lines":[255,255],"predicate":"section_title","subject":"e265","type":"edge","value":"The answer at the gate and the first days of the rotation"}
-{"aliases":["2.266"],"id":"e266","kind":"event","lines":[269,269],"name":"§2.266","type":"node"}
-{"id":"seq_266","layer":"story","lines":[269,275],"object":"e265","predicate":"follows","subject":"e266","type":"edge"}
-{"id":"title_266","layer":"narrator","lines":[269,269],"predicate":"section_title","subject":"e266","type":"edge","value":"What counts as asking politely"}
-{"aliases":["2.267"],"id":"e267","kind":"event","lines":[279,279],"name":"§2.267","type":"node"}
-{"id":"seq_267","layer":"story","lines":[279,285],"object":"e266","predicate":"follows","subject":"e267","type":"edge"}
-{"id":"title_267","layer":"narrator","lines":[279,279],"predicate":"section_title","subject":"e267","type":"edge","value":"One hand, nearly two metres of sword"}
-{"aliases":["2.268"],"id":"e268","kind":"event","lines":[289,289],"name":"§2.268","type":"node"}
-{"id":"seq_268","layer":"story","lines":[289,295],"object":"e267","predicate":"follows","subject":"e268","type":"edge"}
-{"id":"title_268","layer":"narrator","lines":[289,289],"predicate":"section_title","subject":"e268","type":"edge","value":"“My big brother.”"}
-{"aliases":["2.269"],"id":"e269","kind":"event","lines":[301,301],"name":"§2.269","type":"node"}
-{"id":"seq_269","layer":"story","lines":[301,307],"object":"e268","predicate":"follows","subject":"e269","type":"edge"}
-{"id":"title_269","layer":"narrator","lines":[301,301],"predicate":"section_title","subject":"e269","type":"edge","value":"The rice theory and the teapot"}
-{"aliases":["2.270"],"id":"e270","kind":"event","lines":[311,311],"name":"§2.270","type":"node"}
-{"id":"seq_270","layer":"story","lines":[311,319],"object":"e269","predicate":"follows","subject":"e270","type":"edge"}
-{"id":"title_270","layer":"narrator","lines":[311,311],"predicate":"section_title","subject":"e270","type":"edge","value":"Five starts, five pins"}
-{"aliases":["2.271"],"id":"e271","kind":"event","lines":[323,323],"name":"§2.271","type":"node"}
-{"id":"seq_271","layer":"story","lines":[323,329],"object":"e270","predicate":"follows","subject":"e271","type":"edge"}
-{"id":"title_271","layer":"narrator","lines":[323,323],"predicate":"section_title","subject":"e271","type":"edge","value":"Nine years to win with one finger"}
-{"aliases":["2.272"],"id":"e272","kind":"event","lines":[333,333],"name":"§2.272","type":"node"}
-{"id":"seq_272","layer":"story","lines":[333,339],"object":"e271","predicate":"follows","subject":"e272","type":"edge"}
-{"id":"title_272","layer":"narrator","lines":[333,333],"predicate":"section_title","subject":"e272","type":"edge","value":"A year ahead"}
-{"aliases":["2.273"],"id":"e273","kind":"event","lines":[345,345],"name":"§2.273","type":"node"}
-{"id":"seq_273","layer":"story","lines":[345,351],"object":"e272","predicate":"follows","subject":"e273","type":"edge"}
-{"id":"title_273","layer":"narrator","lines":[345,345],"predicate":"section_title","subject":"e273","type":"edge","value":"Back to work, then a piece of fish"}
-{"aliases":["2.274"],"id":"e274","kind":"event","lines":[355,355],"name":"§2.274","type":"node"}
-{"id":"seq_274","layer":"story","lines":[355,361],"object":"e273","predicate":"follows","subject":"e274","type":"edge"}
-{"id":"title_274","layer":"narrator","lines":[355,355],"predicate":"section_title","subject":"e274","type":"edge","value":"Introductions in a forest clearing"}
-{"aliases":["2.275"],"id":"e275","kind":"event","lines":[365,365],"name":"§2.275","type":"node"}
-{"id":"seq_275","layer":"story","lines":[365,371],"object":"e274","predicate":"follows","subject":"e275","type":"edge"}
-{"id":"title_275","layer":"narrator","lines":[365,365],"predicate":"section_title","subject":"e275","type":"edge","value":"A ship to buy and a tree to point at"}
-{"aliases":["2.276"],"id":"e276","kind":"event","lines":[377,377],"name":"§2.276","type":"node"}
-{"id":"seq_276","layer":"story","lines":[377,383],"object":"e275","predicate":"follows","subject":"e276","type":"edge"}
-{"id":"title_276","layer":"narrator","lines":[377,377],"predicate":"section_title","subject":"e276","type":"edge","value":"A narrowing hole through a living trunk"}
-{"aliases":["2.277"],"id":"e277","kind":"event","lines":[387,387],"name":"§2.277","type":"node"}
-{"id":"seq_277","layer":"story","lines":[387,393],"object":"e276","predicate":"follows","subject":"e277","type":"edge"}
-{"id":"title_277","layer":"narrator","lines":[387,387],"predicate":"section_title","subject":"e277","type":"edge","value":"Just this punch"}
-{"aliases":["2.278"],"id":"e278","kind":"event","lines":[397,397],"name":"§2.278","type":"node"}
-{"id":"seq_278","layer":"story","lines":[397,403],"object":"e277","predicate":"follows","subject":"e278","type":"edge"}
-{"id":"title_278","layer":"narrator","lines":[397,397],"predicate":"section_title","subject":"e278","type":"edge","value":"The terms of a bout"}
-{"aliases":["2.279"],"id":"e279","kind":"event","lines":[409,409],"name":"§2.279","type":"node"}
-{"id":"seq_279","layer":"story","lines":[409,417],"object":"e278","predicate":"follows","subject":"e279","type":"edge"}
-{"id":"title_279","layer":"narrator","lines":[409,409],"predicate":"section_title","subject":"e279","type":"edge","value":"Wind Breathing, First Form"}
-{"aliases":["2.280"],"id":"e280","kind":"event","lines":[421,421],"name":"§2.280","type":"node"}
-{"id":"seq_280","layer":"story","lines":[421,427],"object":"e279","predicate":"follows","subject":"e280","type":"edge"}
-{"id":"title_280","layer":"narrator","lines":[421,421],"predicate":"section_title","subject":"e280","type":"edge","value":"The first correction came from his opponent"}
-{"aliases":["2.281"],"id":"e281","kind":"event","lines":[431,431],"name":"§2.281","type":"node"}
-{"id":"seq_281","layer":"story","lines":[431,437],"object":"e280","predicate":"follows","subject":"e281","type":"edge"}
-{"id":"title_281","layer":"narrator","lines":[431,431],"predicate":"section_title","subject":"e281","type":"edge","value":"A better attack met by an earlier guard"}
-{"aliases":["2.282"],"id":"e282","kind":"event","lines":[443,443],"name":"§2.282","type":"node"}
-{"id":"seq_282","layer":"story","lines":[443,455],"object":"e281","predicate":"follows","subject":"e282","type":"edge"}
-{"id":"title_282","layer":"narrator","lines":[443,443],"predicate":"section_title","subject":"e282","type":"edge","value":"Three teachers, then an offer on the walk home"}
-{"aliases":["2.283"],"id":"e283","kind":"event","lines":[459,459],"name":"§2.283","type":"node"}
-{"id":"seq_283","layer":"story","lines":[459,469],"object":"e282","predicate":"follows","subject":"e283","type":"edge"}
-{"id":"title_283","layer":"narrator","lines":[459,459],"predicate":"section_title","subject":"e283","type":"edge","value":"The new routine and an audible whisper"}
-{"aliases":["2.284"],"id":"e284","kind":"event","lines":[473,473],"name":"§2.284","type":"node"}
-{"id":"seq_284","layer":"story","lines":[473,481],"object":"e283","predicate":"follows","subject":"e284","type":"edge"}
-{"id":"title_284","layer":"narrator","lines":[473,473],"predicate":"section_title","subject":"e284","type":"edge","value":"Water and a farewell made explicit"}
-{"aliases":["2.285"],"id":"e285","kind":"event","lines":[487,487],"name":"§2.285","type":"node"}
-{"id":"seq_285","layer":"story","lines":[487,497],"object":"e284","predicate":"follows","subject":"e285","type":"edge"}
-{"id":"title_285","layer":"narrator","lines":[487,487],"predicate":"section_title","subject":"e285","type":"edge","value":"A familiar face, a familiar scent and the unanswered question"}
-{"aliases":["2.286"],"id":"e286","kind":"event","lines":[501,501],"name":"§2.286","type":"node"}
-{"id":"seq_286","layer":"story","lines":[501,507],"object":"e285","predicate":"follows","subject":"e286","type":"edge"}
-{"id":"title_286","layer":"narrator","lines":[501,501],"predicate":"section_title","subject":"e286","type":"edge","value":"What Tanjiro heard after waking"}
-{"id":"index_286_tanjiro","layer":"narrator","lines":[501,501],"object":"ds:tanjiro","predicate":"title_mentions","subject":"e286","type":"edge"}
-{"aliases":["2.287"],"id":"e287","kind":"event","lines":[511,511],"name":"§2.287","type":"node"}
-{"id":"seq_287","layer":"story","lines":[511,519],"object":"e286","predicate":"follows","subject":"e287","type":"edge"}
-{"id":"title_287","layer":"narrator","lines":[511,511],"predicate":"section_title","subject":"e287","type":"edge","value":"The nickname explained and the first three approaches"}
-{"lines":[185,185],"reason":"changed","target":"s12_055","type":"end"}
-{"id":"s13_048","layer":"narrator","lines":[185,185],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
-{"lines":[185,185],"reason":"changed","target":"s12_056","type":"end"}
-{"id":"s13_049","layer":"narrator","lines":[185,185],"predicate":"setting","subject":"scene","type":"edge","value":"Paused in Interactive Mode · Morning · Mist Hashira’s training yard · Tanjiro’s first session here"}
-{"lines":[187,191],"reason":"changed","target":"s12_057","type":"end"}
-{"extract":true,"id":"s13_050","layer":"narrator","lines":[187,191],"predicate":"handoff","subject":"scene","type":"edge"}
-{"lines":[185,191],"reason":"changed","target":"s12_058","type":"end"}
-{"id":"s13_051","layer":"narrator","lines":[185,191],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
-{"lines":[511,519],"reason":"changed","target":"s12_059","type":"end"}
-{"id":"s13_052","layer":"narrator","lines":[511,519],"object":"e287","predicate":"last_event","subject":"scene","type":"edge"}
-{"lines":[185,191],"reason":"changed","target":"s12_060","type":"end"}
-{"id":"s13_053","layer":"story","lines":[185,191],"object":"mist_home","predicate":"at","subject":"arie","type":"edge"}
-{"id":"s13_054","layer":"story","lines":[218,218],"object":"ds:muichiro","predicate":"chosen_brother","subject":"arie","type":"edge"}
-{"id":"s13_055","layer":"story","lines":[218,218],"object":"arie","predicate":"chosen_brother","subject":"ds:muichiro","type":"edge"}
-{"id":"s13_056","layer":"story","lines":[199,199],"object":"arie","predicate":"taught_mist_to","subject":"ds:muichiro","type":"edge"}
-{"id":"s13_057","layer":"story","lines":[199,199],"object":"ds:muichiro","predicate":"guided_observation_practice_for","subject":"arie","type":"edge"}
-{"id":"s13_058","layer":"story","lines":[311,319],"object":"ds:inosuke","predicate":"arm_wrestled","subject":"arie","type":"edge"}
-{"id":"s13_059","layer":"story","lines":[397,437],"object":"ds:sanemi","predicate":"sparred_with","subject":"arie","type":"edge"}
-{"id":"s13_060","layer":"story","lines":[443,455],"predicate":"mist_imitation","subject":"arie","type":"edge","value":"Approached the timing of the Seventh Form after slowing down. No claim to full mastery."}
-{"basis":"Asked during training at the Mist residence.","holder":"ds:tanjiro","id":"s13_061","layer":"pov","lines":[501,507],"predicate":"answer_about_first_word","stance":"knows","subject":"arie","type":"edge","value":"Arie said he could no longer remember Nezuko’s first word."}
+{"lines":[3069,3076],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_11_to_20.md","project":"DMS - Arie","run":"main","save":13,"type":"save","v":1}
+{"aliases":["2.265"],"id":"e265","kind":"event","lines":[3081,3081],"name":"§2.265","type":"node"}
+{"id":"seq_265","layer":"story","lines":[3081,3205],"object":"e264","predicate":"follows","subject":"e265","type":"edge"}
+{"id":"title_265","layer":"narrator","lines":[3081,3081],"predicate":"section_title","subject":"e265","type":"edge","value":"The answer at the gate and the first days of the rotation"}
+{"aliases":["2.266"],"id":"e266","kind":"event","lines":[3208,3208],"name":"§2.266","type":"node"}
+{"id":"seq_266","layer":"story","lines":[3208,3261],"object":"e265","predicate":"follows","subject":"e266","type":"edge"}
+{"id":"title_266","layer":"narrator","lines":[3208,3208],"predicate":"section_title","subject":"e266","type":"edge","value":"What counts as asking politely"}
+{"aliases":["2.267"],"id":"e267","kind":"event","lines":[3264,3264],"name":"§2.267","type":"node"}
+{"id":"seq_267","layer":"story","lines":[3264,3328],"object":"e266","predicate":"follows","subject":"e267","type":"edge"}
+{"id":"title_267","layer":"narrator","lines":[3264,3264],"predicate":"section_title","subject":"e267","type":"edge","value":"One hand, nearly two metres of sword"}
+{"aliases":["2.268"],"id":"e268","kind":"event","lines":[3331,3331],"name":"§2.268","type":"node"}
+{"id":"seq_268","layer":"story","lines":[3331,3392],"object":"e267","predicate":"follows","subject":"e268","type":"edge"}
+{"id":"title_268","layer":"narrator","lines":[3331,3331],"predicate":"section_title","subject":"e268","type":"edge","value":"“My big brother.”"}
+{"aliases":["2.269"],"id":"e269","kind":"event","lines":[3395,3395],"name":"§2.269","type":"node"}
+{"id":"seq_269","layer":"story","lines":[3395,3449],"object":"e268","predicate":"follows","subject":"e269","type":"edge"}
+{"id":"title_269","layer":"narrator","lines":[3395,3395],"predicate":"section_title","subject":"e269","type":"edge","value":"The rice theory and the teapot"}
+{"aliases":["2.270"],"id":"e270","kind":"event","lines":[3452,3452],"name":"§2.270","type":"node"}
+{"id":"seq_270","layer":"story","lines":[3452,3529],"object":"e269","predicate":"follows","subject":"e270","type":"edge"}
+{"id":"title_270","layer":"narrator","lines":[3452,3452],"predicate":"section_title","subject":"e270","type":"edge","value":"Five starts, five pins"}
+{"aliases":["2.271"],"id":"e271","kind":"event","lines":[3532,3532],"name":"§2.271","type":"node"}
+{"id":"seq_271","layer":"story","lines":[3532,3581],"object":"e270","predicate":"follows","subject":"e271","type":"edge"}
+{"id":"title_271","layer":"narrator","lines":[3532,3532],"predicate":"section_title","subject":"e271","type":"edge","value":"Nine years to win with one finger"}
+{"aliases":["2.272"],"id":"e272","kind":"event","lines":[3584,3584],"name":"§2.272","type":"node"}
+{"id":"seq_272","layer":"story","lines":[3584,3635],"object":"e271","predicate":"follows","subject":"e272","type":"edge"}
+{"id":"title_272","layer":"narrator","lines":[3584,3584],"predicate":"section_title","subject":"e272","type":"edge","value":"A year ahead"}
+{"aliases":["2.273"],"id":"e273","kind":"event","lines":[3638,3638],"name":"§2.273","type":"node"}
+{"id":"seq_273","layer":"story","lines":[3638,3692],"object":"e272","predicate":"follows","subject":"e273","type":"edge"}
+{"id":"title_273","layer":"narrator","lines":[3638,3638],"predicate":"section_title","subject":"e273","type":"edge","value":"Back to work, then a piece of fish"}
+{"aliases":["2.274"],"id":"e274","kind":"event","lines":[3695,3695],"name":"§2.274","type":"node"}
+{"id":"seq_274","layer":"story","lines":[3695,3758],"object":"e273","predicate":"follows","subject":"e274","type":"edge"}
+{"id":"title_274","layer":"narrator","lines":[3695,3695],"predicate":"section_title","subject":"e274","type":"edge","value":"Introductions in a forest clearing"}
+{"aliases":["2.275"],"id":"e275","kind":"event","lines":[3761,3761],"name":"§2.275","type":"node"}
+{"id":"seq_275","layer":"story","lines":[3761,3814],"object":"e274","predicate":"follows","subject":"e275","type":"edge"}
+{"id":"title_275","layer":"narrator","lines":[3761,3761],"predicate":"section_title","subject":"e275","type":"edge","value":"A ship to buy and a tree to point at"}
+{"aliases":["2.276"],"id":"e276","kind":"event","lines":[3817,3817],"name":"§2.276","type":"node"}
+{"id":"seq_276","layer":"story","lines":[3817,3882],"object":"e275","predicate":"follows","subject":"e276","type":"edge"}
+{"id":"title_276","layer":"narrator","lines":[3817,3817],"predicate":"section_title","subject":"e276","type":"edge","value":"A narrowing hole through a living trunk"}
+{"aliases":["2.277"],"id":"e277","kind":"event","lines":[3885,3885],"name":"§2.277","type":"node"}
+{"id":"seq_277","layer":"story","lines":[3885,3930],"object":"e276","predicate":"follows","subject":"e277","type":"edge"}
+{"id":"title_277","layer":"narrator","lines":[3885,3885],"predicate":"section_title","subject":"e277","type":"edge","value":"Just this punch"}
+{"aliases":["2.278"],"id":"e278","kind":"event","lines":[3933,3933],"name":"§2.278","type":"node"}
+{"id":"seq_278","layer":"story","lines":[3933,3986],"object":"e277","predicate":"follows","subject":"e278","type":"edge"}
+{"id":"title_278","layer":"narrator","lines":[3933,3933],"predicate":"section_title","subject":"e278","type":"edge","value":"The terms of a bout"}
+{"aliases":["2.279"],"id":"e279","kind":"event","lines":[3989,3989],"name":"§2.279","type":"node"}
+{"id":"seq_279","layer":"story","lines":[3989,4097],"object":"e278","predicate":"follows","subject":"e279","type":"edge"}
+{"id":"title_279","layer":"narrator","lines":[3989,3989],"predicate":"section_title","subject":"e279","type":"edge","value":"Wind Breathing, First Form"}
+{"aliases":["2.280"],"id":"e280","kind":"event","lines":[4100,4100],"name":"§2.280","type":"node"}
+{"id":"seq_280","layer":"story","lines":[4100,4161],"object":"e279","predicate":"follows","subject":"e280","type":"edge"}
+{"id":"title_280","layer":"narrator","lines":[4100,4100],"predicate":"section_title","subject":"e280","type":"edge","value":"The first correction came from his opponent"}
+{"aliases":["2.281"],"id":"e281","kind":"event","lines":[4164,4164],"name":"§2.281","type":"node"}
+{"id":"seq_281","layer":"story","lines":[4164,4228],"object":"e280","predicate":"follows","subject":"e281","type":"edge"}
+{"id":"title_281","layer":"narrator","lines":[4164,4164],"predicate":"section_title","subject":"e281","type":"edge","value":"A better attack met by an earlier guard"}
+{"aliases":["2.282"],"id":"e282","kind":"event","lines":[4231,4231],"name":"§2.282","type":"node"}
+{"id":"seq_282","layer":"story","lines":[4231,4326],"object":"e281","predicate":"follows","subject":"e282","type":"edge"}
+{"id":"title_282","layer":"narrator","lines":[4231,4231],"predicate":"section_title","subject":"e282","type":"edge","value":"Three teachers, then an offer on the walk home"}
+{"aliases":["2.283"],"id":"e283","kind":"event","lines":[4329,4329],"name":"§2.283","type":"node"}
+{"id":"seq_283","layer":"story","lines":[4329,4424],"object":"e282","predicate":"follows","subject":"e283","type":"edge"}
+{"id":"title_283","layer":"narrator","lines":[4329,4329],"predicate":"section_title","subject":"e283","type":"edge","value":"The new routine and an audible whisper"}
+{"aliases":["2.284"],"id":"e284","kind":"event","lines":[4427,4427],"name":"§2.284","type":"node"}
+{"id":"seq_284","layer":"story","lines":[4427,4522],"object":"e283","predicate":"follows","subject":"e284","type":"edge"}
+{"id":"title_284","layer":"narrator","lines":[4427,4427],"predicate":"section_title","subject":"e284","type":"edge","value":"Water and a farewell made explicit"}
+{"aliases":["2.285"],"id":"e285","kind":"event","lines":[4525,4525],"name":"§2.285","type":"node"}
+{"id":"seq_285","layer":"story","lines":[4525,4609],"object":"e284","predicate":"follows","subject":"e285","type":"edge"}
+{"id":"title_285","layer":"narrator","lines":[4525,4525],"predicate":"section_title","subject":"e285","type":"edge","value":"A familiar face, a familiar scent and the unanswered question"}
+{"aliases":["2.286"],"id":"e286","kind":"event","lines":[4612,4612],"name":"§2.286","type":"node"}
+{"id":"seq_286","layer":"story","lines":[4612,4669],"object":"e285","predicate":"follows","subject":"e286","type":"edge"}
+{"id":"title_286","layer":"narrator","lines":[4612,4612],"predicate":"section_title","subject":"e286","type":"edge","value":"What Tanjiro heard after waking"}
+{"id":"index_286_tanjiro","layer":"narrator","lines":[4612,4612],"object":"ds:tanjiro","predicate":"title_mentions","subject":"e286","type":"edge"}
+{"aliases":["2.287"],"id":"e287","kind":"event","lines":[4672,4672],"name":"§2.287","type":"node"}
+{"id":"seq_287","layer":"story","lines":[4672,4743],"object":"e286","predicate":"follows","subject":"e287","type":"edge"}
+{"id":"title_287","layer":"narrator","lines":[4672,4672],"predicate":"section_title","subject":"e287","type":"edge","value":"The nickname explained and the first three approaches"}
+{"lines":[3076,3076],"reason":"changed","target":"s12_055","type":"end"}
+{"id":"s13_048","layer":"narrator","lines":[3076,3076],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
+{"lines":[3076,3076],"reason":"changed","target":"s12_056","type":"end"}
+{"id":"s13_049","layer":"narrator","lines":[3076,3076],"predicate":"setting","subject":"scene","type":"edge","value":"Paused in Interactive Mode · Morning · Mist Hashira’s training yard · Tanjiro’s first session here"}
+{"lines":[3076,3076],"reason":"changed","target":"s12_057","type":"end"}
+{"id":"s13_050","layer":"narrator","lines":[3076,3076],"predicate":"handoff","subject":"scene","type":"edge","value":"> “And since you've both caught your breath, get back out here.”\n>\n> “YES, SIR!!”\n\n**Arie has the next turn.** He is sitting on the wooden veranda with tea. His black sword is leaning against the wall beside him. Tanjiro has just bowed to both brothers after three approaches with a wooden sword. Muichiro has turned his attention to the two resting trainees who whispered about his rare praise. They answered his order in unison. Their return to the yard has yet to be shown. Nobody has asked Arie a question."}
+{"lines":[3076,3076],"reason":"changed","target":"s12_058","type":"end"}
+{"id":"s13_051","layer":"narrator","lines":[3076,3076],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
+{"lines":[4672,4743],"reason":"changed","target":"s12_059","type":"end"}
+{"id":"s13_052","layer":"narrator","lines":[4672,4743],"object":"e287","predicate":"last_event","subject":"scene","type":"edge"}
+{"lines":[3076,3076],"reason":"changed","target":"s12_060","type":"end"}
+{"id":"s13_053","layer":"story","lines":[3076,3076],"object":"mist_home","predicate":"at","subject":"arie","type":"edge"}
+{"id":"s13_054","layer":"story","lines":[4747,4747],"object":"ds:muichiro","predicate":"chosen_brother","subject":"arie","type":"edge"}
+{"id":"s13_055","layer":"story","lines":[4747,4747],"object":"arie","predicate":"chosen_brother","subject":"ds:muichiro","type":"edge"}
+{"id":"s13_056","layer":"story","lines":[4747,4747],"object":"arie","predicate":"taught_mist_to","subject":"ds:muichiro","type":"edge"}
+{"id":"s13_057","layer":"story","lines":[4747,4747],"object":"ds:muichiro","predicate":"guided_observation_practice_for","subject":"arie","type":"edge"}
+{"id":"s13_058","layer":"story","lines":[3452,3529],"object":"ds:inosuke","predicate":"arm_wrestled","subject":"arie","type":"edge"}
+{"id":"s13_059","layer":"story","lines":[3933,4228],"object":"ds:sanemi","predicate":"sparred_with","subject":"arie","type":"edge"}
+{"id":"s13_060","layer":"story","lines":[4231,4326],"predicate":"mist_imitation","subject":"arie","type":"edge","value":"Approached the timing of the Seventh Form after slowing down. No claim to full mastery."}
+{"basis":"Asked during training at the Mist residence.","holder":"ds:tanjiro","id":"s13_061","layer":"pov","lines":[4612,4669],"predicate":"answer_about_first_word","stance":"knows","subject":"arie","type":"edge","value":"Arie said he could no longer remember Nezuko’s first word."}

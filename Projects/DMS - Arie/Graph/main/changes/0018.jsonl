@@ -1,108 +1,108 @@
-{"inherits":[{"as":"op","at":7,"path":"OnePiece/Graph/manga/graph.jsonl","project":"OnePiece","run":"manga"}],"lines":[20512,20514],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_13_to_20.md","project":"DMS - Arie","run":"main","save":18,"type":"save","v":1}
-{"aliases":["2.371"],"id":"e371","kind":"event","lines":[20570,20570],"name":"§2.371","type":"node"}
-{"id":"seq_371","layer":"story","lines":[20570,20574],"object":"e370","predicate":"follows","subject":"e371","type":"edge"}
-{"id":"title_371","layer":"narrator","lines":[20570,20570],"predicate":"section_title","subject":"e371","type":"edge","value":"The first piece"}
-{"aliases":["2.372"],"id":"e372","kind":"event","lines":[20578,20578],"name":"§2.372","type":"node"}
-{"id":"seq_372","layer":"story","lines":[20578,20582],"object":"e371","predicate":"follows","subject":"e372","type":"edge"}
-{"id":"title_372","layer":"narrator","lines":[20578,20578],"predicate":"section_title","subject":"e372","type":"edge","value":"The piece of wood that stayed put"}
-{"aliases":["2.373"],"id":"e373","kind":"event","lines":[20586,20586],"name":"§2.373","type":"node"}
-{"id":"seq_373","layer":"story","lines":[20586,20590],"object":"e372","predicate":"follows","subject":"e373","type":"edge"}
-{"id":"title_373","layer":"narrator","lines":[20586,20586],"predicate":"section_title","subject":"e373","type":"edge","value":"Two animals, two approaches"}
-{"aliases":["2.374"],"id":"e374","kind":"event","lines":[20594,20594],"name":"§2.374","type":"node"}
-{"id":"seq_374","layer":"story","lines":[20594,20598],"object":"e373","predicate":"follows","subject":"e374","type":"edge"}
-{"id":"title_374","layer":"narrator","lines":[20594,20594],"predicate":"section_title","subject":"e374","type":"edge","value":"Arie goes under the hull"}
-{"id":"index_374_arie","layer":"narrator","lines":[20594,20594],"object":"arie","predicate":"title_mentions","subject":"e374","type":"edge"}
-{"aliases":["2.375"],"id":"e375","kind":"event","lines":[20602,20602],"name":"§2.375","type":"node"}
-{"id":"seq_375","layer":"story","lines":[20602,20606],"object":"e374","predicate":"follows","subject":"e375","type":"edge"}
-{"id":"title_375","layer":"narrator","lines":[20602,20602],"predicate":"section_title","subject":"e375","type":"edge","value":"The tow begins"}
-{"aliases":["2.376"],"id":"e376","kind":"event","lines":[20610,20610],"name":"§2.376","type":"node"}
-{"id":"seq_376","layer":"story","lines":[20610,20614],"object":"e375","predicate":"follows","subject":"e376","type":"edge"}
-{"id":"title_376","layer":"narrator","lines":[20610,20610],"predicate":"section_title","subject":"e376","type":"edge","value":"Bringing back dinner and Inosuke"}
-{"id":"index_376_inosuke","layer":"narrator","lines":[20610,20610],"object":"ds:inosuke","predicate":"title_mentions","subject":"e376","type":"edge"}
-{"aliases":["2.377"],"id":"e377","kind":"event","lines":[20618,20618],"name":"§2.377","type":"node"}
-{"id":"seq_377","layer":"story","lines":[20618,20624],"object":"e376","predicate":"follows","subject":"e377","type":"edge"}
-{"id":"title_377","layer":"narrator","lines":[20618,20618],"predicate":"section_title","subject":"e377","type":"edge","value":"Out of the belt"}
-{"aliases":["2.378"],"id":"e378","kind":"event","lines":[20628,20628],"name":"§2.378","type":"node"}
-{"id":"seq_378","layer":"story","lines":[20628,20632],"object":"e377","predicate":"follows","subject":"e378","type":"edge"}
-{"id":"title_378","layer":"narrator","lines":[20628,20628],"predicate":"section_title","subject":"e378","type":"edge","value":"Who had fun"}
-{"aliases":["2.379"],"id":"e379","kind":"event","lines":[20636,20636],"name":"§2.379","type":"node"}
-{"id":"seq_379","layer":"story","lines":[20636,20646],"object":"e378","predicate":"follows","subject":"e379","type":"edge"}
-{"id":"title_379","layer":"narrator","lines":[20636,20636],"predicate":"section_title","subject":"e379","type":"edge","value":"A mountain remembered a little late"}
-{"aliases":["2.380"],"id":"e380","kind":"event","lines":[20650,20650],"name":"§2.380","type":"node"}
-{"id":"seq_380","layer":"story","lines":[20650,20656],"object":"e379","predicate":"follows","subject":"e380","type":"edge"}
-{"id":"title_380","layer":"narrator","lines":[20650,20650],"predicate":"section_title","subject":"e380","type":"edge","value":"The taste test"}
-{"aliases":["2.381"],"id":"e381","kind":"event","lines":[20660,20660],"name":"§2.381","type":"node"}
-{"id":"seq_381","layer":"story","lines":[20660,20666],"object":"e380","predicate":"follows","subject":"e381","type":"edge"}
-{"id":"title_381","layer":"narrator","lines":[20660,20660],"predicate":"section_title","subject":"e381","type":"edge","value":"Four waves and a skull with three scars"}
-{"aliases":["2.382"],"id":"e382","kind":"event","lines":[20670,20670],"name":"§2.382","type":"node"}
-{"id":"seq_382","layer":"story","lines":[20670,20674],"object":"e381","predicate":"follows","subject":"e382","type":"edge"}
-{"id":"title_382","layer":"narrator","lines":[20670,20670],"predicate":"section_title","subject":"e382","type":"edge","value":"What Beckman noticed"}
-{"aliases":["2.383"],"id":"e383","kind":"event","lines":[20678,20678],"name":"§2.383","type":"node"}
-{"id":"seq_383","layer":"story","lines":[20678,20684],"object":"e382","predicate":"follows","subject":"e383","type":"edge"}
-{"id":"title_383","layer":"narrator","lines":[20678,20678],"predicate":"section_title","subject":"e383","type":"edge","value":"The warning across the water"}
-{"aliases":["2.384"],"id":"e384","kind":"event","lines":[20688,20688],"name":"§2.384","type":"node"}
-{"id":"seq_384","layer":"story","lines":[20688,20692],"object":"e383","predicate":"follows","subject":"e384","type":"edge"}
-{"id":"title_384","layer":"narrator","lines":[20688,20688],"predicate":"section_title","subject":"e384","type":"edge","value":"An old trophy and an actual course decision"}
-{"aliases":["2.385"],"id":"e385","kind":"event","lines":[20696,20696],"name":"§2.385","type":"node"}
-{"id":"seq_385","layer":"story","lines":[20696,20700],"object":"e384","predicate":"follows","subject":"e385","type":"edge"}
-{"id":"title_385","layer":"narrator","lines":[20696,20696],"predicate":"section_title","subject":"e385","type":"edge","value":"Through the open Gates of Justice"}
-{"aliases":["2.386"],"id":"e386","kind":"event","lines":[20704,20704],"name":"§2.386","type":"node"}
-{"id":"seq_386","layer":"story","lines":[20704,20708],"object":"e385","predicate":"follows","subject":"e386","type":"edge"}
-{"id":"title_386","layer":"narrator","lines":[20704,20704],"predicate":"section_title","subject":"e386","type":"edge","value":"Wreckage, volunteers and a shout"}
-{"aliases":["2.387"],"id":"e387","kind":"event","lines":[20712,20712],"name":"§2.387","type":"node"}
-{"id":"seq_387","layer":"story","lines":[20712,20714],"object":"e386","predicate":"follows","subject":"e387","type":"edge"}
-{"id":"title_387","layer":"narrator","lines":[20712,20712],"predicate":"section_title","subject":"e387","type":"edge","value":"The first time Muichiro hears the epithet"}
-{"id":"index_387_muichiro","layer":"narrator","lines":[20712,20712],"object":"ds:muichiro","predicate":"title_mentions","subject":"e387","type":"edge"}
-{"aliases":["2.388"],"id":"e388","kind":"event","lines":[20718,20718],"name":"§2.388","type":"node"}
-{"id":"seq_388","layer":"story","lines":[20718,20722],"object":"e387","predicate":"follows","subject":"e388","type":"edge"}
-{"id":"title_388","layer":"narrator","lines":[20718,20718],"predicate":"section_title","subject":"e388","type":"edge","value":"A harbor with two mooring posts"}
-{"aliases":["2.389"],"id":"e389","kind":"event","lines":[20726,20726],"name":"§2.389","type":"node"}
-{"id":"seq_389","layer":"story","lines":[20726,20730],"object":"e388","predicate":"follows","subject":"e389","type":"edge"}
-{"id":"title_389","layer":"narrator","lines":[20726,20726],"predicate":"section_title","subject":"e389","type":"edge","value":"The bodies and the man who came to stop the war"}
-{"aliases":["2.390"],"id":"e390","kind":"event","lines":[20734,20734],"name":"§2.390","type":"node"}
-{"id":"seq_390","layer":"story","lines":[20734,20740],"object":"e389","predicate":"follows","subject":"e390","type":"edge"}
-{"id":"title_390","layer":"narrator","lines":[20734,20734],"predicate":"section_title","subject":"e390","type":"edge","value":"Arisaka"}
-{"aliases":["2.391"],"id":"e391","kind":"event","lines":[20744,20744],"name":"§2.391","type":"node"}
-{"id":"seq_391","layer":"story","lines":[20744,20748],"object":"e390","predicate":"follows","subject":"e391","type":"edge"}
-{"id":"title_391","layer":"narrator","lines":[20744,20744],"predicate":"section_title","subject":"e391","type":"edge","value":"Missing for months"}
-{"aliases":["2.392"],"id":"e392","kind":"event","lines":[20752,20752],"name":"§2.392","type":"node"}
-{"id":"seq_392","layer":"story","lines":[20752,20758],"object":"e391","predicate":"follows","subject":"e392","type":"edge"}
-{"id":"title_392","layer":"narrator","lines":[20752,20752],"predicate":"section_title","subject":"e392","type":"edge","value":"Why the Navy accepted a war"}
-{"aliases":["2.393"],"id":"e393","kind":"event","lines":[20762,20762],"name":"§2.393","type":"node"}
-{"id":"seq_393","layer":"story","lines":[20762,20768],"object":"e392","predicate":"follows","subject":"e393","type":"edge"}
-{"id":"title_393","layer":"narrator","lines":[20762,20762],"predicate":"section_title","subject":"e393","type":"edge","value":"What a flag protected"}
-{"aliases":["2.394"],"id":"e394","kind":"event","lines":[20772,20772],"name":"§2.394","type":"node"}
-{"id":"seq_394","layer":"story","lines":[20772,20778],"object":"e393","predicate":"follows","subject":"e394","type":"edge"}
-{"id":"title_394","layer":"narrator","lines":[20772,20772],"predicate":"section_title","subject":"e394","type":"edge","value":"Two subjects for private discussion"}
-{"aliases":["2.395"],"id":"e395","kind":"event","lines":[20782,20782],"name":"§2.395","type":"node"}
-{"id":"seq_395","layer":"story","lines":[20782,20784],"object":"e394","predicate":"follows","subject":"e395","type":"edge"}
-{"id":"title_395","layer":"narrator","lines":[20782,20782],"predicate":"section_title","subject":"e395","type":"edge","value":"Where the money went"}
-{"aliases":["2.396"],"id":"e396","kind":"event","lines":[20788,20788],"name":"§2.396","type":"node"}
-{"id":"seq_396","layer":"story","lines":[20788,20794],"object":"e395","predicate":"follows","subject":"e396","type":"edge"}
-{"id":"title_396","layer":"narrator","lines":[20788,20788],"predicate":"section_title","subject":"e396","type":"edge","value":"Recognition as volunteers and the open choice"}
-{"lines":[20514,20514],"reason":"changed","target":"s17_061","type":"end"}
-{"id":"s18_056","layer":"narrator","lines":[20514,20514],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
-{"lines":[20514,20514],"reason":"changed","target":"s17_062","type":"end"}
-{"id":"s18_057","layer":"narrator","lines":[20514,20514],"predicate":"setting","subject":"scene","type":"edge","value":"Paused · Interactive Mode · Marineford, just after the ceasefire · Arie’s turn"}
-{"lines":[20516,20518],"reason":"changed","target":"s17_063","type":"end"}
-{"extract":true,"id":"s18_058","layer":"narrator","lines":[20516,20518],"predicate":"handoff","subject":"scene","type":"edge"}
-{"lines":[20514,20518],"reason":"changed","target":"s17_064","type":"end"}
-{"id":"s18_059","layer":"narrator","lines":[20514,20518],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
-{"lines":[20788,20794],"reason":"changed","target":"s17_065","type":"end"}
-{"id":"s18_060","layer":"narrator","lines":[20788,20794],"object":"e396","predicate":"last_event","subject":"scene","type":"edge"}
-{"lines":[20514,20518],"reason":"changed","target":"s17_066","type":"end"}
-{"id":"s18_061","layer":"story","lines":[20514,20518],"object":"op:marineford","predicate":"at","subject":"arie","type":"edge"}
-{"lines":[20527,20527],"reason":"changed","target":"s17_106","type":"end"}
-{"id":"s18_062","layer":"narrator","lines":[20527,20527],"predicate":"card_plan","subject":"ds:muichiro","type":"edge","value":"Arie agreed and wants cards for everybody. None acquired yet."}
-{"id":"s18_063","layer":"story","lines":[20662,20662],"object":"op:south_blue","predicate":"located_in","subject":"ds:japan","type":"edge"}
-{"id":"s18_064","layer":"story","lines":[20662,20662],"predicate":"crossing","subject":"ship","type":"edge","value":"Through the Calm Belt into Paradise, without crossing the Red Line."}
-{"id":"s18_065","layer":"story","lines":[20527,20527],"object":"op:marineford","predicate":"destination_of_original_pose","subject":"ship","type":"edge"}
-{"id":"s18_066","layer":"story","lines":[20602,20606],"object":"ship","predicate":"towed","subject":"arie","type":"edge"}
-{"basis":"Kid called it out before they docked.","holder":"ds:muichiro","id":"s18_067","layer":"pov","lines":[20712,20714],"predicate":"heard_epithet","stance":"knows","subject":"arie","type":"edge","value":"White Reaper"}
-{"basis":"Connected his appearance to earlier handovers and heard his confirmation.","holder":"op:tsuru","id":"s18_068","layer":"pov","lines":[20734,20738],"predicate":"recognized_as","stance":"knows","subject":"arie","type":"edge","value":"Arisaka"}
-{"basis":"Asked Arie in the plaza and heard his answer.","holder":"op:shanks","id":"s18_069","layer":"pov","lines":[20734,20738],"predicate":"confirmed_raid","stance":"knows","subject":"arie","type":"edge","value":"He fought Kaidou’s forces alone."}
-{"id":"s18_070","layer":"story","lines":[20524,20524],"predicate":"arrival","subject":"travelers","type":"edge","value":"Reached Marineford on the day of the ceasefire, as rescue operations continued."}
-{"id":"s18_071","layer":"story","lines":[20526,20526],"predicate":"rescue_split","subject":"travelers","type":"edge","value":"Six companions helping in the rubble, five at or last with the ship. The brothers spoke to Tsuru."}
-{"id":"s18_072","layer":"narrator","lines":[20525,20525],"predicate":"public_account","subject":"arie","type":"edge","value":"Confirmed identity and the raid. Did not name the island where he met the others."}
-{"id":"s18_073","layer":"story","lines":[20527,20527],"object":"travelers","predicate":"intended_cards_for","subject":"arie","type":"edge"}
-{"id":"s18_074","layer":"story","lines":[20527,20527],"object":"op:marineford","predicate":"at","subject":"ship","type":"edge"}
+{"inherits":[{"as":"op","at":7,"path":"OnePiece/Graph/manga/graph.jsonl","project":"OnePiece","run":"manga"}],"lines":[13816,13823],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_11_to_20.md","project":"DMS - Arie","run":"main","save":18,"type":"save","v":1}
+{"aliases":["2.371"],"id":"e371","kind":"event","lines":[13832,13832],"name":"§2.371","type":"node"}
+{"id":"seq_371","layer":"story","lines":[13832,13859],"object":"e370","predicate":"follows","subject":"e371","type":"edge"}
+{"id":"title_371","layer":"narrator","lines":[13832,13832],"predicate":"section_title","subject":"e371","type":"edge","value":"The first piece"}
+{"aliases":["2.372"],"id":"e372","kind":"event","lines":[13862,13862],"name":"§2.372","type":"node"}
+{"id":"seq_372","layer":"story","lines":[13862,13884],"object":"e371","predicate":"follows","subject":"e372","type":"edge"}
+{"id":"title_372","layer":"narrator","lines":[13862,13862],"predicate":"section_title","subject":"e372","type":"edge","value":"The piece of wood that stayed put"}
+{"aliases":["2.373"],"id":"e373","kind":"event","lines":[13887,13887],"name":"§2.373","type":"node"}
+{"id":"seq_373","layer":"story","lines":[13887,13904],"object":"e372","predicate":"follows","subject":"e373","type":"edge"}
+{"id":"title_373","layer":"narrator","lines":[13887,13887],"predicate":"section_title","subject":"e373","type":"edge","value":"Two animals, two approaches"}
+{"aliases":["2.374"],"id":"e374","kind":"event","lines":[13907,13907],"name":"§2.374","type":"node"}
+{"id":"seq_374","layer":"story","lines":[13907,13924],"object":"e373","predicate":"follows","subject":"e374","type":"edge"}
+{"id":"title_374","layer":"narrator","lines":[13907,13907],"predicate":"section_title","subject":"e374","type":"edge","value":"Arie goes under the hull"}
+{"id":"index_374_arie","layer":"narrator","lines":[13907,13907],"object":"arie","predicate":"title_mentions","subject":"e374","type":"edge"}
+{"aliases":["2.375"],"id":"e375","kind":"event","lines":[13927,13927],"name":"§2.375","type":"node"}
+{"id":"seq_375","layer":"story","lines":[13927,13954],"object":"e374","predicate":"follows","subject":"e375","type":"edge"}
+{"id":"title_375","layer":"narrator","lines":[13927,13927],"predicate":"section_title","subject":"e375","type":"edge","value":"The tow begins"}
+{"aliases":["2.376"],"id":"e376","kind":"event","lines":[13957,13957],"name":"§2.376","type":"node"}
+{"id":"seq_376","layer":"story","lines":[13957,13965],"object":"e375","predicate":"follows","subject":"e376","type":"edge"}
+{"id":"title_376","layer":"narrator","lines":[13957,13957],"predicate":"section_title","subject":"e376","type":"edge","value":"Bringing back dinner and Inosuke"}
+{"id":"index_376_inosuke","layer":"narrator","lines":[13957,13957],"object":"ds:inosuke","predicate":"title_mentions","subject":"e376","type":"edge"}
+{"aliases":["2.377"],"id":"e377","kind":"event","lines":[13968,13968],"name":"§2.377","type":"node"}
+{"id":"seq_377","layer":"story","lines":[13968,13978],"object":"e376","predicate":"follows","subject":"e377","type":"edge"}
+{"id":"title_377","layer":"narrator","lines":[13968,13968],"predicate":"section_title","subject":"e377","type":"edge","value":"Out of the belt"}
+{"aliases":["2.378"],"id":"e378","kind":"event","lines":[13981,13981],"name":"§2.378","type":"node"}
+{"id":"seq_378","layer":"story","lines":[13981,14001],"object":"e377","predicate":"follows","subject":"e378","type":"edge"}
+{"id":"title_378","layer":"narrator","lines":[13981,13981],"predicate":"section_title","subject":"e378","type":"edge","value":"Who had fun"}
+{"aliases":["2.379"],"id":"e379","kind":"event","lines":[14004,14004],"name":"§2.379","type":"node"}
+{"id":"seq_379","layer":"story","lines":[14004,14025],"object":"e378","predicate":"follows","subject":"e379","type":"edge"}
+{"id":"title_379","layer":"narrator","lines":[14004,14004],"predicate":"section_title","subject":"e379","type":"edge","value":"A mountain remembered a little late"}
+{"aliases":["2.380"],"id":"e380","kind":"event","lines":[14028,14028],"name":"§2.380","type":"node"}
+{"id":"seq_380","layer":"story","lines":[14028,14074],"object":"e379","predicate":"follows","subject":"e380","type":"edge"}
+{"id":"title_380","layer":"narrator","lines":[14028,14028],"predicate":"section_title","subject":"e380","type":"edge","value":"The taste test"}
+{"aliases":["2.381"],"id":"e381","kind":"event","lines":[14077,14077],"name":"§2.381","type":"node"}
+{"id":"seq_381","layer":"story","lines":[14077,14089],"object":"e380","predicate":"follows","subject":"e381","type":"edge"}
+{"id":"title_381","layer":"narrator","lines":[14077,14077],"predicate":"section_title","subject":"e381","type":"edge","value":"Four waves and a skull with three scars"}
+{"aliases":["2.382"],"id":"e382","kind":"event","lines":[14092,14092],"name":"§2.382","type":"node"}
+{"id":"seq_382","layer":"story","lines":[14092,14102],"object":"e381","predicate":"follows","subject":"e382","type":"edge"}
+{"id":"title_382","layer":"narrator","lines":[14092,14092],"predicate":"section_title","subject":"e382","type":"edge","value":"What Beckman noticed"}
+{"aliases":["2.383"],"id":"e383","kind":"event","lines":[14105,14105],"name":"§2.383","type":"node"}
+{"id":"seq_383","layer":"story","lines":[14105,14124],"object":"e382","predicate":"follows","subject":"e383","type":"edge"}
+{"id":"title_383","layer":"narrator","lines":[14105,14105],"predicate":"section_title","subject":"e383","type":"edge","value":"The warning across the water"}
+{"aliases":["2.384"],"id":"e384","kind":"event","lines":[14127,14127],"name":"§2.384","type":"node"}
+{"id":"seq_384","layer":"story","lines":[14127,14158],"object":"e383","predicate":"follows","subject":"e384","type":"edge"}
+{"id":"title_384","layer":"narrator","lines":[14127,14127],"predicate":"section_title","subject":"e384","type":"edge","value":"An old trophy and an actual course decision"}
+{"aliases":["2.385"],"id":"e385","kind":"event","lines":[14161,14161],"name":"§2.385","type":"node"}
+{"id":"seq_385","layer":"story","lines":[14161,14169],"object":"e384","predicate":"follows","subject":"e385","type":"edge"}
+{"id":"title_385","layer":"narrator","lines":[14161,14161],"predicate":"section_title","subject":"e385","type":"edge","value":"Through the open Gates of Justice"}
+{"aliases":["2.386"],"id":"e386","kind":"event","lines":[14172,14172],"name":"§2.386","type":"node"}
+{"id":"seq_386","layer":"story","lines":[14172,14180],"object":"e385","predicate":"follows","subject":"e386","type":"edge"}
+{"id":"title_386","layer":"narrator","lines":[14172,14172],"predicate":"section_title","subject":"e386","type":"edge","value":"Wreckage, volunteers and a shout"}
+{"aliases":["2.387"],"id":"e387","kind":"event","lines":[14183,14183],"name":"§2.387","type":"node"}
+{"id":"seq_387","layer":"story","lines":[14183,14218],"object":"e386","predicate":"follows","subject":"e387","type":"edge"}
+{"id":"title_387","layer":"narrator","lines":[14183,14183],"predicate":"section_title","subject":"e387","type":"edge","value":"The first time Muichiro hears the epithet"}
+{"id":"index_387_muichiro","layer":"narrator","lines":[14183,14183],"object":"ds:muichiro","predicate":"title_mentions","subject":"e387","type":"edge"}
+{"aliases":["2.388"],"id":"e388","kind":"event","lines":[14221,14221],"name":"§2.388","type":"node"}
+{"id":"seq_388","layer":"story","lines":[14221,14229],"object":"e387","predicate":"follows","subject":"e388","type":"edge"}
+{"id":"title_388","layer":"narrator","lines":[14221,14221],"predicate":"section_title","subject":"e388","type":"edge","value":"A harbor with two mooring posts"}
+{"aliases":["2.389"],"id":"e389","kind":"event","lines":[14232,14232],"name":"§2.389","type":"node"}
+{"id":"seq_389","layer":"story","lines":[14232,14240],"object":"e388","predicate":"follows","subject":"e389","type":"edge"}
+{"id":"title_389","layer":"narrator","lines":[14232,14232],"predicate":"section_title","subject":"e389","type":"edge","value":"The bodies and the man who came to stop the war"}
+{"aliases":["2.390"],"id":"e390","kind":"event","lines":[14243,14243],"name":"§2.390","type":"node"}
+{"id":"seq_390","layer":"story","lines":[14243,14260],"object":"e389","predicate":"follows","subject":"e390","type":"edge"}
+{"id":"title_390","layer":"narrator","lines":[14243,14243],"predicate":"section_title","subject":"e390","type":"edge","value":"Arisaka"}
+{"aliases":["2.391"],"id":"e391","kind":"event","lines":[14263,14263],"name":"§2.391","type":"node"}
+{"id":"seq_391","layer":"story","lines":[14263,14281],"object":"e390","predicate":"follows","subject":"e391","type":"edge"}
+{"id":"title_391","layer":"narrator","lines":[14263,14263],"predicate":"section_title","subject":"e391","type":"edge","value":"Missing for months"}
+{"aliases":["2.392"],"id":"e392","kind":"event","lines":[14284,14284],"name":"§2.392","type":"node"}
+{"id":"seq_392","layer":"story","lines":[14284,14294],"object":"e391","predicate":"follows","subject":"e392","type":"edge"}
+{"id":"title_392","layer":"narrator","lines":[14284,14284],"predicate":"section_title","subject":"e392","type":"edge","value":"Why the Navy accepted a war"}
+{"aliases":["2.393"],"id":"e393","kind":"event","lines":[14297,14297],"name":"§2.393","type":"node"}
+{"id":"seq_393","layer":"story","lines":[14297,14314],"object":"e392","predicate":"follows","subject":"e393","type":"edge"}
+{"id":"title_393","layer":"narrator","lines":[14297,14297],"predicate":"section_title","subject":"e393","type":"edge","value":"What a flag protected"}
+{"aliases":["2.394"],"id":"e394","kind":"event","lines":[14317,14317],"name":"§2.394","type":"node"}
+{"id":"seq_394","layer":"story","lines":[14317,14335],"object":"e393","predicate":"follows","subject":"e394","type":"edge"}
+{"id":"title_394","layer":"narrator","lines":[14317,14317],"predicate":"section_title","subject":"e394","type":"edge","value":"Two subjects for private discussion"}
+{"aliases":["2.395"],"id":"e395","kind":"event","lines":[14338,14338],"name":"§2.395","type":"node"}
+{"id":"seq_395","layer":"story","lines":[14343,14481],"object":"e394","predicate":"follows","subject":"e395","type":"edge"}
+{"id":"title_395","layer":"narrator","lines":[14338,14338],"predicate":"section_title","subject":"e395","type":"edge","value":"Where the money went"}
+{"aliases":["2.396"],"id":"e396","kind":"event","lines":[14343,14343],"name":"§2.396","type":"node"}
+{"id":"seq_396","layer":"story","lines":[14343,14481],"object":"e395","predicate":"follows","subject":"e396","type":"edge"}
+{"id":"title_396","layer":"narrator","lines":[14343,14343],"predicate":"section_title","subject":"e396","type":"edge","value":"Recognition as volunteers and the open choice"}
+{"lines":[13823,13823],"reason":"changed","target":"s17_061","type":"end"}
+{"id":"s18_056","layer":"narrator","lines":[13823,13823],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
+{"lines":[13823,13823],"reason":"changed","target":"s17_062","type":"end"}
+{"id":"s18_057","layer":"narrator","lines":[13823,13823],"predicate":"setting","subject":"scene","type":"edge","value":"Paused · Interactive Mode · Marineford, just after the ceasefire · Arie’s turn"}
+{"lines":[13823,13823],"reason":"changed","target":"s17_063","type":"end"}
+{"id":"s18_058","layer":"narrator","lines":[13823,13823],"predicate":"handoff","subject":"scene","type":"edge","value":"> “Big Brother, do you want me to come with you? Or should I go help the others?”\n\nMuichiro has turned back from watching the rescue work to ask Arie. Vice Admiral Tsuru is beside them. **All three are still outside in the ruined plaza.** She has pointed to a room they might use. Arie has not answered, moved toward it, decided who may attend or disclosed the protected information. Leave the next word or action to the player."}
+{"lines":[13823,13823],"reason":"changed","target":"s17_064","type":"end"}
+{"id":"s18_059","layer":"narrator","lines":[13823,13823],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
+{"lines":[14343,14481],"reason":"changed","target":"s17_065","type":"end"}
+{"id":"s18_060","layer":"narrator","lines":[14343,14481],"object":"e396","predicate":"last_event","subject":"scene","type":"edge"}
+{"lines":[13823,13823],"reason":"changed","target":"s17_066","type":"end"}
+{"id":"s18_061","layer":"story","lines":[13823,13823],"object":"op:marineford","predicate":"at","subject":"arie","type":"edge"}
+{"lines":[14485,14485],"reason":"changed","target":"s17_106","type":"end"}
+{"id":"s18_062","layer":"narrator","lines":[14485,14485],"predicate":"card_plan","subject":"ds:muichiro","type":"edge","value":"Arie agreed and wants cards for everybody. None acquired yet."}
+{"id":"s18_063","layer":"story","lines":[14085,14085],"object":"op:south_blue","predicate":"located_in","subject":"ds:japan","type":"edge"}
+{"id":"s18_064","layer":"story","lines":[14085,14085],"predicate":"crossing","subject":"ship","type":"edge","value":"Through the Calm Belt into Paradise, without crossing the Red Line."}
+{"id":"s18_065","layer":"story","lines":[14485,14485],"object":"op:marineford","predicate":"destination_of_original_pose","subject":"ship","type":"edge"}
+{"id":"s18_066","layer":"story","lines":[13927,13954],"object":"ship","predicate":"towed","subject":"arie","type":"edge"}
+{"basis":"Kid called it out before they docked.","holder":"ds:muichiro","id":"s18_067","layer":"pov","lines":[14183,14218],"predicate":"heard_epithet","stance":"knows","subject":"arie","type":"edge","value":"White Reaper"}
+{"basis":"Connected his appearance to earlier handovers and heard his confirmation.","holder":"op:tsuru","id":"s18_068","layer":"pov","lines":[14243,14260],"predicate":"recognized_as","stance":"knows","subject":"arie","type":"edge","value":"Arisaka"}
+{"basis":"Asked Arie in the plaza and heard his answer.","holder":"op:shanks","id":"s18_069","layer":"pov","lines":[14243,14260],"predicate":"confirmed_raid","stance":"knows","subject":"arie","type":"edge","value":"He fought Kaidou’s forces alone."}
+{"id":"s18_070","layer":"story","lines":[14486,14486],"predicate":"arrival","subject":"travelers","type":"edge","value":"Reached Marineford on the day of the ceasefire, as rescue operations continued."}
+{"id":"s18_071","layer":"story","lines":[14487,14487],"predicate":"rescue_split","subject":"travelers","type":"edge","value":"Six companions helping in the rubble, five at or last with the ship. The brothers spoke to Tsuru."}
+{"id":"s18_072","layer":"narrator","lines":[14486,14486],"predicate":"public_account","subject":"arie","type":"edge","value":"Confirmed identity and the raid. Did not name the island where he met the others."}
+{"id":"s18_073","layer":"story","lines":[14485,14485],"object":"travelers","predicate":"intended_cards_for","subject":"arie","type":"edge"}
+{"id":"s18_074","layer":"story","lines":[14485,14485],"object":"op:marineford","predicate":"at","subject":"ship","type":"edge"}

@@ -1,90 +1,90 @@
-{"lines":[7886,7888],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_07_to_12.md","project":"DMS - Arie","run":"main","save":10,"type":"save","v":1}
-{"aliases":["2.188"],"id":"e188","kind":"event","lines":[7942,7942],"name":"§2.188","type":"node"}
-{"id":"seq_188","layer":"story","lines":[7942,7948],"object":"e187","predicate":"follows","subject":"e188","type":"edge"}
-{"id":"title_188","layer":"narrator","lines":[7942,7942],"predicate":"section_title","subject":"e188","type":"edge","value":"How to bring back an Emperor"}
-{"aliases":["2.189"],"id":"e189","kind":"event","lines":[7952,7952],"name":"§2.189","type":"node"}
-{"id":"seq_189","layer":"story","lines":[7952,7958],"object":"e188","predicate":"follows","subject":"e189","type":"edge"}
-{"id":"title_189","layer":"narrator","lines":[7952,7952],"predicate":"section_title","subject":"e189","type":"edge","value":"One flag down, one little house up"}
-{"aliases":["2.190"],"id":"e190","kind":"event","lines":[7962,7962],"name":"§2.190","type":"node"}
-{"id":"seq_190","layer":"story","lines":[7962,7968],"object":"e189","predicate":"follows","subject":"e190","type":"edge"}
-{"id":"title_190","layer":"narrator","lines":[7962,7962],"predicate":"section_title","subject":"e190","type":"edge","value":"The Marines get the big boat"}
-{"aliases":["2.191"],"id":"e191","kind":"event","lines":[7972,7972],"name":"§2.191","type":"node"}
-{"id":"seq_191","layer":"story","lines":[7972,7978],"object":"e190","predicate":"follows","subject":"e191","type":"edge"}
-{"id":"title_191","layer":"narrator","lines":[7972,7972],"predicate":"section_title","subject":"e191","type":"edge","value":"A say in choosing their quarry"}
-{"aliases":["2.192"],"id":"e192","kind":"event","lines":[7982,7982],"name":"§2.192","type":"node"}
-{"id":"seq_192","layer":"story","lines":[7982,8000],"object":"e191","predicate":"follows","subject":"e192","type":"edge"}
-{"id":"title_192","layer":"narrator","lines":[7982,7982],"predicate":"section_title","subject":"e192","type":"edge","value":"Paradise, the New World and the start of training"}
-{"aliases":["2.193"],"id":"e193","kind":"event","lines":[8004,8004],"name":"§2.193","type":"node"}
-{"id":"seq_193","layer":"story","lines":[8004,8010],"object":"e192","predicate":"follows","subject":"e193","type":"edge"}
-{"id":"title_193","layer":"narrator","lines":[8004,8004],"predicate":"section_title","subject":"e193","type":"edge","value":"A compliment that matters"}
-{"aliases":["2.194"],"id":"e194","kind":"event","lines":[8016,8016],"name":"§2.194","type":"node"}
-{"id":"seq_194","layer":"story","lines":[8016,8024],"object":"e193","predicate":"follows","subject":"e194","type":"edge"}
-{"id":"title_194","layer":"narrator","lines":[8016,8016],"predicate":"section_title","subject":"e194","type":"edge","value":"Three dents in straw"}
-{"aliases":["2.195"],"id":"e195","kind":"event","lines":[8028,8028],"name":"§2.195","type":"node"}
-{"id":"seq_195","layer":"story","lines":[8028,8034],"object":"e194","predicate":"follows","subject":"e195","type":"edge"}
-{"id":"title_195","layer":"narrator","lines":[8028,8028],"predicate":"section_title","subject":"e195","type":"edge","value":"A human prisoner might be useful"}
-{"aliases":["2.196"],"id":"e196","kind":"event","lines":[8038,8038],"name":"§2.196","type":"node"}
-{"id":"seq_196","layer":"story","lines":[8038,8044],"object":"e195","predicate":"follows","subject":"e196","type":"edge"}
-{"id":"title_196","layer":"narrator","lines":[8038,8038],"predicate":"section_title","subject":"e196","type":"edge","value":"A real change of mind"}
-{"aliases":["2.197"],"id":"e197","kind":"event","lines":[8048,8048],"name":"§2.197","type":"node"}
-{"id":"seq_197","layer":"story","lines":[8048,8054],"object":"e196","predicate":"follows","subject":"e197","type":"edge"}
-{"id":"title_197","layer":"narrator","lines":[8048,8048],"predicate":"section_title","subject":"e197","type":"edge","value":"Two correct readings might still be too late"}
-{"aliases":["2.198"],"id":"e198","kind":"event","lines":[8058,8058],"name":"§2.198","type":"node"}
-{"id":"seq_198","layer":"story","lines":[8058,8064],"object":"e197","predicate":"follows","subject":"e198","type":"edge"}
-{"id":"title_198","layer":"narrator","lines":[8058,8058],"predicate":"section_title","subject":"e198","type":"edge","value":"Rules for one bout"}
-{"aliases":["2.199"],"id":"e199","kind":"event","lines":[8068,8068],"name":"§2.199","type":"node"}
-{"id":"seq_199","layer":"story","lines":[8068,8074],"object":"e198","predicate":"follows","subject":"e199","type":"edge"}
-{"id":"title_199","layer":"narrator","lines":[8068,8068],"predicate":"section_title","subject":"e199","type":"edge","value":"The first committed target"}
-{"aliases":["2.200"],"id":"e200","kind":"event","lines":[8078,8078],"name":"§2.200","type":"node"}
-{"id":"seq_200","layer":"story","lines":[8078,8086],"object":"e199","predicate":"follows","subject":"e200","type":"edge"}
-{"id":"title_200","layer":"narrator","lines":[8078,8078],"predicate":"section_title","subject":"e200","type":"edge","value":"One clean touch"}
-{"aliases":["2.201"],"id":"e201","kind":"event","lines":[8090,8090],"name":"§2.201","type":"node"}
-{"id":"seq_201","layer":"story","lines":[8090,8096],"object":"e200","predicate":"follows","subject":"e201","type":"edge"}
-{"id":"title_201","layer":"narrator","lines":[8090,8090],"predicate":"section_title","subject":"e201","type":"edge","value":"The first question for the prisoner"}
-{"aliases":["2.202"],"id":"e202","kind":"event","lines":[8100,8100],"name":"§2.202","type":"node"}
-{"id":"seq_202","layer":"story","lines":[8100,8106],"object":"e201","predicate":"follows","subject":"e202","type":"edge"}
-{"id":"title_202","layer":"narrator","lines":[8100,8100],"predicate":"section_title","subject":"e202","type":"edge","value":"Different treatment for pirates"}
-{"aliases":["2.203"],"id":"e203","kind":"event","lines":[8112,8112],"name":"§2.203","type":"node"}
-{"id":"seq_203","layer":"story","lines":[8112,8118],"object":"e202","predicate":"follows","subject":"e203","type":"edge"}
-{"id":"title_203","layer":"narrator","lines":[8112,8112],"predicate":"section_title","subject":"e203","type":"edge","value":"An entire rice tub on one side of the table"}
-{"aliases":["2.204"],"id":"e204","kind":"event","lines":[8122,8122],"name":"§2.204","type":"node"}
-{"id":"seq_204","layer":"story","lines":[8122,8130],"object":"e203","predicate":"follows","subject":"e204","type":"edge"}
-{"id":"title_204","layer":"narrator","lines":[8122,8122],"predicate":"section_title","subject":"e204","type":"edge","value":"Which occasion?"}
-{"aliases":["2.205"],"id":"e205","kind":"event","lines":[8134,8134],"name":"§2.205","type":"node"}
-{"id":"seq_205","layer":"story","lines":[8134,8140],"object":"e204","predicate":"follows","subject":"e205","type":"edge"}
-{"id":"title_205","layer":"narrator","lines":[8134,8134],"predicate":"section_title","subject":"e205","type":"edge","value":"A decision and a prediction"}
-{"aliases":["2.206"],"id":"e206","kind":"event","lines":[8144,8144],"name":"§2.206","type":"node"}
-{"id":"seq_206","layer":"story","lines":[8144,8150],"object":"e205","predicate":"follows","subject":"e206","type":"edge"}
-{"id":"title_206","layer":"narrator","lines":[8144,8144],"predicate":"section_title","subject":"e206","type":"edge","value":"“Not yet.”"}
-{"aliases":["2.207"],"id":"e207","kind":"event","lines":[8154,8154],"name":"§2.207","type":"node"}
-{"id":"seq_207","layer":"story","lines":[8154,8160],"object":"e206","predicate":"follows","subject":"e207","type":"edge"}
-{"id":"title_207","layer":"narrator","lines":[8154,8154],"predicate":"section_title","subject":"e207","type":"edge","value":"An intent, and a hint"}
-{"aliases":["2.208"],"id":"e208","kind":"event","lines":[8164,8164],"name":"§2.208","type":"node"}
-{"id":"seq_208","layer":"story","lines":[8164,8170],"object":"e207","predicate":"follows","subject":"e208","type":"edge"}
-{"id":"title_208","layer":"narrator","lines":[8164,8164],"predicate":"section_title","subject":"e208","type":"edge","value":"What the senses already tell him"}
-{"aliases":["2.209"],"id":"e209","kind":"event","lines":[8174,8174],"name":"§2.209","type":"node"}
-{"id":"seq_209","layer":"story","lines":[8174,8182],"object":"e208","predicate":"follows","subject":"e209","type":"edge"}
-{"id":"title_209","layer":"narrator","lines":[8174,8174],"predicate":"section_title","subject":"e209","type":"edge","value":"The trouble with explaining sight"}
-{"aliases":["2.210"],"id":"e210","kind":"event","lines":[8186,8186],"name":"§2.210","type":"node"}
-{"id":"seq_210","layer":"story","lines":[8186,8192],"object":"e209","predicate":"follows","subject":"e210","type":"edge"}
-{"id":"title_210","layer":"narrator","lines":[8186,8186],"predicate":"section_title","subject":"e210","type":"edge","value":"The method and the blindfold"}
-{"aliases":["2.211"],"id":"e211","kind":"event","lines":[8196,8196],"name":"§2.211","type":"node"}
-{"id":"seq_211","layer":"story","lines":[8196,8204],"object":"e210","predicate":"follows","subject":"e211","type":"edge"}
-{"id":"title_211","layer":"narrator","lines":[8196,8196],"predicate":"section_title","subject":"e211","type":"edge","value":"Which brother would end up swimming?"}
-{"lines":[7888,7888],"reason":"changed","target":"s09_050","type":"end"}
-{"id":"s10_049","layer":"narrator","lines":[7888,7888],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
-{"lines":[7888,7888],"reason":"changed","target":"s09_051","type":"end"}
-{"id":"s10_050","layer":"narrator","lines":[7888,7888],"predicate":"setting","subject":"scene","type":"edge","value":"Paused in Interactive Mode · Evening at Muichiro Tokito’s home · The day of the emergency Hashira meeting"}
-{"lines":[7890,7892],"reason":"changed","target":"s09_052","type":"end"}
-{"extract":true,"id":"s10_051","layer":"narrator","lines":[7890,7892],"predicate":"handoff","subject":"scene","type":"edge"}
-{"lines":[7888,7892],"reason":"changed","target":"s09_053","type":"end"}
-{"id":"s10_052","layer":"narrator","lines":[7888,7892],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
-{"lines":[8196,8204],"reason":"changed","target":"s09_054","type":"end"}
-{"id":"s10_053","layer":"narrator","lines":[8196,8204],"object":"e211","predicate":"last_event","subject":"scene","type":"edge"}
-{"lines":[7888,7892],"reason":"changed","target":"s09_055","type":"end"}
-{"id":"s10_054","layer":"story","lines":[7888,7892],"object":"mist_home","predicate":"at","subject":"arie","type":"edge"}
-{"id":"s10_055","layer":"story","lines":[7972,7978],"predicate":"role_in_future_hunts","subject":"ds:muichiro","type":"edge","value":"Wanted a say in choosing targets."}
-{"id":"s10_056","layer":"story","lines":[8058,8096],"object":"ds:muichiro","predicate":"wooden_sword_bout_with","subject":"arie","type":"edge"}
-{"basis":"Asked him at dinner about advance warning.","holder":"ds:muichiro","id":"s10_057","layer":"pov","lines":[8144,8150],"predicate":"future_sight_report","stance":"knows","subject":"arie","type":"edge","value":"Arie said he had not reached that level yet."}
-{"id":"s10_058","layer":"story","lines":[8186,8192],"predicate":"proposed_exercise","subject":"arie","type":"edge","value":"Practice sensing intent while blindfolded."}
-{"id":"s10_059","layer":"narrator","lines":[7901,7901],"predicate":"ship_options","subject":"scene","type":"edge","value":"Buying and building were possibilities. No vessel had been secured at supper."}
+{"lines":[9080,9093],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_01_to_10.md","project":"DMS - Arie","run":"main","save":10,"type":"save","v":1}
+{"aliases":["2.188"],"id":"e188","kind":"event","lines":[9100,9100],"name":"§2.188","type":"node"}
+{"id":"seq_188","layer":"story","lines":[9100,9133],"object":"e187","predicate":"follows","subject":"e188","type":"edge"}
+{"id":"title_188","layer":"narrator","lines":[9100,9100],"predicate":"section_title","subject":"e188","type":"edge","value":"How to bring back an Emperor"}
+{"aliases":["2.189"],"id":"e189","kind":"event","lines":[9136,9136],"name":"§2.189","type":"node"}
+{"id":"seq_189","layer":"story","lines":[9136,9179],"object":"e188","predicate":"follows","subject":"e189","type":"edge"}
+{"id":"title_189","layer":"narrator","lines":[9136,9136],"predicate":"section_title","subject":"e189","type":"edge","value":"One flag down, one little house up"}
+{"aliases":["2.190"],"id":"e190","kind":"event","lines":[9182,9182],"name":"§2.190","type":"node"}
+{"id":"seq_190","layer":"story","lines":[9182,9225],"object":"e189","predicate":"follows","subject":"e190","type":"edge"}
+{"id":"title_190","layer":"narrator","lines":[9182,9182],"predicate":"section_title","subject":"e190","type":"edge","value":"The Marines get the big boat"}
+{"aliases":["2.191"],"id":"e191","kind":"event","lines":[9228,9228],"name":"§2.191","type":"node"}
+{"id":"seq_191","layer":"story","lines":[9228,9259],"object":"e190","predicate":"follows","subject":"e191","type":"edge"}
+{"id":"title_191","layer":"narrator","lines":[9228,9228],"predicate":"section_title","subject":"e191","type":"edge","value":"A say in choosing their quarry"}
+{"aliases":["2.192"],"id":"e192","kind":"event","lines":[9262,9262],"name":"§2.192","type":"node"}
+{"id":"seq_192","layer":"story","lines":[9262,9309],"object":"e191","predicate":"follows","subject":"e192","type":"edge"}
+{"id":"title_192","layer":"narrator","lines":[9262,9262],"predicate":"section_title","subject":"e192","type":"edge","value":"Paradise, the New World and the start of training"}
+{"aliases":["2.193"],"id":"e193","kind":"event","lines":[9312,9312],"name":"§2.193","type":"node"}
+{"id":"seq_193","layer":"story","lines":[9312,9343],"object":"e192","predicate":"follows","subject":"e193","type":"edge"}
+{"id":"title_193","layer":"narrator","lines":[9312,9312],"predicate":"section_title","subject":"e193","type":"edge","value":"A compliment that matters"}
+{"aliases":["2.194"],"id":"e194","kind":"event","lines":[9346,9346],"name":"§2.194","type":"node"}
+{"id":"seq_194","layer":"story","lines":[9346,9408],"object":"e193","predicate":"follows","subject":"e194","type":"edge"}
+{"id":"title_194","layer":"narrator","lines":[9346,9346],"predicate":"section_title","subject":"e194","type":"edge","value":"Three dents in straw"}
+{"aliases":["2.195"],"id":"e195","kind":"event","lines":[9411,9411],"name":"§2.195","type":"node"}
+{"id":"seq_195","layer":"story","lines":[9411,9449],"object":"e194","predicate":"follows","subject":"e195","type":"edge"}
+{"id":"title_195","layer":"narrator","lines":[9411,9411],"predicate":"section_title","subject":"e195","type":"edge","value":"A human prisoner might be useful"}
+{"aliases":["2.196"],"id":"e196","kind":"event","lines":[9452,9452],"name":"§2.196","type":"node"}
+{"id":"seq_196","layer":"story","lines":[9452,9485],"object":"e195","predicate":"follows","subject":"e196","type":"edge"}
+{"id":"title_196","layer":"narrator","lines":[9452,9452],"predicate":"section_title","subject":"e196","type":"edge","value":"A real change of mind"}
+{"aliases":["2.197"],"id":"e197","kind":"event","lines":[9488,9488],"name":"§2.197","type":"node"}
+{"id":"seq_197","layer":"story","lines":[9488,9521],"object":"e196","predicate":"follows","subject":"e197","type":"edge"}
+{"id":"title_197","layer":"narrator","lines":[9488,9488],"predicate":"section_title","subject":"e197","type":"edge","value":"Two correct readings might still be too late"}
+{"aliases":["2.198"],"id":"e198","kind":"event","lines":[9524,9524],"name":"§2.198","type":"node"}
+{"id":"seq_198","layer":"story","lines":[9524,9563],"object":"e197","predicate":"follows","subject":"e198","type":"edge"}
+{"id":"title_198","layer":"narrator","lines":[9524,9524],"predicate":"section_title","subject":"e198","type":"edge","value":"Rules for one bout"}
+{"aliases":["2.199"],"id":"e199","kind":"event","lines":[9566,9566],"name":"§2.199","type":"node"}
+{"id":"seq_199","layer":"story","lines":[9566,9604],"object":"e198","predicate":"follows","subject":"e199","type":"edge"}
+{"id":"title_199","layer":"narrator","lines":[9566,9566],"predicate":"section_title","subject":"e199","type":"edge","value":"The first committed target"}
+{"aliases":["2.200"],"id":"e200","kind":"event","lines":[9607,9607],"name":"§2.200","type":"node"}
+{"id":"seq_200","layer":"story","lines":[9607,9671],"object":"e199","predicate":"follows","subject":"e200","type":"edge"}
+{"id":"title_200","layer":"narrator","lines":[9607,9607],"predicate":"section_title","subject":"e200","type":"edge","value":"One clean touch"}
+{"aliases":["2.201"],"id":"e201","kind":"event","lines":[9674,9674],"name":"§2.201","type":"node"}
+{"id":"seq_201","layer":"story","lines":[9674,9703],"object":"e200","predicate":"follows","subject":"e201","type":"edge"}
+{"id":"title_201","layer":"narrator","lines":[9674,9674],"predicate":"section_title","subject":"e201","type":"edge","value":"The first question for the prisoner"}
+{"aliases":["2.202"],"id":"e202","kind":"event","lines":[9706,9706],"name":"§2.202","type":"node"}
+{"id":"seq_202","layer":"story","lines":[9706,9741],"object":"e201","predicate":"follows","subject":"e202","type":"edge"}
+{"id":"title_202","layer":"narrator","lines":[9706,9706],"predicate":"section_title","subject":"e202","type":"edge","value":"Different treatment for pirates"}
+{"aliases":["2.203"],"id":"e203","kind":"event","lines":[9744,9744],"name":"§2.203","type":"node"}
+{"id":"seq_203","layer":"story","lines":[9744,9780],"object":"e202","predicate":"follows","subject":"e203","type":"edge"}
+{"id":"title_203","layer":"narrator","lines":[9744,9744],"predicate":"section_title","subject":"e203","type":"edge","value":"An entire rice tub on one side of the table"}
+{"aliases":["2.204"],"id":"e204","kind":"event","lines":[9783,9783],"name":"§2.204","type":"node"}
+{"id":"seq_204","layer":"story","lines":[9783,9835],"object":"e203","predicate":"follows","subject":"e204","type":"edge"}
+{"id":"title_204","layer":"narrator","lines":[9783,9783],"predicate":"section_title","subject":"e204","type":"edge","value":"Which occasion?"}
+{"aliases":["2.205"],"id":"e205","kind":"event","lines":[9838,9838],"name":"§2.205","type":"node"}
+{"id":"seq_205","layer":"story","lines":[9838,9870],"object":"e204","predicate":"follows","subject":"e205","type":"edge"}
+{"id":"title_205","layer":"narrator","lines":[9838,9838],"predicate":"section_title","subject":"e205","type":"edge","value":"A decision and a prediction"}
+{"aliases":["2.206"],"id":"e206","kind":"event","lines":[9873,9873],"name":"§2.206","type":"node"}
+{"id":"seq_206","layer":"story","lines":[9873,9905],"object":"e205","predicate":"follows","subject":"e206","type":"edge"}
+{"id":"title_206","layer":"narrator","lines":[9873,9873],"predicate":"section_title","subject":"e206","type":"edge","value":"“Not yet.”"}
+{"aliases":["2.207"],"id":"e207","kind":"event","lines":[9908,9908],"name":"§2.207","type":"node"}
+{"id":"seq_207","layer":"story","lines":[9908,9955],"object":"e206","predicate":"follows","subject":"e207","type":"edge"}
+{"id":"title_207","layer":"narrator","lines":[9908,9908],"predicate":"section_title","subject":"e207","type":"edge","value":"An intent, and a hint"}
+{"aliases":["2.208"],"id":"e208","kind":"event","lines":[9958,9958],"name":"§2.208","type":"node"}
+{"id":"seq_208","layer":"story","lines":[9958,9993],"object":"e207","predicate":"follows","subject":"e208","type":"edge"}
+{"id":"title_208","layer":"narrator","lines":[9958,9958],"predicate":"section_title","subject":"e208","type":"edge","value":"What the senses already tell him"}
+{"aliases":["2.209"],"id":"e209","kind":"event","lines":[9996,9996],"name":"§2.209","type":"node"}
+{"id":"seq_209","layer":"story","lines":[9996,10036],"object":"e208","predicate":"follows","subject":"e209","type":"edge"}
+{"id":"title_209","layer":"narrator","lines":[9996,9996],"predicate":"section_title","subject":"e209","type":"edge","value":"The trouble with explaining sight"}
+{"aliases":["2.210"],"id":"e210","kind":"event","lines":[10039,10039],"name":"§2.210","type":"node"}
+{"id":"seq_210","layer":"story","lines":[10039,10074],"object":"e209","predicate":"follows","subject":"e210","type":"edge"}
+{"id":"title_210","layer":"narrator","lines":[10039,10039],"predicate":"section_title","subject":"e210","type":"edge","value":"The method and the blindfold"}
+{"aliases":["2.211"],"id":"e211","kind":"event","lines":[10077,10077],"name":"§2.211","type":"node"}
+{"id":"seq_211","layer":"story","lines":[10077,10112],"object":"e210","predicate":"follows","subject":"e211","type":"edge"}
+{"id":"title_211","layer":"narrator","lines":[10077,10077],"predicate":"section_title","subject":"e211","type":"edge","value":"Which brother would end up swimming?"}
+{"lines":[9087,9087],"reason":"changed","target":"s09_050","type":"end"}
+{"id":"s10_049","layer":"narrator","lines":[9087,9087],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
+{"lines":[9087,9087],"reason":"changed","target":"s09_051","type":"end"}
+{"id":"s10_050","layer":"narrator","lines":[9087,9087],"predicate":"setting","subject":"scene","type":"edge","value":"Paused in Interactive Mode · Evening at Muichiro Tokito’s home · The day of the emergency Hashira meeting"}
+{"lines":[9087,9093],"reason":"changed","target":"s09_052","type":"end"}
+{"id":"s10_051","layer":"narrator","lines":[9087,9093],"predicate":"handoff","subject":"scene","type":"edge","value":"> “If you blindfold me on your little boat, Big Brother, I think I'll be spending most of my time practicing how to swim.”\n\n**Arie has the next turn.** Muichiro has finished the joke. Dinner is still in progress. There is no unanswered question or required reply. See [the exact exchange and the room at the pause](#pause)."}
+{"lines":[9087,9093],"reason":"changed","target":"s09_053","type":"end"}
+{"id":"s10_052","layer":"narrator","lines":[9087,9093],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
+{"lines":[10077,10112],"reason":"changed","target":"s09_054","type":"end"}
+{"id":"s10_053","layer":"narrator","lines":[10077,10112],"object":"e211","predicate":"last_event","subject":"scene","type":"edge"}
+{"lines":[9087,9093],"reason":"changed","target":"s09_055","type":"end"}
+{"id":"s10_054","layer":"story","lines":[9087,9093],"object":"mist_home","predicate":"at","subject":"arie","type":"edge"}
+{"id":"s10_055","layer":"story","lines":[9228,9259],"predicate":"role_in_future_hunts","subject":"ds:muichiro","type":"edge","value":"Wanted a say in choosing targets."}
+{"id":"s10_056","layer":"story","lines":[9524,9703],"object":"ds:muichiro","predicate":"wooden_sword_bout_with","subject":"arie","type":"edge"}
+{"basis":"Asked him at dinner about advance warning.","holder":"ds:muichiro","id":"s10_057","layer":"pov","lines":[9873,9905],"predicate":"future_sight_report","stance":"knows","subject":"arie","type":"edge","value":"Arie said he had not reached that level yet."}
+{"id":"s10_058","layer":"story","lines":[10039,10074],"predicate":"proposed_exercise","subject":"arie","type":"edge","value":"Practice sensing intent while blindfolded."}
+{"id":"s10_059","layer":"narrator","lines":[10116,10116],"predicate":"ship_options","subject":"scene","type":"edge","value":"Buying and building were possibilities. No vessel had been secured at supper."}

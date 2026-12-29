@@ -1,113 +1,113 @@
-{"lines":[9982,9984],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_07_to_12.md","project":"DMS - Arie","run":"main","save":11,"type":"save","v":1}
-{"aliases":["2.212"],"id":"e212","kind":"event","lines":[10050,10050],"name":"§2.212","type":"node"}
-{"id":"seq_212","layer":"story","lines":[10050,10056],"object":"e211","predicate":"follows","subject":"e212","type":"edge"}
-{"id":"title_212","layer":"narrator","lines":[10050,10050],"predicate":"section_title","subject":"e212","type":"edge","value":"A second joke and the first night at home"}
-{"aliases":["2.213"],"id":"e213","kind":"event","lines":[10060,10060],"name":"§2.213","type":"node"}
-{"id":"seq_213","layer":"story","lines":[10060,10074],"object":"e212","predicate":"follows","subject":"e213","type":"edge"}
-{"id":"title_213","layer":"narrator","lines":[10060,10060],"predicate":"section_title","subject":"e213","type":"edge","value":"Two full days of practice and the opening of Hashira Training"}
-{"aliases":["2.214"],"id":"e214","kind":"event","lines":[10078,10078],"name":"§2.214","type":"node"}
-{"id":"seq_214","layer":"story","lines":[10078,10082],"object":"e213","predicate":"follows","subject":"e214","type":"edge"}
-{"id":"title_214","layer":"narrator","lines":[10078,10078],"predicate":"section_title","subject":"e214","type":"edge","value":"A private compliment and the outstanding appointment"}
-{"aliases":["2.215"],"id":"e215","kind":"event","lines":[10086,10086],"name":"§2.215","type":"node"}
-{"id":"seq_215","layer":"story","lines":[10086,10092],"object":"e214","predicate":"follows","subject":"e215","type":"edge"}
-{"id":"title_215","layer":"narrator","lines":[10086,10086],"predicate":"section_title","subject":"e215","type":"edge","value":"Calling the right elbow"}
-{"aliases":["2.216"],"id":"e216","kind":"event","lines":[10098,10098],"name":"§2.216","type":"node"}
-{"id":"seq_216","layer":"story","lines":[10098,10104],"object":"e215","predicate":"follows","subject":"e216","type":"edge"}
-{"id":"title_216","layer":"narrator","lines":[10098,10098],"predicate":"section_title","subject":"e216","type":"edge","value":"Acceptance, escort and the first meeting with Shinobu"}
-{"id":"index_216_shinobu","layer":"narrator","lines":[10098,10098],"object":"ds:shinobu","predicate":"title_mentions","subject":"e216","type":"edge"}
-{"aliases":["2.217"],"id":"e217","kind":"event","lines":[10108,10108],"name":"§2.217","type":"node"}
-{"id":"seq_217","layer":"story","lines":[10108,10112],"object":"e216","predicate":"follows","subject":"e217","type":"edge"}
-{"id":"title_217","layer":"narrator","lines":[10108,10108],"predicate":"section_title","subject":"e217","type":"edge","value":"The technically truthful patient"}
-{"aliases":["2.218"],"id":"e218","kind":"event","lines":[10116,10116],"name":"§2.218","type":"node"}
-{"id":"seq_218","layer":"story","lines":[10116,10122],"object":"e217","predicate":"follows","subject":"e218","type":"edge"}
-{"id":"title_218","layer":"narrator","lines":[10116,10116],"predicate":"section_title","subject":"e218","type":"edge","value":"The account of training and a new wrist examination"}
-{"aliases":["2.219"],"id":"e219","kind":"event","lines":[10126,10126],"name":"§2.219","type":"node"}
-{"id":"seq_219","layer":"story","lines":[10126,10130],"object":"e218","predicate":"follows","subject":"e219","type":"edge"}
-{"id":"title_219","layer":"narrator","lines":[10126,10126],"predicate":"section_title","subject":"e219","type":"edge","value":"What a learner can hope for"}
-{"aliases":["2.220"],"id":"e220","kind":"event","lines":[10134,10134],"name":"§2.220","type":"node"}
-{"id":"seq_220","layer":"story","lines":[10134,10140],"object":"e219","predicate":"follows","subject":"e220","type":"edge"}
-{"id":"title_220","layer":"narrator","lines":[10134,10134],"predicate":"section_title","subject":"e220","type":"edge","value":"Strength, durability and Shinobu’s own sword"}
-{"id":"index_220_shinobu","layer":"narrator","lines":[10134,10134],"object":"ds:shinobu","predicate":"title_mentions","subject":"e220","type":"edge"}
-{"aliases":["2.221"],"id":"e221","kind":"event","lines":[10146,10146],"name":"§2.221","type":"node"}
-{"id":"seq_221","layer":"story","lines":[10146,10152],"object":"e220","predicate":"follows","subject":"e221","type":"edge"}
-{"id":"title_221","layer":"narrator","lines":[10146,10146],"predicate":"section_title","subject":"e221","type":"edge","value":"The message about Yuichiro and Amane’s bow"}
-{"id":"index_221_amane","layer":"narrator","lines":[10146,10146],"object":"ds:amane","predicate":"title_mentions","subject":"e221","type":"edge"}
-{"aliases":["2.222"],"id":"e222","kind":"event","lines":[10156,10156],"name":"§2.222","type":"node"}
-{"id":"seq_222","layer":"story","lines":[10156,10160],"object":"e221","predicate":"follows","subject":"e222","type":"edge"}
-{"id":"title_222","layer":"narrator","lines":[10156,10156],"predicate":"section_title","subject":"e222","type":"edge","value":"Thanks in a form Arie would enjoy"}
-{"id":"index_222_arie","layer":"narrator","lines":[10156,10156],"object":"arie","predicate":"title_mentions","subject":"e222","type":"edge"}
-{"aliases":["2.223"],"id":"e223","kind":"event","lines":[10164,10164],"name":"§2.223","type":"node"}
-{"id":"seq_223","layer":"story","lines":[10164,10170],"object":"e222","predicate":"follows","subject":"e223","type":"edge"}
-{"id":"title_223","layer":"narrator","lines":[10164,10164],"predicate":"section_title","subject":"e223","type":"edge","value":"All three, extra rice and a question of security"}
-{"aliases":["2.224"],"id":"e224","kind":"event","lines":[10176,10176],"name":"§2.224","type":"node"}
-{"id":"seq_224","layer":"story","lines":[10176,10180],"object":"e223","predicate":"follows","subject":"e224","type":"edge"}
-{"id":"title_224","layer":"narrator","lines":[10176,10176],"predicate":"section_title","subject":"e224","type":"edge","value":"Mountains seen from the shore and the five crossings"}
-{"aliases":["2.225"],"id":"e225","kind":"event","lines":[10184,10184],"name":"§2.225","type":"node"}
-{"id":"seq_225","layer":"story","lines":[10184,10188],"object":"e224","predicate":"follows","subject":"e225","type":"edge"}
-{"id":"title_225","layer":"narrator","lines":[10184,10184],"predicate":"section_title","subject":"e225","type":"edge","value":"The week before he met Muichiro"}
-{"id":"index_225_muichiro","layer":"narrator","lines":[10184,10184],"object":"ds:muichiro","predicate":"title_mentions","subject":"e225","type":"edge"}
-{"aliases":["2.226"],"id":"e226","kind":"event","lines":[10192,10192],"name":"§2.226","type":"node"}
-{"id":"seq_226","layer":"story","lines":[10192,10198],"object":"e225","predicate":"follows","subject":"e226","type":"edge"}
-{"id":"title_226","layer":"narrator","lines":[10192,10192],"predicate":"section_title","subject":"e226","type":"edge","value":"Strange people in the forest"}
-{"aliases":["2.227"],"id":"e227","kind":"event","lines":[10202,10202],"name":"§2.227","type":"node"}
-{"id":"seq_227","layer":"story","lines":[10202,10206],"object":"e226","predicate":"follows","subject":"e227","type":"edge"}
-{"id":"title_227","layer":"narrator","lines":[10202,10202],"predicate":"section_title","subject":"e227","type":"edge","value":"Different attackers, a new comparison"}
-{"aliases":["2.228"],"id":"e228","kind":"event","lines":[10212,10212],"name":"§2.228","type":"node"}
-{"id":"seq_228","layer":"story","lines":[10212,10216],"object":"e227","predicate":"follows","subject":"e228","type":"edge"}
-{"id":"title_228","layer":"narrator","lines":[10212,10212],"predicate":"section_title","subject":"e228","type":"edge","value":"“Even flimsier” and the strength of a blow"}
-{"aliases":["2.229"],"id":"e229","kind":"event","lines":[10220,10220],"name":"§2.229","type":"node"}
-{"id":"seq_229","layer":"story","lines":[10220,10224],"object":"e228","predicate":"follows","subject":"e229","type":"edge"}
-{"id":"title_229","layer":"narrator","lines":[10220,10220],"predicate":"section_title","subject":"e229","type":"edge","value":"Arie distinguishes the two kinds of coating"}
-{"id":"index_229_arie","layer":"narrator","lines":[10220,10220],"object":"arie","predicate":"title_mentions","subject":"e229","type":"edge"}
-{"aliases":["2.230"],"id":"e230","kind":"event","lines":[10228,10228],"name":"§2.230","type":"node"}
-{"id":"seq_230","layer":"story","lines":[10228,10232],"object":"e229","predicate":"follows","subject":"e230","type":"edge"}
-{"id":"title_230","layer":"narrator","lines":[10228,10228],"predicate":"section_title","subject":"e230","type":"edge","value":"Local effect, followed by a different sword question"}
-{"aliases":["2.231"],"id":"e231","kind":"event","lines":[10236,10236],"name":"§2.231","type":"node"}
-{"id":"seq_231","layer":"story","lines":[10236,10240],"object":"e230","predicate":"follows","subject":"e231","type":"edge"}
-{"id":"title_231","layer":"narrator","lines":[10236,10236],"predicate":"section_title","subject":"e231","type":"edge","value":"A few minutes in another wielder’s hands"}
-{"aliases":["2.232"],"id":"e232","kind":"event","lines":[10244,10244],"name":"§2.232","type":"node"}
-{"id":"seq_232","layer":"story","lines":[10244,10248],"object":"e231","predicate":"follows","subject":"e232","type":"edge"}
-{"id":"title_232","layer":"narrator","lines":[10244,10244],"predicate":"section_title","subject":"e232","type":"edge","value":"One blade and a request for today"}
-{"aliases":["2.233"],"id":"e233","kind":"event","lines":[10254,10254],"name":"§2.233","type":"node"}
-{"id":"seq_233","layer":"story","lines":[10254,10260],"object":"e232","predicate":"follows","subject":"e233","type":"edge"}
-{"id":"title_233","layer":"narrator","lines":[10254,10254],"predicate":"section_title","subject":"e233","type":"edge","value":"Permission to try, supper plans and Amane’s question"}
-{"id":"index_233_amane","layer":"narrator","lines":[10254,10254],"object":"ds:amane","predicate":"title_mentions","subject":"e233","type":"edge"}
-{"aliases":["2.234"],"id":"e234","kind":"event","lines":[10264,10264],"name":"§2.234","type":"node"}
-{"id":"seq_234","layer":"story","lines":[10264,10270],"object":"e233","predicate":"follows","subject":"e234","type":"edge"}
-{"id":"title_234","layer":"narrator","lines":[10264,10264],"predicate":"section_title","subject":"e234","type":"edge","value":"An agreement to help and the jump from supper to a ship"}
-{"aliases":["2.235"],"id":"e235","kind":"event","lines":[10274,10274],"name":"§2.235","type":"node"}
-{"id":"seq_235","layer":"story","lines":[10274,10278],"object":"e234","predicate":"follows","subject":"e235","type":"edge"}
-{"id":"title_235","layer":"narrator","lines":[10274,10274],"predicate":"section_title","subject":"e235","type":"edge","value":"A manageable ship and a roof on the mast"}
-{"aliases":["2.236"],"id":"e236","kind":"event","lines":[10284,10284],"name":"§2.236","type":"node"}
-{"id":"seq_236","layer":"story","lines":[10284,10288],"object":"e235","predicate":"follows","subject":"e236","type":"edge"}
-{"id":"title_236","layer":"narrator","lines":[10284,10284],"predicate":"section_title","subject":"e236","type":"edge","value":"The compass with a forgotten destination"}
-{"aliases":["2.237"],"id":"e237","kind":"event","lines":[10292,10292],"name":"§2.237","type":"node"}
-{"id":"seq_237","layer":"story","lines":[10292,10296],"object":"e236","predicate":"follows","subject":"e237","type":"edge"}
-{"id":"title_237","layer":"narrator","lines":[10292,10292],"predicate":"section_title","subject":"e237","type":"edge","value":"The return trip and the wish to share the work"}
-{"aliases":["2.238"],"id":"e238","kind":"event","lines":[10300,10300],"name":"§2.238","type":"node"}
-{"id":"seq_238","layer":"story","lines":[10300,10306],"object":"e237","predicate":"follows","subject":"e238","type":"edge"}
-{"id":"title_238","layer":"narrator","lines":[10300,10300],"predicate":"section_title","subject":"e238","type":"edge","value":"The night watch, Amane’s departure and Shinobu’s invitation"}
-{"id":"index_238_shinobu","layer":"narrator","lines":[10300,10300],"object":"ds:shinobu","predicate":"title_mentions","subject":"e238","type":"edge"}
-{"id":"index_238_amane","layer":"narrator","lines":[10300,10300],"object":"ds:amane","predicate":"title_mentions","subject":"e238","type":"edge"}
-{"lines":[9984,9984],"reason":"changed","target":"s10_049","type":"end"}
-{"id":"s11_064","layer":"narrator","lines":[9984,9984],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
-{"lines":[9984,9984],"reason":"changed","target":"s10_050","type":"end"}
-{"id":"s11_065","layer":"narrator","lines":[9984,9984],"predicate":"setting","subject":"scene","type":"edge","value":"Paused in Interactive Mode · Butterfly Mansion · Afternoon of the first day of Hashira Training"}
-{"lines":[9986,9988],"reason":"changed","target":"s10_051","type":"end"}
-{"extract":true,"id":"s11_066","layer":"narrator","lines":[9986,9988],"predicate":"handoff","subject":"scene","type":"edge"}
-{"lines":[9984,9988],"reason":"changed","target":"s10_052","type":"end"}
-{"id":"s11_067","layer":"narrator","lines":[9984,9988],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
-{"lines":[10300,10306],"reason":"changed","target":"s10_053","type":"end"}
-{"id":"s11_068","layer":"narrator","lines":[10300,10306],"object":"e238","predicate":"last_event","subject":"scene","type":"edge"}
-{"lines":[9984,9988],"reason":"changed","target":"s10_054","type":"end"}
-{"id":"s11_069","layer":"story","lines":[9984,9988],"object":"ds:butterfly_mansion","predicate":"at","subject":"arie","type":"edge"}
-{"lines":[12114,12114],"reason":"changed","target":"s10_059","type":"end"}
-{"id":"s11_070","layer":"story","lines":[9999,9999],"object":"ds:muzan","predicate":"offered_aid_against","subject":"arie","type":"edge"}
-{"id":"s11_071","layer":"story","lines":[9999,9999],"predicate":"corps_standing","subject":"arie","type":"edge","value":"Independent ally, outside the Corps."}
-{"id":"s11_072","layer":"story","lines":[10086,10092],"predicate":"practice_result","subject":"ds:muichiro","type":"edge","value":"Called the right elbow during a blindfold drill. One result did not establish mastery."}
-{"basis":"Heard the distinction at the Butterfly Mansion.","holder":"ds:shinobu","id":"s11_073","layer":"pov","lines":[10220,10224],"predicate":"coating_explanation","stance":"knows","subject":"arie","type":"edge","value":"Armament hardens. Arie attributed a brief delay in regeneration to Supreme King’s Haki."}
-{"basis":"Heard the distinction at the Butterfly Mansion.","holder":"ds:muichiro","id":"s11_074","layer":"pov","lines":[10220,10224],"predicate":"coating_explanation","stance":"knows","subject":"arie","type":"edge","value":"Armament hardens. Arie attributed a brief delay in regeneration to Supreme King’s Haki."}
-{"basis":"Heard the distinction at the Butterfly Mansion.","holder":"ds:amane","id":"s11_075","layer":"pov","lines":[10220,10224],"predicate":"coating_explanation","stance":"knows","subject":"arie","type":"edge","value":"Armament hardens. Arie attributed a brief delay in regeneration to Supreme King’s Haki."}
-{"id":"s11_076","layer":"story","lines":[10236,10240],"predicate":"infusion_estimate","subject":"arie","type":"edge","value":"Estimated only a few minutes in another wielder’s hands without replenishment."}
-{"id":"s11_077","layer":"story","lines":[10264,10270],"object":"ds:amane","predicate":"requested_ship_from","subject":"arie","type":"edge"}
-{"id":"s11_078","layer":"story","lines":[10264,10278],"predicate":"ship_request","subject":"arie","type":"edge","value":"A maneuverable vessel with room for at least two."}
+{"lines":[23,30],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_11_to_20.md","project":"DMS - Arie","run":"main","save":11,"type":"save","v":1}
+{"aliases":["2.212"],"id":"e212","kind":"event","lines":[35,35],"name":"§2.212","type":"node"}
+{"id":"seq_212","layer":"story","lines":[35,89],"object":"e211","predicate":"follows","subject":"e212","type":"edge"}
+{"id":"title_212","layer":"narrator","lines":[35,35],"predicate":"section_title","subject":"e212","type":"edge","value":"A second joke and the first night at home"}
+{"aliases":["2.213"],"id":"e213","kind":"event","lines":[92,92],"name":"§2.213","type":"node"}
+{"id":"seq_213","layer":"story","lines":[92,286],"object":"e212","predicate":"follows","subject":"e213","type":"edge"}
+{"id":"title_213","layer":"narrator","lines":[92,92],"predicate":"section_title","subject":"e213","type":"edge","value":"Two full days of practice and the opening of Hashira Training"}
+{"aliases":["2.214"],"id":"e214","kind":"event","lines":[289,289],"name":"§2.214","type":"node"}
+{"id":"seq_214","layer":"story","lines":[289,343],"object":"e213","predicate":"follows","subject":"e214","type":"edge"}
+{"id":"title_214","layer":"narrator","lines":[289,289],"predicate":"section_title","subject":"e214","type":"edge","value":"A private compliment and the outstanding appointment"}
+{"aliases":["2.215"],"id":"e215","kind":"event","lines":[346,346],"name":"§2.215","type":"node"}
+{"id":"seq_215","layer":"story","lines":[346,454],"object":"e214","predicate":"follows","subject":"e215","type":"edge"}
+{"id":"title_215","layer":"narrator","lines":[346,346],"predicate":"section_title","subject":"e215","type":"edge","value":"Calling the right elbow"}
+{"aliases":["2.216"],"id":"e216","kind":"event","lines":[457,457],"name":"§2.216","type":"node"}
+{"id":"seq_216","layer":"story","lines":[457,545],"object":"e215","predicate":"follows","subject":"e216","type":"edge"}
+{"id":"title_216","layer":"narrator","lines":[457,457],"predicate":"section_title","subject":"e216","type":"edge","value":"Acceptance, escort and the first meeting with Shinobu"}
+{"id":"index_216_shinobu","layer":"narrator","lines":[457,457],"object":"ds:shinobu","predicate":"title_mentions","subject":"e216","type":"edge"}
+{"aliases":["2.217"],"id":"e217","kind":"event","lines":[548,548],"name":"§2.217","type":"node"}
+{"id":"seq_217","layer":"story","lines":[548,601],"object":"e216","predicate":"follows","subject":"e217","type":"edge"}
+{"id":"title_217","layer":"narrator","lines":[548,548],"predicate":"section_title","subject":"e217","type":"edge","value":"The technically truthful patient"}
+{"aliases":["2.218"],"id":"e218","kind":"event","lines":[604,604],"name":"§2.218","type":"node"}
+{"id":"seq_218","layer":"story","lines":[604,676],"object":"e217","predicate":"follows","subject":"e218","type":"edge"}
+{"id":"title_218","layer":"narrator","lines":[604,604],"predicate":"section_title","subject":"e218","type":"edge","value":"The account of training and a new wrist examination"}
+{"aliases":["2.219"],"id":"e219","kind":"event","lines":[679,679],"name":"§2.219","type":"node"}
+{"id":"seq_219","layer":"story","lines":[679,722],"object":"e218","predicate":"follows","subject":"e219","type":"edge"}
+{"id":"title_219","layer":"narrator","lines":[679,679],"predicate":"section_title","subject":"e219","type":"edge","value":"What a learner can hope for"}
+{"aliases":["2.220"],"id":"e220","kind":"event","lines":[725,725],"name":"§2.220","type":"node"}
+{"id":"seq_220","layer":"story","lines":[725,782],"object":"e219","predicate":"follows","subject":"e220","type":"edge"}
+{"id":"title_220","layer":"narrator","lines":[725,725],"predicate":"section_title","subject":"e220","type":"edge","value":"Strength, durability and Shinobu’s own sword"}
+{"id":"index_220_shinobu","layer":"narrator","lines":[725,725],"object":"ds:shinobu","predicate":"title_mentions","subject":"e220","type":"edge"}
+{"aliases":["2.221"],"id":"e221","kind":"event","lines":[785,785],"name":"§2.221","type":"node"}
+{"id":"seq_221","layer":"story","lines":[785,839],"object":"e220","predicate":"follows","subject":"e221","type":"edge"}
+{"id":"title_221","layer":"narrator","lines":[785,785],"predicate":"section_title","subject":"e221","type":"edge","value":"The message about Yuichiro and Amane’s bow"}
+{"id":"index_221_amane","layer":"narrator","lines":[785,785],"object":"ds:amane","predicate":"title_mentions","subject":"e221","type":"edge"}
+{"aliases":["2.222"],"id":"e222","kind":"event","lines":[842,842],"name":"§2.222","type":"node"}
+{"id":"seq_222","layer":"story","lines":[842,893],"object":"e221","predicate":"follows","subject":"e222","type":"edge"}
+{"id":"title_222","layer":"narrator","lines":[842,842],"predicate":"section_title","subject":"e222","type":"edge","value":"Thanks in a form Arie would enjoy"}
+{"id":"index_222_arie","layer":"narrator","lines":[842,842],"object":"arie","predicate":"title_mentions","subject":"e222","type":"edge"}
+{"aliases":["2.223"],"id":"e223","kind":"event","lines":[896,896],"name":"§2.223","type":"node"}
+{"id":"seq_223","layer":"story","lines":[896,947],"object":"e222","predicate":"follows","subject":"e223","type":"edge"}
+{"id":"title_223","layer":"narrator","lines":[896,896],"predicate":"section_title","subject":"e223","type":"edge","value":"All three, extra rice and a question of security"}
+{"aliases":["2.224"],"id":"e224","kind":"event","lines":[950,950],"name":"§2.224","type":"node"}
+{"id":"seq_224","layer":"story","lines":[950,991],"object":"e223","predicate":"follows","subject":"e224","type":"edge"}
+{"id":"title_224","layer":"narrator","lines":[950,950],"predicate":"section_title","subject":"e224","type":"edge","value":"Mountains seen from the shore and the five crossings"}
+{"aliases":["2.225"],"id":"e225","kind":"event","lines":[994,994],"name":"§2.225","type":"node"}
+{"id":"seq_225","layer":"story","lines":[994,1029],"object":"e224","predicate":"follows","subject":"e225","type":"edge"}
+{"id":"title_225","layer":"narrator","lines":[994,994],"predicate":"section_title","subject":"e225","type":"edge","value":"The week before he met Muichiro"}
+{"id":"index_225_muichiro","layer":"narrator","lines":[994,994],"object":"ds:muichiro","predicate":"title_mentions","subject":"e225","type":"edge"}
+{"aliases":["2.226"],"id":"e226","kind":"event","lines":[1032,1032],"name":"§2.226","type":"node"}
+{"id":"seq_226","layer":"story","lines":[1032,1083],"object":"e225","predicate":"follows","subject":"e226","type":"edge"}
+{"id":"title_226","layer":"narrator","lines":[1032,1032],"predicate":"section_title","subject":"e226","type":"edge","value":"Strange people in the forest"}
+{"aliases":["2.227"],"id":"e227","kind":"event","lines":[1086,1086],"name":"§2.227","type":"node"}
+{"id":"seq_227","layer":"story","lines":[1086,1121],"object":"e226","predicate":"follows","subject":"e227","type":"edge"}
+{"id":"title_227","layer":"narrator","lines":[1086,1086],"predicate":"section_title","subject":"e227","type":"edge","value":"Different attackers, a new comparison"}
+{"aliases":["2.228"],"id":"e228","kind":"event","lines":[1124,1124],"name":"§2.228","type":"node"}
+{"id":"seq_228","layer":"story","lines":[1124,1163],"object":"e227","predicate":"follows","subject":"e228","type":"edge"}
+{"id":"title_228","layer":"narrator","lines":[1124,1124],"predicate":"section_title","subject":"e228","type":"edge","value":"“Even flimsier” and the strength of a blow"}
+{"aliases":["2.229"],"id":"e229","kind":"event","lines":[1166,1166],"name":"§2.229","type":"node"}
+{"id":"seq_229","layer":"story","lines":[1166,1213],"object":"e228","predicate":"follows","subject":"e229","type":"edge"}
+{"id":"title_229","layer":"narrator","lines":[1166,1166],"predicate":"section_title","subject":"e229","type":"edge","value":"Arie distinguishes the two kinds of coating"}
+{"id":"index_229_arie","layer":"narrator","lines":[1166,1166],"object":"arie","predicate":"title_mentions","subject":"e229","type":"edge"}
+{"aliases":["2.230"],"id":"e230","kind":"event","lines":[1216,1216],"name":"§2.230","type":"node"}
+{"id":"seq_230","layer":"story","lines":[1216,1257],"object":"e229","predicate":"follows","subject":"e230","type":"edge"}
+{"id":"title_230","layer":"narrator","lines":[1216,1216],"predicate":"section_title","subject":"e230","type":"edge","value":"Local effect, followed by a different sword question"}
+{"aliases":["2.231"],"id":"e231","kind":"event","lines":[1260,1260],"name":"§2.231","type":"node"}
+{"id":"seq_231","layer":"story","lines":[1260,1309],"object":"e230","predicate":"follows","subject":"e231","type":"edge"}
+{"id":"title_231","layer":"narrator","lines":[1260,1260],"predicate":"section_title","subject":"e231","type":"edge","value":"A few minutes in another wielder’s hands"}
+{"aliases":["2.232"],"id":"e232","kind":"event","lines":[1312,1312],"name":"§2.232","type":"node"}
+{"id":"seq_232","layer":"story","lines":[1312,1367],"object":"e231","predicate":"follows","subject":"e232","type":"edge"}
+{"id":"title_232","layer":"narrator","lines":[1312,1312],"predicate":"section_title","subject":"e232","type":"edge","value":"One blade and a request for today"}
+{"aliases":["2.233"],"id":"e233","kind":"event","lines":[1370,1370],"name":"§2.233","type":"node"}
+{"id":"seq_233","layer":"story","lines":[1370,1429],"object":"e232","predicate":"follows","subject":"e233","type":"edge"}
+{"id":"title_233","layer":"narrator","lines":[1370,1370],"predicate":"section_title","subject":"e233","type":"edge","value":"Permission to try, supper plans and Amane’s question"}
+{"id":"index_233_amane","layer":"narrator","lines":[1370,1370],"object":"ds:amane","predicate":"title_mentions","subject":"e233","type":"edge"}
+{"aliases":["2.234"],"id":"e234","kind":"event","lines":[1432,1432],"name":"§2.234","type":"node"}
+{"id":"seq_234","layer":"story","lines":[1432,1502],"object":"e233","predicate":"follows","subject":"e234","type":"edge"}
+{"id":"title_234","layer":"narrator","lines":[1432,1432],"predicate":"section_title","subject":"e234","type":"edge","value":"An agreement to help and the jump from supper to a ship"}
+{"aliases":["2.235"],"id":"e235","kind":"event","lines":[1505,1505],"name":"§2.235","type":"node"}
+{"id":"seq_235","layer":"story","lines":[1505,1562],"object":"e234","predicate":"follows","subject":"e235","type":"edge"}
+{"id":"title_235","layer":"narrator","lines":[1505,1505],"predicate":"section_title","subject":"e235","type":"edge","value":"A manageable ship and a roof on the mast"}
+{"aliases":["2.236"],"id":"e236","kind":"event","lines":[1565,1565],"name":"§2.236","type":"node"}
+{"id":"seq_236","layer":"story","lines":[1565,1614],"object":"e235","predicate":"follows","subject":"e236","type":"edge"}
+{"id":"title_236","layer":"narrator","lines":[1565,1565],"predicate":"section_title","subject":"e236","type":"edge","value":"The compass with a forgotten destination"}
+{"aliases":["2.237"],"id":"e237","kind":"event","lines":[1617,1617],"name":"§2.237","type":"node"}
+{"id":"seq_237","layer":"story","lines":[1617,1654],"object":"e236","predicate":"follows","subject":"e237","type":"edge"}
+{"id":"title_237","layer":"narrator","lines":[1617,1617],"predicate":"section_title","subject":"e237","type":"edge","value":"The return trip and the wish to share the work"}
+{"aliases":["2.238"],"id":"e238","kind":"event","lines":[1657,1657],"name":"§2.238","type":"node"}
+{"id":"seq_238","layer":"story","lines":[1657,1698],"object":"e237","predicate":"follows","subject":"e238","type":"edge"}
+{"id":"title_238","layer":"narrator","lines":[1657,1657],"predicate":"section_title","subject":"e238","type":"edge","value":"The night watch, Amane’s departure and Shinobu’s invitation"}
+{"id":"index_238_shinobu","layer":"narrator","lines":[1657,1657],"object":"ds:shinobu","predicate":"title_mentions","subject":"e238","type":"edge"}
+{"id":"index_238_amane","layer":"narrator","lines":[1657,1657],"object":"ds:amane","predicate":"title_mentions","subject":"e238","type":"edge"}
+{"lines":[30,30],"reason":"changed","target":"s10_049","type":"end"}
+{"id":"s11_064","layer":"narrator","lines":[30,30],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
+{"lines":[30,30],"reason":"changed","target":"s10_050","type":"end"}
+{"id":"s11_065","layer":"narrator","lines":[30,30],"predicate":"setting","subject":"scene","type":"edge","value":"Paused in Interactive Mode · Butterfly Mansion · Afternoon of the first day of Hashira Training"}
+{"lines":[30,30],"reason":"changed","target":"s10_051","type":"end"}
+{"id":"s11_066","layer":"narrator","lines":[30,30],"predicate":"handoff","subject":"scene","type":"edge","value":"> “Arie-san, would you like to visit Nezuko before you leave? She's been practicing quite a few words lately.”\n\n**Arie has the next turn.** Shinobu has returned from seeing Lady Amane out. She has left the sliding door open and finished her joke about “Big Brother.” Muichiro is with Arie. Nobody has answered, left the room, or seen Nezuko on this visit. The last “Of course!” was for **teaching Muichiro to sail and navigate**."}
+{"lines":[30,30],"reason":"changed","target":"s10_052","type":"end"}
+{"id":"s11_067","layer":"narrator","lines":[30,30],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
+{"lines":[1657,1698],"reason":"changed","target":"s10_053","type":"end"}
+{"id":"s11_068","layer":"narrator","lines":[1657,1698],"object":"e238","predicate":"last_event","subject":"scene","type":"edge"}
+{"lines":[30,30],"reason":"changed","target":"s10_054","type":"end"}
+{"id":"s11_069","layer":"story","lines":[30,30],"object":"ds:butterfly_mansion","predicate":"at","subject":"arie","type":"edge"}
+{"lines":[1705,1705],"reason":"changed","target":"s10_059","type":"end"}
+{"id":"s11_070","layer":"story","lines":[1705,1705],"object":"ds:muzan","predicate":"offered_aid_against","subject":"arie","type":"edge"}
+{"id":"s11_071","layer":"story","lines":[1705,1705],"predicate":"corps_standing","subject":"arie","type":"edge","value":"Independent ally, outside the Corps."}
+{"id":"s11_072","layer":"story","lines":[346,454],"predicate":"practice_result","subject":"ds:muichiro","type":"edge","value":"Called the right elbow during a blindfold drill. One result did not establish mastery."}
+{"basis":"Heard the distinction at the Butterfly Mansion.","holder":"ds:shinobu","id":"s11_073","layer":"pov","lines":[1166,1213],"predicate":"coating_explanation","stance":"knows","subject":"arie","type":"edge","value":"Armament hardens. Arie attributed a brief delay in regeneration to Supreme King’s Haki."}
+{"basis":"Heard the distinction at the Butterfly Mansion.","holder":"ds:muichiro","id":"s11_074","layer":"pov","lines":[1166,1213],"predicate":"coating_explanation","stance":"knows","subject":"arie","type":"edge","value":"Armament hardens. Arie attributed a brief delay in regeneration to Supreme King’s Haki."}
+{"basis":"Heard the distinction at the Butterfly Mansion.","holder":"ds:amane","id":"s11_075","layer":"pov","lines":[1166,1213],"predicate":"coating_explanation","stance":"knows","subject":"arie","type":"edge","value":"Armament hardens. Arie attributed a brief delay in regeneration to Supreme King’s Haki."}
+{"id":"s11_076","layer":"story","lines":[1260,1309],"predicate":"infusion_estimate","subject":"arie","type":"edge","value":"Estimated only a few minutes in another wielder’s hands without replenishment."}
+{"id":"s11_077","layer":"story","lines":[1432,1502],"object":"ds:amane","predicate":"requested_ship_from","subject":"arie","type":"edge"}
+{"id":"s11_078","layer":"story","lines":[1432,1562],"predicate":"ship_request","subject":"arie","type":"edge","value":"A maneuverable vessel with room for at least two."}

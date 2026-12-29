@@ -1,91 +1,91 @@
-{"lines":[2260,2262],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_07_to_12.md","project":"DMS - Arie","run":"main","save":8,"type":"save","v":1}
-{"aliases":["2.141"],"id":"e141","kind":"event","lines":[2319,2319],"name":"§2.141","type":"node"}
-{"id":"seq_141","layer":"story","lines":[2319,2325],"object":"e140","predicate":"follows","subject":"e141","type":"edge"}
-{"id":"title_141","layer":"narrator","lines":[2319,2319],"predicate":"section_title","subject":"e141","type":"edge","value":"A price before the chief can answer"}
-{"aliases":["2.142"],"id":"e142","kind":"event","lines":[2329,2329],"name":"§2.142","type":"node"}
-{"id":"seq_142","layer":"story","lines":[2329,2333],"object":"e141","predicate":"follows","subject":"e142","type":"edge"}
-{"id":"title_142","layer":"narrator","lines":[2329,2329],"predicate":"section_title","subject":"e142","type":"edge","value":"A ship large enough for a bedroom"}
-{"aliases":["2.143"],"id":"e143","kind":"event","lines":[2337,2337],"name":"§2.143","type":"node"}
-{"id":"seq_143","layer":"story","lines":[2337,2341],"object":"e142","predicate":"follows","subject":"e143","type":"edge"}
-{"id":"title_143","layer":"narrator","lines":[2337,2337],"predicate":"section_title","subject":"e143","type":"edge","value":"Next door and the price in other villages"}
-{"aliases":["2.144"],"id":"e144","kind":"event","lines":[2345,2345],"name":"§2.144","type":"node"}
-{"id":"seq_144","layer":"story","lines":[2345,2349],"object":"e143","predicate":"follows","subject":"e144","type":"edge"}
-{"id":"title_144","layer":"narrator","lines":[2345,2345],"predicate":"section_title","subject":"e144","type":"edge","value":"Bargaining below zero"}
-{"aliases":["2.145"],"id":"e145","kind":"event","lines":[2353,2353],"name":"§2.145","type":"node"}
-{"id":"seq_145","layer":"story","lines":[2353,2359],"object":"e144","predicate":"follows","subject":"e145","type":"edge"}
-{"id":"title_145","layer":"narrator","lines":[2353,2353],"predicate":"section_title","subject":"e145","type":"edge","value":"The golden goose"}
-{"aliases":["2.146"],"id":"e146","kind":"event","lines":[2363,2363],"name":"§2.146","type":"node"}
-{"id":"seq_146","layer":"story","lines":[2363,2373],"object":"e145","predicate":"follows","subject":"e146","type":"edge"}
-{"id":"title_146","layer":"narrator","lines":[2363,2363],"predicate":"section_title","subject":"e146","type":"edge","value":"The summons and an empty room"}
-{"aliases":["2.147"],"id":"e147","kind":"event","lines":[2377,2377],"name":"§2.147","type":"node"}
-{"id":"seq_147","layer":"story","lines":[2377,2381],"object":"e146","predicate":"follows","subject":"e147","type":"edge"}
-{"id":"title_147","layer":"narrator","lines":[2377,2377],"predicate":"section_title","subject":"e147","type":"edge","value":"A talking crow and a new brother"}
-{"aliases":["2.148"],"id":"e148","kind":"event","lines":[2385,2385],"name":"§2.148","type":"node"}
-{"id":"seq_148","layer":"story","lines":[2385,2391],"object":"e147","predicate":"follows","subject":"e148","type":"edge"}
-{"id":"title_148","layer":"narrator","lines":[2385,2385],"predicate":"section_title","subject":"e148","type":"edge","value":"Two destinations agreed"}
-{"aliases":["2.149"],"id":"e149","kind":"event","lines":[2395,2395],"name":"§2.149","type":"node"}
-{"id":"seq_149","layer":"story","lines":[2395,2401],"object":"e148","predicate":"follows","subject":"e149","type":"edge"}
-{"id":"title_149","layer":"narrator","lines":[2395,2395],"predicate":"section_title","subject":"e149","type":"edge","value":"Rest today, another examination in the morning"}
-{"aliases":["2.150"],"id":"e150","kind":"event","lines":[2405,2405],"name":"§2.150","type":"node"}
-{"id":"seq_150","layer":"story","lines":[2405,2411],"object":"e149","predicate":"follows","subject":"e150","type":"edge"}
-{"id":"title_150","layer":"narrator","lines":[2405,2405],"predicate":"section_title","subject":"e150","type":"edge","value":"The second carry"}
-{"aliases":["2.151"],"id":"e151","kind":"event","lines":[2415,2415],"name":"§2.151","type":"node"}
-{"id":"seq_151","layer":"story","lines":[2415,2421],"object":"e150","predicate":"follows","subject":"e151","type":"edge"}
-{"id":"title_151","layer":"narrator","lines":[2415,2415],"predicate":"section_title","subject":"e151","type":"edge","value":"A folded futon and an audience for the joke"}
-{"aliases":["2.152"],"id":"e152","kind":"event","lines":[2425,2425],"name":"§2.152","type":"node"}
-{"id":"seq_152","layer":"story","lines":[2425,2429],"object":"e151","predicate":"follows","subject":"e152","type":"edge"}
-{"id":"title_152","layer":"narrator","lines":[2425,2425],"predicate":"section_title","subject":"e152","type":"edge","value":"A little walk until tomorrow"}
-{"aliases":["2.153"],"id":"e153","kind":"event","lines":[2433,2433],"name":"§2.153","type":"node"}
-{"id":"seq_153","layer":"story","lines":[2433,2439],"object":"e152","predicate":"follows","subject":"e153","type":"edge"}
-{"id":"title_153","layer":"narrator","lines":[2433,2433],"predicate":"section_title","subject":"e153","type":"edge","value":"Allowing for getting lost"}
-{"aliases":["2.154"],"id":"e154","kind":"event","lines":[2443,2443],"name":"§2.154","type":"node"}
-{"id":"seq_154","layer":"story","lines":[2443,2447],"object":"e153","predicate":"follows","subject":"e154","type":"edge"}
-{"id":"title_154","layer":"narrator","lines":[2443,2443],"predicate":"section_title","subject":"e154","type":"edge","value":"A challenge in broad daylight"}
-{"aliases":["2.155"],"id":"e155","kind":"event","lines":[2451,2451],"name":"§2.155","type":"node"}
-{"id":"seq_155","layer":"story","lines":[2451,2455],"object":"e154","predicate":"follows","subject":"e155","type":"edge"}
-{"id":"title_155","layer":"narrator","lines":[2451,2451],"predicate":"section_title","subject":"e155","type":"edge","value":"A correct answer"}
-{"aliases":["2.156"],"id":"e156","kind":"event","lines":[2459,2459],"name":"§2.156","type":"node"}
-{"id":"seq_156","layer":"story","lines":[2459,2465],"object":"e155","predicate":"follows","subject":"e156","type":"edge"}
-{"id":"title_156","layer":"narrator","lines":[2459,2459],"predicate":"section_title","subject":"e156","type":"edge","value":"The escort"}
-{"aliases":["2.157"],"id":"e157","kind":"event","lines":[2469,2469],"name":"§2.157","type":"node"}
-{"id":"seq_157","layer":"story","lines":[2469,2475],"object":"e156","predicate":"follows","subject":"e157","type":"edge"}
-{"id":"title_157","layer":"narrator","lines":[2469,2469],"predicate":"section_title","subject":"e157","type":"edge","value":"Three approaches to one pine"}
-{"aliases":["2.158"],"id":"e158","kind":"event","lines":[2479,2479],"name":"§2.158","type":"node"}
-{"id":"seq_158","layer":"story","lines":[2479,2483],"object":"e157","predicate":"follows","subject":"e158","type":"edge"}
-{"id":"title_158","layer":"narrator","lines":[2479,2479],"predicate":"section_title","subject":"e158","type":"edge","value":"One man’s straight line"}
-{"aliases":["2.159"],"id":"e159","kind":"event","lines":[2487,2487],"name":"§2.159","type":"node"}
-{"id":"seq_159","layer":"story","lines":[2487,2493],"object":"e158","predicate":"follows","subject":"e159","type":"edge"}
-{"id":"title_159","layer":"narrator","lines":[2487,2487],"predicate":"section_title","subject":"e159","type":"edge","value":"Following the bird"}
-{"aliases":["2.160"],"id":"e160","kind":"event","lines":[2497,2497],"name":"§2.160","type":"node"}
-{"id":"seq_160","layer":"story","lines":[2497,2501],"object":"e159","predicate":"follows","subject":"e160","type":"edge"}
-{"id":"title_160","layer":"narrator","lines":[2497,2497],"predicate":"section_title","subject":"e160","type":"edge","value":"Back for lunch"}
-{"aliases":["2.161"],"id":"e161","kind":"event","lines":[2505,2505],"name":"§2.161","type":"node"}
-{"id":"seq_161","layer":"story","lines":[2505,2511],"object":"e160","predicate":"follows","subject":"e161","type":"edge"}
-{"id":"title_161","layer":"narrator","lines":[2505,2505],"predicate":"section_title","subject":"e161","type":"edge","value":"Fish, rice and the first two rooms"}
-{"aliases":["2.162"],"id":"e162","kind":"event","lines":[2515,2515],"name":"§2.162","type":"node"}
-{"id":"seq_162","layer":"story","lines":[2515,2521],"object":"e161","predicate":"follows","subject":"e162","type":"edge"}
-{"id":"title_162","layer":"narrator","lines":[2515,2515],"predicate":"section_title","subject":"e162","type":"edge","value":"The wall becomes a seat"}
-{"aliases":["2.163"],"id":"e163","kind":"event","lines":[2525,2525],"name":"§2.163","type":"node"}
-{"id":"seq_163","layer":"story","lines":[2525,2531],"object":"e162","predicate":"follows","subject":"e163","type":"edge"}
-{"id":"title_163","layer":"narrator","lines":[2525,2525],"predicate":"section_title","subject":"e163","type":"edge","value":"A bucket and a turn to sleep"}
-{"aliases":["2.164"],"id":"e164","kind":"event","lines":[2535,2535],"name":"§2.164","type":"node"}
-{"id":"seq_164","layer":"story","lines":[2535,2543],"object":"e163","predicate":"follows","subject":"e164","type":"edge"}
-{"id":"title_164","layer":"narrator","lines":[2535,2535],"predicate":"section_title","subject":"e164","type":"edge","value":"The bigger ship and the bigger sheet"}
-{"lines":[2262,2262],"reason":"changed","target":"s07_048","type":"end"}
-{"id":"s08_049","layer":"narrator","lines":[2262,2262],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
-{"lines":[2262,2262],"reason":"changed","target":"s07_049","type":"end"}
-{"id":"s08_050","layer":"narrator","lines":[2262,2262],"predicate":"setting","subject":"scene","type":"edge","value":"Paused in Interactive Mode · Swordsmith Village · Second day after the attack, just after lunch · Muichiro and Kotetsu’s room"}
-{"lines":[2264,2266],"reason":"changed","target":"s07_050","type":"end"}
-{"extract":true,"id":"s08_051","layer":"narrator","lines":[2264,2266],"predicate":"handoff","subject":"scene","type":"edge"}
-{"lines":[2262,2266],"reason":"changed","target":"s07_051","type":"end"}
-{"id":"s08_052","layer":"narrator","lines":[2262,2266],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
-{"lines":[2535,2543],"reason":"changed","target":"s07_052","type":"end"}
-{"id":"s08_053","layer":"narrator","lines":[2535,2543],"object":"e164","predicate":"last_event","subject":"scene","type":"edge"}
-{"lines":[2262,2266],"reason":"changed","target":"s07_053","type":"end"}
-{"id":"s08_054","layer":"story","lines":[2262,2266],"object":"ds:swordsmith_village","predicate":"at","subject":"arie","type":"edge"}
-{"lines":[2274,2274],"reason":"changed","target":"s07_057","type":"end"}
-{"id":"s08_055","layer":"story","lines":[2274,2274],"predicate":"sword_commission","subject":"arie","type":"edge","value":"Free of charge, to be delivered to Muichiro’s house."}
-{"id":"s08_056","layer":"story","lines":[2385,2391],"object":"ds:muichiro","predicate":"accepted_invitation_from","subject":"arie","type":"edge"}
-{"id":"s08_057","layer":"story","lines":[2451,2455],"predicate":"identified_north","subject":"arie","type":"edge","value":"Used sunrise to point north correctly."}
-{"id":"s08_058","layer":"story","lines":[2487,2493],"object":"arie","predicate":"guided","subject":"ds:ginko","type":"edge"}
-{"id":"s08_059","layer":"story","lines":[2505,2543],"predicate":"model_boat","subject":"ds:muichiro","type":"edge","value":"A paper model with a cabin wall repurposed as a seat."}
+{"lines":[5302,5315],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_01_to_10.md","project":"DMS - Arie","run":"main","save":8,"type":"save","v":1}
+{"aliases":["2.141"],"id":"e141","kind":"event","lines":[5322,5322],"name":"§2.141","type":"node"}
+{"id":"seq_141","layer":"story","lines":[5322,5372],"object":"e140","predicate":"follows","subject":"e141","type":"edge"}
+{"id":"title_141","layer":"narrator","lines":[5322,5322],"predicate":"section_title","subject":"e141","type":"edge","value":"A price before the chief can answer"}
+{"aliases":["2.142"],"id":"e142","kind":"event","lines":[5375,5375],"name":"§2.142","type":"node"}
+{"id":"seq_142","layer":"story","lines":[5375,5420],"object":"e141","predicate":"follows","subject":"e142","type":"edge"}
+{"id":"title_142","layer":"narrator","lines":[5375,5375],"predicate":"section_title","subject":"e142","type":"edge","value":"A ship large enough for a bedroom"}
+{"aliases":["2.143"],"id":"e143","kind":"event","lines":[5423,5423],"name":"§2.143","type":"node"}
+{"id":"seq_143","layer":"story","lines":[5423,5461],"object":"e142","predicate":"follows","subject":"e143","type":"edge"}
+{"id":"title_143","layer":"narrator","lines":[5423,5423],"predicate":"section_title","subject":"e143","type":"edge","value":"Next door and the price in other villages"}
+{"aliases":["2.144"],"id":"e144","kind":"event","lines":[5464,5464],"name":"§2.144","type":"node"}
+{"id":"seq_144","layer":"story","lines":[5464,5509],"object":"e143","predicate":"follows","subject":"e144","type":"edge"}
+{"id":"title_144","layer":"narrator","lines":[5464,5464],"predicate":"section_title","subject":"e144","type":"edge","value":"Bargaining below zero"}
+{"aliases":["2.145"],"id":"e145","kind":"event","lines":[5512,5512],"name":"§2.145","type":"node"}
+{"id":"seq_145","layer":"story","lines":[5512,5551],"object":"e144","predicate":"follows","subject":"e145","type":"edge"}
+{"id":"title_145","layer":"narrator","lines":[5512,5512],"predicate":"section_title","subject":"e145","type":"edge","value":"The golden goose"}
+{"aliases":["2.146"],"id":"e146","kind":"event","lines":[5554,5554],"name":"§2.146","type":"node"}
+{"id":"seq_146","layer":"story","lines":[5554,5652],"object":"e145","predicate":"follows","subject":"e146","type":"edge"}
+{"id":"title_146","layer":"narrator","lines":[5554,5554],"predicate":"section_title","subject":"e146","type":"edge","value":"The summons and an empty room"}
+{"aliases":["2.147"],"id":"e147","kind":"event","lines":[5655,5655],"name":"§2.147","type":"node"}
+{"id":"seq_147","layer":"story","lines":[5655,5700],"object":"e146","predicate":"follows","subject":"e147","type":"edge"}
+{"id":"title_147","layer":"narrator","lines":[5655,5655],"predicate":"section_title","subject":"e147","type":"edge","value":"A talking crow and a new brother"}
+{"aliases":["2.148"],"id":"e148","kind":"event","lines":[5703,5703],"name":"§2.148","type":"node"}
+{"id":"seq_148","layer":"story","lines":[5703,5774],"object":"e147","predicate":"follows","subject":"e148","type":"edge"}
+{"id":"title_148","layer":"narrator","lines":[5703,5703],"predicate":"section_title","subject":"e148","type":"edge","value":"Two destinations agreed"}
+{"aliases":["2.149"],"id":"e149","kind":"event","lines":[5777,5777],"name":"§2.149","type":"node"}
+{"id":"seq_149","layer":"story","lines":[5777,5860],"object":"e148","predicate":"follows","subject":"e149","type":"edge"}
+{"id":"title_149","layer":"narrator","lines":[5777,5777],"predicate":"section_title","subject":"e149","type":"edge","value":"Rest today, another examination in the morning"}
+{"aliases":["2.150"],"id":"e150","kind":"event","lines":[5863,5863],"name":"§2.150","type":"node"}
+{"id":"seq_150","layer":"story","lines":[5863,5913],"object":"e149","predicate":"follows","subject":"e150","type":"edge"}
+{"id":"title_150","layer":"narrator","lines":[5863,5863],"predicate":"section_title","subject":"e150","type":"edge","value":"The second carry"}
+{"aliases":["2.151"],"id":"e151","kind":"event","lines":[5916,5916],"name":"§2.151","type":"node"}
+{"id":"seq_151","layer":"story","lines":[5916,5993],"object":"e150","predicate":"follows","subject":"e151","type":"edge"}
+{"id":"title_151","layer":"narrator","lines":[5916,5916],"predicate":"section_title","subject":"e151","type":"edge","value":"A folded futon and an audience for the joke"}
+{"aliases":["2.152"],"id":"e152","kind":"event","lines":[5996,5996],"name":"§2.152","type":"node"}
+{"id":"seq_152","layer":"story","lines":[5996,6037],"object":"e151","predicate":"follows","subject":"e152","type":"edge"}
+{"id":"title_152","layer":"narrator","lines":[5996,5996],"predicate":"section_title","subject":"e152","type":"edge","value":"A little walk until tomorrow"}
+{"aliases":["2.153"],"id":"e153","kind":"event","lines":[6040,6040],"name":"§2.153","type":"node"}
+{"id":"seq_153","layer":"story","lines":[6040,6095],"object":"e152","predicate":"follows","subject":"e153","type":"edge"}
+{"id":"title_153","layer":"narrator","lines":[6040,6040],"predicate":"section_title","subject":"e153","type":"edge","value":"Allowing for getting lost"}
+{"aliases":["2.154"],"id":"e154","kind":"event","lines":[6098,6098],"name":"§2.154","type":"node"}
+{"id":"seq_154","layer":"story","lines":[6098,6139],"object":"e153","predicate":"follows","subject":"e154","type":"edge"}
+{"id":"title_154","layer":"narrator","lines":[6098,6098],"predicate":"section_title","subject":"e154","type":"edge","value":"A challenge in broad daylight"}
+{"aliases":["2.155"],"id":"e155","kind":"event","lines":[6142,6142],"name":"§2.155","type":"node"}
+{"id":"seq_155","layer":"story","lines":[6142,6194],"object":"e154","predicate":"follows","subject":"e155","type":"edge"}
+{"id":"title_155","layer":"narrator","lines":[6142,6142],"predicate":"section_title","subject":"e155","type":"edge","value":"A correct answer"}
+{"aliases":["2.156"],"id":"e156","kind":"event","lines":[6197,6197],"name":"§2.156","type":"node"}
+{"id":"seq_156","layer":"story","lines":[6197,6245],"object":"e155","predicate":"follows","subject":"e156","type":"edge"}
+{"id":"title_156","layer":"narrator","lines":[6197,6197],"predicate":"section_title","subject":"e156","type":"edge","value":"The escort"}
+{"aliases":["2.157"],"id":"e157","kind":"event","lines":[6248,6248],"name":"§2.157","type":"node"}
+{"id":"seq_157","layer":"story","lines":[6248,6304],"object":"e156","predicate":"follows","subject":"e157","type":"edge"}
+{"id":"title_157","layer":"narrator","lines":[6248,6248],"predicate":"section_title","subject":"e157","type":"edge","value":"Three approaches to one pine"}
+{"aliases":["2.158"],"id":"e158","kind":"event","lines":[6307,6307],"name":"§2.158","type":"node"}
+{"id":"seq_158","layer":"story","lines":[6307,6352],"object":"e157","predicate":"follows","subject":"e158","type":"edge"}
+{"id":"title_158","layer":"narrator","lines":[6307,6307],"predicate":"section_title","subject":"e158","type":"edge","value":"One man’s straight line"}
+{"aliases":["2.159"],"id":"e159","kind":"event","lines":[6355,6355],"name":"§2.159","type":"node"}
+{"id":"seq_159","layer":"story","lines":[6355,6413],"object":"e158","predicate":"follows","subject":"e159","type":"edge"}
+{"id":"title_159","layer":"narrator","lines":[6355,6355],"predicate":"section_title","subject":"e159","type":"edge","value":"Following the bird"}
+{"aliases":["2.160"],"id":"e160","kind":"event","lines":[6416,6416],"name":"§2.160","type":"node"}
+{"id":"seq_160","layer":"story","lines":[6416,6470],"object":"e159","predicate":"follows","subject":"e160","type":"edge"}
+{"id":"title_160","layer":"narrator","lines":[6416,6416],"predicate":"section_title","subject":"e160","type":"edge","value":"Back for lunch"}
+{"aliases":["2.161"],"id":"e161","kind":"event","lines":[6473,6473],"name":"§2.161","type":"node"}
+{"id":"seq_161","layer":"story","lines":[6473,6521],"object":"e160","predicate":"follows","subject":"e161","type":"edge"}
+{"id":"title_161","layer":"narrator","lines":[6473,6473],"predicate":"section_title","subject":"e161","type":"edge","value":"Fish, rice and the first two rooms"}
+{"aliases":["2.162"],"id":"e162","kind":"event","lines":[6524,6524],"name":"§2.162","type":"node"}
+{"id":"seq_162","layer":"story","lines":[6524,6563],"object":"e161","predicate":"follows","subject":"e162","type":"edge"}
+{"id":"title_162","layer":"narrator","lines":[6524,6524],"predicate":"section_title","subject":"e162","type":"edge","value":"The wall becomes a seat"}
+{"aliases":["2.163"],"id":"e163","kind":"event","lines":[6566,6566],"name":"§2.163","type":"node"}
+{"id":"seq_163","layer":"story","lines":[6566,6615],"object":"e162","predicate":"follows","subject":"e163","type":"edge"}
+{"id":"title_163","layer":"narrator","lines":[6566,6566],"predicate":"section_title","subject":"e163","type":"edge","value":"A bucket and a turn to sleep"}
+{"aliases":["2.164"],"id":"e164","kind":"event","lines":[6618,6618],"name":"§2.164","type":"node"}
+{"id":"seq_164","layer":"story","lines":[6618,6679],"object":"e163","predicate":"follows","subject":"e164","type":"edge"}
+{"id":"title_164","layer":"narrator","lines":[6618,6618],"predicate":"section_title","subject":"e164","type":"edge","value":"The bigger ship and the bigger sheet"}
+{"lines":[5309,5309],"reason":"changed","target":"s07_048","type":"end"}
+{"id":"s08_049","layer":"narrator","lines":[5309,5309],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
+{"lines":[5309,5309],"reason":"changed","target":"s07_049","type":"end"}
+{"id":"s08_050","layer":"narrator","lines":[5309,5309],"predicate":"setting","subject":"scene","type":"edge","value":"Paused in Interactive Mode · Swordsmith Village · Second day after the attack, just after lunch · Muichiro and Kotetsu’s room"}
+{"lines":[5311,5313],"reason":"changed","target":"s07_050","type":"end"}
+{"extract":true,"id":"s08_051","layer":"narrator","lines":[5311,5313],"predicate":"handoff","subject":"scene","type":"edge"}
+{"lines":[5309,5313],"reason":"changed","target":"s07_051","type":"end"}
+{"id":"s08_052","layer":"narrator","lines":[5309,5313],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
+{"lines":[6618,6679],"reason":"changed","target":"s07_052","type":"end"}
+{"id":"s08_053","layer":"narrator","lines":[6618,6679],"object":"e164","predicate":"last_event","subject":"scene","type":"edge"}
+{"lines":[5309,5313],"reason":"changed","target":"s07_053","type":"end"}
+{"id":"s08_054","layer":"story","lines":[5309,5313],"object":"ds:swordsmith_village","predicate":"at","subject":"arie","type":"edge"}
+{"lines":[6683,6683],"reason":"changed","target":"s07_057","type":"end"}
+{"id":"s08_055","layer":"story","lines":[6683,6683],"predicate":"sword_commission","subject":"arie","type":"edge","value":"Free of charge, to be delivered to Muichiro’s house."}
+{"id":"s08_056","layer":"story","lines":[5703,5774],"object":"ds:muichiro","predicate":"accepted_invitation_from","subject":"arie","type":"edge"}
+{"id":"s08_057","layer":"story","lines":[6142,6194],"predicate":"identified_north","subject":"arie","type":"edge","value":"Used sunrise to point north correctly."}
+{"id":"s08_058","layer":"story","lines":[6355,6413],"object":"arie","predicate":"guided","subject":"ds:ginko","type":"edge"}
+{"id":"s08_059","layer":"story","lines":[6473,6679],"predicate":"model_boat","subject":"ds:muichiro","type":"edge","value":"A paper model with a cabin wall repurposed as a seat."}
