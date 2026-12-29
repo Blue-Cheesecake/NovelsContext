@@ -29,6 +29,10 @@ Edit research under each collection’s `Canon/` directory. Record what happened
 - [Base narration instructions](Shared/base_narration_instructions.md) cover language, player control, modes and repository lookup.
 - [White hanfu dress](Shared/Images/outfit_white_hanfu_dress.jpg) is a shared visual reference. A project can link it from its profile.
 
+## Story tools
+
+The optional [novel knowledge graph](Utilities/KnowledgeGraph/README.md) indexes evidence from Markdown by project, run and save. A [crossover](Utilities/KnowledgeGraph/README.md#share-canon-across-stories) can query several shared canon graphs and keep its own divergences and character knowledge. The [JSONL specification](Utilities/KnowledgeGraph/SPEC.md) and Python example cover the first import and each later save.
+
 ## Canon exports
 
 Keep each set of three Markdown files together for the links between volumes. These are snapshots of the research. Changes under `Canon/` do not update the exports automatically.

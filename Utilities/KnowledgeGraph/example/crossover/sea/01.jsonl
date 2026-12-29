@@ -1,0 +1,4 @@
+{"type":"save","v":1,"project":"Sea","run":"canon","save":1,"path":"Utilities/KnowledgeGraph/example/crossover/sea/source.md","lines":[1,1]}
+{"type":"node","id":"keeper","kind":"character","name":"Nila Venn","aliases":["Keeper"],"lines":[3,3]}
+{"type":"node","id":"pier","kind":"place","name":"Salt Pier","lines":[3,3]}
+{"type":"edge","id":"post","subject":"keeper","predicate":"at","object":"pier","layer":"canon","lines":[3,3]}

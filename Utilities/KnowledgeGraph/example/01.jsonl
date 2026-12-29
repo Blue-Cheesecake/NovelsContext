@@ -1,0 +1,9 @@
+{"type":"save","v":1,"project":"Lantern","run":"demo","save":1,"path":"Utilities/KnowledgeGraph/example/01.md","lines":[1,1]}
+{"type":"node","id":"mali","kind":"character","name":"Mali","aliases":["มะลิ"],"lines":[3,3]}
+{"type":"node","id":"kit","kind":"character","name":"Kit","lines":[3,3]}
+{"type":"node","id":"lantern","kind":"item","name":"Signal lantern","lines":[4,4]}
+{"type":"node","id":"pier","kind":"place","name":"Pier","lines":[4,4]}
+{"type":"node","id":"boathouse","kind":"place","name":"Boathouse","lines":[4,4]}
+{"type":"edge","id":"on_pier","subject":"lantern","predicate":"at","object":"pier","layer":"story","lines":[4,4]}
+{"type":"edge","id":"empty_guess","subject":"lantern","predicate":"fuel","value":"empty","layer":"pov","holder":"mali","stance":"suspects","basis":"Mali found a dry oil can.","lines":[5,5]}
+{"type":"edge","id":"midnight","subject":"kit","predicate":"scheduled_to_light","object":"lantern","layer":"canon","lines":[6,6]}

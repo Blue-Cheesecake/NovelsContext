@@ -1,0 +1,4 @@
+{"lines":[1,1],"path":"Utilities/KnowledgeGraph/example/crossover/sky/source.md","project":"Sky","run":"canon","save":1,"sha256":"00e09914b0d37099c17f8c5a1915f16363ff21e7dcea45397da9da660e4d5d84","type":"save","v":1}
+{"aliases":["Keeper"],"id":"keeper","kind":"character","lines":[3,3],"name":"Ivo Gale","path":"Utilities/KnowledgeGraph/example/crossover/sky/source.md","sha256":"0307c8368bd020c95320a56fa801cb84e40f8f2ddedf2c50f7db952dd9c508fb","type":"node"}
+{"id":"observatory","kind":"place","lines":[3,3],"name":"Glass Observatory","path":"Utilities/KnowledgeGraph/example/crossover/sky/source.md","sha256":"0307c8368bd020c95320a56fa801cb84e40f8f2ddedf2c50f7db952dd9c508fb","type":"node"}
+{"id":"post","layer":"canon","lines":[3,3],"object":"observatory","path":"Utilities/KnowledgeGraph/example/crossover/sky/source.md","predicate":"at","sha256":"0307c8368bd020c95320a56fa801cb84e40f8f2ddedf2c50f7db952dd9c508fb","subject":"keeper","type":"edge"}
