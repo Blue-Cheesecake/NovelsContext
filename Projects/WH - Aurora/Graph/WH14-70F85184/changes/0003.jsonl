@@ -1,0 +1,267 @@
+{"type":"save","v":1,"project":"WH - Aurora","run":"WH14-70F85184","save":3,"path":"Projects/WH - Aurora/Saves/Incremental/wh_aurora_save_point_03.md","lines":[9,15]}
+{"type":"node","id":"teddy","kind":"character","name":"Teddy Jin","aliases":["Teddy","P007"],"lines":[146,146]}
+{"type":"node","id":"chad","kind":"character","name":"Chad Jang","aliases":["Chad","P012"],"lines":[148,148]}
+{"type":"node","id":"gerard","kind":"character","name":"Gerard Jin","aliases":["Gerard","P004"],"lines":[149,149]}
+{"type":"node","id":"shirt","kind":"item","name":"Loaned uniform shirt","aliases":["uniform shirt"],"lines":[125,125]}
+{"type":"node","id":"bag","kind":"item","name":"Paper bag with the returned shirt","aliases":["paper bag"],"lines":[248,248]}
+{"type":"node","id":"cola","kind":"event","name":"Teddy’s cola incident","aliases":["D12"],"lines":[233,233]}
+{"type":"node","id":"e48","kind":"event","name":"E48 · Lunch first","lines":[39,39],"aliases":["E48"]}
+{"type":"node","id":"e49","kind":"event","name":"E49 · Four trays","lines":[41,41],"aliases":["E49"]}
+{"type":"node","id":"e50","kind":"event","name":"E50 · A walk instead of a nap","lines":[43,43],"aliases":["E50"]}
+{"type":"node","id":"e51","kind":"event","name":"E51 · Rehearsed objections","lines":[47,47],"aliases":["E51"]}
+{"type":"node","id":"e52","kind":"event","name":"E52 · Cola from above","lines":[49,49],"aliases":["E52"]}
+{"type":"node","id":"e53","kind":"event","name":"E53 · A voice from the corner","lines":[51,51],"aliases":["E53"]}
+{"type":"node","id":"e54","kind":"event","name":"E54 · A packet of tissues","lines":[53,53],"aliases":["E54"]}
+{"type":"node","id":"e55","kind":"event","name":"E55 · The wet puppy comparison","lines":[55,55],"aliases":["E55"]}
+{"type":"node","id":"e56","kind":"event","name":"E56 · The shirt loan","lines":[57,59],"aliases":["E56"]}
+{"type":"node","id":"e57","kind":"event","name":"E57 · Names and discretion","lines":[61,61],"aliases":["E57"]}
+{"type":"node","id":"e58","kind":"event","name":"E58 · An agreement before class","lines":[65,65],"aliases":["E58"]}
+{"type":"node","id":"e59","kind":"event","name":"E59 · The washroom","lines":[67,69],"aliases":["E59"]}
+{"type":"node","id":"e60","kind":"event","name":"E60 · Gray’s classroom account","lines":[73,73],"aliases":["E60"]}
+{"type":"node","id":"e61","kind":"event","name":"E61 · Watching Colton","lines":[75,75],"aliases":["E61"]}
+{"type":"node","id":"e62","kind":"event","name":"E62 · The bus ride","lines":[77,77],"aliases":["E62"]}
+{"type":"node","id":"e63","kind":"event","name":"E63 · Two shirts at home","lines":[81,81],"aliases":["E63"]}
+{"type":"node","id":"e64","kind":"event","name":"E64 · Early duty","lines":[87,87],"aliases":["E64"]}
+{"type":"node","id":"e65","kind":"event","name":"E65 · Eugene arrives","lines":[89,89],"aliases":["E65"]}
+{"type":"node","id":"e66","kind":"event","name":"E66 · Stories about Teddy","lines":[91,93],"aliases":["E66"]}
+{"type":"node","id":"e67","kind":"event","name":"E67 · A visitor at the door","lines":[95,97],"aliases":["E67"]}
+{"type":"node","id":"e68","kind":"event","name":"E68 · An introduction in Class 1-5","lines":[101,101],"aliases":["E68"]}
+{"type":"node","id":"e69","kind":"event","name":"E69 · The shirt returned","lines":[103,103],"aliases":["E69"]}
+{"type":"node","id":"e70","kind":"event","name":"E70 · A possible meaning for A.","lines":[105,105],"aliases":["E70"]}
+{"type":"node","id":"e71","kind":"event","name":"E71 · The straight-A joke","lines":[107,107],"aliases":["E71"]}
+{"type":"node","id":"e72","kind":"event","name":"E72 · A better look","lines":[109,109],"aliases":["E72"]}
+{"type":"node","id":"e73","kind":"event","name":"E73 · The cover story slips","lines":[111,111],"aliases":["E73"]}
+{"type":"node","id":"e74","kind":"event","name":"E74 · Gray’s unanswered question","lines":[113,113],"aliases":["E74"]}
+{"type":"node","id":"u16","kind":"thread","name":"Loaned uniform shirt","aliases":["U16"],"lines":[322,322]}
+{"type":"node","id":"u17","kind":"thread","name":"Tissues and handkerchief","aliases":["U17"],"lines":[323,323]}
+{"type":"node","id":"u18","kind":"thread","name":"Gray’s discretion request","aliases":["U18"],"lines":[324,324]}
+{"type":"node","id":"u19","kind":"thread","name":"Possible instigator","aliases":["U19"],"lines":[325,325]}
+{"type":"node","id":"u20","kind":"thread","name":"Cleaning duty","aliases":["U20"],"lines":[326,326]}
+{"type":"node","id":"u21","kind":"thread","name":"Meaning of A.","aliases":["U21"],"lines":[327,327]}
+{"type":"node","id":"u22","kind":"thread","name":"Before homeroom","aliases":["U22"],"lines":[328,328]}
+{"type":"node","id":"u23","kind":"thread","name":"Gray’s question","aliases":["U23"],"lines":[329,329]}
+{"type":"edge","id":"ev_e48_summary","subject":"e48","predicate":"summary","layer":"story","lines":[39,39],"value":"Aurora proposed lunch and Dong-hyeon shared only the running advice with Jin-u and Su-bin, leaving the request for instruction open."}
+{"type":"edge","id":"ev_e48_aurora","subject":"e48","predicate":"participant","layer":"story","lines":[39,39],"object":"aurora"}
+{"type":"edge","id":"ev_e48_s014","subject":"e48","predicate":"participant","layer":"story","lines":[39,39],"object":"s014"}
+{"type":"edge","id":"ev_e48_s010","subject":"e48","predicate":"participant","layer":"story","lines":[39,39],"object":"s010"}
+{"type":"edge","id":"ev_e48_s017","subject":"e48","predicate":"participant","layer":"story","lines":[39,39],"object":"s017"}
+{"type":"edge","id":"ev_e49_summary","subject":"e49","predicate":"summary","layer":"story","lines":[41,41],"value":"The four ate together by a window and Jin-u tried to talk Su-bin out of his orange."}
+{"type":"edge","id":"ev_e49_aurora","subject":"e49","predicate":"participant","layer":"story","lines":[41,41],"object":"aurora"}
+{"type":"edge","id":"ev_e49_s014","subject":"e49","predicate":"participant","layer":"story","lines":[41,41],"object":"s014"}
+{"type":"edge","id":"ev_e49_s010","subject":"e49","predicate":"participant","layer":"story","lines":[41,41],"object":"s010"}
+{"type":"edge","id":"ev_e49_s017","subject":"e49","predicate":"participant","layer":"story","lines":[41,41],"object":"s017"}
+{"type":"edge","id":"ev_e50_summary","subject":"e50","predicate":"summary","layer":"story","lines":[43,43],"value":"Aurora agreed to take a walk around school with Dong-hyeon."}
+{"type":"edge","id":"ev_e50_aurora","subject":"e50","predicate":"participant","layer":"story","lines":[43,43],"object":"aurora"}
+{"type":"edge","id":"ev_e50_s014","subject":"e50","predicate":"participant","layer":"story","lines":[43,43],"object":"s014"}
+{"type":"edge","id":"ev_e50_s010","subject":"e50","predicate":"participant","layer":"story","lines":[43,43],"object":"s010"}
+{"type":"edge","id":"ev_e51_summary","subject":"e51","predicate":"summary","layer":"story","lines":[47,47],"value":"On their walk Dong-hyeon admitted rehearsing in bed what he wished he could have said to the boy who held him."}
+{"type":"edge","id":"ev_e51_aurora","subject":"e51","predicate":"participant","layer":"story","lines":[47,47],"object":"aurora"}
+{"type":"edge","id":"ev_e51_s014","subject":"e51","predicate":"participant","layer":"story","lines":[47,47],"object":"s014"}
+{"type":"edge","id":"ev_e52_summary","subject":"e52","predicate":"summary","layer":"story","lines":[49,49],"value":"Aurora and Dong-hyeon witnessed Teddy pour cola on Gray and taunt him about defeating Colton."}
+{"type":"edge","id":"ev_e52_teddy","subject":"e52","predicate":"participant","layer":"story","lines":[49,49],"object":"teddy"}
+{"type":"edge","id":"ev_e52_gray","subject":"e52","predicate":"participant","layer":"story","lines":[49,49],"object":"gray"}
+{"type":"edge","id":"ev_e52_aurora","subject":"e52","predicate":"participant","layer":"story","lines":[49,49],"object":"aurora"}
+{"type":"edge","id":"ev_e52_s014","subject":"e52","predicate":"participant","layer":"story","lines":[49,49],"object":"s014"}
+{"type":"edge","id":"ev_e53_summary","subject":"e53","predicate":"summary","layer":"story","lines":[51,51],"value":"Teddy shut the window, Aurora checked on Gray and Gray asked for tissues."}
+{"type":"edge","id":"ev_e53_teddy","subject":"e53","predicate":"participant","layer":"story","lines":[51,51],"object":"teddy"}
+{"type":"edge","id":"ev_e53_gray","subject":"e53","predicate":"participant","layer":"story","lines":[51,51],"object":"gray"}
+{"type":"edge","id":"ev_e53_aurora","subject":"e53","predicate":"participant","layer":"story","lines":[51,51],"object":"aurora"}
+{"type":"edge","id":"ev_e53_s014","subject":"e53","predicate":"participant","layer":"story","lines":[51,51],"object":"s014"}
+{"type":"edge","id":"ev_e54_summary","subject":"e54","predicate":"summary","layer":"story","lines":[53,53],"value":"Aurora passed along Dong-hyeon’s tissues and Gray used two sheets to wipe his eyes and forehead."}
+{"type":"edge","id":"ev_e54_s014","subject":"e54","predicate":"participant","layer":"story","lines":[53,53],"object":"s014"}
+{"type":"edge","id":"ev_e54_aurora","subject":"e54","predicate":"participant","layer":"story","lines":[53,53],"object":"aurora"}
+{"type":"edge","id":"ev_e54_gray","subject":"e54","predicate":"participant","layer":"story","lines":[53,53],"object":"gray"}
+{"type":"edge","id":"ev_e55_summary","subject":"e55","predicate":"summary","layer":"story","lines":[55,55],"value":"Aurora teased Gray about resembling a wet puppy and began removing his uniform shirt to offer it to him."}
+{"type":"edge","id":"ev_e55_aurora","subject":"e55","predicate":"participant","layer":"story","lines":[55,55],"object":"aurora"}
+{"type":"edge","id":"ev_e55_gray","subject":"e55","predicate":"participant","layer":"story","lines":[55,55],"object":"gray"}
+{"type":"edge","id":"ev_e55_s014","subject":"e55","predicate":"participant","layer":"story","lines":[55,55],"object":"s014"}
+{"type":"edge","id":"ev_e56_summary","subject":"e56","predicate":"summary","layer":"story","lines":[57,59],"value":"Gray caught Aurora’s shirt and promised to wash and return it while Aurora and Dong-hyeon discussed spare clothing."}
+{"type":"edge","id":"ev_e56_aurora","subject":"e56","predicate":"participant","layer":"story","lines":[57,59],"object":"aurora"}
+{"type":"edge","id":"ev_e56_gray","subject":"e56","predicate":"participant","layer":"story","lines":[57,59],"object":"gray"}
+{"type":"edge","id":"ev_e56_s014","subject":"e56","predicate":"participant","layer":"story","lines":[57,59],"object":"s014"}
+{"type":"edge","id":"ev_e57_summary","subject":"e57","predicate":"summary","layer":"story","lines":[61,61],"value":"After the three introduced themselves, Gray asked Aurora to keep the incident private and suggested telling the teacher he had spilled the cola himself."}
+{"type":"edge","id":"ev_e57_gray","subject":"e57","predicate":"participant","layer":"story","lines":[61,61],"object":"gray"}
+{"type":"edge","id":"ev_e57_aurora","subject":"e57","predicate":"participant","layer":"story","lines":[61,61],"object":"aurora"}
+{"type":"edge","id":"ev_e57_s014","subject":"e57","predicate":"participant","layer":"story","lines":[61,61],"object":"s014"}
+{"type":"edge","id":"ev_e58_summary","subject":"e58","predicate":"summary","layer":"story","lines":[65,65],"value":"Aurora agreed to Gray’s request for discretion and left with Dong-hyeon as class approached."}
+{"type":"edge","id":"ev_e58_aurora","subject":"e58","predicate":"participant","layer":"story","lines":[65,65],"object":"aurora"}
+{"type":"edge","id":"ev_e58_gray","subject":"e58","predicate":"participant","layer":"story","lines":[65,65],"object":"gray"}
+{"type":"edge","id":"ev_e58_s014","subject":"e58","predicate":"participant","layer":"story","lines":[65,65],"object":"s014"}
+{"type":"edge","id":"ev_e59_summary","subject":"e59","predicate":"summary","layer":"story","lines":[67,69],"value":"Gray washed off the cola, put on Aurora’s shirt and questioned the motive for the attack."}
+{"type":"edge","id":"ev_e59_gray","subject":"e59","predicate":"participant","layer":"story","lines":[67,69],"object":"gray"}
+{"type":"edge","id":"ev_e60_summary","subject":"e60","predicate":"summary","layer":"story","lines":[73,73],"value":"Gray told the teacher he had spilled cola on himself, and Eugene offered him a handkerchief and shared his notes."}
+{"type":"edge","id":"ev_e60_gray","subject":"e60","predicate":"participant","layer":"story","lines":[73,73],"object":"gray"}
+{"type":"edge","id":"ev_e60_eugene","subject":"e60","predicate":"participant","layer":"story","lines":[73,73],"object":"eugene"}
+{"type":"edge","id":"ev_e61_summary","subject":"e61","predicate":"summary","layer":"story","lines":[75,75],"value":"Gray watched Colton talking to friends but found no clear indication of whether Colton knew about the incident."}
+{"type":"edge","id":"ev_e61_gray","subject":"e61","predicate":"participant","layer":"story","lines":[75,75],"object":"gray"}
+{"type":"edge","id":"ev_e61_colton","subject":"e61","predicate":"participant","layer":"story","lines":[75,75],"object":"colton"}
+{"type":"edge","id":"ev_e62_summary","subject":"e62","predicate":"summary","layer":"story","lines":[77,77],"value":"Gray considered the risks of retaliation on the bus and returned to his schoolwork without deciding to attack anyone."}
+{"type":"edge","id":"ev_e62_gray","subject":"e62","predicate":"participant","layer":"story","lines":[77,77],"object":"gray"}
+{"type":"edge","id":"ev_e63_summary","subject":"e63","predicate":"summary","layer":"story","lines":[81,81],"value":"Gray checked the borrowed shirt, found a long white hair, hung it separately and studied until late."}
+{"type":"edge","id":"ev_e63_gray","subject":"e63","predicate":"participant","layer":"story","lines":[81,81],"object":"gray"}
+{"type":"edge","id":"ev_e64_summary","subject":"e64","predicate":"summary","layer":"story","lines":[87,87],"value":"Gray arrived at 06:45 with Aurora’s clean folded shirt and completed the shared classroom duty alone."}
+{"type":"edge","id":"ev_e64_gray","subject":"e64","predicate":"participant","layer":"story","lines":[87,87],"object":"gray"}
+{"type":"edge","id":"ev_e65_summary","subject":"e65","predicate":"summary","layer":"story","lines":[89,89],"value":"Eugene apologized for missing the cleaning and Gray asked what he knew about Teddy Jin."}
+{"type":"edge","id":"ev_e65_eugene","subject":"e65","predicate":"participant","layer":"story","lines":[89,89],"object":"eugene"}
+{"type":"edge","id":"ev_e65_gray","subject":"e65","predicate":"participant","layer":"story","lines":[89,89],"object":"gray"}
+{"type":"edge","id":"ev_e66_summary","subject":"e66","predicate":"summary","layer":"story","lines":[91,93],"value":"Eugene relayed unverified stories about Teddy and identified Chad as a companion while Gray avoided disclosing the incident."}
+{"type":"edge","id":"ev_e66_gray","subject":"e66","predicate":"participant","layer":"story","lines":[91,93],"object":"gray"}
+{"type":"edge","id":"ev_e66_eugene","subject":"e66","predicate":"participant","layer":"story","lines":[91,93],"object":"eugene"}
+{"type":"edge","id":"ev_e67_summary","subject":"e67","predicate":"summary","layer":"story","lines":[95,97],"value":"After the boys studied together, Aurora appeared at the door and Gray retrieved the paper bag."}
+{"type":"edge","id":"ev_e67_gray","subject":"e67","predicate":"participant","layer":"story","lines":[95,97],"object":"gray"}
+{"type":"edge","id":"ev_e67_eugene","subject":"e67","predicate":"participant","layer":"story","lines":[95,97],"object":"eugene"}
+{"type":"edge","id":"ev_e67_aurora","subject":"e67","predicate":"participant","layer":"story","lines":[95,97],"object":"aurora"}
+{"type":"edge","id":"ev_e68_summary","subject":"e68","predicate":"summary","layer":"story","lines":[101,101],"value":"Gray offered the bag to Aurora and introduced Eugene, who asked whether Aurora was in their year."}
+{"type":"edge","id":"ev_e68_aurora","subject":"e68","predicate":"participant","layer":"story","lines":[101,101],"object":"aurora"}
+{"type":"edge","id":"ev_e68_gray","subject":"e68","predicate":"participant","layer":"story","lines":[101,101],"object":"gray"}
+{"type":"edge","id":"ev_e68_eugene","subject":"e68","predicate":"participant","layer":"story","lines":[101,101],"object":"eugene"}
+{"type":"edge","id":"ev_e69_summary","subject":"e69","predicate":"summary","layer":"story","lines":[103,103],"value":"Aurora accepted the bag and introduced himself to Eugene, and both boys admitted they had initially taken Aurora for a girl."}
+{"type":"edge","id":"ev_e69_aurora","subject":"e69","predicate":"participant","layer":"story","lines":[103,103],"object":"aurora"}
+{"type":"edge","id":"ev_e69_gray","subject":"e69","predicate":"participant","layer":"story","lines":[103,103],"object":"gray"}
+{"type":"edge","id":"ev_e69_eugene","subject":"e69","predicate":"participant","layer":"story","lines":[103,103],"object":"eugene"}
+{"type":"edge","id":"ev_e70_summary","subject":"e70","predicate":"summary","layer":"story","lines":[105,105],"value":"Aurora guessed that his middle initial might mean Alpha, and Gray suggested another possibility."}
+{"type":"edge","id":"ev_e70_aurora","subject":"e70","predicate":"participant","layer":"story","lines":[105,105],"object":"aurora"}
+{"type":"edge","id":"ev_e70_eugene","subject":"e70","predicate":"participant","layer":"story","lines":[105,105],"object":"eugene"}
+{"type":"edge","id":"ev_e70_gray","subject":"e70","predicate":"participant","layer":"story","lines":[105,105],"object":"gray"}
+{"type":"edge","id":"ev_e71_summary","subject":"e71","predicate":"summary","layer":"story","lines":[107,107],"value":"Aurora said his siblings shared the same middle initial, prompting Eugene’s joke and Gray’s question about the early visit."}
+{"type":"edge","id":"ev_e71_aurora","subject":"e71","predicate":"participant","layer":"story","lines":[107,107],"object":"aurora"}
+{"type":"edge","id":"ev_e71_eugene","subject":"e71","predicate":"participant","layer":"story","lines":[107,107],"object":"eugene"}
+{"type":"edge","id":"ev_e71_gray","subject":"e71","predicate":"participant","layer":"story","lines":[107,107],"object":"gray"}
+{"type":"edge","id":"ev_e72_summary","subject":"e72","predicate":"summary","layer":"story","lines":[109,109],"value":"Aurora said he also wanted a better look at Gray’s face and Eugene realized who had lent Gray the shirt."}
+{"type":"edge","id":"ev_e72_aurora","subject":"e72","predicate":"participant","layer":"story","lines":[109,109],"object":"aurora"}
+{"type":"edge","id":"ev_e72_gray","subject":"e72","predicate":"participant","layer":"story","lines":[109,109],"object":"gray"}
+{"type":"edge","id":"ev_e72_eugene","subject":"e72","predicate":"participant","layer":"story","lines":[109,109],"object":"eugene"}
+{"type":"edge","id":"ev_e73_summary","subject":"e73","predicate":"summary","layer":"story","lines":[111,111],"value":"Aurora’s question revealed another person’s involvement to Eugene, who raised Teddy’s name without receiving express confirmation."}
+{"type":"edge","id":"ev_e73_aurora","subject":"e73","predicate":"participant","layer":"story","lines":[111,111],"object":"aurora"}
+{"type":"edge","id":"ev_e73_gray","subject":"e73","predicate":"participant","layer":"story","lines":[111,111],"object":"gray"}
+{"type":"edge","id":"ev_e73_eugene","subject":"e73","predicate":"participant","layer":"story","lines":[111,111],"object":"eugene"}
+{"type":"edge","id":"ev_e74_summary","subject":"e74","predicate":"summary","layer":"story","lines":[113,113],"value":"Aurora favored hitting back against open hostility, and Gray asked how often Aurora gets into fights."}
+{"type":"edge","id":"ev_e74_aurora","subject":"e74","predicate":"participant","layer":"story","lines":[113,113],"object":"aurora"}
+{"type":"edge","id":"ev_e74_gray","subject":"e74","predicate":"participant","layer":"story","lines":[113,113],"object":"gray"}
+{"type":"edge","id":"ev_e74_eugene","subject":"e74","predicate":"participant","layer":"story","lines":[113,113],"object":"eugene"}
+{"type":"edge","id":"order_48","subject":"e48","predicate":"follows","layer":"narrator","object":"e47","lines":[39,39]}
+{"type":"edge","id":"order_49","subject":"e49","predicate":"follows","layer":"narrator","object":"e48","lines":[41,41]}
+{"type":"edge","id":"order_50","subject":"e50","predicate":"follows","layer":"narrator","object":"e49","lines":[43,43]}
+{"type":"edge","id":"order_51","subject":"e51","predicate":"follows","layer":"narrator","object":"e50","lines":[47,47]}
+{"type":"edge","id":"order_52","subject":"e52","predicate":"follows","layer":"narrator","object":"e51","lines":[49,49]}
+{"type":"edge","id":"order_53","subject":"e53","predicate":"follows","layer":"narrator","object":"e52","lines":[51,51]}
+{"type":"edge","id":"order_54","subject":"e54","predicate":"follows","layer":"narrator","object":"e53","lines":[53,53]}
+{"type":"edge","id":"order_55","subject":"e55","predicate":"follows","layer":"narrator","object":"e54","lines":[55,55]}
+{"type":"edge","id":"order_56","subject":"e56","predicate":"follows","layer":"narrator","object":"e55","lines":[57,57]}
+{"type":"edge","id":"order_57","subject":"e57","predicate":"follows","layer":"narrator","object":"e56","lines":[61,61]}
+{"type":"edge","id":"order_58","subject":"e58","predicate":"follows","layer":"narrator","object":"e57","lines":[65,65]}
+{"type":"edge","id":"order_59","subject":"e59","predicate":"follows","layer":"narrator","object":"e58","lines":[67,67]}
+{"type":"edge","id":"order_60","subject":"e60","predicate":"follows","layer":"narrator","object":"e59","lines":[73,73]}
+{"type":"edge","id":"order_61","subject":"e61","predicate":"follows","layer":"narrator","object":"e60","lines":[75,75]}
+{"type":"edge","id":"order_62","subject":"e62","predicate":"follows","layer":"narrator","object":"e61","lines":[77,77]}
+{"type":"edge","id":"order_63","subject":"e63","predicate":"follows","layer":"narrator","object":"e62","lines":[81,81]}
+{"type":"edge","id":"order_64","subject":"e64","predicate":"follows","layer":"narrator","object":"e63","lines":[87,87]}
+{"type":"edge","id":"order_65","subject":"e65","predicate":"follows","layer":"narrator","object":"e64","lines":[89,89]}
+{"type":"edge","id":"order_66","subject":"e66","predicate":"follows","layer":"narrator","object":"e65","lines":[91,91]}
+{"type":"edge","id":"order_67","subject":"e67","predicate":"follows","layer":"narrator","object":"e66","lines":[95,95]}
+{"type":"edge","id":"order_68","subject":"e68","predicate":"follows","layer":"narrator","object":"e67","lines":[101,101]}
+{"type":"edge","id":"order_69","subject":"e69","predicate":"follows","layer":"narrator","object":"e68","lines":[103,103]}
+{"type":"edge","id":"order_70","subject":"e70","predicate":"follows","layer":"narrator","object":"e69","lines":[105,105]}
+{"type":"edge","id":"order_71","subject":"e71","predicate":"follows","layer":"narrator","object":"e70","lines":[107,107]}
+{"type":"edge","id":"order_72","subject":"e72","predicate":"follows","layer":"narrator","object":"e71","lines":[109,109]}
+{"type":"edge","id":"order_73","subject":"e73","predicate":"follows","layer":"narrator","object":"e72","lines":[111,111]}
+{"type":"edge","id":"order_74","subject":"e74","predicate":"follows","layer":"narrator","object":"e73","lines":[113,113]}
+{"type":"end","target":"pov_dong_pending","reason":"changed","lines":[39,39]}
+{"type":"edge","id":"pov_dong_defer","subject":"aurora","predicate":"training_response","value":"Aurora suggested lunch first and agreed to a walk. He made no commitment to teach.","layer":"pov","holder":"s014","stance":"knows","basis":"Dong-hyeon heard both replies directly.","lines":[39,43]}
+{"type":"edge","id":"pov_jin_run","subject":"aurora","predicate":"running_advice","value":"Dong-hyeon said Aurora told him to run faster.","layer":"pov","holder":"s010","stance":"knows","basis":"Dong-hyeon repeated that part at the door and Jin-u compared it with his own advice.","lines":[39,39]}
+{"type":"edge","id":"pov_subin_run","subject":"aurora","predicate":"running_advice","value":"The group joked about Aurora telling Dong-hyeon to run faster.","layer":"pov","holder":"s017","stance":"knows","basis":"Su-bin was at the door during the imitation and teasing.","lines":[39,39]}
+{"type":"edge","id":"pov_aurora_rehearsal","subject":"s014","predicate":"rehearsal_report","value":"Dong-hyeon said he rehearsed an objection in bed and wished he could say it in person.","layer":"pov","holder":"aurora","stance":"knows","basis":"He told Aurora on their walk after they left the other two.","lines":[47,47]}
+{"type":"end","target":"pov_aurora_gray_hearsay","reason":"changed","lines":[61,61]}
+{"type":"edge","id":"pov_aurora_gray_face","subject":"gray","predicate":"recognition","value":"The student at the corner is Gray Yeon of Class 1-5.","layer":"pov","holder":"aurora","stance":"knows","basis":"Gray introduced himself directly.","lines":[61,61]}
+{"type":"edge","id":"pov_dong_gray_face","subject":"gray","predicate":"recognition","value":"The boy he had tentatively identified was Gray Yeon.","layer":"pov","holder":"s014","stance":"knows","basis":"Gray introduced himself at the corner.","lines":[61,61]}
+{"type":"edge","id":"pov_gray_identity","subject":"aurora","predicate":"identity","value":"Aurora A. Fiora is in the neighboring Class 1-4.","layer":"pov","holder":"gray","stance":"knows","basis":"Gray heard Dong-hyeon call him Aurora and then asked his class.","lines":[61,61]}
+{"type":"edge","id":"pov_gray_discretion","subject":"aurora","predicate":"discretion","value":"Aurora agreed to keep the circumstances of the spill between them.","layer":"pov","holder":"gray","stance":"knows","basis":"Gray asked and heard Aurora’s reply before the two boys left.","lines":[61,65]}
+{"type":"edge","id":"pov_dong_discretion","subject":"gray","predicate":"discretion","value":"Gray asked for discretion and proposed saying he spilled the Coke himself.","layer":"pov","holder":"s014","stance":"knows","basis":"Dong-hyeon witnessed the incident and objected to the explanation.","lines":[164,164]}
+{"type":"edge","id":"pov_gray_teddy","subject":"teddy","predicate":"recognition","value":"Gray can name the blond student at the window as Teddy Jin from 1-1.","layer":"pov","holder":"gray","stance":"knows","basis":"He recalled the name before speaking to Eugene. How he obtained it remains unstated.","lines":[87,91]}
+{"type":"edge","id":"pov_gray_backpack","subject":"teddy","predicate":"backpack_report","value":"Eugene described a rumor about a backpack inspection, an assault on a teacher and a suspension.","layer":"pov","holder":"gray","stance":"knows","basis":"Eugene expressly qualified the story when Gray asked about his sources.","lines":[91,91]}
+{"type":"edge","id":"pov_gray_chad","subject":"chad","predicate":"association_report","value":"Eugene described Chad Jang as Teddy’s frequent companion from Seongil Middle.","layer":"pov","holder":"gray","stance":"knows","basis":"Eugene told Gray before Aurora arrived.","lines":[91,91]}
+{"type":"edge","id":"pov_eugene_identity","subject":"aurora","predicate":"identity","value":"Aurora A. Fiora is a boy in the same year. Eugene initially wondered if the visitor was a girl.","layer":"pov","holder":"eugene","stance":"knows","basis":"He saw the uniform, heard the introduction and explained his first impression.","lines":[101,103]}
+{"type":"edge","id":"pov_aurora_impressions","subject":"e69","predicate":"first_impressions","value":"Eugene and Gray both said they initially thought he was a girl.","layer":"pov","holder":"aurora","stance":"knows","basis":"Eugene blurted it out and Gray admitted the same impression.","lines":[103,103]}
+{"type":"edge","id":"pov_gray_initial","subject":"aurora","predicate":"family_report","value":"Aurora said his siblings also use A. and guessed it might stand for Alpha.","layer":"pov","holder":"gray","stance":"knows","basis":"He heard both answers and suggested another possibility himself.","lines":[105,107]}
+{"type":"edge","id":"pov_eugene_initial","subject":"aurora","predicate":"family_report","value":"Aurora said his siblings share the initial A. and offered Alpha as a guess.","layer":"pov","holder":"eugene","stance":"knows","basis":"Eugene asked about his name and made the straight-A family joke.","lines":[105,107]}
+{"type":"edge","id":"pov_eugene_shirt","subject":"shirt","predicate":"lender","value":"Aurora lent Gray the shirt he wore after lunch.","layer":"pov","holder":"eugene","stance":"knows","basis":"Eugene recognized the change when Aurora explained his visit.","lines":[109,109]}
+{"type":"edge","id":"pov_eugene_spill","subject":"gray","predicate":"spill","value":"Someone else caused the spill.","layer":"pov","holder":"eugene","stance":"knows","basis":"Aurora asked about getting back at the person responsible within Eugene’s hearing.","lines":[111,111]}
+{"type":"edge","id":"pov_eugene_teddy","subject":"teddy","predicate":"spill","value":"Teddy was responsible for what happened to Gray.","layer":"pov","holder":"eugene","stance":"suspects","basis":"He connected Aurora’s remark to Gray’s earlier questions and named Teddy as a question. Gray gave no explicit confirmation.","lines":[111,111]}
+{"type":"edge","id":"pov_aurora_teddy","subject":"teddy","predicate":"identification_report","value":"Eugene raised Teddy Jin’s name as a question about the incident.","layer":"pov","holder":"aurora","stance":"knows","basis":"He heard Eugene ask at the desks. The name was not supplied at the window.","lines":[111,111]}
+{"type":"edge","id":"pov_gray_director","subject":"teddy","predicate":"instigator","value":"Someone else may have put the boy up to it.","layer":"pov","holder":"gray","stance":"suspects","basis":"Gray raised the possibility and left it uncertain when Eugene asked.","lines":[113,113]}
+{"type":"edge","id":"pov_gray_fights","subject":"aurora","predicate":"fighting_impression","value":"Aurora sounds confident about hitting back. Whether he could win remains open.","layer":"pov","holder":"gray","stance":"believes","basis":"Gray heard the hypothetical answer and privately noticed what Aurora left out.","lines":[113,113]}
+{"type":"edge","id":"pov_gray_history","subject":"aurora","predicate":"fighting_history","value":"How often Aurora fights, his training and any particular past incidents.","layer":"pov","holder":"gray","stance":"unaware","basis":"Gray heard a view on retaliation. No personal record was disclosed to him.","lines":[162,162]}
+{"type":"edge","id":"pov_eugene_history","subject":"aurora","predicate":"fighting_history","value":"Aurora’s fighting experience.","layer":"pov","holder":"eugene","stance":"unaware","basis":"Eugene heard Aurora’s opinion at the desks without a disclosure about his past.","lines":[176,176]}
+{"type":"edge","id":"pool_hall","subject":"scene","predicate":"original_context","layer":"canon","value":"C012. Jimmy catches Alex without Ben at the pool hall. Independent of the classroom handoff.","path":"WeakHero/Canon/story/c001_060.md","lines":[77,81]}
+{"type":"edge","id":"original_timing","subject":"cola","predicate":"timing","layer":"canon","value":"The original sequence places the incident on a morning trash errand.","lines":[233,233]}
+{"type":"edge","id":"actual_timing","subject":"cola","predicate":"timing","layer":"story","value":"Near the Tuesday 13:30 bell, with Aurora and Dong-hyeon at the corner.","lines":[233,233]}
+{"type":"edge","id":"local_change","subject":"e52","predicate":"diverges_from","layer":"story","object":"cola","lines":[233,233]}
+{"type":"edge","id":"gray_class","subject":"gray","predicate":"member_of","layer":"story","object":"class15","lines":[141,141]}
+{"type":"edge","id":"gray_location","subject":"gray","predicate":"at","layer":"story","object":"class15","lines":[249,249]}
+{"type":"edge","id":"eugene_class","subject":"eugene","predicate":"member_of","layer":"story","object":"class15","lines":[142,142]}
+{"type":"edge","id":"eugene_location","subject":"eugene","predicate":"at","layer":"story","object":"class15","lines":[250,250]}
+{"type":"edge","id":"gray_arrival","subject":"gray","predicate":"arrived_at_school","layer":"story","value":"06:45 on the next school morning. Aurora appeared at the classroom door later.","lines":[87,95]}
+{"type":"edge","id":"visit","subject":"aurora","predicate":"visiting","layer":"story","object":"class15","lines":[123,123]}
+{"type":"edge","id":"after_lunch","subject":"aurora","predicate":"attendance_limit","layer":"narrator","value":"No account of Tuesday afternoon classes or the next homeroom roll call.","lines":[123,123]}
+{"type":"edge","id":"clothes","subject":"aurora","predicate":"outfit","layer":"story","value":"Usual male school uniform, separate from the shirt that Gray returned.","lines":[248,248]}
+{"type":"edge","id":"first_meeting","subject":"aurora","predicate":"met","layer":"story","object":"gray","lines":[191,191]}
+{"type":"edge","id":"new_acquaintance","subject":"aurora","predicate":"met","layer":"story","object":"eugene","lines":[192,192]}
+{"type":"edge","id":"dongs_meeting","subject":"s014","predicate":"met","layer":"story","object":"gray","lines":[193,193]}
+{"type":"edge","id":"helped_classmate","subject":"eugene","predicate":"offered_help_to","layer":"story","object":"gray","lines":[194,194]}
+{"type":"edge","id":"assault","subject":"teddy","predicate":"taunted","layer":"story","object":"gray","lines":[195,195]}
+{"type":"edge","id":"discretion","subject":"aurora","predicate":"agreed_to_discretion_for","layer":"story","object":"gray","lines":[127,127]}
+{"type":"edge","id":"disclosure","subject":"e73","predicate":"consequence","layer":"story","value":"Eugene learned that someone else caused the spill and supplied Teddy’s name himself.","lines":[236,236]}
+{"type":"edge","id":"shirt_return","subject":"shirt","predicate":"loan_status","layer":"story","value":"Returned at E69. The visit to 1-4 is no longer needed.","lines":[322,322]}
+{"type":"edge","id":"tissue_help","subject":"s014","predicate":"provided_tissues_for","layer":"story","object":"gray","lines":[125,125]}
+{"type":"edge","id":"loan_subject","subject":"e56","predicate":"loaned_item","layer":"story","object":"shirt","lines":[125,125]}
+{"type":"edge","id":"loan_recipient","subject":"e56","predicate":"recipient","layer":"story","object":"gray","lines":[125,125]}
+{"type":"edge","id":"return_item","subject":"e69","predicate":"returned_item","layer":"story","object":"shirt","lines":[125,125]}
+{"type":"edge","id":"return_recipient","subject":"e69","predicate":"recipient","layer":"story","object":"aurora","lines":[125,125]}
+{"type":"edge","id":"bag_custody","subject":"aurora","predicate":"carries","layer":"story","object":"bag","lines":[248,248]}
+{"type":"edge","id":"bag_contents","subject":"bag","predicate":"contains","layer":"story","object":"shirt","lines":[248,248]}
+{"type":"edge","id":"shirt_custody","subject":"shirt","predicate":"held_by","layer":"story","object":"aurora","lines":[322,322]}
+{"type":"edge","id":"shirt_status","subject":"shirt","predicate":"condition","layer":"story","value":"Washed, folded and returned. Distinct from the shirt Aurora is wearing.","lines":[125,125]}
+{"type":"edge","id":"a_initial","subject":"aurora","predicate":"middle_initial_meaning","layer":"narrator","value":"Unresolved. Alpha was a guess.","lines":[128,128]}
+{"type":"edge","id":"date_limit","subject":"scene","predicate":"date_basis","layer":"narrator","value":"March 10 is estimated from the next school morning. Keep “yesterday” as spoken. 06:45 belongs to Gray alone.","lines":[209,211]}
+{"type":"end","target":"at_front","reason":"changed","lines":[143,143]}
+{"type":"end","target":"at_rear_j","reason":"changed","lines":[144,144]}
+{"type":"end","target":"at_rear_s","reason":"changed","lines":[145,145]}
+{"type":"end","target":"u09_status_02","reason":"changed","lines":[318,318]}
+{"type":"edge","id":"u09_status_03","subject":"u09","predicate":"status","layer":"narrator","value":"C013 morning. No parallel action waiting.","lines":[318,318]}
+{"type":"end","target":"u10_status_02","reason":"changed","lines":[319,319]}
+{"type":"edge","id":"u10_status_03","subject":"u10","predicate":"status","layer":"narrator","value":"Deferred. Lunch and a walk followed. No lessons arranged or refused.","lines":[319,319]}
+{"type":"end","target":"u12_status_02","reason":"changed","lines":[320,320]}
+{"type":"edge","id":"u12_status_03","subject":"u12","predicate":"status","layer":"narrator","value":"Another walk at lunch. No continuing arrangement.","lines":[320,320]}
+{"type":"end","target":"u14_status_02","reason":"resolved","lines":[321,321]}
+{"type":"edge","id":"u14_status_03","subject":"u14","predicate":"status","layer":"narrator","value":"Closed. Lunch and the walk ended.","lines":[321,321]}
+{"type":"edge","id":"u16_status_03","subject":"u16","predicate":"status","layer":"narrator","value":"Closed. Gray returned the clean shirt to Aurora at E69.","lines":[322,322]}
+{"type":"edge","id":"u17_status_03","subject":"u17","predicate":"status","layer":"narrator","value":"Tissues used up. No established jacket transfer or replacement duty.","lines":[323,323]}
+{"type":"edge","id":"u18_status_03","subject":"u18","predicate":"status","layer":"narrator","value":"Eugene now knows an aggressor was involved. Further disclosure remains open.","lines":[324,324]}
+{"type":"edge","id":"u19_status_03","subject":"u19","predicate":"status","layer":"narrator","value":"Gray wants to know whether someone sent Teddy. No instigator confirmed to him.","lines":[325,325]}
+{"type":"edge","id":"u20_status_03","subject":"u20","predicate":"status","layer":"narrator","value":"Cleaning finished. Eugene offered an earlier start next time.","lines":[326,326]}
+{"type":"edge","id":"u21_status_03","subject":"u21","predicate":"status","layer":"narrator","value":"A. is shared with siblings by report. Expansion open.","lines":[327,327]}
+{"type":"edge","id":"u22_status_03","subject":"u22","predicate":"status","layer":"narrator","value":"08:30 homeroom ahead. No return to 1-4 or roll call shown.","lines":[328,328]}
+{"type":"edge","id":"u23_status_03","subject":"u23","predicate":"status","layer":"narrator","value":"Gray has asked about fight frequency in Eugene’s presence. The player has the next turn.","lines":[329,329]}
+{"type":"edge","id":"question_source","subject":"u23","predicate":"asked_by","layer":"story","object":"gray","lines":[329,329]}
+{"type":"edge","id":"question_recipient","subject":"u23","predicate":"addressed_to","layer":"story","object":"aurora","lines":[329,329]}
+{"type":"edge","id":"loan_thread","subject":"u16","predicate":"concerns","layer":"story","object":"shirt","lines":[322,322]}
+{"type":"end","target":"place_02","reason":"changed","lines":[244,248]}
+{"type":"end","target":"current_02","reason":"changed","lines":[244,248]}
+{"type":"end","target":"view_02","reason":"changed","lines":[244,248]}
+{"type":"end","target":"last_02","reason":"changed","lines":[244,248]}
+{"type":"end","target":"pending_02","reason":"changed","lines":[244,248]}
+{"type":"end","target":"thread_02","reason":"changed","lines":[244,248]}
+{"type":"end","target":"location_02","reason":"changed","lines":[244,248]}
+{"type":"end","target":"next_02","reason":"changed","lines":[5,5]}
+{"type":"end","target":"mode_02","reason":"changed","lines":[5,5]}
+{"type":"end","target":"clock_02","reason":"changed","lines":[16,16]}
+{"type":"edge","id":"location_03","subject":"aurora","predicate":"at","layer":"story","object":"class15","lines":[244,248]}
+{"type":"edge","id":"place_03","subject":"scene","predicate":"at","layer":"narrator","object":"class15","lines":[244,248]}
+{"type":"edge","id":"mode_03","subject":"scene","predicate":"mode","layer":"narrator","value":"Interactive","lines":[5,5]}
+{"type":"edge","id":"next_03","subject":"scene","predicate":"next_turn","layer":"narrator","object":"aurora","lines":[5,5]}
+{"type":"edge","id":"current_03","subject":"scene","predicate":"last_event","layer":"narrator","object":"e74","lines":[113,113]}
+{"type":"edge","id":"clock_03","subject":"scene","predicate":"clock","layer":"narrator","value":"Next school morning, estimated Thursday March 10, 2022 in Seoul. After 06:45 and before 08:30.","lines":[16,16]}
+{"type":"edge","id":"view_03","subject":"scene","predicate":"viewpoint","layer":"narrator","value":"Third person near Aurora at Gray and Eugene’s desks.","lines":[18,18]}
+{"type":"edge","id":"last_03","subject":"scene","predicate":"last_action","layer":"narrator","value":"Gray twirled his pen and asked how often Aurora fights.","lines":[113,113]}
+{"type":"edge","id":"pending_03","subject":"scene","predicate":"pending_reply","layer":"narrator","value":"\"Do you get into fights a lot, Aurora?\"","lines":[305,305]}
+{"type":"edge","id":"thread_03","subject":"scene","predicate":"current_thread","layer":"narrator","object":"u23","lines":[329,329]}

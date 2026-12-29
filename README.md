@@ -9,6 +9,7 @@ To resume a story, open the index that matches the ChatGPT project. To check the
 | [DMS - Arie](Projects/DMS%20-%20Arie/INDEX.md) | `Projects/DMS - Arie/INDEX.md` |
 | [OP - Arie](Projects/OP%20-%20Arie/INDEX.md) | `Projects/OP - Arie/INDEX.md` |
 | [OP - Vatican](Projects/OP%20-%20Vatican/INDEX.md) | `Projects/OP - Vatican/INDEX.md` |
+| [WH - Aurora](Projects/WH%20-%20Aurora/INDEX.md) | `Projects/WH - Aurora/INDEX.md` |
 
 Each folder under `Projects/` uses the **exact ChatGPT project name**, including spaces, punctuation and capitalization. Each `INDEX.md` lists the research that applies to that project. Two projects can share sources and have different histories, even when their characters share a name.
 

@@ -1,0 +1,84 @@
+{"type":"save","v":1,"project":"WH - Aurora","run":"WH14-70F85184","save":0,"path":"Projects/WH - Aurora/wh_eunjang_class_1_4_initial_state.md","lines":[3,4]}
+{"type":"node","id":"scene","kind":"scene","name":"Active scene","lines":[12,21]}
+{"type":"node","id":"class14","kind":"class","name":"Eunjang High Class 1-4","aliases":["1-4","Class 1-4"],"lines":[1,1]}
+{"type":"node","id":"s001","kind":"character","name":"Im Hyeon-u","aliases":["S001","14-S001","임현우","Hyeon-u"],"lines":[40,40]}
+{"type":"node","id":"s002","kind":"character","name":"Moon Jeong-u","aliases":["S002","14-S002","문정우","Jeong-u"],"lines":[41,41]}
+{"type":"node","id":"s003","kind":"character","name":"Shin Seong-min","aliases":["S003","14-S003","신성민","Seong-min"],"lines":[42,42]}
+{"type":"node","id":"s004","kind":"character","name":"Moon Jun-yeong","aliases":["S004","14-S004","문준영","Jun-yeong"],"lines":[43,43]}
+{"type":"node","id":"s005","kind":"character","name":"Kang Dong-jun","aliases":["S005","14-S005","강동준","Dong-jun"],"lines":[44,44]}
+{"type":"node","id":"s006","kind":"character","name":"Lee Seon-u","aliases":["S006","14-S006","이선우","Seon-u"],"lines":[45,45]}
+{"type":"node","id":"s007","kind":"character","name":"Yoon U-jin","aliases":["S007","14-S007","윤우진","U-jin"],"lines":[46,46]}
+{"type":"node","id":"s008","kind":"character","name":"Hwang Ji-ho","aliases":["S008","14-S008","황지호","Ji-ho"],"lines":[47,47]}
+{"type":"node","id":"s009","kind":"character","name":"Cho Si-u","aliases":["S009","14-S009","조시우","Si-u"],"lines":[48,48]}
+{"type":"node","id":"s010","kind":"character","name":"Yoon Jin-u","aliases":["S010","14-S010","윤진우","Jin-u"],"lines":[49,49]}
+{"type":"node","id":"s011","kind":"character","name":"Lee Geon-u","aliases":["S011","14-S011","이건우","Geon-u"],"lines":[50,50]}
+{"type":"node","id":"s012","kind":"character","name":"Han Se-jin","aliases":["S012","14-S012","한세진","Se-jin"],"lines":[51,51]}
+{"type":"node","id":"s013","kind":"character","name":"Seo Min-jae","aliases":["S013","14-S013","서민재","Min-jae"],"lines":[52,52]}
+{"type":"node","id":"s014","kind":"character","name":"Jeong Dong-hyeon","aliases":["S014","14-S014","정동현","Dong-hyeon"],"lines":[53,53]}
+{"type":"node","id":"s015","kind":"character","name":"Shin Tae-hyeon","aliases":["S015","14-S015","신태현","Tae-hyeon"],"lines":[54,54]}
+{"type":"node","id":"s016","kind":"character","name":"Jeon Jae-ho","aliases":["S016","14-S016","전재호","Jae-ho"],"lines":[55,55]}
+{"type":"node","id":"s017","kind":"character","name":"Ahn Su-bin","aliases":["S017","14-S017","안수빈","Su-bin"],"lines":[56,56]}
+{"type":"node","id":"s018","kind":"character","name":"Ahn Yeong-jae","aliases":["S018","14-S018","안영재","Yeong-jae"],"lines":[57,57]}
+{"type":"node","id":"s019","kind":"character","name":"Park Do-yun","aliases":["S019","14-S019","박도윤","Do-yun"],"lines":[58,58]}
+{"type":"node","id":"s020","kind":"character","name":"Kang Min-seok","aliases":["S020","14-S020","강민석","Min-seok"],"lines":[59,59]}
+{"type":"node","id":"s021","kind":"character","name":"Moon Yu-chan","aliases":["S021","14-S021","문유찬","Yu-chan"],"lines":[60,60]}
+{"type":"node","id":"s022","kind":"character","name":"Kim Sang-hyeon","aliases":["S022","14-S022","김상현","Sang-hyeon"],"lines":[61,61]}
+{"type":"node","id":"s023","kind":"character","name":"Hwang Seung-min","aliases":["S023","14-S023","황승민","Seung-min"],"lines":[62,62]}
+{"type":"node","id":"aurora","kind":"character","name":"Aurora A. Fiora","aliases":["Aurora","UCC"],"lines":[63,63]}
+{"type":"node","id":"t001","kind":"character","name":"Na Hye-jin","aliases":["T001","14-T001","나혜진"],"lines":[120,120]}
+{"type":"node","id":"t002","kind":"character","name":"Gu Gyeong-ho","aliases":["T002","14-T002","구경호"],"lines":[125,125]}
+{"type":"node","id":"t003","kind":"character","name":"Jang Mi-ra","aliases":["T003","14-T003","장미라"],"lines":[130,130]}
+{"type":"node","id":"t004","kind":"character","name":"Seo In-ho","aliases":["T004","14-T004","서인호"],"lines":[135,135]}
+{"type":"node","id":"t005","kind":"character","name":"Baek Yu-ri","aliases":["T005","14-T005","백유리"],"lines":[140,140]}
+{"type":"node","id":"t006","kind":"character","name":"Im Jae-sik","aliases":["T006","14-T006","임재식"],"lines":[145,145]}
+{"type":"node","id":"t007","kind":"character","name":"Yang Dae-ho","aliases":["T007","14-T007","양대호"],"lines":[150,150]}
+{"type":"node","id":"t008","kind":"character","name":"Oh Seul-gi","aliases":["T008","14-T008","오슬기"],"lines":[155,155]}
+{"type":"node","id":"t009","kind":"character","name":"Chae Eun-ju","aliases":["T009","14-T009","채은주"],"lines":[160,160]}
+{"type":"node","id":"t010","kind":"character","name":"Ryu Min-gyu","aliases":["T010","14-T010","류민규"],"lines":[165,165]}
+{"type":"node","id":"t011","kind":"character","name":"Kang Sun-mi","aliases":["T011","14-T011","강선미"],"lines":[170,170]}
+{"type":"edge","id":"s001_enrolled","subject":"s001","predicate":"member_of","layer":"story","object":"class14","lines":[40,40]}
+{"type":"edge","id":"s002_enrolled","subject":"s002","predicate":"member_of","layer":"story","object":"class14","lines":[41,41]}
+{"type":"edge","id":"s003_enrolled","subject":"s003","predicate":"member_of","layer":"story","object":"class14","lines":[42,42]}
+{"type":"edge","id":"s004_enrolled","subject":"s004","predicate":"member_of","layer":"story","object":"class14","lines":[43,43]}
+{"type":"edge","id":"s005_enrolled","subject":"s005","predicate":"member_of","layer":"story","object":"class14","lines":[44,44]}
+{"type":"edge","id":"s006_enrolled","subject":"s006","predicate":"member_of","layer":"story","object":"class14","lines":[45,45]}
+{"type":"edge","id":"s007_enrolled","subject":"s007","predicate":"member_of","layer":"story","object":"class14","lines":[46,46]}
+{"type":"edge","id":"s008_enrolled","subject":"s008","predicate":"member_of","layer":"story","object":"class14","lines":[47,47]}
+{"type":"edge","id":"s009_enrolled","subject":"s009","predicate":"member_of","layer":"story","object":"class14","lines":[48,48]}
+{"type":"edge","id":"s010_enrolled","subject":"s010","predicate":"member_of","layer":"story","object":"class14","lines":[49,49]}
+{"type":"edge","id":"s011_enrolled","subject":"s011","predicate":"member_of","layer":"story","object":"class14","lines":[50,50]}
+{"type":"edge","id":"s012_enrolled","subject":"s012","predicate":"member_of","layer":"story","object":"class14","lines":[51,51]}
+{"type":"edge","id":"s013_enrolled","subject":"s013","predicate":"member_of","layer":"story","object":"class14","lines":[52,52]}
+{"type":"edge","id":"s014_enrolled","subject":"s014","predicate":"member_of","layer":"story","object":"class14","lines":[53,53]}
+{"type":"edge","id":"s015_enrolled","subject":"s015","predicate":"member_of","layer":"story","object":"class14","lines":[54,54]}
+{"type":"edge","id":"s016_enrolled","subject":"s016","predicate":"member_of","layer":"story","object":"class14","lines":[55,55]}
+{"type":"edge","id":"s017_enrolled","subject":"s017","predicate":"member_of","layer":"story","object":"class14","lines":[56,56]}
+{"type":"edge","id":"s018_enrolled","subject":"s018","predicate":"member_of","layer":"story","object":"class14","lines":[57,57]}
+{"type":"edge","id":"s019_enrolled","subject":"s019","predicate":"member_of","layer":"story","object":"class14","lines":[58,58]}
+{"type":"edge","id":"s020_enrolled","subject":"s020","predicate":"member_of","layer":"story","object":"class14","lines":[59,59]}
+{"type":"edge","id":"s021_enrolled","subject":"s021","predicate":"member_of","layer":"story","object":"class14","lines":[60,60]}
+{"type":"edge","id":"s022_enrolled","subject":"s022","predicate":"member_of","layer":"story","object":"class14","lines":[61,61]}
+{"type":"edge","id":"s023_enrolled","subject":"s023","predicate":"member_of","layer":"story","object":"class14","lines":[62,62]}
+{"type":"edge","id":"aurora_enrolled","subject":"aurora","predicate":"member_of","layer":"story","object":"class14","lines":[63,63]}
+{"type":"edge","id":"opening_assignment","subject":"aurora","predicate":"seat","layer":"story","value":"Unassigned","lines":[20,20]}
+{"type":"edge","id":"code_name","subject":"aurora","predicate":"middle_initial","layer":"story","value":"A.","lines":[73,73]}
+{"type":"edge","id":"default_clothes","subject":"aurora","predicate":"default_outfit","layer":"story","value":"Eunjang male uniform, white shirt with pale blue trim, blue tie and dark trousers.","lines":[75,75]}
+{"type":"edge","id":"appearance_00","subject":"aurora","predicate":"appearance","layer":"story","value":"16 years old, 169 cm tall, loose white hair, white irises, black pupils and a high boyish voice.","lines":[73,73]}
+{"type":"edge","id":"control","subject":"aurora","predicate":"controlled_by","layer":"narrator","value":"Player","lines":[19,19]}
+{"type":"edge","id":"clock_00","subject":"scene","predicate":"clock","layer":"narrator","value":"Wednesday March 2, 2022 in Seoul, before C001. No clock time established.","lines":[4,14]}
+{"type":"edge","id":"stage_00","subject":"scene","predicate":"state","layer":"narrator","value":"Paused before the first scene. No dialogue or action pending.","lines":[21,21]}
+{"type":"edge","id":"t001_role","subject":"t001","predicate":"teaches","layer":"story","value":"Korean / homeroom","lines":[120,120]}
+{"type":"edge","id":"t002_role","subject":"t002","predicate":"teaches","layer":"story","value":"Mathematics","lines":[125,125]}
+{"type":"edge","id":"t003_role","subject":"t003","predicate":"teaches","layer":"story","value":"English","lines":[130,130]}
+{"type":"edge","id":"t004_role","subject":"t004","predicate":"teaches","layer":"story","value":"Integrated science / lab","lines":[135,135]}
+{"type":"edge","id":"t005_role","subject":"t005","predicate":"teaches","layer":"story","value":"Integrated social studies","lines":[140,140]}
+{"type":"edge","id":"t006_role","subject":"t006","predicate":"teaches","layer":"story","value":"Korean history","lines":[145,145]}
+{"type":"edge","id":"t007_role","subject":"t007","predicate":"teaches","layer":"story","value":"Physical education","lines":[150,150]}
+{"type":"edge","id":"t008_role","subject":"t008","predicate":"teaches","layer":"story","value":"Music","lines":[155,155]}
+{"type":"edge","id":"t009_role","subject":"t009","predicate":"teaches","layer":"story","value":"Art","lines":[160,160]}
+{"type":"edge","id":"t010_role","subject":"t010","predicate":"teaches","layer":"story","value":"Technology and home economics","lines":[165,165]}
+{"type":"edge","id":"t011_role","subject":"t011","predicate":"teaches","layer":"story","value":"Careers and student guidance","lines":[170,170]}
+{"type":"edge","id":"teacher","subject":"class14","predicate":"homeroom_teacher","layer":"story","object":"t001","lines":[120,120]}
+{"type":"edge","id":"h04_jinu","subject":"s010","predicate":"old_friend","layer":"story","object":"s014","lines":[272,275]}
+{"type":"edge","id":"h04_dong","subject":"s014","predicate":"old_friend","layer":"story","object":"s010","lines":[272,276]}
+{"type":"edge","id":"register","subject":"t001","predicate":"register_access","layer":"narrator","object":"aurora","lines":[77,77]}
