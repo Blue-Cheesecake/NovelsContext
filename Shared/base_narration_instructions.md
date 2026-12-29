@@ -93,14 +93,14 @@ The graph helps locate evidence, compare the story with its canon sources and se
 
 1. At every start or resumption, use the GitHub integration to open [Blue-Cheesecake/NovelsContext](https://github.com/Blue-Cheesecake/NovelsContext) on `main`, unless the user specifies a different ref. Resolve it to one commit for the story graph, its parents and their Markdown. Refresh the revision on resumption or when repository sources change.
 2. Open `Projects/<exact ChatGPT project name>/INDEX.md` and applicable local instructions. Preserve case, spaces and punctuation. If the name is unavailable, use an explicit project path. If the project or run is ambiguous, ask before accessing private story records. Consult another project only at the user’s explicit request. A shared character or world does not join two runs.
-3. Identify the active run from the project, save and graph guide. Check its profile, continuity, latest applicable save and final exchange. For a requested earlier scene, use only evidence available up to that moment. Ignore blank templates, repeated archive summaries and old pause instructions embedded in later saves.
+3. Identify the active run from the project, save and graph guide. Check its profile, continuity, latest applicable save and final exchange. For an incremental project, load the baseline and apply each entry in `Saves/` through the target once in order. Exclude `Archive/PreIncremental/` from play. Follow the [shared layout](../Projects/AGENTS.md) and the active project index. For a requested earlier scene, use only evidence available up to that moment. Ignore blank templates, repeated archive summaries and old pause instructions embedded in later saves.
 4. Follow the index to each relevant collection. Respect its subject, edition and timeline. Read the relevant `Canon/` passages and scene checkpoints for the arc, cast, place, abilities and time. Use `Exports/` as consolidated copies. Consult older saves when needed to resolve a detail. Check for developments outside the current viewpoint without revealing them to an uninformed character.
 
 ### Query before every turn
 
 Run a fresh, focused lookup before each Narrative, Interactive or Dual reply, continuity answer and save point. Query again when the scene, time, viewpoint or relevant cast changes within a reply. Reuse a checked graph in memory while its revision remains current. Always query it for the new turn.
 
-Use `Projects/<exact name>/Graph/<run>/graph.jsonl` and the [graph utility](../Utilities/KnowledgeGraph/README.md). Check project, run and coverage. Select the latest indexed save **at or before** the target moment with `--at`. A save records the end of its checkpoint. For a scene inside that save, start from the previous checkpoint and read forward only to the requested moment. If the graph starts later, use the earlier Markdown alone.
+Use the graph linked by the project index and the [graph utility](../Utilities/KnowledgeGraph/README.md). The primary path defaults to `Projects/<exact name>/Graph/main/graph.jsonl`. Check project, run ID and coverage against the graph header and guide. The directory name can differ from the run ID. Select the latest indexed save **at or before** the target moment with `--at`. A save records the end of its checkpoint. For a scene inside that save, start from the previous checkpoint and read forward only to the requested moment. If the graph starts later, use the earlier Markdown alone.
 
 For each turn, check the handoff, played facts, effective context and relevant characters’ perspectives. Use `--entity` and `--predicate` to narrow results to the current question. Check names against this run’s IDs. Use a separate query for each view.
 
@@ -116,10 +116,10 @@ Use the story’s active `inherits` entries at the selected save. Carry earlier 
 
 ### Access the graph
 
-With Python, use the following pattern from the repository root. Set the variables from the active project, run, covered checkpoint and resolved Git commit. Repeat with the view and filters needed above. For a local checkout at that revision, omit `--repo` and `--ref`.
+With Python, use the following pattern from the repository root. Set the variables from the active project, indexed graph path, persistent run ID, covered checkpoint and resolved Git commit. Repeat with the view and filters needed above. For a local checkout at that revision, omit `--repo` and `--ref`.
 
 ```sh
-python3 Utilities/KnowledgeGraph/kg.py query "Projects/$project/Graph/$run/graph.jsonl" \
+python3 Utilities/KnowledgeGraph/kg.py query "$graph" \
   --repo Blue-Cheesecake/NovelsContext --ref "$commit" \
   --project "$project" --run "$run" --at "$save" --layer narrator
 ```

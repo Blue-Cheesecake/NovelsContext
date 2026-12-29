@@ -1,0 +1,202 @@
+{"type":"save","v":1,"project":"WH - Aurora","run":"WH14-70F85184","save":1,"path":"Projects/WH - Aurora/Saves/wh_aurora_save_point_01.md","lines":[9,15]}
+{"type":"node","id":"landing","kind":"place","name":"Upper landing at the rooftop door","aliases":["Roof threshold"],"lines":[301,301]}
+{"type":"node","id":"class15","kind":"class","name":"Eunjang High Class 1-5","aliases":["1-5","Class 1-5"],"lines":[281,281]}
+{"type":"node","id":"gray","kind":"character","name":"Gray Yeon","aliases":["Gray","P001"],"lines":[281,281]}
+{"type":"node","id":"colton","kind":"character","name":"Colton Choi","aliases":["Colton","P008"],"lines":[281,281]}
+{"type":"node","id":"eugene","kind":"character","name":"Eugene Gale","aliases":["Eugene","P005"],"lines":[283,283]}
+{"type":"node","id":"out01","kind":"character","name":"Former middle-school bully","aliases":["OUT-01"],"lines":[187,187]}
+{"type":"node","id":"caf01","kind":"character","name":"Student at the next table","aliases":["CAF-01"],"lines":[190,190]}
+{"type":"node","id":"caf02","kind":"character","name":"Friend at the next table","aliases":["CAF-02"],"lines":[190,190]}
+{"type":"node","id":"roof01","kind":"character","name":"Milk-carton boy","aliases":["ROOF-01"],"lines":[192,192]}
+{"type":"node","id":"roof02","kind":"character","name":"Second boy at the fence","aliases":["ROOF-02"],"lines":[192,192]}
+{"type":"node","id":"roof03","kind":"character","name":"Third boy at the fence","aliases":["ROOF-03"],"lines":[192,192]}
+{"type":"node","id":"roof04","kind":"character","name":"Person under the jacket","aliases":["ROOF-04"],"lines":[193,193]}
+{"type":"node","id":"e01","kind":"event","name":"E01 · Opening absence","lines":[45,45],"aliases":["E01"]}
+{"type":"node","id":"e02","kind":"event","name":"E02 · Late arrival","lines":[49,49],"aliases":["E02"]}
+{"type":"node","id":"e03","kind":"event","name":"E03 · Provisional seat","lines":[51,51],"aliases":["E03"]}
+{"type":"node","id":"e04","kind":"event","name":"E04 · Science partners","lines":[53,53],"aliases":["E04"]}
+{"type":"node","id":"e05","kind":"event","name":"E05 · End of science","lines":[55,55],"aliases":["E05"]}
+{"type":"node","id":"e06","kind":"event","name":"E06 · The missing books","lines":[59,59],"aliases":["E06"]}
+{"type":"node","id":"e07","kind":"event","name":"E07 · Two mistakes","lines":[61,61],"aliases":["E07"]}
+{"type":"node","id":"e08","kind":"event","name":"E08 · Haircuts and textbooks","lines":[63,65],"aliases":["E08"]}
+{"type":"node","id":"e09","kind":"event","name":"E09 · Preferred name","lines":[69,69],"aliases":["E09"]}
+{"type":"node","id":"e10","kind":"event","name":"E10 · Seat confirmed","lines":[71,71],"aliases":["E10"]}
+{"type":"node","id":"e11","kind":"event","name":"E11 · Settling into Class 1-4","lines":[75,77],"aliases":["E11"]}
+{"type":"node","id":"e12","kind":"event","name":"E12 · Soccer invitations","lines":[81,81],"aliases":["E12"]}
+{"type":"node","id":"e13","kind":"event","name":"E13 · Pork cutlet lunch","lines":[83,83],"aliases":["E13"]}
+{"type":"node","id":"e14","kind":"event","name":"E14 · Hearsay about Class 1-5","lines":[87,87],"aliases":["E14"]}
+{"type":"node","id":"e15","kind":"event","name":"E15 · Middle-school errands","lines":[89,89],"aliases":["E15"]}
+{"type":"node","id":"e16","kind":"event","name":"E16 · Fighting back","lines":[91,97],"aliases":["E16"]}
+{"type":"node","id":"e17","kind":"event","name":"E17 · A nearby listener","lines":[99,99],"aliases":["E17"]}
+{"type":"node","id":"e18","kind":"event","name":"E18 · An abbreviated story","lines":[101,103],"aliases":["E18"]}
+{"type":"node","id":"e19","kind":"event","name":"E19 · A proposed nap","lines":[105,105],"aliases":["E19"]}
+{"type":"node","id":"e20","kind":"event","name":"E20 · At the rooftop threshold","lines":[109,111],"aliases":["E20"]}
+{"type":"node","id":"u01","kind":"thread","name":"Roof threshold","aliases":["U01"],"lines":[365,365]}
+{"type":"node","id":"u02","kind":"thread","name":"Wake-up offer","aliases":["U02"],"lines":[366,366]}
+{"type":"node","id":"u03","kind":"thread","name":"Monday PE","aliases":["U03"],"lines":[367,367]}
+{"type":"node","id":"u04","kind":"thread","name":"Roof occupants","aliases":["U04"],"lines":[368,368]}
+{"type":"node","id":"u05","kind":"thread","name":"Soccer recruitment","aliases":["U05"],"lines":[369,369]}
+{"type":"node","id":"u06","kind":"thread","name":"Routine paperwork","aliases":["U06"],"lines":[370,370]}
+{"type":"node","id":"u07","kind":"thread","name":"Unanswered personal questions","aliases":["U07"],"lines":[371,371]}
+{"type":"node","id":"u08","kind":"thread","name":"Class administration","aliases":["U08"],"lines":[372,372]}
+{"type":"node","id":"u09","kind":"thread","name":"Independent developments","aliases":["U09"],"lines":[373,373]}
+{"type":"edge","id":"ev_e01_summary","subject":"e01","predicate":"summary","layer":"story","lines":[45,45],"value":"Aurora missed opening day while already enrolled in Class 1-4."}
+{"type":"edge","id":"ev_e02_summary","subject":"e02","predicate":"summary","layer":"story","lines":[49,49],"value":"Aurora arrived half an hour into science and Seo checked his name on the register."}
+{"type":"edge","id":"ev_e02_aurora","subject":"e02","predicate":"participant","layer":"story","lines":[49,49],"object":"aurora"}
+{"type":"edge","id":"ev_e02_t004","subject":"e02","predicate":"participant","layer":"story","lines":[49,49],"object":"t004"}
+{"type":"edge","id":"ev_e02_s006","subject":"e02","predicate":"participant","layer":"story","lines":[49,49],"object":"s006"}
+{"type":"edge","id":"ev_e02_s015","subject":"e02","predicate":"participant","layer":"story","lines":[49,49],"object":"s015"}
+{"type":"edge","id":"ev_e02_s020","subject":"e02","predicate":"participant","layer":"story","lines":[49,49],"object":"s020"}
+{"type":"edge","id":"ev_e03_summary","subject":"e03","predicate":"summary","layer":"story","lines":[51,51],"value":"Seo marked Aurora’s arrival at 09:10, directed him to desk 1A and asked Dong-hyeon to share his book."}
+{"type":"edge","id":"ev_e03_aurora","subject":"e03","predicate":"participant","layer":"story","lines":[51,51],"object":"aurora"}
+{"type":"edge","id":"ev_e03_t004","subject":"e03","predicate":"participant","layer":"story","lines":[51,51],"object":"t004"}
+{"type":"edge","id":"ev_e03_s014","subject":"e03","predicate":"participant","layer":"story","lines":[51,51],"object":"s014"}
+{"type":"edge","id":"ev_e04_summary","subject":"e04","predicate":"summary","layer":"story","lines":[53,53],"value":"Dong-hyeon shared his textbook and Seo corrected the count of units as Aurora settled into the lesson."}
+{"type":"edge","id":"ev_e04_aurora","subject":"e04","predicate":"participant","layer":"story","lines":[53,53],"object":"aurora"}
+{"type":"edge","id":"ev_e04_s014","subject":"e04","predicate":"participant","layer":"story","lines":[53,53],"object":"s014"}
+{"type":"edge","id":"ev_e04_t004","subject":"e04","predicate":"participant","layer":"story","lines":[53,53],"object":"t004"}
+{"type":"edge","id":"ev_e04_s010","subject":"e04","predicate":"participant","layer":"story","lines":[53,53],"object":"s010"}
+{"type":"edge","id":"ev_e05_summary","subject":"e05","predicate":"summary","layer":"story","lines":[55,55],"value":"Seo reminded Aurora to see Ms. Na and Dong-hyeon introduced himself and asked about textbooks."}
+{"type":"edge","id":"ev_e05_aurora","subject":"e05","predicate":"participant","layer":"story","lines":[55,55],"object":"aurora"}
+{"type":"edge","id":"ev_e05_s014","subject":"e05","predicate":"participant","layer":"story","lines":[55,55],"object":"s014"}
+{"type":"edge","id":"ev_e05_t004","subject":"e05","predicate":"participant","layer":"story","lines":[55,55],"object":"t004"}
+{"type":"edge","id":"ev_e06_summary","subject":"e06","predicate":"summary","layer":"story","lines":[59,59],"value":"Su-bin located the set labeled for Aurora and Jin-u asked why he had missed opening day."}
+{"type":"edge","id":"ev_e06_aurora","subject":"e06","predicate":"participant","layer":"story","lines":[59,59],"object":"aurora"}
+{"type":"edge","id":"ev_e06_s014","subject":"e06","predicate":"participant","layer":"story","lines":[59,59],"object":"s014"}
+{"type":"edge","id":"ev_e06_s017","subject":"e06","predicate":"participant","layer":"story","lines":[59,59],"object":"s017"}
+{"type":"edge","id":"ev_e06_s010","subject":"e06","predicate":"participant","layer":"story","lines":[59,59],"object":"s010"}
+{"type":"edge","id":"ev_e07_summary","subject":"e07","predicate":"summary","layer":"story","lines":[61,61],"value":"Aurora told the two boys that he had mistaken the start date and overslept."}
+{"type":"edge","id":"ev_e07_aurora","subject":"e07","predicate":"participant","layer":"story","lines":[61,61],"object":"aurora"}
+{"type":"edge","id":"ev_e07_s014","subject":"e07","predicate":"participant","layer":"story","lines":[61,61],"object":"s014"}
+{"type":"edge","id":"ev_e07_s010","subject":"e07","predicate":"participant","layer":"story","lines":[61,61],"object":"s010"}
+{"type":"edge","id":"ev_e08_summary","subject":"e08","predicate":"summary","layer":"story","lines":[63,65],"value":"Su-bin brought Aurora’s books and Aurora said he cuts his own hair and shares its color with his family."}
+{"type":"edge","id":"ev_e08_aurora","subject":"e08","predicate":"participant","layer":"story","lines":[63,65],"object":"aurora"}
+{"type":"edge","id":"ev_e08_s014","subject":"e08","predicate":"participant","layer":"story","lines":[63,65],"object":"s014"}
+{"type":"edge","id":"ev_e08_s017","subject":"e08","predicate":"participant","layer":"story","lines":[63,65],"object":"s017"}
+{"type":"edge","id":"ev_e08_s010","subject":"e08","predicate":"participant","layer":"story","lines":[63,65],"object":"s010"}
+{"type":"edge","id":"ev_e09_summary","subject":"e09","predicate":"summary","layer":"story","lines":[69,69],"value":"Aurora asked Na Hye-jin to call him Aurora and she agreed."}
+{"type":"edge","id":"ev_e09_aurora","subject":"e09","predicate":"participant","layer":"story","lines":[69,69],"object":"aurora"}
+{"type":"edge","id":"ev_e09_t001","subject":"e09","predicate":"participant","layer":"story","lines":[69,69],"object":"t001"}
+{"type":"edge","id":"ev_e10_summary","subject":"e10","predicate":"summary","layer":"story","lines":[71,71],"value":"Na let Aurora keep 1A, gave him a guardian form and quietly checked whether everything was all right at home."}
+{"type":"edge","id":"ev_e10_aurora","subject":"e10","predicate":"participant","layer":"story","lines":[71,71],"object":"aurora"}
+{"type":"edge","id":"ev_e10_t001","subject":"e10","predicate":"participant","layer":"story","lines":[71,71],"object":"t001"}
+{"type":"edge","id":"ev_e10_s014","subject":"e10","predicate":"participant","layer":"story","lines":[71,71],"object":"s014"}
+{"type":"edge","id":"ev_e11_summary","subject":"e11","predicate":"summary","layer":"story","lines":[75,77],"value":"Aurora handled routine paperwork, began attending punctually and became friendly with the boys around the front window."}
+{"type":"edge","id":"ev_e11_aurora","subject":"e11","predicate":"participant","layer":"story","lines":[75,77],"object":"aurora"}
+{"type":"edge","id":"ev_e11_s014","subject":"e11","predicate":"participant","layer":"story","lines":[75,77],"object":"s014"}
+{"type":"edge","id":"ev_e11_s010","subject":"e11","predicate":"participant","layer":"story","lines":[75,77],"object":"s010"}
+{"type":"edge","id":"ev_e11_s017","subject":"e11","predicate":"participant","layer":"story","lines":[75,77],"object":"s017"}
+{"type":"edge","id":"ev_e11_s022","subject":"e11","predicate":"participant","layer":"story","lines":[75,77],"object":"s022"}
+{"type":"edge","id":"ev_e12_summary","subject":"e12","predicate":"summary","layer":"story","lines":[81,81],"value":"Aurora and Dong-hyeon declined soccer as Si-u and Sang-hyeon improvised a sports interview."}
+{"type":"edge","id":"ev_e12_aurora","subject":"e12","predicate":"participant","layer":"story","lines":[81,81],"object":"aurora"}
+{"type":"edge","id":"ev_e12_s014","subject":"e12","predicate":"participant","layer":"story","lines":[81,81],"object":"s014"}
+{"type":"edge","id":"ev_e12_s001","subject":"e12","predicate":"participant","layer":"story","lines":[81,81],"object":"s001"}
+{"type":"edge","id":"ev_e12_s009","subject":"e12","predicate":"participant","layer":"story","lines":[81,81],"object":"s009"}
+{"type":"edge","id":"ev_e12_s022","subject":"e12","predicate":"participant","layer":"story","lines":[81,81],"object":"s022"}
+{"type":"edge","id":"ev_e13_summary","subject":"e13","predicate":"summary","layer":"story","lines":[83,83],"value":"Aurora joined Dong-hyeon and Jin-u at a cafeteria window table."}
+{"type":"edge","id":"ev_e13_aurora","subject":"e13","predicate":"participant","layer":"story","lines":[83,83],"object":"aurora"}
+{"type":"edge","id":"ev_e13_s014","subject":"e13","predicate":"participant","layer":"story","lines":[83,83],"object":"s014"}
+{"type":"edge","id":"ev_e13_s010","subject":"e13","predicate":"participant","layer":"story","lines":[83,83],"object":"s010"}
+{"type":"edge","id":"ev_e14_summary","subject":"e14","predicate":"summary","layer":"story","lines":[87,87],"value":"Jin-u and Dong-hyeon recounted reports of Gray defeating Colton twice, with Jin-u disclaiming firsthand knowledge of the fights."}
+{"type":"edge","id":"ev_e14_aurora","subject":"e14","predicate":"participant","layer":"story","lines":[87,87],"object":"aurora"}
+{"type":"edge","id":"ev_e14_s014","subject":"e14","predicate":"participant","layer":"story","lines":[87,87],"object":"s014"}
+{"type":"edge","id":"ev_e14_s010","subject":"e14","predicate":"participant","layer":"story","lines":[87,87],"object":"s010"}
+{"type":"edge","id":"ev_e15_summary","subject":"e15","predicate":"summary","layer":"story","lines":[89,89],"value":"The two friends recalled a boy who demanded bread and chocolate milk and complained about the brand."}
+{"type":"edge","id":"ev_e15_aurora","subject":"e15","predicate":"participant","layer":"story","lines":[89,89],"object":"aurora"}
+{"type":"edge","id":"ev_e15_s014","subject":"e15","predicate":"participant","layer":"story","lines":[89,89],"object":"s014"}
+{"type":"edge","id":"ev_e15_s010","subject":"e15","predicate":"participant","layer":"story","lines":[89,89],"object":"s010"}
+{"type":"edge","id":"ev_e16_summary","subject":"e16","predicate":"summary","layer":"story","lines":[91,97],"value":"Dong-hyeon admitted running the errand and explained his fear of retaliation when Aurora suggested fighting back."}
+{"type":"edge","id":"ev_e16_aurora","subject":"e16","predicate":"participant","layer":"story","lines":[91,97],"object":"aurora"}
+{"type":"edge","id":"ev_e16_s014","subject":"e16","predicate":"participant","layer":"story","lines":[91,97],"object":"s014"}
+{"type":"edge","id":"ev_e16_s010","subject":"e16","predicate":"participant","layer":"story","lines":[91,97],"object":"s010"}
+{"type":"edge","id":"ev_e17_summary","subject":"e17","predicate":"summary","layer":"story","lines":[99,99],"value":"Aurora said he fights only when necessary, while the adjacent diner was confirmed to have heard only the earlier question."}
+{"type":"edge","id":"ev_e17_aurora","subject":"e17","predicate":"participant","layer":"story","lines":[99,99],"object":"aurora"}
+{"type":"edge","id":"ev_e17_s014","subject":"e17","predicate":"participant","layer":"story","lines":[99,99],"object":"s014"}
+{"type":"edge","id":"ev_e17_s010","subject":"e17","predicate":"participant","layer":"story","lines":[99,99],"object":"s010"}
+{"type":"edge","id":"ev_e17_caf01","subject":"e17","predicate":"participant","layer":"story","lines":[99,99],"object":"caf01"}
+{"type":"edge","id":"ev_e17_caf02","subject":"e17","predicate":"participant","layer":"story","lines":[99,99],"object":"caf02"}
+{"type":"edge","id":"ev_e18_summary","subject":"e18","predicate":"summary","layer":"story","lines":[101,103],"value":"Aurora implied that some opponents had needed repeated lessons and Dong-hyeon asked whether they brought friends."}
+{"type":"edge","id":"ev_e18_aurora","subject":"e18","predicate":"participant","layer":"story","lines":[101,103],"object":"aurora"}
+{"type":"edge","id":"ev_e18_s014","subject":"e18","predicate":"participant","layer":"story","lines":[101,103],"object":"s014"}
+{"type":"edge","id":"ev_e18_s010","subject":"e18","predicate":"participant","layer":"story","lines":[101,103],"object":"s010"}
+{"type":"edge","id":"ev_e19_summary","subject":"e19","predicate":"summary","layer":"story","lines":[105,105],"value":"Aurora described multiple opponents as more fun and announced a nap, prompting Dong-hyeon to offer a wake-up before PE."}
+{"type":"edge","id":"ev_e19_aurora","subject":"e19","predicate":"participant","layer":"story","lines":[105,105],"object":"aurora"}
+{"type":"edge","id":"ev_e19_s014","subject":"e19","predicate":"participant","layer":"story","lines":[105,105],"object":"s014"}
+{"type":"edge","id":"ev_e19_s010","subject":"e19","predicate":"participant","layer":"story","lines":[105,105],"object":"s010"}
+{"type":"edge","id":"ev_e20_summary","subject":"e20","predicate":"summary","layer":"story","lines":[109,111],"value":"Aurora said he would wake himself, left the cafeteria and reached the landing overlooking one vacant and one occupied bench."}
+{"type":"edge","id":"ev_e20_aurora","subject":"e20","predicate":"participant","layer":"story","lines":[109,111],"object":"aurora"}
+{"type":"edge","id":"ev_e20_s014","subject":"e20","predicate":"participant","layer":"story","lines":[109,111],"object":"s014"}
+{"type":"edge","id":"ev_e20_s010","subject":"e20","predicate":"participant","layer":"story","lines":[109,111],"object":"s010"}
+{"type":"edge","id":"order_02","subject":"e02","predicate":"follows","layer":"narrator","object":"e01","lines":[49,49]}
+{"type":"edge","id":"order_03","subject":"e03","predicate":"follows","layer":"narrator","object":"e02","lines":[51,51]}
+{"type":"edge","id":"order_04","subject":"e04","predicate":"follows","layer":"narrator","object":"e03","lines":[53,53]}
+{"type":"edge","id":"order_05","subject":"e05","predicate":"follows","layer":"narrator","object":"e04","lines":[55,55]}
+{"type":"edge","id":"order_06","subject":"e06","predicate":"follows","layer":"narrator","object":"e05","lines":[59,59]}
+{"type":"edge","id":"order_07","subject":"e07","predicate":"follows","layer":"narrator","object":"e06","lines":[61,61]}
+{"type":"edge","id":"order_08","subject":"e08","predicate":"follows","layer":"narrator","object":"e07","lines":[63,63]}
+{"type":"edge","id":"order_09","subject":"e09","predicate":"follows","layer":"narrator","object":"e08","lines":[69,69]}
+{"type":"edge","id":"order_10","subject":"e10","predicate":"follows","layer":"narrator","object":"e09","lines":[71,71]}
+{"type":"edge","id":"order_11","subject":"e11","predicate":"follows","layer":"narrator","object":"e10","lines":[75,75]}
+{"type":"edge","id":"order_12","subject":"e12","predicate":"follows","layer":"narrator","object":"e11","lines":[81,81]}
+{"type":"edge","id":"order_13","subject":"e13","predicate":"follows","layer":"narrator","object":"e12","lines":[83,83]}
+{"type":"edge","id":"order_14","subject":"e14","predicate":"follows","layer":"narrator","object":"e13","lines":[87,87]}
+{"type":"edge","id":"order_15","subject":"e15","predicate":"follows","layer":"narrator","object":"e14","lines":[89,89]}
+{"type":"edge","id":"order_16","subject":"e16","predicate":"follows","layer":"narrator","object":"e15","lines":[91,91]}
+{"type":"edge","id":"order_17","subject":"e17","predicate":"follows","layer":"narrator","object":"e16","lines":[99,99]}
+{"type":"edge","id":"order_18","subject":"e18","predicate":"follows","layer":"narrator","object":"e17","lines":[101,101]}
+{"type":"edge","id":"order_19","subject":"e19","predicate":"follows","layer":"narrator","object":"e18","lines":[105,105]}
+{"type":"edge","id":"order_20","subject":"e20","predicate":"follows","layer":"narrator","object":"e19","lines":[109,109]}
+{"type":"edge","id":"pov_min_door","subject":"aurora","predicate":"first_impression","value":"At the doorway he briefly wondered if the newcomer was a girl.","layer":"pov","holder":"s020","stance":"thought","basis":"A private first look near the door.","lines":[49,49]}
+{"type":"edge","id":"pov_seo_entry","subject":"aurora","predicate":"arrival","value":"Aurora arrived during science and was directed to the front window desk for now.","layer":"pov","holder":"t004","stance":"knows","basis":"Seo recorded 09:10 and assigned the temporary seat.","lines":[51,51]}
+{"type":"edge","id":"pov_subin_books","subject":"aurora","predicate":"name","value":"The books were for Aurora A. Fiora.","layer":"pov","holder":"s017","stance":"knows","basis":"Su-bin read the name slip and Dong-hyeon confirmed it.","lines":[59,59]}
+{"type":"edge","id":"pov_dong_late","subject":"aurora","predicate":"arrival_report","value":"Aurora said he had mistaken the first day and then overslept.","layer":"pov","holder":"s014","stance":"knows","basis":"He heard both answers at the desk during break.","lines":[61,61]}
+{"type":"edge","id":"pov_jin_late","subject":"aurora","predicate":"arrival_report","value":"Aurora said he thought Thursday was the first day and that he had overslept.","layer":"pov","holder":"s010","stance":"knows","basis":"Jin-u asked about the absence and joined the teasing.","lines":[61,61]}
+{"type":"edge","id":"pov_jin_hair","subject":"aurora","predicate":"hair_report","value":"Aurora said his family shares his hair color and that he cuts his own hair.","layer":"pov","holder":"s010","stance":"knows","basis":"Jin-u saw the layers and asked about color and cutting.","lines":[63,65]}
+{"type":"edge","id":"pov_na_address","subject":"aurora","predicate":"preferred_name","value":"Aurora asked to be called Aurora.","layer":"pov","holder":"t001","stance":"knows","basis":"Na asked him directly at the window desk.","lines":[69,69]}
+{"type":"edge","id":"pov_aurora_seat","subject":"t001","predicate":"seat_permission","value":"Na said he could keep the window seat.","layer":"pov","holder":"aurora","stance":"knows","basis":"Na gave him permission in person.","lines":[71,71]}
+{"type":"edge","id":"pov_aurora_rumor","subject":"gray","predicate":"fight_report","value":"Jin-u said Gray beat Colton and then beat him again when he returned with two friends.","layer":"pov","holder":"aurora","stance":"knows","basis":"Dong-hyeon supplied Gray’s name during Jin-u’s secondhand lunch account.","lines":[87,87]}
+{"type":"edge","id":"pov_aurora_gray_hearsay","subject":"gray","predicate":"recognition","value":"The only identification available at lunch is a name and a secondhand description.","layer":"pov","holder":"aurora","stance":"knows","basis":"Jin-u described the boy, Dong-hyeon supplied Gray’s name and Jin-u qualified his own sighting.","lines":[87,87]}
+{"type":"edge","id":"pov_jin_rumor","subject":"gray","predicate":"fight_report","value":"Jin-u heard an account of two confrontations involving Colton and Gray.","layer":"pov","holder":"s010","stance":"knows","basis":"He cited Friday talk by boys from 1-5 and denied witnessing either fight.","lines":[87,87]}
+{"type":"edge","id":"pov_dong_rumor","subject":"gray","predicate":"fight_report","value":"Jin-u separated the first confrontation from the three-on-one rematch.","layer":"pov","holder":"s014","stance":"knows","basis":"Dong-hyeon supplied Gray’s name and heard Jin-u correct the timing.","lines":[87,87]}
+{"type":"edge","id":"pov_aurora_errand","subject":"s014","predicate":"errand_report","value":"Dong-hyeon said a boy at middle school sent him for bread and chocolate milk and objected to the brand.","layer":"pov","holder":"aurora","stance":"knows","basis":"Aurora heard the two classmates recount it over lunch.","lines":[89,97]}
+{"type":"edge","id":"pov_caf_fragment","subject":"e17","predicate":"overheard","value":"Someone at the next table was asked about fighting.","layer":"pov","holder":"caf01","stance":"knows","basis":"He heard the question and looked toward a white-haired student. Hearing an answer is unconfirmed.","lines":[99,99]}
+{"type":"edge","id":"pov_dong_fighting","subject":"aurora","predicate":"fighting_report","value":"Aurora described fighting when necessary and treating several opponents as more fun.","layer":"pov","holder":"s014","stance":"knows","basis":"Dong-hyeon heard the answers and asked if the others brought friends.","lines":[99,105]}
+{"type":"edge","id":"pov_jin_fighting","subject":"aurora","predicate":"fighting_report","value":"Aurora described fighting when necessary and sometimes facing groups.","layer":"pov","holder":"s010","stance":"knows","basis":"Jin-u questioned him over lunch. No fight was demonstrated there.","lines":[99,105]}
+{"type":"edge","id":"pov_dong_fear","subject":"s014","predicate":"retaliation","value":"Even after winning he would fear returning to school the next morning.","layer":"pov","holder":"s014","stance":"thought","basis":"A private thought as the lunch story turned to repeat opponents.","lines":[103,103]}
+{"type":"edge","id":"pov_dong_roof_plan","subject":"aurora","predicate":"nap_plan","value":"Aurora said he might go to the roof and would wake himself.","layer":"pov","holder":"s014","stance":"knows","basis":"Dong-hyeon heard the reply to his offer and saw Aurora leave.","lines":[109,109]}
+{"type":"edge","id":"pov_dong_check","subject":"s014","predicate":"waking_decision","value":"He was considering checking on Aurora before PE.","layer":"pov","holder":"s014","stance":"thought","basis":"He looked at his watch after Aurora left.","lines":[109,109]}
+{"type":"edge","id":"first_confrontation","subject":"gray","predicate":"original_sequence","layer":"canon","value":"C001. Gray overturns Colton’s public show of dominance in 1-5.","path":"WeakHero/Canon/story/c001_060.md","lines":[13,13]}
+{"type":"edge","id":"second_confrontation","subject":"colton","predicate":"original_sequence","layer":"canon","value":"C002. The attempt with Eddie and Royce fails outside the original classroom situation.","path":"WeakHero/Canon/story/c001_060.md","lines":[19,19]}
+{"type":"edge","id":"gray_academy","subject":"gray","predicate":"original_sequence","layer":"canon","value":"C006–007. Recognition at the academy and a challenge over study materials.","path":"WeakHero/Canon/story/c001_060.md","lines":[43,49]}
+{"type":"end","target":"opening_assignment","reason":"changed","lines":[124,124]}
+{"type":"edge","id":"seat_1a","subject":"aurora","predicate":"seat","layer":"story","value":"1A","lines":[124,124]}
+{"type":"edge","id":"attendance_01","subject":"aurora","predicate":"attendance","layer":"story","value":"Absent March 2. Arrived March 3 at 09:10, then resumed ordinary attendance.","lines":[124,124]}
+{"type":"edge","id":"preferred","subject":"aurora","predicate":"preferred_name","layer":"story","value":"Aurora","lines":[121,121]}
+{"type":"edge","id":"book_help","subject":"s014","predicate":"shared_textbook_with","layer":"story","object":"aurora","lines":[242,242]}
+{"type":"edge","id":"front_desks","subject":"aurora","predicate":"desk_neighbor","layer":"story","object":"s014","lines":[242,242]}
+{"type":"edge","id":"supplied_set","subject":"s017","predicate":"brought_books_to","layer":"story","object":"aurora","lines":[244,244]}
+{"type":"edge","id":"approval","subject":"t001","predicate":"confirmed_seat_for","layer":"story","object":"aurora","lines":[250,250]}
+{"type":"edge","id":"first_lunch_1","subject":"aurora","predicate":"ate_with","layer":"story","object":"s014","lines":[242,242]}
+{"type":"edge","id":"first_lunch_2","subject":"aurora","predicate":"ate_with","layer":"story","object":"s010","lines":[243,243]}
+{"type":"edge","id":"open_roof","subject":"roof04","predicate":"identity","layer":"narrator","value":"Unknown. No confirmed class or link to a named student.","lines":[192,195]}
+{"type":"edge","id":"u01_status_01","subject":"u01","predicate":"status","layer":"narrator","value":"Player choice at the threshold. No entry or bench selection yet.","lines":[365,365]}
+{"type":"edge","id":"u02_status_01","subject":"u02","predicate":"status","layer":"narrator","value":"Dong-hyeon considered checking. No commitment.","lines":[366,366]}
+{"type":"edge","id":"u03_status_01","subject":"u03","predicate":"status","layer":"narrator","value":"PE is scheduled for 13:30.","lines":[367,367]}
+{"type":"edge","id":"u04_status_01","subject":"u04","predicate":"status","layer":"narrator","value":"No interaction yet. Identities unknown.","lines":[368,368]}
+{"type":"edge","id":"u05_status_01","subject":"u05","predicate":"status","layer":"narrator","value":"Both declined. Other recruitment unknown.","lines":[369,369]}
+{"type":"edge","id":"u06_status_01","subject":"u06","predicate":"status","layer":"narrator","value":"Routine administration handled in the time skip. Exact details unknown.","lines":[370,370]}
+{"type":"edge","id":"u07_status_01","subject":"u07","predicate":"status","layer":"narrator","value":"No definitive account of mirrors or earlier fights.","lines":[371,371]}
+{"type":"edge","id":"u08_status_01","subject":"u08","predicate":"status","layer":"narrator","value":"Nominations and individual duties unverified.","lines":[372,372]}
+{"type":"edge","id":"u09_status_01","subject":"u09","predicate":"status","layer":"narrator","value":"First week. No offscreen scene awaiting a response.","lines":[373,373]}
+{"type":"end","target":"stage_00","reason":"changed","lines":[5,5]}
+{"type":"end","target":"clock_00","reason":"changed","lines":[16,16]}
+{"type":"edge","id":"location_01","subject":"aurora","predicate":"at","layer":"story","object":"landing","lines":[301,301]}
+{"type":"edge","id":"place_01","subject":"scene","predicate":"at","layer":"narrator","object":"landing","lines":[301,301]}
+{"type":"edge","id":"mode_01","subject":"scene","predicate":"mode","layer":"narrator","value":"Interactive","lines":[5,5]}
+{"type":"edge","id":"next_01","subject":"scene","predicate":"next_turn","layer":"narrator","object":"aurora","lines":[5,5]}
+{"type":"edge","id":"current_01","subject":"scene","predicate":"last_event","layer":"narrator","object":"e20","lines":[109,111]}
+{"type":"edge","id":"clock_01","subject":"scene","predicate":"clock","layer":"narrator","value":"March 7, 2022, Seoul. Lunch between 12:30 and 13:30. Exact minute unknown.","lines":[16,16]}
+{"type":"edge","id":"view_01","subject":"scene","predicate":"viewpoint","layer":"narrator","value":"Third person near Aurora.","lines":[18,18]}
+{"type":"edge","id":"last_01","subject":"scene","predicate":"last_action","layer":"narrator","value":"Aurora reached the landing and could see a free bench through the partly open door.","lines":[109,111]}
+{"type":"edge","id":"pending_01","subject":"scene","predicate":"pending_reply","layer":"narrator","value":"Player chooses what to do at the threshold. No spoken line awaits an answer.","lines":[365,365]}
+{"type":"edge","id":"thread_01","subject":"scene","predicate":"current_thread","layer":"narrator","object":"u01","lines":[365,365]}

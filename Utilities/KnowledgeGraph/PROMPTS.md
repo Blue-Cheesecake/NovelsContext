@@ -7,11 +7,13 @@ repository = Blue-Cheesecake/NovelsContext
 ref = main
 project = <exact folder name under Projects>
 run = <persistent run ID>
-graph = Projects/<project>/Graph/<run>/graph.jsonl
+graph = Projects/<project>/Graph/main/graph.jsonl
 save = <integer checkpoint>
 sources = <repository paths and applicable ranges>
 inherits = <optional list of aliases, paths, collection names, runs and cutoffs>
 ```
+
+Follow the [project layout](../../Projects/AGENTS.md). Use the graph path in the project index for the selected run. Pass its persistent ID to `--run`, even when the folder is named `main`.
 
 ## Build a shared canon
 
@@ -29,7 +31,7 @@ inherits = <optional list of aliases, paths, collection names, runs and cutoffs>
 
 > Pause play. Read the active project index, local rules, shared narration instructions and the JSONL v1 specification. Resolve the selected Git ref once. Inventory the supplied Markdown at that revision. Identify the active run, baseline, canon editions and cutoffs, latest applicable save and any missing or overlapping coverage.
 >
-> Choose one original source per logical checkpoint. For an archive, locate the original save boundaries. Exclude summaries that duplicate originals, copied older saves and blank templates. State whether this is a complete import or a seed at a later checkpoint. Report gaps without filling them.
+> Choose one active source per logical checkpoint. For incremental projects, use the entries under `Saves/` and exclude `Archive/PreIncremental/`. For a volume, locate the individual save boundaries. Exclude summaries that duplicate originals, copied older saves and blank templates. State whether this is a complete import or a seed at a later checkpoint. Report gaps without filling them.
 >
 > Read in order. Reuse existing IDs and distinguish namesakes. When shared graphs apply, follow “Connect a crossover” and avoid copying their nodes and claims. For each save prepare a separate UTF-8 JSONL change file. Cite exact inclusive Markdown lines on every row. Track active states, events, relationships, independent NPC developments, knowledge transfer, departures from canon, open obligations and the precise stopping point. Keep guesses and future plans out of established outcomes. Record only supported UCC actions and thoughts. Leave uncertain mappings outside the JSONL for review.
 >
