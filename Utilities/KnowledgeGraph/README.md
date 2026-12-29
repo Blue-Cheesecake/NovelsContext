@@ -112,4 +112,4 @@ A save created only in ChatGPT stays outside GitHub until its publication is aut
 python3 -B -m unittest discover -s Utilities/KnowledgeGraph -v
 ```
 
-The tests run offline, including mocked GitHub responses. The pull request check runs the tests and verifies Markdown citations for the sample and graphs in the conventional project layout when the utility, workflow or graph files change. Run `check` locally after moving or editing any cited Markdown.
+The tests run offline, including mocked GitHub responses. The pull request check runs the tests and verifies Markdown citations for the sample and graphs in the conventional project layout when the utility, workflow or graph files change. For branches in the same public repository the workflow also runs a live GitHub query against the PR commit. Run `check` locally after moving or editing any cited Markdown.
