@@ -26,12 +26,13 @@ Edit research under each collection’s `Canon/` directory. Record what happened
 
 ## Shared material
 
-- [Base narration instructions](Shared/base_narration_instructions.md) cover language, player control, modes and repository lookup.
+- [Base narration instructions](Shared/base_narration_instructions.md) cover language, player control, modes and the graph queries to run before every story reply.
+- Paste the full text of the [compact version](Shared/base_narration_instructions_compact.md) into a ChatGPT project’s custom instructions. Keep the project’s exact name so the narrator can find its index.
 - [White hanfu dress](Shared/Images/outfit_white_hanfu_dress.jpg) is a shared visual reference. A project can link it from its profile.
 
 ## Story tools
 
-The optional [novel knowledge graph](Utilities/KnowledgeGraph/README.md) indexes evidence from Markdown by project, run and save. A [crossover](Utilities/KnowledgeGraph/README.md#share-canon-across-stories) can query several shared canon graphs and keep its own divergences and character knowledge. The [JSONL specification](Utilities/KnowledgeGraph/SPEC.md) and Python example cover the first import and each later save.
+The [novel knowledge graph](Utilities/KnowledgeGraph/README.md) indexes evidence from Markdown by project, run and save. A [crossover](Utilities/KnowledgeGraph/README.md#share-canon-across-stories) can query several shared canon graphs and keep its own divergences and character knowledge. The [JSONL specification](Utilities/KnowledgeGraph/SPEC.md) and Python example cover the first import and each later save.
 
 ## Canon exports
 
