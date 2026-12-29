@@ -1,0 +1,31 @@
+{"type":"save","v":1,"project":"DemonSlayer","run":"manga","save":15,"path":"DemonSlayer/Canon/story/manga_180_205.md","lines":[48,48]}
+{"type":"node","id":"sumihiko","kind":"character","name":"Sumihiko Kamado","aliases":["P350","竈門炭彦","Sumihiko"],"path":"DemonSlayer/Canon/characters/roster_modern.md","lines":[15,15]}
+{"type":"node","id":"kanata_kamado","kind":"character","name":"Kanata Kamado","aliases":["P351","竈門カナタ"],"path":"DemonSlayer/Canon/characters/roster_modern.md","lines":[16,16]}
+{"type":"node","id":"yoshiteru","kind":"character","name":"Yoshiteru Agatsuma","aliases":["P352","我妻善照","Yoshiteru"],"path":"DemonSlayer/Canon/characters/roster_modern.md","lines":[17,17]}
+{"type":"node","id":"toko","kind":"character","name":"Toko Agatsuma","aliases":["P353","我妻燈子","Toko"],"path":"DemonSlayer/Canon/characters/roster_modern.md","lines":[18,18]}
+{"type":"node","id":"aoba","kind":"character","name":"Aoba Hashibira","aliases":["P354","嘴平青葉","Aoba"],"path":"DemonSlayer/Canon/characters/roster_modern.md","lines":[19,19]}
+{"type":"node","id":"giichi","kind":"character","name":"Giichi Tomioka","aliases":["P355","冨岡義一","Giichi"],"path":"DemonSlayer/Canon/characters/roster_modern.md","lines":[20,20]}
+{"type":"node","id":"tenma","kind":"character","name":"Tenma Uzui","aliases":["P356","宇髄天満","Tenma"],"path":"DemonSlayer/Canon/characters/roster_modern.md","lines":[21,21]}
+{"type":"node","id":"tojuro","kind":"character","name":"Tojuro Rengoku","aliases":["P357","煉獄桃寿郎","Tojuro"],"path":"DemonSlayer/Canon/characters/roster_modern.md","lines":[22,22]}
+{"type":"node","id":"sanehiro","kind":"character","name":"Sanehiro Shinazugawa","aliases":["P358","不死川実弘","Sanehiro"],"path":"DemonSlayer/Canon/characters/roster_modern.md","lines":[23,23]}
+{"type":"node","id":"c205","kind":"chapter","name":"Chapter 205","aliases":["C205"],"lines":[48,48]}
+{"type":"node","id":"modern_tokyo","kind":"place","name":"Modern Tokyo","lines":[48,48]}
+{"type":"edge","id":"c205_summary","subject":"c205","predicate":"summary","value":"Modern Tokyo follows the Kamado and Agatsuma children on a school morning. Aoba's lost flowers make news. Familiar faces recur throughout the city.","layer":"canon","lines":[48,48]}
+{"type":"edge","id":"c205_mentions_aoba","subject":"c205","predicate":"mentions","object":"aoba","layer":"canon","lines":[48,48]}
+{"type":"edge","id":"c205_location_modern_tokyo","subject":"c205","predicate":"location","object":"modern_tokyo","layer":"canon","lines":[48,48]}
+{"type":"edge","id":"sumihiko_younger_sibling_of_kanata_kamado","subject":"sumihiko","predicate":"younger_sibling_of","object":"kanata_kamado","layer":"canon","path":"DemonSlayer/Canon/characters/roster_modern.md","lines":[15,15]}
+{"type":"edge","id":"sumihiko_reported_ancestor_tanjiro","subject":"sumihiko","predicate":"reported_ancestor","object":"tanjiro","layer":"canon","path":"DemonSlayer/Canon/characters/roster_modern.md","lines":[15,15]}
+{"type":"edge","id":"sumihiko_reported_ancestor_kanao","subject":"sumihiko","predicate":"reported_ancestor","object":"kanao","layer":"canon","path":"DemonSlayer/Canon/characters/roster_modern.md","lines":[15,15]}
+{"type":"edge","id":"yoshiteru_younger_sibling_of_toko","subject":"yoshiteru","predicate":"younger_sibling_of","object":"toko","layer":"canon","path":"DemonSlayer/Canon/characters/roster_modern.md","lines":[17,17]}
+{"type":"edge","id":"yoshiteru_reported_ancestor_zenitsu","subject":"yoshiteru","predicate":"reported_ancestor","object":"zenitsu","layer":"canon","path":"DemonSlayer/Canon/characters/roster_modern.md","lines":[17,17]}
+{"type":"edge","id":"yoshiteru_reported_ancestor_nezuko","subject":"yoshiteru","predicate":"reported_ancestor","object":"nezuko","layer":"canon","path":"DemonSlayer/Canon/characters/roster_modern.md","lines":[17,17]}
+{"type":"edge","id":"aoba_reported_ancestor_inosuke","subject":"aoba","predicate":"reported_ancestor","object":"inosuke","layer":"canon","path":"DemonSlayer/Canon/characters/roster_modern.md","lines":[19,19]}
+{"type":"edge","id":"aoba_reported_ancestor_aoi","subject":"aoba","predicate":"reported_ancestor","object":"aoi","layer":"canon","path":"DemonSlayer/Canon/characters/roster_modern.md","lines":[19,19]}
+{"type":"edge","id":"giichi_reported_ancestor_giyu","subject":"giichi","predicate":"reported_ancestor","object":"giyu","layer":"canon","path":"DemonSlayer/Canon/characters/roster_modern.md","lines":[20,20]}
+{"type":"edge","id":"tenma_reported_ancestor_tengen","subject":"tenma","predicate":"reported_ancestor","object":"tengen","layer":"canon","path":"DemonSlayer/Canon/characters/roster_modern.md","lines":[21,21]}
+{"type":"edge","id":"tojuro_reported_ancestor_senjuro","subject":"tojuro","predicate":"reported_ancestor","object":"senjuro","layer":"canon","path":"DemonSlayer/Canon/characters/roster_modern.md","lines":[22,22]}
+{"type":"edge","id":"sanehiro_reported_ancestor_sanemi","subject":"sanehiro","predicate":"reported_ancestor","object":"sanemi","layer":"canon","path":"DemonSlayer/Canon/characters/roster_modern.md","lines":[23,23]}
+{"type":"edge","id":"kiriya_modern_record","subject":"kiriya","predicate":"modern_record","value":"The exceptionally old Ubuyashiki is the same individual.","layer":"canon","path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[42,42]}
+{"type":"edge","id":"yushiro_paints_tamayo","subject":"yushiro","predicate":"paints","object":"tamayo","layer":"canon","path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[18,18]}
+{"type":"edge","id":"chachamaru_survives_with_yushiro","subject":"chachamaru","predicate":"survives_with","object":"yushiro","layer":"canon","path":"DemonSlayer/Canon/characters/roster_animals.md","lines":[35,35]}
+{"type":"edge","id":"aoba_lost_cultivated_specimens_of_blue_spider_lily","subject":"aoba","predicate":"lost_cultivated_specimens_of","object":"blue_spider_lily","layer":"canon","path":"DemonSlayer/Canon/laws/supernatural.md","lines":[73,73]}

@@ -1,0 +1,159 @@
+{"type":"save","v":1,"project":"DemonSlayer","run":"manga","save":2,"path":"DemonSlayer/Canon/story/manga_001_053.md","lines":[49,49]}
+{"type":"node","id":"zenitsu","kind":"character","name":"Zenitsu Agatsuma","aliases":["P003","我妻善逸","Zenitsu"],"path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[15,15]}
+{"type":"node","id":"inosuke","kind":"character","name":"Inosuke Hashibira","aliases":["P004","嘴平伊之助","Inosuke"],"path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[16,16]}
+{"type":"node","id":"kazumi","kind":"character","name":"Kazumi","aliases":["P155","和己"],"path":"DemonSlayer/Canon/characters/roster_civilians.md","lines":[18,18]}
+{"type":"node","id":"satoko","kind":"character","name":"Satoko","aliases":["P156","里子"],"path":"DemonSlayer/Canon/characters/roster_civilians.md","lines":[19,19]}
+{"type":"node","id":"tokie","kind":"character","name":"Tokie","aliases":["P158","トキエ"],"path":"DemonSlayer/Canon/characters/roster_civilians.md","lines":[21,21]}
+{"type":"node","id":"toyo","kind":"character","name":"Toyo","aliases":["P160","豊"],"path":"DemonSlayer/Canon/characters/roster_civilians.md","lines":[28,28]}
+{"type":"node","id":"rei","kind":"character","name":"Rei","aliases":["P161","麗"],"path":"DemonSlayer/Canon/characters/roster_civilians.md","lines":[29,29]}
+{"type":"node","id":"asakusa_man","kind":"character","name":"Asakusa man","aliases":["P163"],"path":"DemonSlayer/Canon/characters/roster_civilians.md","lines":[31,31]}
+{"type":"node","id":"kiyoshi","kind":"character","name":"Kiyoshi","aliases":["P172","清"],"path":"DemonSlayer/Canon/characters/roster_civilians.md","lines":[45,45]}
+{"type":"node","id":"shoichi","kind":"character","name":"Shoichi","aliases":["P173","正一"],"path":"DemonSlayer/Canon/characters/roster_civilians.md","lines":[46,46]}
+{"type":"node","id":"teruko","kind":"character","name":"Teruko","aliases":["P174","てる子"],"path":"DemonSlayer/Canon/characters/roster_civilians.md","lines":[47,47]}
+{"type":"node","id":"hisa","kind":"character","name":"Hisa","aliases":["P177","ひさ"],"path":"DemonSlayer/Canon/characters/roster_civilians.md","lines":[50,50]}
+{"type":"node","id":"muzan","kind":"character","name":"Muzan Kibutsuji","aliases":["P200","鬼舞辻無惨","Muzan"],"path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[13,13]}
+{"type":"node","id":"tamayo","kind":"character","name":"Tamayo","aliases":["P204","珠世"],"path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[17,17]}
+{"type":"node","id":"yushiro","kind":"character","name":"Yushiro","aliases":["P205","愈史郎"],"path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[18,18]}
+{"type":"node","id":"kyogai","kind":"character","name":"Kyogai","aliases":["P226","響凱"],"path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[48,48]}
+{"type":"node","id":"swamp_demon","kind":"character","name":"Swamp Demon","aliases":["P233","沼の鬼"],"path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[57,57]}
+{"type":"node","id":"yahaba","kind":"character","name":"Yahaba","aliases":["P234","矢琶羽"],"path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[58,58]}
+{"type":"node","id":"susamaru","kind":"character","name":"Susamaru","aliases":["P235","朱紗丸"],"path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[59,59]}
+{"type":"node","id":"tongue_demon","kind":"character","name":"Tongue Demon","aliases":["P236","舌鬼"],"path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[60,60]}
+{"type":"node","id":"horned_demon","kind":"character","name":"Horned Demon","aliases":["P237","肉鬼"],"path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[61,61]}
+{"type":"node","id":"ukogi","kind":"character","name":"Ukogi","aliases":["P301","うこぎ","Chuntaro"],"path":"DemonSlayer/Canon/characters/roster_animals.md","lines":[14,14]}
+{"type":"node","id":"chachamaru","kind":"character","name":"Chachamaru","aliases":["P320","茶々丸"],"path":"DemonSlayer/Canon/characters/roster_animals.md","lines":[35,35]}
+{"type":"node","id":"mother_boar","kind":"character","name":"Mother boar","aliases":["P323","母猪"],"path":"DemonSlayer/Canon/characters/roster_animals.md","lines":[38,38]}
+{"type":"node","id":"c010","kind":"chapter","name":"Chapter 10","aliases":["C010"],"lines":[27,27]}
+{"type":"node","id":"c011","kind":"chapter","name":"Chapter 11","aliases":["C011"],"lines":[28,28]}
+{"type":"node","id":"c012","kind":"chapter","name":"Chapter 12","aliases":["C012"],"lines":[29,29]}
+{"type":"node","id":"c013","kind":"chapter","name":"Chapter 13","aliases":["C013"],"lines":[30,30]}
+{"type":"node","id":"c014","kind":"chapter","name":"Chapter 14","aliases":["C014"],"lines":[31,31]}
+{"type":"node","id":"c015","kind":"chapter","name":"Chapter 15","aliases":["C015"],"lines":[32,32]}
+{"type":"node","id":"c016","kind":"chapter","name":"Chapter 16","aliases":["C016"],"lines":[33,33]}
+{"type":"node","id":"c017","kind":"chapter","name":"Chapter 17","aliases":["C017"],"lines":[34,34]}
+{"type":"node","id":"c018","kind":"chapter","name":"Chapter 18","aliases":["C018"],"lines":[35,35]}
+{"type":"node","id":"c019","kind":"chapter","name":"Chapter 19","aliases":["C019"],"lines":[36,36]}
+{"type":"node","id":"c020","kind":"chapter","name":"Chapter 20","aliases":["C020"],"lines":[42,42]}
+{"type":"node","id":"c021","kind":"chapter","name":"Chapter 21","aliases":["C021"],"lines":[43,43]}
+{"type":"node","id":"c022","kind":"chapter","name":"Chapter 22","aliases":["C022"],"lines":[44,44]}
+{"type":"node","id":"c023","kind":"chapter","name":"Chapter 23","aliases":["C023"],"lines":[45,45]}
+{"type":"node","id":"c024","kind":"chapter","name":"Chapter 24","aliases":["C024"],"lines":[46,46]}
+{"type":"node","id":"c025","kind":"chapter","name":"Chapter 25","aliases":["C025"],"lines":[47,47]}
+{"type":"node","id":"c026","kind":"chapter","name":"Chapter 26","aliases":["C026"],"lines":[48,48]}
+{"type":"node","id":"c027","kind":"chapter","name":"Chapter 27","aliases":["C027"],"lines":[49,49]}
+{"type":"node","id":"asakusa","kind":"place","name":"Asakusa","path":"DemonSlayer/Canon/locations/roads.md","lines":[25,25]}
+{"type":"node","id":"drum_house","kind":"place","name":"Drum mansion","path":"DemonSlayer/Canon/locations/roads.md","lines":[35,35]}
+{"type":"node","id":"crest_house","kind":"place","name":"Wisteria crest house","path":"DemonSlayer/Canon/locations/roads.md","lines":[35,35]}
+{"type":"node","id":"earrings","kind":"item","name":"Hanafuda earrings","path":"DemonSlayer/Canon/laws/supernatural.md","lines":[74,74]}
+{"type":"node","id":"carrying_box","kind":"item","name":"Nezuko’s carrying box","path":"DemonSlayer/Canon/laws/supernatural.md","lines":[77,77]}
+{"type":"node","id":"blood_demon_art","kind":"discipline","name":"Blood Demon Art","path":"DemonSlayer/Canon/laws/supernatural.md","lines":[7,7]}
+{"type":"node","id":"blood_study","kind":"project","name":"Tamayo’s blood research","path":"DemonSlayer/Canon/laws/demons.md","lines":[49,49]}
+{"type":"node","id":"kizuki","kind":"organization","name":"Twelve Kizuki","path":"DemonSlayer/Canon/institutions/demons.md","lines":[12,12]}
+{"type":"edge","id":"c010_summary","subject":"c010","predicate":"summary","value":"Kazumi retraces a girl's disappearance. A shifting scent leads Tanjiro to a new victim and multiple attackers.","layer":"canon","lines":[27,27]}
+{"type":"edge","id":"c010_mentions_tanjiro","subject":"c010","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[27,27]}
+{"type":"edge","id":"c010_mentions_kazumi","subject":"c010","predicate":"mentions","object":"kazumi","layer":"canon","lines":[27,27]}
+{"type":"edge","id":"c011_summary","subject":"c011","predicate":"summary","value":"Urokodaki's account identifies Muzan as the originator. Nezuko intervenes, and the story discloses the suggestion given during sleep.","layer":"canon","lines":[28,28]}
+{"type":"edge","id":"c011_mentions_nezuko","subject":"c011","predicate":"mentions","object":"nezuko","layer":"canon","lines":[28,28]}
+{"type":"edge","id":"c011_mentions_muzan","subject":"c011","predicate":"mentions","object":"muzan","layer":"canon","lines":[28,28]}
+{"type":"edge","id":"c012_summary","subject":"c012","predicate":"summary","value":"Tanjiro trusts Nezuko with the civilians while he investigates the swamp. The surviving adversary recoils at Muzan's name.","layer":"canon","lines":[29,29]}
+{"type":"edge","id":"c012_mentions_tanjiro","subject":"c012","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[29,29]}
+{"type":"edge","id":"c012_mentions_nezuko","subject":"c012","predicate":"mentions","object":"nezuko","layer":"canon","lines":[29,29]}
+{"type":"edge","id":"c012_mentions_muzan","subject":"c012","predicate":"mentions","object":"muzan","layer":"canon","lines":[29,29]}
+{"type":"edge","id":"c013_summary","subject":"c013","predicate":"summary","value":"Kazumi receives evidence of loss. In crowded Asakusa, Tanjiro follows a familiar smell to a man with a family. A bystander changes.","layer":"canon","lines":[30,30]}
+{"type":"edge","id":"c013_mentions_tanjiro","subject":"c013","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[30,30]}
+{"type":"edge","id":"c013_mentions_kazumi","subject":"c013","predicate":"mentions","object":"kazumi","layer":"canon","lines":[30,30]}
+{"type":"edge","id":"c014_summary","subject":"c014","predicate":"summary","value":"Tanjiro stays to restrain the new demon. Tamayo and Yushiro intervene as Muzan commissions pursuit of the earring wearer.","layer":"canon","lines":[31,31]}
+{"type":"edge","id":"c014_mentions_tanjiro","subject":"c014","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[31,31]}
+{"type":"edge","id":"c014_mentions_yushiro","subject":"c014","predicate":"mentions","object":"yushiro","layer":"canon","lines":[31,31]}
+{"type":"edge","id":"c014_mentions_tamayo","subject":"c014","predicate":"mentions","object":"tamayo","layer":"canon","lines":[31,31]}
+{"type":"edge","id":"c014_mentions_muzan","subject":"c014","predicate":"mentions","object":"muzan","layer":"canon","lines":[31,31]}
+{"type":"edge","id":"c015_summary","subject":"c015","predicate":"summary","value":"At the concealed residence, Tamayo describes Yushiro's transformation and asks for Nezuko's blood and samples from powerful demons.","layer":"canon","lines":[32,32]}
+{"type":"edge","id":"c015_mentions_yushiro","subject":"c015","predicate":"mentions","object":"yushiro","layer":"canon","lines":[32,32]}
+{"type":"edge","id":"c015_mentions_nezuko","subject":"c015","predicate":"mentions","object":"nezuko","layer":"canon","lines":[32,32]}
+{"type":"edge","id":"c015_mentions_tamayo","subject":"c015","predicate":"mentions","object":"tamayo","layer":"canon","lines":[32,32]}
+{"type":"edge","id":"c016_summary","subject":"c016","predicate":"summary","value":"Susamaru and Yahaba breach the refuge. Yushiro shares the perception needed to see the arrows.","layer":"canon","lines":[33,33]}
+{"type":"edge","id":"c016_mentions_susamaru","subject":"c016","predicate":"mentions","object":"susamaru","layer":"canon","lines":[33,33]}
+{"type":"edge","id":"c016_mentions_yushiro","subject":"c016","predicate":"mentions","object":"yushiro","layer":"canon","lines":[33,33]}
+{"type":"edge","id":"c016_mentions_yahaba","subject":"c016","predicate":"mentions","object":"yahaba","layer":"canon","lines":[33,33]}
+{"type":"edge","id":"c017_summary","subject":"c017","predicate":"summary","value":"Yahaba forces Tanjiro to adapt to changes of direction while Nezuko faces Susamaru.","layer":"canon","lines":[34,34]}
+{"type":"edge","id":"c017_mentions_susamaru","subject":"c017","predicate":"mentions","object":"susamaru","layer":"canon","lines":[34,34]}
+{"type":"edge","id":"c017_mentions_tanjiro","subject":"c017","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[34,34]}
+{"type":"edge","id":"c017_mentions_nezuko","subject":"c017","predicate":"mentions","object":"nezuko","layer":"canon","lines":[34,34]}
+{"type":"edge","id":"c017_mentions_yahaba","subject":"c017","predicate":"mentions","object":"yahaba","layer":"canon","lines":[34,34]}
+{"type":"edge","id":"c018_summary","subject":"c018","predicate":"summary","value":"Yahaba's last effort leaves Tanjiro badly hurt. Tamayo's intervention draws a forbidden name from Susamaru.","layer":"canon","lines":[35,35]}
+{"type":"edge","id":"c018_mentions_susamaru","subject":"c018","predicate":"mentions","object":"susamaru","layer":"canon","lines":[35,35]}
+{"type":"edge","id":"c018_mentions_tanjiro","subject":"c018","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[35,35]}
+{"type":"edge","id":"c018_mentions_tamayo","subject":"c018","predicate":"mentions","object":"tamayo","layer":"canon","lines":[35,35]}
+{"type":"edge","id":"c018_mentions_yahaba","subject":"c018","predicate":"mentions","object":"yahaba","layer":"canon","lines":[35,35]}
+{"type":"edge","id":"c019_summary","subject":"c019","predicate":"summary","value":"Tamayo disputes Susamaru's rank and offers Nezuko shelter. The siblings choose to travel together as the household relocates.","layer":"canon","lines":[36,36]}
+{"type":"edge","id":"c019_mentions_susamaru","subject":"c019","predicate":"mentions","object":"susamaru","layer":"canon","lines":[36,36]}
+{"type":"edge","id":"c019_mentions_nezuko","subject":"c019","predicate":"mentions","object":"nezuko","layer":"canon","lines":[36,36]}
+{"type":"edge","id":"c019_mentions_tamayo","subject":"c019","predicate":"mentions","object":"tamayo","layer":"canon","lines":[36,36]}
+{"type":"edge","id":"c020_summary","subject":"c020","predicate":"summary","value":"Tanjiro intervenes when Zenitsu importunes a woman. At a house the boys meet frightened children and see someone fall.","layer":"canon","lines":[42,42]}
+{"type":"edge","id":"c020_mentions_tanjiro","subject":"c020","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[42,42]}
+{"type":"edge","id":"c020_mentions_zenitsu","subject":"c020","predicate":"mentions","object":"zenitsu","layer":"canon","lines":[42,42]}
+{"type":"edge","id":"c021_summary","subject":"c021","predicate":"summary","value":"The children follow the hunters inside. A drumbeat divides the party, and a boar-masked stranger appears.","layer":"canon","lines":[43,43]}
+{"type":"edge","id":"c022_summary","subject":"c022","predicate":"summary","value":"The masked hunter pursues a demon. The moving rooms put Zenitsu and Shoichi in the path of another threat.","layer":"canon","lines":[44,44]}
+{"type":"edge","id":"c022_mentions_zenitsu","subject":"c022","predicate":"mentions","object":"zenitsu","layer":"canon","lines":[44,44]}
+{"type":"edge","id":"c022_mentions_shoichi","subject":"c022","predicate":"mentions","object":"shoichi","layer":"canon","lines":[44,44]}
+{"type":"edge","id":"c023_summary","subject":"c023","predicate":"summary","value":"Zenitsu acts after collapsing. A rare-blooded captive and the drum demon's lost status come into focus.","layer":"canon","lines":[45,45]}
+{"type":"edge","id":"c023_mentions_zenitsu","subject":"c023","predicate":"mentions","object":"zenitsu","layer":"canon","lines":[45,45]}
+{"type":"edge","id":"c024_summary","subject":"c024","predicate":"summary","value":"Kyogai's dismissal by Muzan explains his urgency. Tanjiro faces the revolving room while still injured.","layer":"canon","lines":[46,46]}
+{"type":"edge","id":"c024_mentions_tanjiro","subject":"c024","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[46,46]}
+{"type":"edge","id":"c024_mentions_kyogai","subject":"c024","predicate":"mentions","object":"kyogai","layer":"canon","lines":[46,46]}
+{"type":"edge","id":"c024_mentions_muzan","subject":"c024","predicate":"mentions","object":"muzan","layer":"canon","lines":[46,46]}
+{"type":"edge","id":"c025_summary","subject":"c025","predicate":"summary","value":"Tanjiro avoids trampling Kyogai's papers and praises his art. Outside he discovers Zenitsu protecting the box under attack.","layer":"canon","lines":[47,47]}
+{"type":"edge","id":"c025_mentions_tanjiro","subject":"c025","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[47,47]}
+{"type":"edge","id":"c025_mentions_zenitsu","subject":"c025","predicate":"mentions","object":"zenitsu","layer":"canon","lines":[47,47]}
+{"type":"edge","id":"c025_mentions_kyogai","subject":"c025","predicate":"mentions","object":"kyogai","layer":"canon","lines":[47,47]}
+{"type":"edge","id":"c026_summary","subject":"c026","predicate":"summary","value":"Zenitsu had heard a demon inside and trusted Tanjiro's character anyway. Tanjiro steps between him and the masked hunter.","layer":"canon","lines":[48,48]}
+{"type":"edge","id":"c026_mentions_tanjiro","subject":"c026","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[48,48]}
+{"type":"edge","id":"c026_mentions_zenitsu","subject":"c026","predicate":"mentions","object":"zenitsu","layer":"canon","lines":[48,48]}
+{"type":"edge","id":"c027_summary","subject":"c027","predicate":"summary","value":"Inosuke is identified. After burial work the travelers reach a house bearing the wisteria crest and receive care.","layer":"canon","lines":[49,49]}
+{"type":"edge","id":"c027_mentions_inosuke","subject":"c027","predicate":"mentions","object":"inosuke","layer":"canon","lines":[49,49]}
+{"type":"edge","id":"tanjiro_age_after_training","subject":"tanjiro","predicate":"age_after_training","value":"15","layer":"canon","path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[13,13]}
+{"type":"edge","id":"tanjiro_sense","subject":"tanjiro","predicate":"sense","value":"A keen sense of smell leads him to threats and familiar scents.","layer":"canon","path":"DemonSlayer/Canon/laws/states.md","lines":[73,73]}
+{"type":"edge","id":"zenitsu_sense","subject":"zenitsu","predicate":"sense","value":"Acute hearing lets him detect a demon in the box.","layer":"canon","path":"DemonSlayer/Canon/laws/states.md","lines":[74,74]}
+{"type":"edge","id":"carrying_box_shelters_nezuko","subject":"carrying_box","predicate":"shelters","object":"nezuko","layer":"canon","path":"DemonSlayer/Canon/laws/supernatural.md","lines":[77,77]}
+{"type":"edge","id":"c013_location_asakusa","subject":"c013","predicate":"location","object":"asakusa","layer":"canon","lines":[30,30]}
+{"type":"edge","id":"urokodaki_identifies_originator_muzan","subject":"urokodaki","predicate":"identifies_originator","object":"muzan","layer":"canon","lines":[28,28]}
+{"type":"edge","id":"muzan_orders_pursuit_of_tanjiro","subject":"muzan","predicate":"orders_pursuit_of","object":"tanjiro","layer":"canon","lines":[31,31]}
+{"type":"edge","id":"tanjiro_wears_earrings","subject":"tanjiro","predicate":"wears","object":"earrings","layer":"canon","path":"DemonSlayer/Canon/laws/supernatural.md","lines":[74,74]}
+{"type":"edge","id":"tamayo_intervenes_for_tanjiro","subject":"tamayo","predicate":"intervenes_for","object":"tanjiro","layer":"canon","lines":[31,31]}
+{"type":"edge","id":"yushiro_intervenes_for_tanjiro","subject":"yushiro","predicate":"intervenes_for","object":"tanjiro","layer":"canon","lines":[31,31]}
+{"type":"edge","id":"tamayo_initiated_blood_study","subject":"tamayo","predicate":"initiated","object":"blood_study","layer":"canon","lines":[32,32]}
+{"type":"edge","id":"blood_study_seeks_sample_from_nezuko","subject":"blood_study","predicate":"seeks_sample_from","object":"nezuko","layer":"canon","lines":[32,32]}
+{"type":"edge","id":"tamayo_transformed_yushiro","subject":"tamayo","predicate":"transformed","object":"yushiro","layer":"canon","path":"DemonSlayer/Canon/laws/demons.md","lines":[15,15]}
+{"type":"edge","id":"chachamaru_courier_for_tamayo","subject":"chachamaru","predicate":"courier_for","object":"tamayo","layer":"canon","path":"DemonSlayer/Canon/characters/roster_animals.md","lines":[35,35]}
+{"type":"edge","id":"ukogi_messenger_for_zenitsu","subject":"ukogi","predicate":"messenger_for","object":"zenitsu","layer":"canon","path":"DemonSlayer/Canon/characters/roster_animals.md","lines":[14,14]}
+{"type":"edge","id":"ukogi_communication","subject":"ukogi","predicate":"communication","value":"Carries information without human speech.","layer":"canon","path":"DemonSlayer/Canon/characters/roster_animals.md","lines":[14,14]}
+{"type":"edge","id":"tamayo_disputes_rank_of_susamaru","subject":"tamayo","predicate":"disputes_rank_of","object":"susamaru","layer":"canon","lines":[36,36]}
+{"type":"edge","id":"kyogai_former_rank","subject":"kyogai","predicate":"former_rank","value":"Lower Six","layer":"canon","path":"DemonSlayer/Canon/institutions/demons.md","lines":[12,12]}
+{"type":"edge","id":"kyogai_art","subject":"kyogai","predicate":"art","value":"Drum beats can reorient rooms and change adjacency.","layer":"canon","path":"DemonSlayer/Canon/laws/supernatural.md","lines":[18,18]}
+{"type":"edge","id":"zenitsu_defended_carrying_box","subject":"zenitsu","predicate":"defended","object":"carrying_box","layer":"canon","lines":[47,47]}
+{"type":"edge","id":"zenitsu_trusted_tanjiro","subject":"zenitsu","predicate":"trusted","object":"tanjiro","layer":"canon","lines":[48,48]}
+{"type":"edge","id":"c027_location_crest_house","subject":"c027","predicate":"location","object":"crest_house","layer":"canon","lines":[49,49]}
+{"type":"edge","id":"mother_boar_fostered_inosuke","subject":"mother_boar","predicate":"fostered","object":"inosuke","layer":"canon","path":"DemonSlayer/Canon/characters/roster_animals.md","lines":[38,38]}
+{"type":"edge","id":"kazumi_engaged_to_satoko","subject":"kazumi","predicate":"engaged_to","object":"satoko","layer":"canon","path":"DemonSlayer/Canon/characters/roster_civilians.md","lines":[18,18]}
+{"type":"edge","id":"tokie_rescued_by_tanjiro","subject":"tokie","predicate":"rescued_by","object":"tanjiro","layer":"canon","path":"DemonSlayer/Canon/characters/roster_civilians.md","lines":[21,21]}
+{"type":"edge","id":"tokie_rescued_by_kazumi","subject":"tokie","predicate":"rescued_by","object":"kazumi","layer":"canon","path":"DemonSlayer/Canon/characters/roster_civilians.md","lines":[21,21]}
+{"type":"edge","id":"toyo_occupation","subject":"toyo","predicate":"occupation","value":"Udon vendor","layer":"canon","path":"DemonSlayer/Canon/characters/roster_civilians.md","lines":[28,28]}
+{"type":"edge","id":"rei_publicly_married_to_muzan","subject":"rei","predicate":"publicly_married_to","object":"muzan","layer":"canon","path":"DemonSlayer/Canon/characters/roster_civilians.md","lines":[29,29]}
+{"type":"edge","id":"asakusa_man_transformed_by_muzan","subject":"asakusa_man","predicate":"transformed_by","object":"muzan","layer":"canon","path":"DemonSlayer/Canon/characters/roster_civilians.md","lines":[31,31]}
+{"type":"edge","id":"kiyoshi_role","subject":"kiyoshi","predicate":"role","value":"Rare-blood captive","layer":"canon","path":"DemonSlayer/Canon/characters/roster_civilians.md","lines":[45,45]}
+{"type":"edge","id":"shoichi_separated_with_zenitsu","subject":"shoichi","predicate":"separated_with","object":"zenitsu","layer":"canon","path":"DemonSlayer/Canon/characters/roster_civilians.md","lines":[46,46]}
+{"type":"edge","id":"teruko_reunited_with_kiyoshi","subject":"teruko","predicate":"reunited_with","object":"kiyoshi","layer":"canon","path":"DemonSlayer/Canon/characters/roster_civilians.md","lines":[47,47]}
+{"type":"edge","id":"hisa_supported_corps","subject":"hisa","predicate":"supported","object":"corps","layer":"canon","path":"DemonSlayer/Canon/characters/roster_civilians.md","lines":[50,50]}
+{"type":"edge","id":"tongue_demon_pursued_zenitsu","subject":"tongue_demon","predicate":"pursued","object":"zenitsu","layer":"canon","path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[60,60]}
+{"type":"edge","id":"tongue_demon_pursued_shoichi","subject":"tongue_demon","predicate":"pursued","object":"shoichi","layer":"canon","path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[60,60]}
+{"type":"edge","id":"horned_demon_killed_by_inosuke","subject":"horned_demon","predicate":"killed_by","object":"inosuke","layer":"canon","path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[61,61]}
+{"type":"edge","id":"kyogai_role","subject":"kyogai","predicate":"role","value":"Drum Demon","layer":"canon","path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[48,48]}
+{"type":"edge","id":"c021_location_drum_house","subject":"c021","predicate":"location","object":"drum_house","layer":"canon","lines":[43,43]}
+{"type":"edge","id":"yushiro_shared_sight_with_tanjiro","subject":"yushiro","predicate":"shared_sight_with","object":"tanjiro","layer":"canon","path":"DemonSlayer/Canon/laws/supernatural.md","lines":[17,17]}
+{"type":"edge","id":"zenitsu_passed_selection","subject":"zenitsu","predicate":"passed","object":"selection","layer":"canon","path":"DemonSlayer/Canon/history/journey.md","lines":[43,43]}
+{"type":"edge","id":"inosuke_passed_selection","subject":"inosuke","predicate":"passed","object":"selection","layer":"canon","path":"DemonSlayer/Canon/history/journey.md","lines":[43,43]}
+{"type":"edge","id":"blood_demon_art_scope","subject":"blood_demon_art","predicate":"scope","value":"Effects can depend on the body, attached objects or an altered environment.","layer":"canon","path":"DemonSlayer/Canon/laws/supernatural.md","lines":[9,9]}
+{"type":"edge","id":"swamp_demon_art","subject":"swamp_demon","predicate":"art","value":"Operates in three bodies and uses an accessible swamp space.","layer":"canon","path":"DemonSlayer/Canon/laws/supernatural.md","lines":[15,15]}
+{"type":"edge","id":"swamp_demon_uses_blood_demon_art","subject":"swamp_demon","predicate":"uses","object":"blood_demon_art","layer":"canon","path":"DemonSlayer/Canon/laws/supernatural.md","lines":[15,15]}
+{"type":"edge","id":"swamp_demon_feared_muzan","subject":"swamp_demon","predicate":"feared","object":"muzan","layer":"canon","path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[57,57]}
+{"type":"edge","id":"kyogai_uses_blood_demon_art","subject":"kyogai","predicate":"uses","object":"blood_demon_art","layer":"canon","path":"DemonSlayer/Canon/laws/supernatural.md","lines":[18,18]}

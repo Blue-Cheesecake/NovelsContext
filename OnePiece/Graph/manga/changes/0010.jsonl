@@ -1,0 +1,128 @@
+{"type":"save","v":1,"project":"OnePiece","run":"manga","save":10,"path":"OnePiece/Canon/op_base_timeline.md","lines":[1569,1577]}
+{"type":"node","kind":"group","id":"cp0","name":"CP0","lines":[363,363],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"event","id":"e113","name":"Otohime campaigns for the surface","lines":[711,715]}
+{"type":"node","kind":"event","id":"e131","name":"Koala returns home and Tiger dies","lines":[819,823]}
+{"type":"node","kind":"event","id":"e139","name":"Jinbe becomes a Warlord","lines":[867,871]}
+{"type":"node","kind":"event","id":"e140","name":"Otohime wins Mjosgard’s support","lines":[873,877]}
+{"type":"node","kind":"event","id":"e143","name":"Otohime is assassinated","lines":[891,895]}
+{"type":"node","kind":"event","id":"e164","name":"Caesar devastates Punk Hazard","lines":[1021,1025]}
+{"type":"node","kind":"event","id":"e25","name":"Fish-Man Island joins the World Government","lines":[173,177]}
+{"type":"node","kind":"event","id":"e253","name":"The Straw Hats reunite","lines":[1573,1577]}
+{"type":"node","kind":"event","id":"e254","name":"Old friends hear the Straw Hats are back","lines":[1579,1583]}
+{"type":"node","kind":"event","id":"e255","name":"A royal kingdom under threat","lines":[1585,1589]}
+{"type":"node","kind":"event","id":"e256","name":"Hody's coup and Noah's fall","lines":[1591,1595]}
+{"type":"node","kind":"event","id":"e257","name":"Shirahoshi calls the Sea Kings","lines":[1597,1601]}
+{"type":"node","kind":"event","id":"e259","name":"The lab, the children and Law","lines":[1609,1613]}
+{"type":"node","kind":"event","id":"e260","name":"Caesar's experiments","lines":[1615,1619]}
+{"type":"node","kind":"event","id":"e261","name":"The plan against Kaido begins","lines":[1621,1625]}
+{"type":"node","kind":"event","id":"e45","name":"Roger meets Rayleigh","lines":[297,301]}
+{"type":"node","kind":"character","id":"hody","name":"Hody","lines":[891,895]}
+{"type":"node","kind":"character","id":"joy_boy","name":"Joy Boy","lines":[445,445],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"character","id":"kinemon","name":"Kin’emon","lines":[1613,1613]}
+{"type":"node","kind":"character","id":"koala","name":"Koala","lines":[819,823]}
+{"type":"node","kind":"character","id":"mjosgard","name":"Mjosgard","lines":[873,877]}
+{"type":"node","kind":"character","id":"momonosuke","name":"Momonosuke","lines":[1619,1619]}
+{"type":"node","kind":"character","id":"neptune","name":"Neptune","lines":[1595,1595]}
+{"type":"node","kind":"item","id":"new_world_log_pose","name":"New World Log Pose","lines":[158,158],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"item","id":"noah","name":"Noah","lines":[1591,1595]}
+{"type":"node","kind":"character","id":"otohime","name":"Otohime","lines":[711,715]}
+{"type":"node","kind":"group","id":"ryugu","name":"Ryugu Kingdom","lines":[173,177]}
+{"type":"node","kind":"character","id":"shirahoshi","name":"Shirahoshi","lines":[711,715]}
+{"type":"node","kind":"character","id":"smiley","name":"Smiley","lines":[224,224],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"character","id":"tiger","name":"Fisher Tiger","lines":[819,823]}
+{"type":"node","kind":"character","id":"vander_decken","name":"Vander Decken","lines":[1589,1589]}
+{"type":"end","target":"smoker.rank.commodore","reason":"changed","lines":[335,335],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"end","target":"tashigi.rank.ensign","reason":"changed","lines":[335,335],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"end","target":"magellan.role.7_15","reason":"changed","lines":[374,374],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"end","target":"hannyabal.role.7_15","reason":"changed","lines":[374,374],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"end","target":"domino.role.7_16","reason":"changed","lines":[374,374],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"new_world_log_pose","predicate":"function","id":"new_world_log_pose.function.10_158","value":"Three needles offer alternatives among unstable magnetic bearings.","lines":[158,158],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"devil_fruit","predicate":"succession","id":"devil_fruit.succession.10_224","value":"A power can return in a fruit after death. The general distance and timing are unresolved.","lines":[224,224],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"smoker","predicate":"rank","id":"smoker.rank.vice_admiral","object":"vice_admiral","lines":[335,335],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"tashigi","predicate":"rank","id":"tashigi.rank.captain","object":"captain","lines":[335,335],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"smoker","predicate":"assigned_to","id":"smoker.assigned_to.g5","object":"g5","lines":[335,335],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"vergo","predicate":"commanded","id":"vergo.commanded.g5","object":"g5","lines":[336,336],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"e25","predicate":"recorded_in","id":"e25.recorded_in.10_175","value":"Ch. 620","lines":[175,175]}
+{"type":"edge","layer":"canon","subject":"e25","predicate":"time_window","id":"e25.time_window.10_175","value":"About 200 years ago","lines":[175,175]}
+{"type":"edge","layer":"canon","subject":"e25","predicate":"concerns","id":"e25.concerns.fish_man_island","object":"fish_man_island","lines":[173,177]}
+{"type":"edge","layer":"canon","subject":"e25","predicate":"concerns","id":"e25.concerns.ryugu","object":"ryugu","lines":[173,177]}
+{"type":"edge","layer":"canon","subject":"e25","predicate":"concerns","id":"e25.concerns.world_government","object":"world_government","lines":[173,177]}
+{"type":"edge","layer":"canon","subject":"e45","predicate":"recorded_in","id":"e45.recorded_in.10_299","value":"Ch. 603","lines":[299,299]}
+{"type":"edge","layer":"canon","subject":"e45","predicate":"time_window","id":"e45.time_window.10_299","value":"More than 50 years ago, exact date unknown","lines":[299,299]}
+{"type":"edge","layer":"canon","subject":"e45","predicate":"concerns","id":"e45.concerns.roger","object":"roger","lines":[297,301]}
+{"type":"edge","layer":"canon","subject":"e45","predicate":"concerns","id":"e45.concerns.rayleigh","object":"rayleigh","lines":[297,301]}
+{"type":"edge","layer":"canon","subject":"e113","predicate":"recorded_in","id":"e113.recorded_in.10_713","value":"Ch. 621","lines":[713,713]}
+{"type":"edge","layer":"canon","subject":"e113","predicate":"time_window","id":"e113.time_window.10_713","value":"16 years ago","lines":[713,713]}
+{"type":"edge","layer":"canon","subject":"e113","predicate":"concerns","id":"e113.concerns.otohime","object":"otohime","lines":[711,715]}
+{"type":"edge","layer":"canon","subject":"e113","predicate":"concerns","id":"e113.concerns.shirahoshi","object":"shirahoshi","lines":[711,715]}
+{"type":"edge","layer":"canon","subject":"e131","predicate":"recorded_in","id":"e131.recorded_in.10_821","value":"Ch. 622–624","lines":[821,821]}
+{"type":"edge","layer":"canon","subject":"e131","predicate":"time_window","id":"e131.time_window.10_821","value":"12 years ago","lines":[821,821]}
+{"type":"edge","layer":"canon","subject":"e131","predicate":"concerns","id":"e131.concerns.koala","object":"koala","lines":[819,823]}
+{"type":"edge","layer":"canon","subject":"e131","predicate":"concerns","id":"e131.concerns.tiger","object":"tiger","lines":[819,823]}
+{"type":"edge","layer":"canon","subject":"e131","predicate":"concerns","id":"e131.concerns.arlong","object":"arlong","lines":[819,823]}
+{"type":"edge","layer":"canon","subject":"e139","predicate":"recorded_in","id":"e139.recorded_in.10_869","value":"Ch. 624","lines":[869,869]}
+{"type":"edge","layer":"canon","subject":"e139","predicate":"time_window","id":"e139.time_window.10_869","value":"After Fisher Tiger’s death, by 10 years ago","lines":[869,869]}
+{"type":"edge","layer":"canon","subject":"e139","predicate":"concerns","id":"e139.concerns.jinbe","object":"jinbe","lines":[867,871]}
+{"type":"edge","layer":"canon","subject":"e139","predicate":"concerns","id":"e139.concerns.warlords","object":"warlords","lines":[867,871]}
+{"type":"edge","layer":"canon","subject":"e139","predicate":"concerns","id":"e139.concerns.sun_pirates","object":"sun_pirates","lines":[867,871]}
+{"type":"edge","layer":"canon","subject":"e140","predicate":"recorded_in","id":"e140.recorded_in.10_875","value":"Ch. 624–626","lines":[875,875]}
+{"type":"edge","layer":"canon","subject":"e140","predicate":"time_window","id":"e140.time_window.10_875","value":"About 10 years ago","lines":[875,875]}
+{"type":"edge","layer":"canon","subject":"e140","predicate":"concerns","id":"e140.concerns.otohime","object":"otohime","lines":[873,877]}
+{"type":"edge","layer":"canon","subject":"e140","predicate":"concerns","id":"e140.concerns.mjosgard","object":"mjosgard","lines":[873,877]}
+{"type":"edge","layer":"canon","subject":"e143","predicate":"recorded_in","id":"e143.recorded_in.10_893","value":"Ch. 626–627, 633, 644","lines":[893,893]}
+{"type":"edge","layer":"canon","subject":"e143","predicate":"time_window","id":"e143.time_window.10_893","value":"10 years ago","lines":[893,893]}
+{"type":"edge","layer":"canon","subject":"e143","predicate":"concerns","id":"e143.concerns.otohime","object":"otohime","lines":[891,895]}
+{"type":"edge","layer":"canon","subject":"e143","predicate":"concerns","id":"e143.concerns.hody","object":"hody","lines":[891,895]}
+{"type":"edge","layer":"canon","subject":"e143","predicate":"concerns","id":"e143.concerns.shirahoshi","object":"shirahoshi","lines":[891,895]}
+{"type":"edge","layer":"canon","subject":"e164","predicate":"recorded_in","id":"e164.recorded_in.10_1023","value":"Ch. 664, 684","lines":[1023,1023]}
+{"type":"edge","layer":"canon","subject":"e164","predicate":"time_window","id":"e164.time_window.10_1023","value":"About 4 years ago","lines":[1023,1023]}
+{"type":"edge","layer":"canon","subject":"e164","predicate":"concerns","id":"e164.concerns.caesar","object":"caesar","lines":[1021,1025]}
+{"type":"edge","layer":"canon","subject":"e164","predicate":"concerns","id":"e164.concerns.punk_hazard","object":"punk_hazard","lines":[1021,1025]}
+{"type":"edge","layer":"canon","subject":"e164","predicate":"concerns","id":"e164.concerns.vegapunk","object":"vegapunk","lines":[1021,1025]}
+{"type":"edge","layer":"canon","subject":"e253","predicate":"recorded_in","id":"e253.recorded_in.10_1575","value":"Ch. 598–602","lines":[1575,1575]}
+{"type":"edge","layer":"canon","subject":"e253","predicate":"concerns","id":"e253.concerns.straw_hats","object":"straw_hats","lines":[1573,1577]}
+{"type":"edge","layer":"canon","subject":"e253","predicate":"concerns","id":"e253.concerns.sabaody","object":"sabaody","lines":[1573,1577]}
+{"type":"edge","layer":"canon","subject":"e254","predicate":"recorded_in","id":"e254.recorded_in.10_1581","value":"Ch. 613–668","lines":[1581,1581]}
+{"type":"edge","layer":"canon","subject":"e254","predicate":"concerns","id":"e254.concerns.straw_hats","object":"straw_hats","lines":[1579,1583]}
+{"type":"edge","layer":"canon","subject":"e254","predicate":"concerns","id":"e254.concerns.wapol","object":"wapol","lines":[1579,1583]}
+{"type":"edge","layer":"canon","subject":"e255","predicate":"recorded_in","id":"e255.recorded_in.10_1587","value":"Ch. 603–619","lines":[1587,1587]}
+{"type":"edge","layer":"canon","subject":"e255","predicate":"concerns","id":"e255.concerns.fish_man_island","object":"fish_man_island","lines":[1585,1589]}
+{"type":"edge","layer":"canon","subject":"e255","predicate":"concerns","id":"e255.concerns.luffy","object":"luffy","lines":[1585,1589]}
+{"type":"edge","layer":"canon","subject":"e255","predicate":"concerns","id":"e255.concerns.shirahoshi","object":"shirahoshi","lines":[1585,1589]}
+{"type":"edge","layer":"canon","subject":"e256","predicate":"recorded_in","id":"e256.recorded_in.10_1593","value":"Ch. 628–641","lines":[1593,1593]}
+{"type":"edge","layer":"canon","subject":"e256","predicate":"concerns","id":"e256.concerns.hody","object":"hody","lines":[1591,1595]}
+{"type":"edge","layer":"canon","subject":"e256","predicate":"concerns","id":"e256.concerns.noah","object":"noah","lines":[1591,1595]}
+{"type":"edge","layer":"canon","subject":"e257","predicate":"recorded_in","id":"e257.recorded_in.10_1599","value":"Ch. 642–653","lines":[1599,1599]}
+{"type":"edge","layer":"canon","subject":"e257","predicate":"concerns","id":"e257.concerns.shirahoshi","object":"shirahoshi","lines":[1597,1601]}
+{"type":"edge","layer":"canon","subject":"e257","predicate":"concerns","id":"e257.concerns.sea_kings","object":"sea_kings","lines":[1597,1601]}
+{"type":"edge","layer":"canon","subject":"e257","predicate":"concerns","id":"e257.concerns.jinbe","object":"jinbe","lines":[1597,1601]}
+{"type":"edge","layer":"canon","subject":"e259","predicate":"recorded_in","id":"e259.recorded_in.10_1611","value":"Ch. 654–668","lines":[1611,1611]}
+{"type":"edge","layer":"canon","subject":"e259","predicate":"concerns","id":"e259.concerns.law","object":"law","lines":[1609,1613]}
+{"type":"edge","layer":"canon","subject":"e259","predicate":"concerns","id":"e259.concerns.punk_hazard","object":"punk_hazard","lines":[1609,1613]}
+{"type":"edge","layer":"canon","subject":"e260","predicate":"recorded_in","id":"e260.recorded_in.10_1617","value":"Ch. 669–685","lines":[1617,1617]}
+{"type":"edge","layer":"canon","subject":"e260","predicate":"concerns","id":"e260.concerns.caesar","object":"caesar","lines":[1615,1619]}
+{"type":"edge","layer":"canon","subject":"e260","predicate":"concerns","id":"e260.concerns.law","object":"law","lines":[1615,1619]}
+{"type":"edge","layer":"canon","subject":"e260","predicate":"concerns","id":"e260.concerns.vergo","object":"vergo","lines":[1615,1619]}
+{"type":"edge","layer":"canon","subject":"e261","predicate":"recorded_in","id":"e261.recorded_in.10_1623","value":"Ch. 686–700","lines":[1623,1623]}
+{"type":"edge","layer":"canon","subject":"e261","predicate":"concerns","id":"e261.concerns.kaido","object":"kaido","lines":[1621,1625]}
+{"type":"edge","layer":"canon","subject":"e261","predicate":"concerns","id":"e261.concerns.law","object":"law","lines":[1621,1625]}
+{"type":"edge","layer":"canon","subject":"e261","predicate":"concerns","id":"e261.concerns.smoker","object":"smoker","lines":[1621,1625]}
+{"type":"edge","layer":"canon","subject":"joy_boy","predicate":"apologized_to","id":"joy_boy.apologized_to.fish_man_island","object":"fish_man_island","lines":[445,445],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"shirahoshi","predicate":"identity","id":"shirahoshi.identity.poseidon","object":"poseidon","lines":[446,446],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"shirahoshi","predicate":"communicates_with","id":"shirahoshi.communicates_with.sea_kings","object":"sea_kings","lines":[457,457],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"fish_man_island","predicate":"protection_at_reunion","id":"fish_man_island.protection_at_reunion.big_mom","object":"big_mom","lines":[392,392],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"fish_man_island","predicate":"cost_at_reunion","id":"fish_man_island.cost_at_reunion.10_392","value":"Ten tons of sweets per month.","lines":[392,392],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"neptune","predicate":"governs","id":"neptune.governs.ryugu","object":"ryugu","lines":[392,392],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"sun_pirates","predicate":"accepted_protection_from","id":"sun_pirates.accepted_protection_from.big_mom","object":"big_mom","lines":[392,392],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"magellan","predicate":"role","id":"magellan.role.10_374","value":"Vice warden of Impel Down","lines":[374,374],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"hannyabal","predicate":"role","id":"hannyabal.role.10_374","value":"Warden of Impel Down","lines":[374,374],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"domino","predicate":"role","id":"domino.role.10_374","value":"Chief jailer","lines":[374,374],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"straw_hats","predicate":"reunited_at","id":"straw_hats.reunited_at.sabaody","object":"sabaody","lines":[1577,1577]}
+{"type":"edge","layer":"canon","subject":"jinbe","predicate":"gave_blood_to","id":"jinbe.gave_blood_to.luffy","object":"luffy","lines":[1601,1601]}
+{"type":"edge","layer":"canon","subject":"law","predicate":"allied_with","id":"law.allied_with.straw_hats","object":"straw_hats","lines":[1613,1613]}
+{"type":"edge","layer":"canon","subject":"doflamingo","predicate":"supplied_smile_to","id":"doflamingo.supplied_smile_to.kaido","object":"kaido","lines":[1625,1625]}
+{"type":"edge","layer":"canon","subject":"kuzan","predicate":"intervened_for","id":"kuzan.intervened_for.smoker","object":"smoker","lines":[1625,1625]}
+{"type":"edge","layer":"canon","subject":"smiley","predicate":"succession_evidence","id":"smiley.succession_evidence.10_224","value":"A nearby apple changes at the time of Smiley’s death.","lines":[224,224],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"vergo","predicate":"rank_at_punk_hazard","id":"vergo.rank_at_punk_hazard.vice_admiral","object":"vice_admiral","lines":[336,336],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"e256","predicate":"concerns","id":"e256.concerns.vander_decken","object":"vander_decken","lines":[1591,1595]}
+{"type":"edge","layer":"canon","subject":"e261","predicate":"concerns","id":"e261.concerns.smile","object":"smile","lines":[1621,1625]}

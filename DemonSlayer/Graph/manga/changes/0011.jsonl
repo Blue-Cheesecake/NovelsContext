@@ -1,0 +1,105 @@
+{"type":"save","v":1,"project":"DemonSlayer","run":"manga","save":11,"path":"DemonSlayer/Canon/story/manga_140_179.md","lines":[67,67]}
+{"type":"node","id":"masachika","kind":"character","name":"Masachika Kumeno","aliases":["P036","粂野匡近","Masachika"],"path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[56,56]}
+{"type":"node","id":"akeno","kind":"character","name":"Akeno Tsugikuni","aliases":["P091","継国朱乃","Akeno"],"path":"DemonSlayer/Canon/characters/roster_households.md","lines":[26,26]}
+{"type":"node","id":"c164","kind":"chapter","name":"Chapter 164","aliases":["C164"],"lines":[47,47]}
+{"type":"node","id":"c165","kind":"chapter","name":"Chapter 165","aliases":["C165"],"lines":[53,53]}
+{"type":"node","id":"c166","kind":"chapter","name":"Chapter 166","aliases":["C166"],"lines":[54,54]}
+{"type":"node","id":"c167","kind":"chapter","name":"Chapter 167","aliases":["C167"],"lines":[55,55]}
+{"type":"node","id":"c168","kind":"chapter","name":"Chapter 168","aliases":["C168"],"lines":[56,56]}
+{"type":"node","id":"c169","kind":"chapter","name":"Chapter 169","aliases":["C169"],"lines":[57,57]}
+{"type":"node","id":"c170","kind":"chapter","name":"Chapter 170","aliases":["C170"],"lines":[58,58]}
+{"type":"node","id":"c171","kind":"chapter","name":"Chapter 171","aliases":["C171"],"lines":[59,59]}
+{"type":"node","id":"c172","kind":"chapter","name":"Chapter 172","aliases":["C172"],"lines":[60,60]}
+{"type":"node","id":"c173","kind":"chapter","name":"Chapter 173","aliases":["C173"],"lines":[61,61]}
+{"type":"node","id":"c174","kind":"chapter","name":"Chapter 174","aliases":["C174"],"lines":[62,62]}
+{"type":"node","id":"c175","kind":"chapter","name":"Chapter 175","aliases":["C175"],"lines":[63,63]}
+{"type":"node","id":"c176","kind":"chapter","name":"Chapter 176","aliases":["C176"],"lines":[64,64]}
+{"type":"node","id":"c177","kind":"chapter","name":"Chapter 177","aliases":["C177"],"lines":[65,65]}
+{"type":"node","id":"c178","kind":"chapter","name":"Chapter 178","aliases":["C178"],"lines":[66,66]}
+{"type":"node","id":"c179","kind":"chapter","name":"Chapter 179","aliases":["C179"],"lines":[67,67]}
+{"type":"node","id":"moon_breathing","kind":"discipline","name":"Moon Breathing","path":"DemonSlayer/Canon/laws/breathing.md","lines":[28,28]}
+{"type":"edge","id":"c164_summary","subject":"c164","predicate":"summary","value":"A crow credits three participants to the recovering Tanjiro and Giyu. Nakime delays Mitsuri and Obanai and separates Muichiro from Gyomei.","layer":"canon","lines":[47,47]}
+{"type":"edge","id":"c164_mentions_muichiro","subject":"c164","predicate":"mentions","object":"muichiro","layer":"canon","lines":[47,47]}
+{"type":"edge","id":"c164_mentions_tanjiro","subject":"c164","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[47,47]}
+{"type":"edge","id":"c164_mentions_mitsuri","subject":"c164","predicate":"mentions","object":"mitsuri","layer":"canon","lines":[47,47]}
+{"type":"edge","id":"c164_mentions_obanai","subject":"c164","predicate":"mentions","object":"obanai","layer":"canon","lines":[47,47]}
+{"type":"edge","id":"c164_mentions_gyomei","subject":"c164","predicate":"mentions","object":"gyomei","layer":"canon","lines":[47,47]}
+{"type":"edge","id":"c164_mentions_nakime","subject":"c164","predicate":"mentions","object":"nakime","layer":"canon","lines":[47,47]}
+{"type":"edge","id":"c164_mentions_giyu","subject":"c164","predicate":"mentions","object":"giyu","layer":"canon","lines":[47,47]}
+{"type":"edge","id":"c165_summary","subject":"c165","predicate":"summary","value":"Kokushibo identifies himself as Michikatsu Tsugikuni and claims Muichiro as a descendant. Muichiro loses his left hand and is pinned.","layer":"canon","lines":[53,53]}
+{"type":"edge","id":"c165_mentions_kokushibo","subject":"c165","predicate":"mentions","object":"kokushibo","layer":"canon","lines":[53,53]}
+{"type":"edge","id":"c165_mentions_muichiro","subject":"c165","predicate":"mentions","object":"muichiro","layer":"canon","lines":[53,53]}
+{"type":"edge","id":"c166_summary","subject":"c166","predicate":"summary","value":"Genya's intervention ends in catastrophic injury. Sanemi arrives and makes his wish for his brother's ordinary future explicit.","layer":"canon","lines":[54,54]}
+{"type":"edge","id":"c166_mentions_sanemi","subject":"c166","predicate":"mentions","object":"sanemi","layer":"canon","lines":[54,54]}
+{"type":"edge","id":"c166_mentions_genya","subject":"c166","predicate":"mentions","object":"genya","layer":"canon","lines":[54,54]}
+{"type":"edge","id":"c167_summary","subject":"c167","predicate":"summary","value":"Sanemi struggles against Kokushibo and observes the effect of his rare blood.","layer":"canon","lines":[55,55]}
+{"type":"edge","id":"c167_mentions_kokushibo","subject":"c167","predicate":"mentions","object":"kokushibo","layer":"canon","lines":[55,55]}
+{"type":"edge","id":"c167_mentions_sanemi","subject":"c167","predicate":"mentions","object":"sanemi","layer":"canon","lines":[55,55]}
+{"type":"edge","id":"c168_summary","subject":"c168","predicate":"summary","value":"Sanemi remembers his first meeting with Kagaya after losing Masachika. Gyomei intervenes on the present front.","layer":"canon","lines":[56,56]}
+{"type":"edge","id":"c168_mentions_masachika","subject":"c168","predicate":"mentions","object":"masachika","layer":"canon","lines":[56,56]}
+{"type":"edge","id":"c168_mentions_sanemi","subject":"c168","predicate":"mentions","object":"sanemi","layer":"canon","lines":[56,56]}
+{"type":"edge","id":"c168_mentions_gyomei","subject":"c168","predicate":"mentions","object":"gyomei","layer":"canon","lines":[56,56]}
+{"type":"edge","id":"c168_mentions_kagaya","subject":"c168","predicate":"mentions","object":"kagaya","layer":"canon","lines":[56,56]}
+{"type":"edge","id":"c169_summary","subject":"c169","predicate":"summary","value":"Gyomei takes over while Sanemi attends to his injuries. The Stone Hashira reveals a mark he had hoped to reserve.","layer":"canon","lines":[57,57]}
+{"type":"edge","id":"c169_mentions_sanemi","subject":"c169","predicate":"mentions","object":"sanemi","layer":"canon","lines":[57,57]}
+{"type":"edge","id":"c169_mentions_gyomei","subject":"c169","predicate":"mentions","object":"gyomei","layer":"canon","lines":[57,57]}
+{"type":"edge","id":"c170_summary","subject":"c170","predicate":"summary","value":"Kokushibo predicts early death for marked people. Gyomei challenges him about an exception. Sanemi rejoins with a mark.","layer":"canon","lines":[58,58]}
+{"type":"edge","id":"c170_mentions_kokushibo","subject":"c170","predicate":"mentions","object":"kokushibo","layer":"canon","lines":[58,58]}
+{"type":"edge","id":"c170_mentions_sanemi","subject":"c170","predicate":"mentions","object":"sanemi","layer":"canon","lines":[58,58]}
+{"type":"edge","id":"c170_mentions_gyomei","subject":"c170","predicate":"mentions","object":"gyomei","layer":"canon","lines":[58,58]}
+{"type":"edge","id":"c171_summary","subject":"c171","predicate":"summary","value":"Sanemi and Gyomei coordinate despite different styles. Kokushibo's altered reach changes the encounter again.","layer":"canon","lines":[59,59]}
+{"type":"edge","id":"c171_mentions_kokushibo","subject":"c171","predicate":"mentions","object":"kokushibo","layer":"canon","lines":[59,59]}
+{"type":"edge","id":"c171_mentions_sanemi","subject":"c171","predicate":"mentions","object":"sanemi","layer":"canon","lines":[59,59]}
+{"type":"edge","id":"c171_mentions_gyomei","subject":"c171","predicate":"mentions","object":"gyomei","layer":"canon","lines":[59,59]}
+{"type":"edge","id":"c172_summary","subject":"c172","predicate":"summary","value":"Muichiro commits to returning. Genya recalls Tanjiro's words and draws further power from material belonging to Kokushibo.","layer":"canon","lines":[60,60]}
+{"type":"edge","id":"c172_mentions_kokushibo","subject":"c172","predicate":"mentions","object":"kokushibo","layer":"canon","lines":[60,60]}
+{"type":"edge","id":"c172_mentions_muichiro","subject":"c172","predicate":"mentions","object":"muichiro","layer":"canon","lines":[60,60]}
+{"type":"edge","id":"c172_mentions_tanjiro","subject":"c172","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[60,60]}
+{"type":"edge","id":"c172_mentions_genya","subject":"c172","predicate":"mentions","object":"genya","layer":"canon","lines":[60,60]}
+{"type":"edge","id":"c173_summary","subject":"c173","predicate":"summary","value":"Gyomei perceives internal movement. Muichiro exploits a narrow opportunity. Kokushibo suspects another person shares his perception.","layer":"canon","lines":[61,61]}
+{"type":"edge","id":"c173_mentions_kokushibo","subject":"c173","predicate":"mentions","object":"kokushibo","layer":"canon","lines":[61,61]}
+{"type":"edge","id":"c173_mentions_muichiro","subject":"c173","predicate":"mentions","object":"muichiro","layer":"canon","lines":[61,61]}
+{"type":"edge","id":"c173_mentions_gyomei","subject":"c173","predicate":"mentions","object":"gyomei","layer":"canon","lines":[61,61]}
+{"type":"edge","id":"c174_summary","subject":"c174","predicate":"summary","value":"Genya manifests a binding ability. Kokushibo recalls facing his twin Yoriichi as an old, still-marked man.","layer":"canon","lines":[62,62]}
+{"type":"edge","id":"c174_mentions_kokushibo","subject":"c174","predicate":"mentions","object":"kokushibo","layer":"canon","lines":[62,62]}
+{"type":"edge","id":"c174_mentions_yoriichi","subject":"c174","predicate":"mentions","object":"yoriichi","layer":"canon","lines":[62,62]}
+{"type":"edge","id":"c174_mentions_genya","subject":"c174","predicate":"mentions","object":"genya","layer":"canon","lines":[62,62]}
+{"type":"edge","id":"c175_summary","subject":"c175","predicate":"summary","value":"Muichiro and Genya suffer devastating wounds but sustain their contribution. Red effects arise, recalling a conversation about succession.","layer":"canon","lines":[63,63]}
+{"type":"edge","id":"c175_mentions_muichiro","subject":"c175","predicate":"mentions","object":"muichiro","layer":"canon","lines":[63,63]}
+{"type":"edge","id":"c175_mentions_genya","subject":"c175","predicate":"mentions","object":"genya","layer":"canon","lines":[63,63]}
+{"type":"edge","id":"c176_summary","subject":"c176","predicate":"summary","value":"Kokushibo regrows a head, then sees a reflection at odds with the samurai he meant to become.","layer":"canon","lines":[64,64]}
+{"type":"edge","id":"c176_mentions_kokushibo","subject":"c176","predicate":"mentions","object":"kokushibo","layer":"canon","lines":[64,64]}
+{"type":"edge","id":"c177_summary","subject":"c177","predicate":"summary","value":"As Kokushibo disintegrates, Michikatsu remembers the unequal treatment of the twins and his discovery of Yoriichi's gifts.","layer":"canon","lines":[65,65]}
+{"type":"edge","id":"c177_mentions_kokushibo","subject":"c177","predicate":"mentions","object":"kokushibo","layer":"canon","lines":[65,65]}
+{"type":"edge","id":"c177_mentions_yoriichi","subject":"c177","predicate":"mentions","object":"yoriichi","layer":"canon","lines":[65,65]}
+{"type":"edge","id":"c178_summary","subject":"c178","predicate":"summary","value":"The memory proceeds through family life, rescue by Yoriichi, abandonment of the household, demonhood and enduring attachment to the flute.","layer":"canon","lines":[66,66]}
+{"type":"edge","id":"c178_mentions_yoriichi","subject":"c178","predicate":"mentions","object":"yoriichi","layer":"canon","lines":[66,66]}
+{"type":"edge","id":"c179_summary","subject":"c179","predicate":"summary","value":"Muichiro and Genya die. Yuichiro appears to his twin. Sanemi hears his younger brother's thanks as Gyomei tends the fallen.","layer":"canon","lines":[67,67]}
+{"type":"edge","id":"c179_mentions_muichiro","subject":"c179","predicate":"mentions","object":"muichiro","layer":"canon","lines":[67,67]}
+{"type":"edge","id":"c179_mentions_yuichiro","subject":"c179","predicate":"mentions","object":"yuichiro","layer":"canon","lines":[67,67]}
+{"type":"edge","id":"c179_mentions_sanemi","subject":"c179","predicate":"mentions","object":"sanemi","layer":"canon","lines":[67,67]}
+{"type":"edge","id":"c179_mentions_gyomei","subject":"c179","predicate":"mentions","object":"gyomei","layer":"canon","lines":[67,67]}
+{"type":"edge","id":"c179_mentions_genya","subject":"c179","predicate":"mentions","object":"genya","layer":"canon","lines":[67,67]}
+{"type":"edge","id":"kokushibo_human_name","subject":"kokushibo","predicate":"human_name","value":"Michikatsu Tsugikuni","layer":"canon","lines":[53,53]}
+{"type":"edge","id":"kokushibo_claimed_descendant_muichiro","subject":"kokushibo","predicate":"claimed_descendant","object":"muichiro","layer":"canon","lines":[53,53]}
+{"type":"edge","id":"muichiro_injury","subject":"muichiro","predicate":"injury","value":"Loses his left hand and is pinned.","layer":"canon","lines":[53,53]}
+{"type":"edge","id":"sanemi_wanted_for_genya","subject":"sanemi","predicate":"wanted_for_genya","value":"An ordinary future.","layer":"canon","lines":[54,54]}
+{"type":"edge","id":"sanemi_blood","subject":"sanemi","predicate":"blood","value":"His rare blood affects Kokushibo.","layer":"canon","lines":[55,55]}
+{"type":"edge","id":"kokushibo_prediction","subject":"kokushibo","predicate":"prediction","value":"Marked people die before age 25.","layer":"canon","path":"DemonSlayer/Canon/laws/states.md","lines":[47,47]}
+{"type":"edge","id":"yoriichi_counterexample","subject":"yoriichi","predicate":"counterexample","value":"Kokushibo saw him marked in old age.","layer":"canon","path":"DemonSlayer/Canon/laws/states.md","lines":[48,48]}
+{"type":"edge","id":"genya_developed","subject":"genya","predicate":"developed","value":"A binding ability.","layer":"canon","lines":[62,62]}
+{"type":"edge","id":"kokushibo_twin_of_yoriichi","subject":"kokushibo","predicate":"twin_of","object":"yoriichi","layer":"canon","lines":[62,62]}
+{"type":"edge","id":"sanemi_fought_kokushibo","subject":"sanemi","predicate":"fought","object":"kokushibo","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[217,217]}
+{"type":"edge","id":"gyomei_fought_kokushibo","subject":"gyomei","predicate":"fought","object":"kokushibo","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[217,217]}
+{"type":"edge","id":"genya_fought_kokushibo","subject":"genya","predicate":"fought","object":"kokushibo","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[217,217]}
+{"type":"edge","id":"muichiro_fought_kokushibo","subject":"muichiro","predicate":"fought","object":"kokushibo","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[217,217]}
+{"type":"edge","id":"sanemi_heard_last_thanks_from_genya","subject":"sanemi","predicate":"heard_last_thanks_from","object":"genya","layer":"canon","lines":[67,67]}
+{"type":"edge","id":"sanemi_remembered_masachika","subject":"sanemi","predicate":"remembered","object":"masachika","layer":"canon","lines":[56,56]}
+{"type":"edge","id":"kokushibo_practices_moon_breathing","subject":"kokushibo","predicate":"practices","object":"moon_breathing","layer":"canon","path":"DemonSlayer/Canon/laws/breathing.md","lines":[28,28]}
+{"type":"edge","id":"gyomei_manifested_mark","subject":"gyomei","predicate":"manifested","object":"mark","layer":"canon","path":"DemonSlayer/Canon/laws/states.md","lines":[36,36]}
+{"type":"edge","id":"sanemi_manifested_mark","subject":"sanemi","predicate":"manifested","object":"mark","layer":"canon","path":"DemonSlayer/Canon/laws/states.md","lines":[37,37]}
+{"type":"edge","id":"kokushibo_death","subject":"kokushibo","predicate":"fate","value":"Disintegrates during the struggle against the four slayers.","layer":"canon","lines":[65,65]}
+{"type":"edge","id":"genya_death","subject":"genya","predicate":"fate","value":"Dies after the battle with Kokushibo.","layer":"canon","lines":[67,67]}
+{"type":"edge","id":"muichiro_death","subject":"muichiro","predicate":"fate","value":"Dies after the battle with Kokushibo.","layer":"canon","lines":[67,67]}
+{"type":"edge","id":"akeno_mother_of_yoriichi","subject":"akeno","predicate":"mother_of","object":"yoriichi","layer":"canon","path":"DemonSlayer/Canon/characters/roster_households.md","lines":[26,26]}
+{"type":"edge","id":"akeno_mother_of_kokushibo","subject":"akeno","predicate":"mother_of","object":"kokushibo","layer":"canon","path":"DemonSlayer/Canon/characters/roster_households.md","lines":[26,26]}

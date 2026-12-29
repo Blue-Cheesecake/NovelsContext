@@ -1,0 +1,24 @@
+{"type":"save","v":1,"project":"DemonSlayer","run":"manga","save":13,"path":"DemonSlayer/Canon/story/manga_180_205.md","lines":[46,46]}
+{"type":"node","id":"c201","kind":"chapter","name":"Chapter 201","aliases":["C201"],"lines":[44,44]}
+{"type":"node","id":"c202","kind":"chapter","name":"Chapter 202","aliases":["C202"],"lines":[45,45]}
+{"type":"node","id":"c203","kind":"chapter","name":"Chapter 203","aliases":["C203"],"lines":[46,46]}
+{"type":"edge","id":"c201_summary","subject":"c201","predicate":"summary","value":"Muzan's last transfer is disclosed. Tanjiro revives as a demon, regrows the arm and withstands the sun. Giyu issues a desperate order.","layer":"canon","lines":[44,44]}
+{"type":"edge","id":"c201_mentions_tanjiro","subject":"c201","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[44,44]}
+{"type":"edge","id":"c201_mentions_muzan","subject":"c201","predicate":"mentions","object":"muzan","layer":"canon","lines":[44,44]}
+{"type":"edge","id":"c201_mentions_giyu","subject":"c201","predicate":"mentions","object":"giyu","layer":"canon","lines":[44,44]}
+{"type":"edge","id":"c202_summary","subject":"c202","predicate":"summary","value":"Human Nezuko reaches her brother. Kanao risks her remaining sight to administer the last available dose. Daylight limits Yushiro's help.","layer":"canon","lines":[45,45]}
+{"type":"edge","id":"c202_mentions_yushiro","subject":"c202","predicate":"mentions","object":"yushiro","layer":"canon","lines":[45,45]}
+{"type":"edge","id":"c202_mentions_nezuko","subject":"c202","predicate":"mentions","object":"nezuko","layer":"canon","lines":[45,45]}
+{"type":"edge","id":"c202_mentions_kanao","subject":"c202","predicate":"mentions","object":"kanao","layer":"canon","lines":[45,45]}
+{"type":"edge","id":"c203_summary","subject":"c203","predicate":"summary","value":"Tanjiro rejects Muzan's assertions in an interior struggle and returns to his companions. Yushiro addresses Tamayo's keepsake.","layer":"canon","lines":[46,46]}
+{"type":"edge","id":"c203_mentions_tanjiro","subject":"c203","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[46,46]}
+{"type":"edge","id":"c203_mentions_yushiro","subject":"c203","predicate":"mentions","object":"yushiro","layer":"canon","lines":[46,46]}
+{"type":"edge","id":"c203_mentions_tamayo","subject":"c203","predicate":"mentions","object":"tamayo","layer":"canon","lines":[46,46]}
+{"type":"edge","id":"c203_mentions_muzan","subject":"c203","predicate":"mentions","object":"muzan","layer":"canon","lines":[46,46]}
+{"type":"edge","id":"muzan_last_transfer_to_tanjiro","subject":"muzan","predicate":"last_transfer_to","object":"tanjiro","layer":"canon","lines":[44,44]}
+{"type":"edge","id":"kanao_administered_last_dose_to_tanjiro","subject":"kanao","predicate":"administered_last_dose_to","object":"tanjiro","layer":"canon","lines":[45,45]}
+{"type":"edge","id":"nezuko_reached_brother_tanjiro","subject":"nezuko","predicate":"reached_brother","object":"tanjiro","layer":"canon","lines":[45,45]}
+{"type":"edge","id":"tanjiro_rejected_muzan","subject":"tanjiro","predicate":"rejected","object":"muzan","layer":"canon","lines":[46,46]}
+{"type":"edge","id":"tanjiro_returned_to","subject":"tanjiro","predicate":"returned_to","value":"His companions, having rejected Muzan's assertions.","layer":"canon","lines":[46,46]}
+{"type":"edge","id":"tanjiro_daylight_as_demon","subject":"tanjiro","predicate":"daylight_as_demon","value":"Withstands sunlight after Muzan’s last transfer.","layer":"canon","lines":[44,44]}
+{"type":"edge","id":"tanjiro_demon","subject":"tanjiro","predicate":"became","object":"demon","layer":"canon","lines":[44,44]}

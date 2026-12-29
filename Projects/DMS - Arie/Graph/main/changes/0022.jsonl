@@ -1,0 +1,59 @@
+{"lines":[4784,4786],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","project":"DMS - Arie","run":"main","save":22,"type":"save","v":1}
+{"aliases":["2.446"],"id":"e446","kind":"event","lines":[4862,4862],"name":"§2.446","type":"node"}
+{"id":"seq_446","layer":"story","lines":[4862,4876],"object":"e445","predicate":"follows","subject":"e446","type":"edge"}
+{"id":"title_446","layer":"narrator","lines":[4862,4862],"predicate":"section_title","subject":"e446","type":"edge","value":"How long, and in exchange for what?"}
+{"aliases":["2.447"],"id":"e447","kind":"event","lines":[4880,4880],"name":"§2.447","type":"node"}
+{"id":"seq_447","layer":"story","lines":[4880,4888],"object":"e446","predicate":"follows","subject":"e447","type":"edge"}
+{"id":"title_447","layer":"narrator","lines":[4880,4880],"predicate":"section_title","subject":"e447","type":"edge","value":"A limited favor in the common room"}
+{"aliases":["2.448"],"id":"e448","kind":"event","lines":[4892,4892],"name":"§2.448","type":"node"}
+{"id":"seq_448","layer":"story","lines":[4892,4902],"object":"e447","predicate":"follows","subject":"e448","type":"edge"}
+{"id":"title_448","layer":"narrator","lines":[4892,4892],"predicate":"section_title","subject":"e448","type":"edge","value":"First measurement, consciously practicing"}
+{"aliases":["2.449"],"id":"e449","kind":"event","lines":[4906,4906],"name":"§2.449","type":"node"}
+{"id":"seq_449","layer":"story","lines":[4906,4919],"object":"e448","predicate":"follows","subject":"e449","type":"edge"}
+{"id":"title_449","layer":"narrator","lines":[4906,4906],"predicate":"section_title","subject":"e449","type":"edge","value":"The second set, without Total Concentration"}
+{"aliases":["2.450"],"id":"e450","kind":"event","lines":[4923,4923],"name":"§2.450","type":"node"}
+{"id":"seq_450","layer":"story","lines":[4923,4961],"object":"e449","predicate":"follows","subject":"e450","type":"edge"}
+{"id":"title_450","layer":"narrator","lines":[4923,4923],"predicate":"section_title","subject":"e450","type":"edge","value":"Where strength comes from, and what the Navy could verify"}
+{"aliases":["2.451"],"id":"e451","kind":"event","lines":[4965,4965],"name":"§2.451","type":"node"}
+{"id":"seq_451","layer":"story","lines":[4965,5125],"object":"e450","predicate":"follows","subject":"e451","type":"edge"}
+{"id":"title_451","layer":"narrator","lines":[4965,4965],"predicate":"section_title","subject":"e451","type":"edge","value":"A few days pass"}
+{"aliases":["2.452"],"id":"e452","kind":"event","lines":[5129,5129],"name":"§2.452","type":"node"}
+{"id":"seq_452","layer":"story","lines":[5129,5135],"object":"e451","predicate":"follows","subject":"e452","type":"edge"}
+{"id":"title_452","layer":"narrator","lines":[5129,5129],"predicate":"section_title","subject":"e452","type":"edge","value":"The part left out of the first retelling"}
+{"aliases":["2.453"],"id":"e453","kind":"event","lines":[5139,5139],"name":"§2.453","type":"node"}
+{"id":"seq_453","layer":"story","lines":[5139,5147],"object":"e452","predicate":"follows","subject":"e453","type":"edge"}
+{"id":"title_453","layer":"narrator","lines":[5139,5139],"predicate":"section_title","subject":"e453","type":"edge","value":"The confirmation and the unanswered follow-up"}
+{"lines":[4786,4786],"reason":"changed","target":"s21_037","type":"end"}
+{"id":"s22_017","layer":"narrator","lines":[4786,4786],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
+{"lines":[4786,4786],"reason":"changed","target":"s21_038","type":"end"}
+{"id":"s22_018","layer":"narrator","lines":[4786,4786],"predicate":"setting","subject":"scene","type":"edge","value":"Paused · Interactive Mode · Egghead, night of the sixth day · Arie’s turn"}
+{"lines":[4788,4790],"reason":"changed","target":"s21_039","type":"end"}
+{"extract":true,"id":"s22_019","layer":"narrator","lines":[4788,4790],"predicate":"handoff","subject":"scene","type":"edge"}
+{"lines":[4786,4790],"reason":"changed","target":"s21_040","type":"end"}
+{"id":"s22_020","layer":"narrator","lines":[4786,4790],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
+{"lines":[5139,5147],"reason":"changed","target":"s21_041","type":"end"}
+{"id":"s22_021","layer":"narrator","lines":[5139,5147],"object":"e453","predicate":"last_event","subject":"scene","type":"edge"}
+{"lines":[4786,4790],"reason":"changed","target":"s21_042","type":"end"}
+{"id":"s22_022","layer":"story","lines":[4786,4790],"object":"op:egghead","predicate":"at","subject":"arie","type":"edge"}
+{"id":"s22_023","layer":"story","lines":[4797,4797],"predicate":"admiral_seats","subject":"op:marines","type":"edge","value":"All three filled. Kuzan and Sakazuki have agreed to fight for the higher office."}
+{"lines":[4798,4798],"reason":"changed","target":"s19_057","type":"end"}
+{"id":"s22_024","layer":"story","lines":[4798,4798],"predicate":"terms","subject":"proposal","type":"edge","value":"Tsuru is pursuing Vice Admiral. Two nomination fields remain open."}
+{"id":"s22_025","layer":"story","lines":[4880,4888],"predicate":"authorized_exam","subject":"arie","type":"edge","value":"Basic examination only."}
+{"id":"s22_026","layer":"story","lines":[4892,4919],"predicate":"compared_readings","subject":"op:vegapunk","type":"edge","value":"Arie at rest with and without conscious Total Concentration."}
+{"id":"s22_027","layer":"story","lines":[4799,4799],"predicate":"assisted_vision","subject":"ds:kanao","type":"edge","value":"Points of light on the right with assistance only."}
+{"id":"s22_028","layer":"story","lines":[4799,4799],"predicate":"assisted_vision","subject":"ds:tanjiro","type":"edge","value":"No light yet on the right in this test."}
+{"basis":"Tsuru compared her interview notes with Cipher Pol's Wano photographs.","holder":"op:tsuru","id":"late_photographs","layer":"pov","lines":[4943,4949],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"scar_estimate","stance":"knows","subject":"arie","type":"edge","value":"Arie's estimate of about a dozen cuts was low compared with several dozen slash scars visible on Kaidou. Attribution remained open."}
+{"basis":"Sakazuki discussed what the photographs left unanswered during the command debate.","holder":"op:sakazuki","id":"late_orders","layer":"pov","lines":[4961,4961],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"command_readiness","stance":"believes","subject":"arie","type":"edge","value":"Before promotion, Arie should demonstrate that he could follow orders under an experienced commander and bring his men back."}
+{"basis":"While telling Garp why he wanted a say in decisions, Kuzan kept the images to himself.","holder":"op:kuzan","id":"late_island","layer":"pov","lines":[5063,5063],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"war_memory","stance":"thought","subject":"op:kuzan","type":"edge","value":"He pictured a burning island, a fleeing girl and a giant laughing for her."}
+{"basis":"She weighed the two ranks privately during the Headquarters discussion.","holder":"op:tsuru","id":"late_preference","layer":"pov","lines":[5087,5087],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"preferred_rank","stance":"thought","subject":"arie","type":"edge","value":"Tsuru still favored Vice Admiral because Arie's command ability remained untested."}
+{"basis":"Vegapunk gave a brief telephone report without patient names or full trial results.","holder":"op:borsalino","id":"late_eye_update","layer":"pov","lines":[5091,5091],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"clinical_report","stance":"knows","subject":"travelers","type":"edge","value":"An unnamed girl reportedly perceived light through a previously unusable eye."}
+{"basis":"Vegapunk's telephone update brought back the earlier call. There was no lifespan prediction.","holder":"op:borsalino","id":"late_relief","layer":"pov","lines":[5093,5093],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"sleep_report","stance":"thought","subject":"ds:muichiro","type":"edge","value":"News of Muichiro sleeping well brought relief after the boy's question about dying before twenty-five."}
+{"basis":"Borsalino named the likely site and Vegapunk recalled his former laboratory plans and damage reports.","holder":"op:vegapunk","id":"late_underground","layer":"pov","lines":[5095,5097],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"former_lab_risk","stance":"suspects","subject":"op:vegapunk","type":"edge","value":"Extreme heat and freezing during the proposed duel at Punk Hazard could endanger things beneath the island."}
+{"basis":"Nezuko attended with permission and listened to Kanao that evening.","holder":"ds:nezuko","id":"late_diagram","layer":"pov","lines":[5454,5454],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"trial_observation","stance":"knows","subject":"ds:kanao","type":"edge","value":"Kanao described the light positions from her sixth-day trial to Nezuko, who helped map them."}
+{"basis":"Zenitsu recognized the pulse by ear.","holder":"ds:zenitsu","id":"late_pulse","layer":"pov","lines":[5458,5458],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"pulse_change","stance":"knows","subject":"arie","type":"edge","value":"Arie's pulse changed when he suspended the technique. Its cause was unclear."}
+{"basis":"The doctor explained the findings directly.","holder":"ds:sanemi","id":"late_cheek","layer":"pov","lines":[5462,5462],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"examination_report","stance":"knows","subject":"ds:sanemi","type":"edge","value":"Vegapunk described an irregular cheek response and a deeper wound. Sanemi could not see his own face during battle."}
+{"basis":"Muichiro corrected Sentomaru's assumption and Arie confirmed the correction.","holder":"op:sentomaru","id":"late_rank","layer":"pov","lines":[5472,5472],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"rank_request","stance":"knows","subject":"arie","type":"edge","value":"The original request was for a rank above Vice Admiral. Tsuru's exact reply was outside this account."}
+{"id":"s22_029","layer":"story","lines":[4910,4915],"predicate":"resting_measurements","subject":"arie","type":"edge","value":"Conscious Total Concentration, 16 beats and 3 breaths per minute. Suspended, 20 and 4. Both at 36.6 °C."}
+{"id":"s22_030","layer":"story","lines":[4898,4915],"object":"ds:breathing","predicate":"demonstrated","subject":"arie","type":"edge"}
+{"id":"s22_031","layer":"story","lines":[4935,4935],"object":"arie","predicate":"emergency_contact_for","subject":"ds:muichiro","type":"edge"}
+{"id":"s22_032","layer":"story","lines":[4935,4935],"predicate":"holds_record","subject":"ds:muichiro","type":"edge","value":"Signed account of Arie’s readings under both conditions."}

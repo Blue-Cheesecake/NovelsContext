@@ -1,0 +1,107 @@
+{"type":"save","v":1,"project":"DemonSlayer","run":"manga","save":4,"path":"DemonSlayer/Canon/story/manga_054_099.md","lines":[33,33]}
+{"type":"node","id":"shinjuro","kind":"character","name":"Shinjuro Rengoku","aliases":["P035","煉獄槇寿郎","Shinjuro"],"path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[55,55]}
+{"type":"node","id":"ruka","kind":"character","name":"Ruka Rengoku","aliases":["P121","煉獄瑠火","Ruka"],"path":"DemonSlayer/Canon/characters/roster_households.md","lines":[57,57]}
+{"type":"node","id":"senjuro","kind":"character","name":"Senjuro Rengoku","aliases":["P122","煉獄千寿郎","Senjuro"],"path":"DemonSlayer/Canon/characters/roster_households.md","lines":[58,58]}
+{"type":"node","id":"conductor","kind":"character","name":"Ticket conductor","aliases":["P182","車掌","Ticket"],"path":"DemonSlayer/Canon/characters/roster_civilians.md","lines":[60,60]}
+{"type":"node","id":"akaza","kind":"character","name":"Akaza","aliases":["P212","猗窩座"],"path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[29,29]}
+{"type":"node","id":"kaname","kind":"character","name":"Kaname","aliases":["P307","要"],"path":"DemonSlayer/Canon/characters/roster_animals.md","lines":[20,20]}
+{"type":"node","id":"c054","kind":"chapter","name":"Chapter 54","aliases":["C054"],"lines":[13,13]}
+{"type":"node","id":"c055","kind":"chapter","name":"Chapter 55","aliases":["C055"],"lines":[14,14]}
+{"type":"node","id":"c056","kind":"chapter","name":"Chapter 56","aliases":["C056"],"lines":[15,15]}
+{"type":"node","id":"c057","kind":"chapter","name":"Chapter 57","aliases":["C057"],"lines":[16,16]}
+{"type":"node","id":"c058","kind":"chapter","name":"Chapter 58","aliases":["C058"],"lines":[17,17]}
+{"type":"node","id":"c059","kind":"chapter","name":"Chapter 59","aliases":["C059"],"lines":[18,18]}
+{"type":"node","id":"c060","kind":"chapter","name":"Chapter 60","aliases":["C060"],"lines":[19,19]}
+{"type":"node","id":"c061","kind":"chapter","name":"Chapter 61","aliases":["C061"],"lines":[20,20]}
+{"type":"node","id":"c062","kind":"chapter","name":"Chapter 62","aliases":["C062"],"lines":[21,21]}
+{"type":"node","id":"c063","kind":"chapter","name":"Chapter 63","aliases":["C063"],"lines":[22,22]}
+{"type":"node","id":"c064","kind":"chapter","name":"Chapter 64","aliases":["C064"],"lines":[23,23]}
+{"type":"node","id":"c065","kind":"chapter","name":"Chapter 65","aliases":["C065"],"lines":[24,24]}
+{"type":"node","id":"c066","kind":"chapter","name":"Chapter 66","aliases":["C066"],"lines":[25,25]}
+{"type":"node","id":"c067","kind":"chapter","name":"Chapter 67","aliases":["C067"],"lines":[31,31]}
+{"type":"node","id":"c068","kind":"chapter","name":"Chapter 68","aliases":["C068"],"lines":[32,32]}
+{"type":"node","id":"c069","kind":"chapter","name":"Chapter 69","aliases":["C069"],"lines":[33,33]}
+{"type":"node","id":"mugen_train","kind":"place","name":"Mugen Train","path":"DemonSlayer/Canon/locations/houses.md","lines":[29,29]}
+{"type":"node","id":"rengoku_home","kind":"place","name":"Rengoku residence","path":"DemonSlayer/Canon/locations/houses.md","lines":[25,25]}
+{"type":"node","id":"blue_spider_lily","kind":"plant","name":"Blue Spider Lily","path":"DemonSlayer/Canon/laws/supernatural.md","lines":[73,73]}
+{"type":"node","id":"sun_breathing","kind":"discipline","name":"Sun Breathing","path":"DemonSlayer/Canon/laws/breathing.md","lines":[45,45]}
+{"type":"node","id":"flame_breathing","kind":"discipline","name":"Flame Breathing","path":"DemonSlayer/Canon/laws/breathing.md","lines":[32,32]}
+{"type":"edge","id":"c054_summary","subject":"c054","predicate":"summary","value":"The boys encounter a railway station and board. Kyojuro cannot identify Hinokami Kagura, though he explains relationships among styles.","layer":"canon","lines":[13,13]}
+{"type":"edge","id":"c054_mentions_kyojuro","subject":"c054","predicate":"mentions","object":"kyojuro","layer":"canon","lines":[13,13]}
+{"type":"edge","id":"c055_summary","subject":"c055","predicate":"summary","value":"Enmu's operation puts the party to sleep and involves human collaborators. The sleepers experience different wishes.","layer":"canon","lines":[14,14]}
+{"type":"edge","id":"c055_mentions_enmu","subject":"c055","predicate":"mentions","object":"enmu","layer":"canon","lines":[14,14]}
+{"type":"edge","id":"c056_summary","subject":"c056","predicate":"summary","value":"An intruder encounters Kyojuro's unconscious resistance. Tanjiro notices contradictions in his restored family life.","layer":"canon","lines":[15,15]}
+{"type":"edge","id":"c056_mentions_tanjiro","subject":"c056","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[15,15]}
+{"type":"edge","id":"c056_mentions_kyojuro","subject":"c056","predicate":"mentions","object":"kyojuro","layer":"canon","lines":[15,15]}
+{"type":"edge","id":"c057_summary","subject":"c057","predicate":"summary","value":"Nezuko's intervention reaches Tanjiro in the dream. He chooses to leave his family while intruders explore the sleepers' inner worlds.","layer":"canon","lines":[16,16]}
+{"type":"edge","id":"c057_mentions_tanjiro","subject":"c057","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[16,16]}
+{"type":"edge","id":"c057_mentions_nezuko","subject":"c057","predicate":"mentions","object":"nezuko","layer":"canon","lines":[16,16]}
+{"type":"edge","id":"c058_summary","subject":"c058","predicate":"summary","value":"Tanjiro wakes. Enmu's human assistants resist, but one has been changed by the interior he saw.","layer":"canon","lines":[17,17]}
+{"type":"edge","id":"c058_mentions_tanjiro","subject":"c058","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[17,17]}
+{"type":"edge","id":"c058_mentions_enmu","subject":"c058","predicate":"mentions","object":"enmu","layer":"canon","lines":[17,17]}
+{"type":"edge","id":"c059_summary","subject":"c059","predicate":"summary","value":"Enmu attacks Tanjiro with false family accusations. The apparent enemy gives way to a train-wide threat.","layer":"canon","lines":[18,18]}
+{"type":"edge","id":"c059_mentions_tanjiro","subject":"c059","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[18,18]}
+{"type":"edge","id":"c059_mentions_enmu","subject":"c059","predicate":"mentions","object":"enmu","layer":"canon","lines":[18,18]}
+{"type":"edge","id":"c060_summary","subject":"c060","predicate":"summary","value":"Kyojuro distributes responsibility for the occupied cars. Tanjiro and Inosuke move toward the front.","layer":"canon","lines":[19,19]}
+{"type":"edge","id":"c060_mentions_tanjiro","subject":"c060","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[19,19]}
+{"type":"edge","id":"c060_mentions_inosuke","subject":"c060","predicate":"mentions","object":"inosuke","layer":"canon","lines":[19,19]}
+{"type":"edge","id":"c060_mentions_kyojuro","subject":"c060","predicate":"mentions","object":"kyojuro","layer":"canon","lines":[19,19]}
+{"type":"edge","id":"c061_summary","subject":"c061","predicate":"summary","value":"Repeated dream intrusions blur what is real at the front. Inosuke intervenes, and a human collaborator injures Tanjiro.","layer":"canon","lines":[20,20]}
+{"type":"edge","id":"c061_mentions_tanjiro","subject":"c061","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[20,20]}
+{"type":"edge","id":"c061_mentions_inosuke","subject":"c061","predicate":"mentions","object":"inosuke","layer":"canon","lines":[20,20]}
+{"type":"edge","id":"c062_summary","subject":"c062","predicate":"summary","value":"Enmu falls and the train derails. Tanjiro asks for help for the injured man who attacked him. Kyojuro checks the junior.","layer":"canon","lines":[21,21]}
+{"type":"edge","id":"c062_mentions_tanjiro","subject":"c062","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[21,21]}
+{"type":"edge","id":"c062_mentions_kyojuro","subject":"c062","predicate":"mentions","object":"kyojuro","layer":"canon","lines":[21,21]}
+{"type":"edge","id":"c062_mentions_enmu","subject":"c062","predicate":"mentions","object":"enmu","layer":"canon","lines":[21,21]}
+{"type":"edge","id":"c063_summary","subject":"c063","predicate":"summary","value":"Akaza arrives and offers Kyojuro life as a demon. Kyojuro intervenes for the injured Tanjiro.","layer":"canon","lines":[22,22]}
+{"type":"edge","id":"c063_mentions_tanjiro","subject":"c063","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[22,22]}
+{"type":"edge","id":"c063_mentions_kyojuro","subject":"c063","predicate":"mentions","object":"kyojuro","layer":"canon","lines":[22,22]}
+{"type":"edge","id":"c063_mentions_akaza","subject":"c063","predicate":"mentions","object":"akaza","layer":"canon","lines":[22,22]}
+{"type":"edge","id":"c064_summary","subject":"c064","predicate":"summary","value":"Kyojuro refuses the bargain as their injuries diverge sharply in permanence.","layer":"canon","lines":[23,23]}
+{"type":"edge","id":"c064_mentions_kyojuro","subject":"c064","predicate":"mentions","object":"kyojuro","layer":"canon","lines":[23,23]}
+{"type":"edge","id":"c065_summary","subject":"c065","predicate":"summary","value":"Kyojuro recalls his mother's demand of the strong. Daybreak forces Akaza to flee as Tanjiro cries out after him.","layer":"canon","lines":[24,24]}
+{"type":"edge","id":"c065_mentions_tanjiro","subject":"c065","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[24,24]}
+{"type":"edge","id":"c065_mentions_kyojuro","subject":"c065","predicate":"mentions","object":"kyojuro","layer":"canon","lines":[24,24]}
+{"type":"edge","id":"c065_mentions_akaza","subject":"c065","predicate":"mentions","object":"akaza","layer":"canon","lines":[24,24]}
+{"type":"edge","id":"c066_summary","subject":"c066","predicate":"summary","value":"Kyojuro acknowledges Nezuko, entrusts family messages to Tanjiro and dies. News reaches Kagaya and the Hashira.","layer":"canon","lines":[25,25]}
+{"type":"edge","id":"c066_mentions_tanjiro","subject":"c066","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[25,25]}
+{"type":"edge","id":"c066_mentions_kyojuro","subject":"c066","predicate":"mentions","object":"kyojuro","layer":"canon","lines":[25,25]}
+{"type":"edge","id":"c066_mentions_nezuko","subject":"c066","predicate":"mentions","object":"nezuko","layer":"canon","lines":[25,25]}
+{"type":"edge","id":"c066_mentions_kagaya","subject":"c066","predicate":"mentions","object":"kagaya","layer":"canon","lines":[25,25]}
+{"type":"edge","id":"c067_summary","subject":"c067","predicate":"summary","value":"Akaza reports failure to find the Blue Spider Lily. Muzan rebukes him. Tanjiro slips away from recovery to visit Senjuro.","layer":"canon","lines":[31,31]}
+{"type":"edge","id":"c067_mentions_tanjiro","subject":"c067","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[31,31]}
+{"type":"edge","id":"c067_mentions_senjuro","subject":"c067","predicate":"mentions","object":"senjuro","layer":"canon","lines":[31,31]}
+{"type":"edge","id":"c067_mentions_muzan","subject":"c067","predicate":"mentions","object":"muzan","layer":"canon","lines":[31,31]}
+{"type":"edge","id":"c067_mentions_akaza","subject":"c067","predicate":"mentions","object":"akaza","layer":"canon","lines":[31,31]}
+{"type":"edge","id":"c068_summary","subject":"c068","predicate":"summary","value":"Shinjuro reads the earrings as a sign of Sun Breathing and lashes out. Tanjiro objects to his treatment of his sons.","layer":"canon","lines":[32,32]}
+{"type":"edge","id":"c068_mentions_shinjuro","subject":"c068","predicate":"mentions","object":"shinjuro","layer":"canon","lines":[32,32]}
+{"type":"edge","id":"c068_mentions_tanjiro","subject":"c068","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[32,32]}
+{"type":"edge","id":"c069_summary","subject":"c069","predicate":"summary","value":"Senjuro shows damaged records and entrusts a keepsake to Tanjiro. Messages reach the bereaved father.","layer":"canon","lines":[33,33]}
+{"type":"edge","id":"c069_mentions_tanjiro","subject":"c069","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[33,33]}
+{"type":"edge","id":"c069_mentions_senjuro","subject":"c069","predicate":"mentions","object":"senjuro","layer":"canon","lines":[33,33]}
+{"type":"edge","id":"corps_recognition","subject":"corps","predicate":"recognition","value":"A private order without official police authority.","layer":"canon","path":"DemonSlayer/Canon/institutions/index.md","lines":[7,7]}
+{"type":"edge","id":"enmu_art","subject":"enmu","predicate":"art","value":"Induces sleep and coordinates human collaborators.","layer":"canon","lines":[14,14]}
+{"type":"edge","id":"enmu_contested_mugen_train","subject":"enmu","predicate":"contested","object":"mugen_train","layer":"canon","path":"DemonSlayer/Canon/locations/houses.md","lines":[33,35]}
+{"type":"edge","id":"kyojuro_coordinated_defense_of_mugen_train","subject":"kyojuro","predicate":"coordinated_defense_of","object":"mugen_train","layer":"canon","lines":[19,19]}
+{"type":"edge","id":"inosuke_aided_tanjiro","subject":"inosuke","predicate":"aided","object":"tanjiro","layer":"canon","lines":[20,20]}
+{"type":"edge","id":"akaza_offered_demonhood_to_kyojuro","subject":"akaza","predicate":"offered_demonhood_to","object":"kyojuro","layer":"canon","lines":[22,22]}
+{"type":"edge","id":"kyojuro_rejected_offer_from_akaza","subject":"kyojuro","predicate":"rejected_offer_from","object":"akaza","layer":"canon","lines":[23,23]}
+{"type":"edge","id":"kyojuro_acknowledged_nezuko","subject":"kyojuro","predicate":"acknowledged","object":"nezuko","layer":"canon","lines":[25,25]}
+{"type":"edge","id":"kyojuro_entrusted_messages_to_tanjiro","subject":"kyojuro","predicate":"entrusted_messages_to","object":"tanjiro","layer":"canon","lines":[25,25]}
+{"type":"edge","id":"akaza_sought_blue_spider_lily","subject":"akaza","predicate":"sought","object":"blue_spider_lily","layer":"canon","lines":[31,31]}
+{"type":"edge","id":"shinjuro_associates_earrings_with_sun_breathing","subject":"shinjuro","predicate":"associates_earrings_with","object":"sun_breathing","layer":"canon","lines":[32,32]}
+{"type":"edge","id":"senjuro_younger_sibling_of_kyojuro","subject":"senjuro","predicate":"younger_sibling_of","object":"kyojuro","layer":"canon","path":"DemonSlayer/Canon/relationships/index.md","lines":[32,32]}
+{"type":"edge","id":"shinjuro_father_of_kyojuro","subject":"shinjuro","predicate":"father_of","object":"kyojuro","layer":"canon","path":"DemonSlayer/Canon/relationships/index.md","lines":[33,33]}
+{"type":"edge","id":"senjuro_entrusted_keepsake_to_tanjiro","subject":"senjuro","predicate":"entrusted_keepsake_to","object":"tanjiro","layer":"canon","lines":[33,33]}
+{"type":"edge","id":"kaname_messenger_for_kyojuro","subject":"kaname","predicate":"messenger_for","object":"kyojuro","layer":"canon","path":"DemonSlayer/Canon/characters/roster_animals.md","lines":[20,20]}
+{"type":"edge","id":"ruka_mother_of_kyojuro","subject":"ruka","predicate":"mother_of","object":"kyojuro","layer":"canon","path":"DemonSlayer/Canon/characters/roster_households.md","lines":[57,57]}
+{"type":"edge","id":"ruka_mother_of_senjuro","subject":"ruka","predicate":"mother_of","object":"senjuro","layer":"canon","path":"DemonSlayer/Canon/characters/roster_households.md","lines":[57,57]}
+{"type":"edge","id":"enmu_fused_with_mugen_train","subject":"enmu","predicate":"fused_with","object":"mugen_train","layer":"canon","path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[42,42]}
+{"type":"edge","id":"kyojuro_practices_flame_breathing","subject":"kyojuro","predicate":"practices","object":"flame_breathing","layer":"canon","path":"DemonSlayer/Canon/laws/breathing.md","lines":[32,32]}
+{"type":"edge","id":"shinjuro_practices_flame_breathing","subject":"shinjuro","predicate":"practices","object":"flame_breathing","layer":"canon","path":"DemonSlayer/Canon/laws/breathing.md","lines":[32,32]}
+{"type":"edge","id":"enmu_death","subject":"enmu","predicate":"fate","value":"Dies at the derailment.","layer":"canon","path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[42,42]}
+{"type":"edge","id":"kyojuro_death","subject":"kyojuro","predicate":"fate","value":"Dies after fighting Akaza at the train.","layer":"canon","lines":[25,25]}
+{"type":"edge","id":"conductor_motive","subject":"conductor","predicate":"motive","value":"Seeks reunion with his dead wife and daughter in dreams.","layer":"canon","path":"DemonSlayer/Canon/characters/roster_civilians.md","lines":[60,60]}
+{"type":"edge","id":"conductor_task","subject":"conductor","predicate":"task","value":"Checks tickets.","layer":"canon","path":"DemonSlayer/Canon/characters/roster_civilians.md","lines":[60,60]}
+{"type":"edge","id":"senjuro_received_visitor_at_rengoku_home","subject":"senjuro","predicate":"received_visitor_at","object":"rengoku_home","layer":"canon","path":"DemonSlayer/Canon/locations/houses.md","lines":[25,27]}
+{"type":"edge","id":"tanjiro_visited_rengoku_home","subject":"tanjiro","predicate":"visited","object":"rengoku_home","layer":"canon","path":"DemonSlayer/Canon/locations/houses.md","lines":[25,27]}

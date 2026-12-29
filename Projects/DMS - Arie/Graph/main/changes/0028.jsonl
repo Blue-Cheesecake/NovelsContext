@@ -1,0 +1,84 @@
+{"lines":[1,3],"path":"Projects/DMS - Arie/Saves/dms_arie_save_point_28.md","project":"DMS - Arie","run":"main","save":28,"type":"save","v":1}
+{"id":"parcels","kind":"item","lines":[21,21],"name":"Two wrapped rice balls","type":"node"}
+{"aliases":["2.540"],"id":"e540","kind":"event","lines":[73,73],"name":"§2.540","type":"node"}
+{"id":"seq_540","layer":"story","lines":[73,75],"object":"e539","predicate":"follows","subject":"e540","type":"edge"}
+{"id":"title_540","layer":"narrator","lines":[73,73],"predicate":"section_title","subject":"e540","type":"edge","value":"The cell next door"}
+{"aliases":["2.541"],"id":"e541","kind":"event","lines":[79,79],"name":"§2.541","type":"node"}
+{"id":"seq_541","layer":"story","lines":[79,81],"object":"e540","predicate":"follows","subject":"e541","type":"edge"}
+{"id":"title_541","layer":"narrator","lines":[79,79],"predicate":"section_title","subject":"e541","type":"edge","value":"What Muichiro actually wanted"}
+{"id":"index_541_muichiro","layer":"narrator","lines":[79,79],"object":"ds:muichiro","predicate":"title_mentions","subject":"e541","type":"edge"}
+{"aliases":["2.542"],"id":"e542","kind":"event","lines":[85,85],"name":"§2.542","type":"node"}
+{"id":"seq_542","layer":"story","lines":[85,89],"object":"e541","predicate":"follows","subject":"e542","type":"edge"}
+{"id":"title_542","layer":"narrator","lines":[85,85],"predicate":"section_title","subject":"e542","type":"edge","value":"A room kept ready and a departure time"}
+{"aliases":["2.543"],"id":"e543","kind":"event","lines":[93,93],"name":"§2.543","type":"node"}
+{"id":"seq_543","layer":"story","lines":[93,95],"object":"e542","predicate":"follows","subject":"e543","type":"edge"}
+{"id":"title_543","layer":"narrator","lines":[93,93],"predicate":"section_title","subject":"e543","type":"edge","value":"Meat and an invitation for the night"}
+{"aliases":["2.544"],"id":"e544","kind":"event","lines":[99,99],"name":"§2.544","type":"node"}
+{"id":"seq_544","layer":"story","lines":[99,101],"object":"e543","predicate":"follows","subject":"e544","type":"edge"}
+{"id":"title_544","layer":"narrator","lines":[99,99],"predicate":"section_title","subject":"e544","type":"edge","value":"Checking the width"}
+{"aliases":["2.545"],"id":"e545","kind":"event","lines":[105,105],"name":"§2.545","type":"node"}
+{"id":"seq_545","layer":"story","lines":[105,107],"object":"e544","predicate":"follows","subject":"e545","type":"edge"}
+{"id":"title_545","layer":"narrator","lines":[105,105],"predicate":"section_title","subject":"e545","type":"edge","value":"A question of height"}
+{"aliases":["2.546"],"id":"e546","kind":"event","lines":[111,111],"name":"§2.546","type":"node"}
+{"id":"seq_546","layer":"story","lines":[111,113],"object":"e545","predicate":"follows","subject":"e546","type":"edge"}
+{"id":"title_546","layer":"narrator","lines":[111,111],"predicate":"section_title","subject":"e546","type":"edge","value":"Milk"}
+{"aliases":["2.547"],"id":"e547","kind":"event","lines":[117,117],"name":"§2.547","type":"node"}
+{"id":"seq_547","layer":"story","lines":[117,119],"object":"e546","predicate":"follows","subject":"e547","type":"edge"}
+{"id":"title_547","layer":"narrator","lines":[117,117],"predicate":"section_title","subject":"e547","type":"edge","value":"A small gap would mean a short wait"}
+{"aliases":["2.548"],"id":"e548","kind":"event","lines":[123,123],"name":"§2.548","type":"node"}
+{"id":"seq_548","layer":"story","lines":[123,127],"object":"e547","predicate":"follows","subject":"e548","type":"edge"}
+{"id":"title_548","layer":"narrator","lines":[123,123],"predicate":"section_title","subject":"e548","type":"edge","value":"Landfall and an extra place"}
+{"aliases":["2.549"],"id":"e549","kind":"event","lines":[131,131],"name":"§2.549","type":"node"}
+{"id":"seq_549","layer":"story","lines":[131,133],"object":"e548","predicate":"follows","subject":"e549","type":"edge"}
+{"id":"title_549","layer":"narrator","lines":[131,131],"predicate":"section_title","subject":"e549","type":"edge","value":"Garp orders two dinners"}
+{"id":"index_549_garp","layer":"narrator","lines":[131,131],"object":"op:garp","predicate":"title_mentions","subject":"e549","type":"edge"}
+{"aliases":["2.550"],"id":"e550","kind":"event","lines":[137,137],"name":"§2.550","type":"node"}
+{"id":"seq_550","layer":"story","lines":[137,139],"object":"e549","predicate":"follows","subject":"e550","type":"edge"}
+{"id":"title_550","layer":"narrator","lines":[137,137],"predicate":"section_title","subject":"e550","type":"edge","value":"Two lines in pencil"}
+{"aliases":["2.551"],"id":"e551","kind":"event","lines":[143,143],"name":"§2.551","type":"node"}
+{"id":"seq_551","layer":"story","lines":[143,147],"object":"e550","predicate":"follows","subject":"e551","type":"edge"}
+{"id":"title_551","layer":"narrator","lines":[143,143],"predicate":"section_title","subject":"e551","type":"edge","value":"The lower inscription"}
+{"aliases":["2.552"],"id":"e552","kind":"event","lines":[151,151],"name":"§2.552","type":"node"}
+{"id":"seq_552","layer":"story","lines":[151,155],"object":"e551","predicate":"follows","subject":"e552","type":"edge"}
+{"id":"title_552","layer":"narrator","lines":[151,151],"predicate":"section_title","subject":"e552","type":"edge","value":"The party assembles"}
+{"aliases":["2.553"],"id":"e553","kind":"event","lines":[159,159],"name":"§2.553","type":"node"}
+{"id":"seq_553","layer":"story","lines":[159,161],"object":"e552","predicate":"follows","subject":"e553","type":"edge"}
+{"id":"title_553","layer":"narrator","lines":[159,159],"predicate":"section_title","subject":"e553","type":"edge","value":"“Average.”"}
+{"aliases":["2.554"],"id":"e554","kind":"event","lines":[165,165],"name":"§2.554","type":"node"}
+{"id":"seq_554","layer":"story","lines":[165,169],"object":"e553","predicate":"follows","subject":"e554","type":"edge"}
+{"id":"title_554","layer":"narrator","lines":[165,165],"predicate":"section_title","subject":"e554","type":"edge","value":"A bottle worth a bounty"}
+{"aliases":["2.555"],"id":"e555","kind":"event","lines":[173,173],"name":"§2.555","type":"node"}
+{"id":"seq_555","layer":"story","lines":[173,177],"object":"e554","predicate":"follows","subject":"e555","type":"edge"}
+{"id":"title_555","layer":"narrator","lines":[173,173],"predicate":"section_title","subject":"e555","type":"edge","value":"From money to visits"}
+{"aliases":["2.556"],"id":"e556","kind":"event","lines":[181,181],"name":"§2.556","type":"node"}
+{"id":"seq_556","layer":"story","lines":[181,196],"object":"e555","predicate":"follows","subject":"e556","type":"edge"}
+{"id":"title_556","layer":"narrator","lines":[181,181],"predicate":"section_title","subject":"e556","type":"edge","value":"Dinner to its last bite"}
+{"lines":[3,3],"reason":"changed","target":"s27_035","type":"end"}
+{"id":"s28_037","layer":"narrator","lines":[3,3],"predicate":"mode","subject":"scene","type":"edge","value":"Narrative"}
+{"lines":[3,3],"reason":"changed","target":"s27_036","type":"end"}
+{"id":"s28_038","layer":"narrator","lines":[3,3],"predicate":"setting","subject":"scene","type":"edge","value":"Story paused · Narrative Mode · Day 74 of the Egghead count · After dark · The Ubuyashiki two-master, moored at Egghead"}
+{"lines":[5,11],"reason":"changed","target":"s27_037","type":"end"}
+{"extract":true,"id":"s28_039","layer":"narrator","lines":[5,11],"predicate":"handoff","subject":"scene","type":"edge"}
+{"lines":[3,11],"reason":"changed","target":"s27_038","type":"end"}
+{"id":"s28_040","layer":"narrator","lines":[3,11],"predicate":"next_turn","subject":"scene","type":"edge","value":"Wait for the player. No reply is owed by Arie."}
+{"lines":[181,196],"reason":"changed","target":"s27_039","type":"end"}
+{"id":"s28_041","layer":"narrator","lines":[181,196],"object":"e556","predicate":"last_event","subject":"scene","type":"edge"}
+{"lines":[3,11],"reason":"changed","target":"s27_040","type":"end"}
+{"id":"s28_042","layer":"story","lines":[3,11],"object":"ship","predicate":"at","subject":"arie","type":"edge"}
+{"lines":[17,17],"reason":"changed","target":"s27_043","type":"end"}
+{"id":"s28_043","layer":"story","lines":[17,17],"object":"op:egghead","predicate":"at","subject":"warship","type":"edge"}
+{"basis":"Private thought after thanking the cooks. Nobody heard it.","holder":"op:garp","id":"s28_044","layer":"pov","lines":[5,11],"predicate":"dinner_recollection","stance":"thought","subject":"op:garp","type":"edge","value":"Had told the warship’s cook to keep his dinner warm."}
+{"id":"s28_045","layer":"story","lines":[18,18],"predicate":"doorframe","subject":"ds:muichiro","type":"edge","value":"Two pencil marks are on Muichiro’s doorframe. Arie wanted his adjoining cabin left intact."}
+{"id":"s28_046","layer":"story","lines":[19,19],"predicate":"boarding_instruction","subject":"op:koby","type":"edge","value":"Arie due aboard by 07:30 for the planned 08:00 departure on Day 75."}
+{"id":"s28_047","layer":"story","lines":[21,21],"predicate":"contact_consent","subject":"ds:muichiro","type":"edge","value":"His own number may be shared for medical news. No handoff shown."}
+{"id":"s28_048","layer":"story","lines":[22,22],"object":"arie","predicate":"agreed_to_watch_over","subject":"op:garp","type":"edge"}
+{"id":"s28_049","layer":"narrator","lines":[22,22],"predicate":"visit_joke","subject":"ds:muichiro","type":"edge","value":"A visit per glass was playful. No fixed leave schedule."}
+{"id":"s28_050","layer":"story","lines":[21,21],"predicate":"status","subject":"parcels","type":"edge","value":"Wrapped for the two pupils. Still aboard the travelers’ ship."}
+{"basis":"Sanemi's reassurance about the rest of the day left Genya hiding a smile over his rice.","holder":"ds:genya","id":"late_ordinary","layer":"pov","lines":[288,288],"path":"Projects/DMS - Arie/Saves/dms_arie_save_point_28.md","predicate":"time_together","stance":"thought","subject":"ds:sanemi","type":"edge","value":"Genya had rehearsed apologies far more often than he had imagined an ordinary day together."}
+{"basis":"He had just agreed to show Tanjiro the movement slowly.","holder":"ds:giyu","id":"late_absence","layer":"pov","lines":[292,292],"path":"Projects/DMS - Arie/Saves/dms_arie_save_point_28.md","predicate":"coming_absence","stance":"thought","subject":"arie","type":"edge","value":"Giyu realized Arie would be missing from the morning deck and could have shown Tanjiro the transition himself."}
+{"basis":"Inosuke supplied the missing observation and Garp confirmed the contact.","holder":"ds:muichiro","id":"late_grab","layer":"pov","lines":[371,371],"path":"Projects/DMS - Arie/Saves/dms_arie_save_point_28.md","predicate":"missed_grab","stance":"knows","subject":"op:garp","type":"edge","value":"Garp's attempted grab had brushed Arie's sleeve, a detail Muichiro had missed."}
+{"basis":"Sanemi and Giyu identified their contributions at dinner. Mitsuri backed Obanai's account.","holder":"op:garp","id":"late_schools","layer":"pov","lines":[375,375],"path":"Projects/DMS - Arie/Saves/dms_arie_save_point_28.md","predicate":"teachers","stance":"knows","subject":"arie","type":"edge","value":"Garp linked the charge to Sanemi and the yielding transition to Giyu's Water Breathing. Obanai tentatively identified the underarm change."}
+{"basis":"Nezuko suggested the contact and Kanao heard Muichiro's promise.","holder":"ds:kanao","id":"late_contact","layer":"pov","lines":[385,385],"path":"Projects/DMS - Arie/Saves/dms_arie_save_point_28.md","predicate":"patient_contact","stance":"knows","subject":"ds:muichiro","type":"edge","value":"Muichiro promised to share his number and fetch Kanao if a reply came. The handoff remained unconfirmed at dinner."}
+{"basis":"He remembered Mitsuri once telling him about suppressing her appetite.","holder":"ds:obanai","id":"late_kindness","layer":"pov","lines":[395,395],"path":"Projects/DMS - Arie/Saves/dms_arie_save_point_28.md","predicate":"changed_impression","stance":"thought","subject":"op:garp","type":"edge","value":"Obanai judged Garp more kindly as he watched Mitsuri's delight over dinner."}
+{"id":"s28_051","layer":"story","lines":[145,145],"predicate":"height_cm","subject":"ds:muichiro","type":"edge","value":"160"}
+{"id":"s28_052","layer":"story","lines":[139,139],"predicate":"stored_poses","subject":"ds:muichiro","type":"edge","value":"Eternal Pose box in the cabinet by the chart table."}

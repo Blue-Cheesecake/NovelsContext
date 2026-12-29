@@ -1,0 +1,213 @@
+{"type":"save","v":1,"project":"DemonSlayer","run":"manga","save":5,"path":"DemonSlayer/Canon/story/manga_054_099.md","lines":[73,73]}
+{"type":"node","id":"sumiyoshi","kind":"character","name":"Sumiyoshi","aliases":["P098","炭吉"],"path":"DemonSlayer/Canon/characters/roster_households.md","lines":[33,33]}
+{"type":"node","id":"makio","kind":"character","name":"Makio","aliases":["P123","まきを"],"path":"DemonSlayer/Canon/characters/roster_households.md","lines":[59,59]}
+{"type":"node","id":"suma","kind":"character","name":"Suma","aliases":["P124","須磨"],"path":"DemonSlayer/Canon/characters/roster_households.md","lines":[60,60]}
+{"type":"node","id":"hinatsuru","kind":"character","name":"Hinatsuru","aliases":["P125","雛鶴"],"path":"DemonSlayer/Canon/characters/roster_households.md","lines":[61,61]}
+{"type":"node","id":"koinatsu","kind":"character","name":"Koinatsu","aliases":["P190","鯉夏"],"path":"DemonSlayer/Canon/characters/roster_civilians.md","lines":[73,73]}
+{"type":"node","id":"omitsu","kind":"character","name":"Omitsu","aliases":["P192","お三津"],"path":"DemonSlayer/Canon/characters/roster_civilians.md","lines":[75,75]}
+{"type":"node","id":"kokushibo","kind":"character","name":"Kokushibo","aliases":["P210","黒死牟","Kokushibō"],"path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[27,27]}
+{"type":"node","id":"doma","kind":"character","name":"Doma","aliases":["P211","童磨","Douma"],"path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[28,28]}
+{"type":"node","id":"hantengu","kind":"character","name":"Hantengu","aliases":["P213","半天狗"],"path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[30,30]}
+{"type":"node","id":"gyokko","kind":"character","name":"Gyokko","aliases":["P214","玉壺"],"path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[31,31]}
+{"type":"node","id":"daki","kind":"character","name":"Daki","aliases":["P215","堕姫","Warabihime","Ume"],"path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[32,32]}
+{"type":"node","id":"gyutaro","kind":"character","name":"Gyutaro","aliases":["P216","妓夫太郎"],"path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[33,33]}
+{"type":"node","id":"muscle_mice","kind":"group","name":"Muscle mice","aliases":["P322","ムキムキねずみ"],"path":"DemonSlayer/Canon/characters/roster_animals.md","lines":[37,37]}
+{"type":"node","id":"c070","kind":"chapter","name":"Chapter 70","aliases":["C070"],"lines":[34,34]}
+{"type":"node","id":"c071","kind":"chapter","name":"Chapter 71","aliases":["C071"],"lines":[40,40]}
+{"type":"node","id":"c072","kind":"chapter","name":"Chapter 72","aliases":["C072"],"lines":[41,41]}
+{"type":"node","id":"c073","kind":"chapter","name":"Chapter 73","aliases":["C073"],"lines":[42,42]}
+{"type":"node","id":"c074","kind":"chapter","name":"Chapter 74","aliases":["C074"],"lines":[43,43]}
+{"type":"node","id":"c075","kind":"chapter","name":"Chapter 75","aliases":["C075"],"lines":[44,44]}
+{"type":"node","id":"c076","kind":"chapter","name":"Chapter 76","aliases":["C076"],"lines":[45,45]}
+{"type":"node","id":"c077","kind":"chapter","name":"Chapter 77","aliases":["C077"],"lines":[46,46]}
+{"type":"node","id":"c078","kind":"chapter","name":"Chapter 78","aliases":["C078"],"lines":[47,47]}
+{"type":"node","id":"c079","kind":"chapter","name":"Chapter 79","aliases":["C079"],"lines":[48,48]}
+{"type":"node","id":"c080","kind":"chapter","name":"Chapter 80","aliases":["C080"],"lines":[49,49]}
+{"type":"node","id":"c081","kind":"chapter","name":"Chapter 81","aliases":["C081"],"lines":[50,50]}
+{"type":"node","id":"c082","kind":"chapter","name":"Chapter 82","aliases":["C082"],"lines":[51,51]}
+{"type":"node","id":"c083","kind":"chapter","name":"Chapter 83","aliases":["C083"],"lines":[52,52]}
+{"type":"node","id":"c084","kind":"chapter","name":"Chapter 84","aliases":["C084"],"lines":[53,53]}
+{"type":"node","id":"c085","kind":"chapter","name":"Chapter 85","aliases":["C085"],"lines":[54,54]}
+{"type":"node","id":"c086","kind":"chapter","name":"Chapter 86","aliases":["C086"],"lines":[55,55]}
+{"type":"node","id":"c087","kind":"chapter","name":"Chapter 87","aliases":["C087"],"lines":[56,56]}
+{"type":"node","id":"c088","kind":"chapter","name":"Chapter 88","aliases":["C088"],"lines":[57,57]}
+{"type":"node","id":"c089","kind":"chapter","name":"Chapter 89","aliases":["C089"],"lines":[58,58]}
+{"type":"node","id":"c090","kind":"chapter","name":"Chapter 90","aliases":["C090"],"lines":[59,59]}
+{"type":"node","id":"c091","kind":"chapter","name":"Chapter 91","aliases":["C091"],"lines":[60,60]}
+{"type":"node","id":"c092","kind":"chapter","name":"Chapter 92","aliases":["C092"],"lines":[61,61]}
+{"type":"node","id":"c093","kind":"chapter","name":"Chapter 93","aliases":["C093"],"lines":[62,62]}
+{"type":"node","id":"c094","kind":"chapter","name":"Chapter 94","aliases":["C094"],"lines":[63,63]}
+{"type":"node","id":"c095","kind":"chapter","name":"Chapter 95","aliases":["C095"],"lines":[64,64]}
+{"type":"node","id":"c096","kind":"chapter","name":"Chapter 96","aliases":["C096"],"lines":[65,65]}
+{"type":"node","id":"c097","kind":"chapter","name":"Chapter 97","aliases":["C097"],"lines":[66,66]}
+{"type":"node","id":"c098","kind":"chapter","name":"Chapter 98","aliases":["C098"],"lines":[72,72]}
+{"type":"node","id":"c099","kind":"chapter","name":"Chapter 99","aliases":["C099"],"lines":[73,73]}
+{"type":"node","id":"yoshiwara","kind":"place","name":"Yoshiwara","path":"DemonSlayer/Canon/locations/houses.md","lines":[37,37]}
+{"type":"node","id":"tokito_house","kind":"place","name":"Tokito House","path":"DemonSlayer/Canon/locations/houses.md","lines":[43,43]}
+{"type":"node","id":"ogimoto_house","kind":"place","name":"Ogimoto House","path":"DemonSlayer/Canon/locations/houses.md","lines":[44,44]}
+{"type":"node","id":"kyogoku_house","kind":"place","name":"Kyogoku House","path":"DemonSlayer/Canon/locations/houses.md","lines":[45,45]}
+{"type":"node","id":"mark","kind":"ability","name":"Demon Slayer Mark","path":"DemonSlayer/Canon/laws/states.md","lines":[32,32]}
+{"type":"node","id":"sound_breathing","kind":"discipline","name":"Sound Breathing","path":"DemonSlayer/Canon/laws/breathing.md","lines":[33,33]}
+{"type":"edge","id":"c070_summary","subject":"c070","predicate":"summary","value":"Four months after Kyojuro's death, the boys have trained and taken missions. They volunteer in place of girls Tengen tries to take.","layer":"canon","lines":[34,34]}
+{"type":"edge","id":"c070_mentions_kyojuro","subject":"c070","predicate":"mentions","object":"kyojuro","layer":"canon","lines":[34,34]}
+{"type":"edge","id":"c070_mentions_tengen","subject":"c070","predicate":"mentions","object":"tengen","layer":"canon","lines":[34,34]}
+{"type":"edge","id":"c071_summary","subject":"c071","predicate":"summary","value":"Tengen explains the undercover assignment in the district where his wives lost contact. The boys change appearance.","layer":"canon","lines":[40,40]}
+{"type":"edge","id":"c071_mentions_tengen","subject":"c071","predicate":"mentions","object":"tengen","layer":"canon","lines":[40,40]}
+{"type":"edge","id":"c072_summary","subject":"c072","predicate":"summary","value":"Tanjiro enters Tokito House, Inosuke Ogimoto and Zenitsu Kyogoku. Suma is said to have absconded.","layer":"canon","lines":[41,41]}
+{"type":"edge","id":"c072_mentions_tanjiro","subject":"c072","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[41,41]}
+{"type":"edge","id":"c072_mentions_zenitsu","subject":"c072","predicate":"mentions","object":"zenitsu","layer":"canon","lines":[41,41]}
+{"type":"edge","id":"c072_mentions_inosuke","subject":"c072","predicate":"mentions","object":"inosuke","layer":"canon","lines":[41,41]}
+{"type":"edge","id":"c072_mentions_suma","subject":"c072","predicate":"mentions","object":"suma","layer":"canon","lines":[41,41]}
+{"type":"edge","id":"c073_summary","subject":"c073","predicate":"summary","value":"Inosuke tracks a presence near Makio's room. Zenitsu senses danger around Warabihime and defends a young attendant.","layer":"canon","lines":[42,42]}
+{"type":"edge","id":"c073_mentions_daki","subject":"c073","predicate":"mentions","object":"daki","layer":"canon","lines":[42,42]}
+{"type":"edge","id":"c073_mentions_zenitsu","subject":"c073","predicate":"mentions","object":"zenitsu","layer":"canon","lines":[42,42]}
+{"type":"edge","id":"c073_mentions_inosuke","subject":"c073","predicate":"mentions","object":"inosuke","layer":"canon","lines":[42,42]}
+{"type":"edge","id":"c073_mentions_makio","subject":"c073","predicate":"mentions","object":"makio","layer":"canon","lines":[42,42]}
+{"type":"edge","id":"c074_summary","subject":"c074","predicate":"summary","value":"A flashback shows the Kyogoku proprietress confronting Warabihime before the infiltration. Zenitsu is taken in the present.","layer":"canon","lines":[43,43]}
+{"type":"edge","id":"c074_mentions_daki","subject":"c074","predicate":"mentions","object":"daki","layer":"canon","lines":[43,43]}
+{"type":"edge","id":"c074_mentions_zenitsu","subject":"c074","predicate":"mentions","object":"zenitsu","layer":"canon","lines":[43,43]}
+{"type":"edge","id":"c075_summary","subject":"c075","predicate":"summary","value":"Tengen tells the remaining boys to leave. Inosuke corrects Tanjiro about their advancement. Koinatsu already knew Tanjiro's disguise.","layer":"canon","lines":[44,44]}
+{"type":"edge","id":"c075_mentions_koinatsu","subject":"c075","predicate":"mentions","object":"koinatsu","layer":"canon","lines":[44,44]}
+{"type":"edge","id":"c075_mentions_tanjiro","subject":"c075","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[44,44]}
+{"type":"edge","id":"c075_mentions_inosuke","subject":"c075","predicate":"mentions","object":"inosuke","layer":"canon","lines":[44,44]}
+{"type":"edge","id":"c075_mentions_tengen","subject":"c075","predicate":"mentions","object":"tengen","layer":"canon","lines":[44,44]}
+{"type":"edge","id":"c076_summary","subject":"c076","predicate":"summary","value":"Tanjiro faces Daki at Tokito House while Inosuke resumes searching independently.","layer":"canon","lines":[45,45]}
+{"type":"edge","id":"c076_mentions_tanjiro","subject":"c076","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[45,45]}
+{"type":"edge","id":"c076_mentions_inosuke","subject":"c076","predicate":"mentions","object":"inosuke","layer":"canon","lines":[45,45]}
+{"type":"edge","id":"c076_mentions_daki","subject":"c076","predicate":"mentions","object":"daki","layer":"canon","lines":[45,45]}
+{"type":"edge","id":"c077_summary","subject":"c077","predicate":"summary","value":"Tengen reaches Hinatsuru and identifies a space below. Tanjiro judges the family dance a better fit for his body.","layer":"canon","lines":[46,46]}
+{"type":"edge","id":"c077_mentions_hinatsuru","subject":"c077","predicate":"mentions","object":"hinatsuru","layer":"canon","lines":[46,46]}
+{"type":"edge","id":"c077_mentions_tanjiro","subject":"c077","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[46,46]}
+{"type":"edge","id":"c077_mentions_tengen","subject":"c077","predicate":"mentions","object":"tengen","layer":"canon","lines":[46,46]}
+{"type":"edge","id":"c078_summary","subject":"c078","predicate":"summary","value":"Tanjiro recalls how elevated temperature affected him. Inosuke follows the trail underground.","layer":"canon","lines":[47,47]}
+{"type":"edge","id":"c078_mentions_tanjiro","subject":"c078","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[47,47]}
+{"type":"edge","id":"c078_mentions_inosuke","subject":"c078","predicate":"mentions","object":"inosuke","layer":"canon","lines":[47,47]}
+{"type":"edge","id":"c079_summary","subject":"c079","predicate":"summary","value":"Inosuke finds people stored in the sash. Makio, Suma and Zenitsu help protect them.","layer":"canon","lines":[48,48]}
+{"type":"edge","id":"c079_mentions_zenitsu","subject":"c079","predicate":"mentions","object":"zenitsu","layer":"canon","lines":[48,48]}
+{"type":"edge","id":"c079_mentions_inosuke","subject":"c079","predicate":"mentions","object":"inosuke","layer":"canon","lines":[48,48]}
+{"type":"edge","id":"c079_mentions_makio","subject":"c079","predicate":"mentions","object":"makio","layer":"canon","lines":[48,48]}
+{"type":"edge","id":"c079_mentions_suma","subject":"c079","predicate":"mentions","object":"suma","layer":"canon","lines":[48,48]}
+{"type":"edge","id":"c080_summary","subject":"c080","predicate":"summary","value":"The sash rejoins Daki. Her attack injures bystanders and wrecks occupied buildings, changing Tanjiro's demeanor.","layer":"canon","lines":[49,49]}
+{"type":"edge","id":"c080_mentions_tanjiro","subject":"c080","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[49,49]}
+{"type":"edge","id":"c080_mentions_daki","subject":"c080","predicate":"mentions","object":"daki","layer":"canon","lines":[49,49]}
+{"type":"edge","id":"c081_summary","subject":"c081","predicate":"summary","value":"Shinjuro's letter leads Tanjiro to question his scar. His words evoke an unfamiliar swordsman in Daki's inherited memories.","layer":"canon","lines":[50,50]}
+{"type":"edge","id":"c081_mentions_shinjuro","subject":"c081","predicate":"mentions","object":"shinjuro","layer":"canon","lines":[50,50]}
+{"type":"edge","id":"c081_mentions_tanjiro","subject":"c081","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[50,50]}
+{"type":"edge","id":"c081_mentions_daki","subject":"c081","predicate":"mentions","object":"daki","layer":"canon","lines":[50,50]}
+{"type":"edge","id":"c082_summary","subject":"c082","predicate":"summary","value":"Tanjiro briefly overwhelms Daki before his body fails. A remembered family voice calls attention to his breathing.","layer":"canon","lines":[51,51]}
+{"type":"edge","id":"c082_mentions_tanjiro","subject":"c082","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[51,51]}
+{"type":"edge","id":"c082_mentions_daki","subject":"c082","predicate":"mentions","object":"daki","layer":"canon","lines":[51,51]}
+{"type":"edge","id":"c083_summary","subject":"c083","predicate":"summary","value":"Nezuko intervenes and undergoes an accelerated transformation. Daki recognizes a target of Muzan's interest.","layer":"canon","lines":[52,52]}
+{"type":"edge","id":"c083_mentions_nezuko","subject":"c083","predicate":"mentions","object":"nezuko","layer":"canon","lines":[52,52]}
+{"type":"edge","id":"c083_mentions_muzan","subject":"c083","predicate":"mentions","object":"muzan","layer":"canon","lines":[52,52]}
+{"type":"edge","id":"c083_mentions_daki","subject":"c083","predicate":"mentions","object":"daki","layer":"canon","lines":[52,52]}
+{"type":"edge","id":"c084_summary","subject":"c084","predicate":"summary","value":"Daki relives terror of burning. Blood from an injured human draws Nezuko dangerously close to attacking.","layer":"canon","lines":[53,53]}
+{"type":"edge","id":"c084_mentions_nezuko","subject":"c084","predicate":"mentions","object":"nezuko","layer":"canon","lines":[53,53]}
+{"type":"edge","id":"c084_mentions_daki","subject":"c084","predicate":"mentions","object":"daki","layer":"canon","lines":[53,53]}
+{"type":"edge","id":"c085_summary","subject":"c085","predicate":"summary","value":"Tanjiro's lullaby calms Nezuko. Daki survives what looked final and calls for her brother.","layer":"canon","lines":[54,54]}
+{"type":"edge","id":"c085_mentions_tanjiro","subject":"c085","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[54,54]}
+{"type":"edge","id":"c085_mentions_nezuko","subject":"c085","predicate":"mentions","object":"nezuko","layer":"canon","lines":[54,54]}
+{"type":"edge","id":"c085_mentions_daki","subject":"c085","predicate":"mentions","object":"daki","layer":"canon","lines":[54,54]}
+{"type":"edge","id":"c086_summary","subject":"c086","predicate":"summary","value":"Gyutaro emerges and wounds Tengen. The two demons share Upper Six.","layer":"canon","lines":[55,55]}
+{"type":"edge","id":"c086_mentions_gyutaro","subject":"c086","predicate":"mentions","object":"gyutaro","layer":"canon","lines":[55,55]}
+{"type":"edge","id":"c086_mentions_tengen","subject":"c086","predicate":"mentions","object":"tengen","layer":"canon","lines":[55,55]}
+{"type":"edge","id":"c087_summary","subject":"c087","predicate":"summary","value":"Poison takes effect despite Tengen's resistance. His past informs his priorities as the boys rejoin him.","layer":"canon","lines":[56,56]}
+{"type":"edge","id":"c087_mentions_tengen","subject":"c087","predicate":"mentions","object":"tengen","layer":"canon","lines":[56,56]}
+{"type":"edge","id":"c088_summary","subject":"c088","predicate":"summary","value":"Tengen articulates the need for a simultaneous result. The demons demonstrate coordination across the divided fight.","layer":"canon","lines":[57,57]}
+{"type":"edge","id":"c088_mentions_tengen","subject":"c088","predicate":"mentions","object":"tengen","layer":"canon","lines":[57,57]}
+{"type":"edge","id":"c089_summary","subject":"c089","predicate":"summary","value":"Both groups struggle to advance. Hinatsuru returns to help, creating a brief opportunity.","layer":"canon","lines":[58,58]}
+{"type":"edge","id":"c089_mentions_hinatsuru","subject":"c089","predicate":"mentions","object":"hinatsuru","layer":"canon","lines":[58,58]}
+{"type":"edge","id":"c090_summary","subject":"c090","predicate":"summary","value":"Gyutaro recovers swiftly and threatens Hinatsuru. Tanjiro blends his two disciplines to help her.","layer":"canon","lines":[59,59]}
+{"type":"edge","id":"c090_mentions_hinatsuru","subject":"c090","predicate":"mentions","object":"hinatsuru","layer":"canon","lines":[59,59]}
+{"type":"edge","id":"c090_mentions_tanjiro","subject":"c090","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[59,59]}
+{"type":"edge","id":"c090_mentions_gyutaro","subject":"c090","predicate":"mentions","object":"gyutaro","layer":"canon","lines":[59,59]}
+{"type":"edge","id":"c091_summary","subject":"c091","predicate":"summary","value":"Cooperation shifts toward Daki as the boys regroup. Success on one side proves difficult to preserve.","layer":"canon","lines":[60,60]}
+{"type":"edge","id":"c091_mentions_daki","subject":"c091","predicate":"mentions","object":"daki","layer":"canon","lines":[60,60]}
+{"type":"edge","id":"c092_summary","subject":"c092","predicate":"summary","value":"Inosuke falls, Tengen appears down and the others are separated. Gyutaro taunts Tanjiro about failing his sister.","layer":"canon","lines":[61,61]}
+{"type":"edge","id":"c092_mentions_tanjiro","subject":"c092","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[61,61]}
+{"type":"edge","id":"c092_mentions_inosuke","subject":"c092","predicate":"mentions","object":"inosuke","layer":"canon","lines":[61,61]}
+{"type":"edge","id":"c092_mentions_gyutaro","subject":"c092","predicate":"mentions","object":"gyutaro","layer":"canon","lines":[61,61]}
+{"type":"edge","id":"c092_mentions_tengen","subject":"c092","predicate":"mentions","object":"tengen","layer":"canon","lines":[61,61]}
+{"type":"edge","id":"c093_summary","subject":"c093","predicate":"summary","value":"Zenitsu and Tengen re-enter the struggle. Tengen's accumulated understanding of Gyutaro's rhythm becomes useful.","layer":"canon","lines":[62,62]}
+{"type":"edge","id":"c093_mentions_zenitsu","subject":"c093","predicate":"mentions","object":"zenitsu","layer":"canon","lines":[62,62]}
+{"type":"edge","id":"c093_mentions_gyutaro","subject":"c093","predicate":"mentions","object":"gyutaro","layer":"canon","lines":[62,62]}
+{"type":"edge","id":"c093_mentions_tengen","subject":"c093","predicate":"mentions","object":"tengen","layer":"canon","lines":[62,62]}
+{"type":"edge","id":"c094_summary","subject":"c094","predicate":"summary","value":"Tanjiro's forehead pattern intensifies. Inosuke rejoins Zenitsu. The paired defeat is followed by a destructive final outburst.","layer":"canon","lines":[63,63]}
+{"type":"edge","id":"c094_mentions_tanjiro","subject":"c094","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[63,63]}
+{"type":"edge","id":"c094_mentions_zenitsu","subject":"c094","predicate":"mentions","object":"zenitsu","layer":"canon","lines":[63,63]}
+{"type":"edge","id":"c094_mentions_inosuke","subject":"c094","predicate":"mentions","object":"inosuke","layer":"canon","lines":[63,63]}
+{"type":"edge","id":"c095_summary","subject":"c095","predicate":"summary","value":"Nezuko's flames relieve the poisoning. Tanjiro finds the defeated siblings arguing as they fade.","layer":"canon","lines":[64,64]}
+{"type":"edge","id":"c095_mentions_tanjiro","subject":"c095","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[64,64]}
+{"type":"edge","id":"c095_mentions_nezuko","subject":"c095","predicate":"mentions","object":"nezuko","layer":"canon","lines":[64,64]}
+{"type":"edge","id":"c096_summary","subject":"c096","predicate":"summary","value":"Tanjiro intervenes in the argument. Gyutaro remembers Ume's name and their life in poverty.","layer":"canon","lines":[65,65]}
+{"type":"edge","id":"c096_mentions_tanjiro","subject":"c096","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[65,65]}
+{"type":"edge","id":"c096_mentions_gyutaro","subject":"c096","predicate":"mentions","object":"gyutaro","layer":"canon","lines":[65,65]}
+{"type":"edge","id":"c096_mentions_daki","subject":"c096","predicate":"mentions","object":"daki","layer":"canon","lines":[65,65]}
+{"type":"edge","id":"c097_summary","subject":"c097","predicate":"summary","value":"Ume insists on accompanying her brother. Tengen announces retirement to Obanai. Kagaya receives news of the victory.","layer":"canon","lines":[66,66]}
+{"type":"edge","id":"c097_mentions_tengen","subject":"c097","predicate":"mentions","object":"tengen","layer":"canon","lines":[66,66]}
+{"type":"edge","id":"c097_mentions_obanai","subject":"c097","predicate":"mentions","object":"obanai","layer":"canon","lines":[66,66]}
+{"type":"edge","id":"c097_mentions_kagaya","subject":"c097","predicate":"mentions","object":"kagaya","layer":"canon","lines":[66,66]}
+{"type":"edge","id":"c097_mentions_daki","subject":"c097","predicate":"mentions","object":"daki","layer":"canon","lines":[66,66]}
+{"type":"edge","id":"c098_summary","subject":"c098","predicate":"summary","value":"Nakime gathers the other Upper Ranks. Muzan addresses the loss and the lack of progress on his priorities.","layer":"canon","lines":[72,72]}
+{"type":"edge","id":"c098_mentions_nakime","subject":"c098","predicate":"mentions","object":"nakime","layer":"canon","lines":[72,72]}
+{"type":"edge","id":"c098_mentions_muzan","subject":"c098","predicate":"mentions","object":"muzan","layer":"canon","lines":[72,72]}
+{"type":"edge","id":"c099_summary","subject":"c099","predicate":"summary","value":"Gyokko and Hantengu receive orders. Tanjiro dreams of Sumiyoshi and a visitor, then wakes after two months with Kanao nearby.","layer":"canon","lines":[73,73]}
+{"type":"edge","id":"c099_mentions_sumiyoshi","subject":"c099","predicate":"mentions","object":"sumiyoshi","layer":"canon","lines":[73,73]}
+{"type":"edge","id":"c099_mentions_hantengu","subject":"c099","predicate":"mentions","object":"hantengu","layer":"canon","lines":[73,73]}
+{"type":"edge","id":"c099_mentions_tanjiro","subject":"c099","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[73,73]}
+{"type":"edge","id":"c099_mentions_gyokko","subject":"c099","predicate":"mentions","object":"gyokko","layer":"canon","lines":[73,73]}
+{"type":"edge","id":"c099_mentions_kanao","subject":"c099","predicate":"mentions","object":"kanao","layer":"canon","lines":[73,73]}
+{"type":"edge","id":"c070_elapsed_since_flame_death","subject":"c070","predicate":"elapsed_since_flame_death","value":"Four months","layer":"canon","lines":[34,34]}
+{"type":"edge","id":"tengen_directed_investigation_in_yoshiwara","subject":"tengen","predicate":"directed_investigation_in","object":"yoshiwara","layer":"canon","lines":[40,40]}
+{"type":"edge","id":"tanjiro_infiltrated_tokito_house","subject":"tanjiro","predicate":"infiltrated","object":"tokito_house","layer":"canon","lines":[41,41]}
+{"type":"edge","id":"inosuke_infiltrated_ogimoto_house","subject":"inosuke","predicate":"infiltrated","object":"ogimoto_house","layer":"canon","lines":[41,41]}
+{"type":"edge","id":"zenitsu_infiltrated_kyogoku_house","subject":"zenitsu","predicate":"infiltrated","object":"kyogoku_house","layer":"canon","lines":[41,41]}
+{"type":"edge","id":"muscle_mice_assist_tengen","subject":"muscle_mice","predicate":"assist","object":"tengen","layer":"canon","path":"DemonSlayer/Canon/characters/roster_animals.md","lines":[37,37]}
+{"type":"edge","id":"inosuke_corrected_rank_information_for_tanjiro","subject":"inosuke","predicate":"corrected_rank_information_for","object":"tanjiro","layer":"canon","lines":[44,44]}
+{"type":"edge","id":"zenitsu_protected_sash_captives_with_makio","subject":"zenitsu","predicate":"protected_sash_captives_with","object":"makio","layer":"canon","lines":[48,48]}
+{"type":"edge","id":"zenitsu_protected_sash_captives_with_suma","subject":"zenitsu","predicate":"protected_sash_captives_with","object":"suma","layer":"canon","lines":[48,48]}
+{"type":"edge","id":"zenitsu_protected_sash_captives_with_inosuke","subject":"zenitsu","predicate":"protected_sash_captives_with","object":"inosuke","layer":"canon","lines":[48,48]}
+{"type":"edge","id":"tanjiro_calmed_with_lullaby_nezuko","subject":"tanjiro","predicate":"calmed_with_lullaby","object":"nezuko","layer":"canon","lines":[54,54]}
+{"type":"edge","id":"gyutaro_older_sibling_of_daki","subject":"gyutaro","predicate":"older_sibling_of","object":"daki","layer":"canon","path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[33,33]}
+{"type":"edge","id":"daki_art","subject":"daki","predicate":"art","value":"A mobile sash stores captives away from her body.","layer":"canon","path":"DemonSlayer/Canon/laws/supernatural.md","lines":[31,31]}
+{"type":"edge","id":"gyutaro_wounded_tengen","subject":"gyutaro","predicate":"wounded","object":"tengen","layer":"canon","lines":[55,55]}
+{"type":"edge","id":"tengen_sense","subject":"tengen","predicate":"sense","value":"Hearing supports spatial judgment and analysis of an opponent’s rhythm over time.","layer":"canon","path":"DemonSlayer/Canon/laws/states.md","lines":[77,77]}
+{"type":"edge","id":"tanjiro_helped_hinatsuru","subject":"tanjiro","predicate":"helped","object":"hinatsuru","layer":"canon","lines":[59,59]}
+{"type":"edge","id":"exploding_blood_neutralized","subject":"exploding_blood","predicate":"neutralized","value":"Gyutaro’s poison in the survivors.","layer":"canon","path":"DemonSlayer/Canon/laws/supernatural.md","lines":[30,30]}
+{"type":"edge","id":"tengen_announced_retirement_to_obanai","subject":"tengen","predicate":"announced_retirement_to","object":"obanai","layer":"canon","lines":[66,66]}
+{"type":"edge","id":"nakime_convened","subject":"nakime","predicate":"convened","value":"The surviving Upper Ranks","layer":"canon","lines":[72,72]}
+{"type":"edge","id":"c099_recovery_interval","subject":"c099","predicate":"recovery_interval","value":"Tanjiro awakens after two months.","layer":"canon","lines":[73,73]}
+{"type":"edge","id":"gyokko_received_orders_in_c099","subject":"gyokko","predicate":"received_orders_in","object":"c099","layer":"canon","lines":[73,73]}
+{"type":"edge","id":"hantengu_received_orders_in_c099","subject":"hantengu","predicate":"received_orders_in","object":"c099","layer":"canon","lines":[73,73]}
+{"type":"edge","id":"tanjiro_dreamed_of_sumiyoshi","subject":"tanjiro","predicate":"dreamed_of","object":"sumiyoshi","layer":"canon","lines":[73,73]}
+{"type":"edge","id":"koinatsu_worked_at_tokito_house","subject":"koinatsu","predicate":"worked_at","object":"tokito_house","layer":"canon","path":"DemonSlayer/Canon/characters/roster_civilians.md","lines":[73,73]}
+{"type":"edge","id":"omitsu_confronted_daki","subject":"omitsu","predicate":"confronted","object":"daki","layer":"canon","path":"DemonSlayer/Canon/characters/roster_civilians.md","lines":[75,75]}
+{"type":"edge","id":"suma_investigated_tokito_house","subject":"suma","predicate":"investigated","object":"tokito_house","layer":"canon","path":"DemonSlayer/Canon/locations/houses.md","lines":[43,43]}
+{"type":"edge","id":"makio_investigated_ogimoto_house","subject":"makio","predicate":"investigated","object":"ogimoto_house","layer":"canon","path":"DemonSlayer/Canon/locations/houses.md","lines":[44,44]}
+{"type":"edge","id":"hinatsuru_investigated_kyogoku_house","subject":"hinatsuru","predicate":"investigated","object":"kyogoku_house","layer":"canon","path":"DemonSlayer/Canon/locations/houses.md","lines":[45,45]}
+{"type":"edge","id":"tengen_married_to_makio","subject":"tengen","predicate":"married_to","object":"makio","layer":"canon","path":"DemonSlayer/Canon/relationships/index.md","lines":[34,34]}
+{"type":"edge","id":"tengen_married_to_suma","subject":"tengen","predicate":"married_to","object":"suma","layer":"canon","path":"DemonSlayer/Canon/relationships/index.md","lines":[34,34]}
+{"type":"edge","id":"tengen_married_to_hinatsuru","subject":"tengen","predicate":"married_to","object":"hinatsuru","layer":"canon","path":"DemonSlayer/Canon/relationships/index.md","lines":[34,34]}
+{"type":"edge","id":"tokito_house_part_of_yoshiwara","subject":"tokito_house","predicate":"part_of","object":"yoshiwara","layer":"canon","path":"DemonSlayer/Canon/locations/houses.md","lines":[37,43]}
+{"type":"edge","id":"ogimoto_house_part_of_yoshiwara","subject":"ogimoto_house","predicate":"part_of","object":"yoshiwara","layer":"canon","path":"DemonSlayer/Canon/locations/houses.md","lines":[37,44]}
+{"type":"edge","id":"kyogoku_house_part_of_yoshiwara","subject":"kyogoku_house","predicate":"part_of","object":"yoshiwara","layer":"canon","path":"DemonSlayer/Canon/locations/houses.md","lines":[37,45]}
+{"type":"edge","id":"sound_breathing_derived_from_thunder_breathing","subject":"sound_breathing","predicate":"derived_from","object":"thunder_breathing","layer":"canon","path":"DemonSlayer/Canon/laws/breathing.md","lines":[33,33]}
+{"type":"edge","id":"tengen_practices_sound_breathing","subject":"tengen","predicate":"practices","object":"sound_breathing","layer":"canon","path":"DemonSlayer/Canon/laws/breathing.md","lines":[33,33]}
+{"type":"edge","id":"tanjiro_manifested_mark","subject":"tanjiro","predicate":"manifested","object":"mark","layer":"canon","path":"DemonSlayer/Canon/laws/states.md","lines":[32,32]}
+{"type":"edge","id":"kokushibo_held_rank","subject":"kokushibo","predicate":"held_rank","value":"Upper 1","layer":"canon","path":"DemonSlayer/Canon/institutions/demons.md","lines":[14,14]}
+{"type":"edge","id":"kokushibo_served_in_kizuki","subject":"kokushibo","predicate":"served_in","object":"kizuki","layer":"canon","path":"DemonSlayer/Canon/institutions/demons.md","lines":[14,14]}
+{"type":"edge","id":"doma_held_rank","subject":"doma","predicate":"held_rank","value":"Upper 2","layer":"canon","path":"DemonSlayer/Canon/institutions/demons.md","lines":[14,14]}
+{"type":"edge","id":"doma_served_in_kizuki","subject":"doma","predicate":"served_in","object":"kizuki","layer":"canon","path":"DemonSlayer/Canon/institutions/demons.md","lines":[14,14]}
+{"type":"edge","id":"akaza_held_rank","subject":"akaza","predicate":"held_rank","value":"Upper 3","layer":"canon","path":"DemonSlayer/Canon/institutions/demons.md","lines":[14,14]}
+{"type":"edge","id":"akaza_served_in_kizuki","subject":"akaza","predicate":"served_in","object":"kizuki","layer":"canon","path":"DemonSlayer/Canon/institutions/demons.md","lines":[14,14]}
+{"type":"edge","id":"hantengu_held_rank","subject":"hantengu","predicate":"held_rank","value":"Upper 4","layer":"canon","path":"DemonSlayer/Canon/institutions/demons.md","lines":[14,14]}
+{"type":"edge","id":"hantengu_served_in_kizuki","subject":"hantengu","predicate":"served_in","object":"kizuki","layer":"canon","path":"DemonSlayer/Canon/institutions/demons.md","lines":[14,14]}
+{"type":"edge","id":"gyokko_held_rank","subject":"gyokko","predicate":"held_rank","value":"Upper 5","layer":"canon","path":"DemonSlayer/Canon/institutions/demons.md","lines":[14,14]}
+{"type":"edge","id":"gyokko_served_in_kizuki","subject":"gyokko","predicate":"served_in","object":"kizuki","layer":"canon","path":"DemonSlayer/Canon/institutions/demons.md","lines":[14,14]}
+{"type":"edge","id":"daki_held_rank","subject":"daki","predicate":"held_rank","value":"Upper 6","layer":"canon","path":"DemonSlayer/Canon/institutions/demons.md","lines":[14,14]}
+{"type":"edge","id":"daki_served_in_kizuki","subject":"daki","predicate":"served_in","object":"kizuki","layer":"canon","path":"DemonSlayer/Canon/institutions/demons.md","lines":[14,14]}
+{"type":"edge","id":"gyutaro_held_rank","subject":"gyutaro","predicate":"held_rank","value":"Upper 6","layer":"canon","path":"DemonSlayer/Canon/institutions/demons.md","lines":[14,14]}
+{"type":"edge","id":"gyutaro_served_in_kizuki","subject":"gyutaro","predicate":"served_in","object":"kizuki","layer":"canon","path":"DemonSlayer/Canon/institutions/demons.md","lines":[14,14]}
+{"type":"edge","id":"daki_death","subject":"daki","predicate":"fate","value":"Dies alongside the other Upper Six sibling.","layer":"canon","path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[33,33]}
+{"type":"edge","id":"gyutaro_death","subject":"gyutaro","predicate":"fate","value":"Dies alongside the other Upper Six sibling.","layer":"canon","path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[33,33]}
+{"type":"edge","id":"daki_uses_blood_demon_art","subject":"daki","predicate":"uses","object":"blood_demon_art","layer":"canon","path":"DemonSlayer/Canon/laws/supernatural.md","lines":[31,31]}

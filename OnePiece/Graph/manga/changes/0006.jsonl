@@ -1,0 +1,32 @@
+{"type":"save","v":1,"project":"OnePiece","run":"manga","save":6,"path":"OnePiece/Canon/op_base_timeline.md","lines":[1379,1383]}
+{"type":"node","kind":"character","id":"charlos","name":"Charlos","lines":[1379,1383]}
+{"type":"node","kind":"event","id":"e222","name":"Camie, the auction and the Celestial Dragons","lines":[1379,1383]}
+{"type":"node","kind":"event","id":"e223","name":"Rayleigh and the crew's dispersal","lines":[1385,1389]}
+{"type":"node","kind":"event","id":"e80","name":"Roger recruits Crocus for his final voyage","lines":[509,513]}
+{"type":"node","kind":"people","id":"merfolk","name":"Merfolk","lines":[186,186],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"item","id":"pacifista","name":"Pacifista","aliases":["Pacifistas"],"lines":[527,527],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"node","kind":"character","id":"rayleigh","name":"Rayleigh","lines":[1389,1389]}
+{"type":"node","kind":"group","id":"science_unit","name":"Science Unit","lines":[541,541],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"node","kind":"character","id":"sentomaru","name":"Sentomaru","lines":[18,18],"path":"OnePiece/Canon/Marines/characters_03_government_personnel.md"}
+{"type":"edge","layer":"canon","subject":"borsalino","predicate":"devil_fruit","id":"borsalino.devil_fruit.6_142","value":"Pika Pika no Mi","lines":[142,142],"path":"OnePiece/Canon/Marines/characters_01_senior_marines.md"}
+{"type":"edge","layer":"canon","subject":"borsalino","predicate":"demeanor","id":"borsalino.demeanor.6_142","value":"An airy voice can accompany a merciless attack.","lines":[142,142],"path":"OnePiece/Canon/Marines/characters_01_senior_marines.md"}
+{"type":"edge","layer":"canon","subject":"sentomaru","predicate":"bodyguard_of","id":"sentomaru.bodyguard_of.vegapunk","object":"vegapunk","lines":[338,338],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"sentomaru","predicate":"leads","id":"sentomaru.leads.science_unit","object":"science_unit","lines":[338,338],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"pacifista","predicate":"resembles","id":"pacifista.resembles.kuma","object":"kuma","lines":[527,527],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"pacifista","predicate":"weapon","id":"pacifista.weapon.6_527","value":"Laser","lines":[527,527],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"e80","predicate":"recorded_in","id":"e80.recorded_in.6_511","value":"Ch. 506","lines":[511,511]}
+{"type":"edge","layer":"canon","subject":"e80","predicate":"time_window","id":"e80.time_window.6_511","value":"28 years ago","lines":[511,511]}
+{"type":"edge","layer":"canon","subject":"e80","predicate":"concerns","id":"e80.concerns.roger","object":"roger","lines":[509,513]}
+{"type":"edge","layer":"canon","subject":"e80","predicate":"concerns","id":"e80.concerns.crocus","object":"crocus","lines":[509,513]}
+{"type":"edge","layer":"canon","subject":"e80","predicate":"concerns","id":"e80.concerns.rayleigh","object":"rayleigh","lines":[509,513]}
+{"type":"edge","layer":"canon","subject":"e222","predicate":"recorded_in","id":"e222.recorded_in.6_1381","value":"Ch. 491–502","lines":[1381,1381]}
+{"type":"edge","layer":"canon","subject":"e222","predicate":"concerns","id":"e222.concerns.camie","object":"camie","lines":[1379,1383]}
+{"type":"edge","layer":"canon","subject":"e222","predicate":"concerns","id":"e222.concerns.charlos","object":"charlos","lines":[1379,1383]}
+{"type":"edge","layer":"canon","subject":"e222","predicate":"concerns","id":"e222.concerns.luffy","object":"luffy","lines":[1379,1383]}
+{"type":"edge","layer":"canon","subject":"e223","predicate":"recorded_in","id":"e223.recorded_in.6_1387","value":"Ch. 503–513","lines":[1387,1387]}
+{"type":"edge","layer":"canon","subject":"e223","predicate":"concerns","id":"e223.concerns.rayleigh","object":"rayleigh","lines":[1385,1389]}
+{"type":"edge","layer":"canon","subject":"e223","predicate":"concerns","id":"e223.concerns.kuma","object":"kuma","lines":[1385,1389]}
+{"type":"edge","layer":"canon","subject":"e223","predicate":"concerns","id":"e223.concerns.straw_hats","object":"straw_hats","lines":[1385,1389]}
+{"type":"edge","layer":"canon","subject":"e223","predicate":"concerns","id":"e223.concerns.sentomaru","object":"sentomaru","lines":[1385,1389]}
+{"type":"edge","layer":"canon","subject":"fish_men","predicate":"distinct_from","id":"fish_men.distinct_from.merfolk","object":"merfolk","lines":[186,186],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"kuma","predicate":"scattered","id":"kuma.scattered.straw_hats","object":"straw_hats","lines":[1389,1389]}

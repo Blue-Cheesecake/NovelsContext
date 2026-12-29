@@ -1,0 +1,309 @@
+{"type":"save","v":1,"project":"OnePiece","run":"manga","save":15,"path":"OnePiece/Canon/op_base_timeline.md","lines":[1959,1967]}
+{"type":"node","kind":"character","id":"candelle","name":"Candelle","lines":[247,247]}
+{"type":"node","kind":"character","id":"colon","name":"Colon","lines":[1979,1979]}
+{"type":"node","kind":"event","id":"e1","name":"The Harley’s First World","lines":[29,33]}
+{"type":"node","kind":"event","id":"e10","name":"Lily, Imu and Joy Boy","lines":[83,87]}
+{"type":"node","kind":"event","id":"e103","name":"Saul survives and Robin goes on the run","lines":[651,655]}
+{"type":"node","kind":"event","id":"e108","name":"Elbaph gains a school","lines":[681,685]}
+{"type":"node","kind":"event","id":"e109","name":"Shuri meets Harald","lines":[687,691]}
+{"type":"node","kind":"event","id":"e11","name":"A voice identifies itself as Joy Boy","lines":[89,93]}
+{"type":"node","kind":"event","id":"e116","name":"Fisher Tiger frees the slaves","lines":[729,733]}
+{"type":"node","kind":"event","id":"e117","name":"Ida dies","lines":[735,739]}
+{"type":"node","kind":"event","id":"e12","name":"Noah and Joy Boy’s broken promise","lines":[95,99]}
+{"type":"node","kind":"event","id":"e120","name":"Loki kills Harald at Aurust Castle","lines":[753,757]}
+{"type":"node","kind":"event","id":"e121","name":"Shanks tells Loki about the hidden ruler","lines":[759,763]}
+{"type":"node","kind":"event","id":"e15","name":"Joy Boy loses and the old world sinks","lines":[113,117]}
+{"type":"node","kind":"event","id":"e158","name":"Shanks captures Loki","lines":[985,989]}
+{"type":"node","kind":"event","id":"e16","name":"The World Government is founded","lines":[119,123]}
+{"type":"node","kind":"event","id":"e247","name":"Zoro and Sanji remember training","lines":[1533,1537]}
+{"type":"node","kind":"event","id":"e28","name":"Harald becomes king","lines":[195,199]}
+{"type":"node","kind":"event","id":"e29","name":"Harald meets Ida","lines":[201,205]}
+{"type":"node","kind":"event","id":"e30","name":"Elbaph opens up","lines":[207,211]}
+{"type":"node","kind":"event","id":"e303","name":"Yamato travels through Wano","lines":[1877,1881]}
+{"type":"node","kind":"event","id":"e316","name":"Road's miniature world and the real Elbaph","lines":[1963,1967]}
+{"type":"node","kind":"event","id":"e317","name":"Harley, the Owl Library and the kidnappings","lines":[1969,1973]}
+{"type":"node","kind":"event","id":"e318","name":"Gaban fights the Knights and Imu takes control","lines":[1975,1979]}
+{"type":"node","kind":"event","id":"e319","name":"Loki is freed and helps save the children","lines":[1981,1985]}
+{"type":"node","kind":"event","id":"e320","name":"Imu enters the battle","lines":[1987,1991]}
+{"type":"node","kind":"event","id":"e321","name":"The crew holds off the Knights","lines":[1993,1997]}
+{"type":"node","kind":"event","id":"e322","name":"Lily's letter and Gunko's name","lines":[1999,2003]}
+{"type":"node","kind":"event","id":"e323","name":"The mystery waitress","lines":[2009,2013]}
+{"type":"node","kind":"event","id":"e33","name":"Hajrudin is born","lines":[225,229]}
+{"type":"node","kind":"event","id":"e34","name":"Reuven meets young Brook","lines":[231,235]}
+{"type":"node","kind":"event","id":"e35","name":"A World Noble visits Esperia","lines":[237,241]}
+{"type":"node","kind":"event","id":"e36","name":"Brook serves Esperia","lines":[243,247]}
+{"type":"node","kind":"event","id":"e38","name":"Loki is born and Elbaph faces famine","lines":[255,259]}
+{"type":"node","kind":"event","id":"e39","name":"Shuri rejects her suitors","lines":[261,265]}
+{"type":"node","kind":"event","id":"e4","name":"Elbaph’s ancient facility","lines":[47,51]}
+{"type":"node","kind":"event","id":"e40","name":"Esperia falls and Shuri becomes Gunko","lines":[267,271]}
+{"type":"node","kind":"event","id":"e41","name":"Harald asks his sons to work together","lines":[273,277]}
+{"type":"node","kind":"event","id":"e42","name":"Rocks and Harald meet at the Reverie","lines":[279,283]}
+{"type":"node","kind":"event","id":"e51","name":"Rocks meets Loki","lines":[333,337]}
+{"type":"node","kind":"event","id":"e55","name":"Rocks takes Hachinosu","lines":[357,361]}
+{"type":"node","kind":"event","id":"e58","name":"Shakky opens her bar","lines":[375,379]}
+{"type":"node","kind":"event","id":"e61","name":"Garling proposes God Valley","lines":[393,397]}
+{"type":"node","kind":"event","id":"e64","name":"The Figarland twins and Shakky’s abduction","lines":[411,415]}
+{"type":"node","kind":"event","id":"e66","name":"God Valley Incident","lines":[423,429]}
+{"type":"node","kind":"event","id":"e67","name":"Harald’s response to God Valley","lines":[431,435]}
+{"type":"node","kind":"event","id":"e73","name":"Harald secretly works for the Marines","lines":[467,471]}
+{"type":"node","kind":"event","id":"e87","name":"Gaban earns the name Mountain-Eater","lines":[551,555]}
+{"type":"node","kind":"event","id":"e9","name":"The Void Century and the first pirate","lines":[77,81]}
+{"type":"node","kind":"event","id":"e95","name":"Harald accepts the Shallows Covenant","lines":[603,607]}
+{"type":"node","kind":"event","id":"e97","name":"Moria and Kaido fight in Wano","lines":[615,619]}
+{"type":"node","kind":"character","id":"eris","name":"Eris","lines":[427,427]}
+{"type":"node","kind":"place","id":"esperia","name":"Esperia","lines":[231,235]}
+{"type":"node","kind":"character","id":"gaban","name":"Gaban","lines":[551,555]}
+{"type":"node","kind":"group","id":"galleila","name":"Galleila","lines":[2003,2003]}
+{"type":"node","kind":"place","id":"god_valley","name":"God Valley","lines":[393,397]}
+{"type":"node","kind":"character","id":"gunko","name":"Gunko","aliases":["Shuri"],"lines":[1991,1991]}
+{"type":"node","kind":"character","id":"gurou","name":"Manmayer Gurou","lines":[241,241]}
+{"type":"node","kind":"character","id":"hajrudin","name":"Hajrudin","lines":[225,229]}
+{"type":"node","kind":"character","id":"harald","name":"Harald","lines":[195,199]}
+{"type":"node","kind":"item","id":"harley","name":"Harley","lines":[1969,1973]}
+{"type":"node","kind":"character","id":"ida","name":"Ida","lines":[201,205]}
+{"type":"node","kind":"group","id":"knights","name":"Knights of God","lines":[1973,1973]}
+{"type":"node","kind":"character","id":"lily","name":"Nefertari D. Lily","aliases":["Lily"],"lines":[83,87]}
+{"type":"node","kind":"character","id":"mystery_waitress","name":"Unidentified waitress","lines":[2009,2013]}
+{"type":"node","kind":"place","id":"owl_library","name":"Owl Library","lines":[1973,1973]}
+{"type":"node","kind":"character","id":"reuven","name":"Reuven","lines":[231,235]}
+{"type":"node","kind":"character","id":"road","name":"Road","lines":[1963,1967]}
+{"type":"node","kind":"character","id":"rocks","name":"Rocks","lines":[279,283]}
+{"type":"node","kind":"group","id":"roger_pirates","name":"Roger Pirates","lines":[427,427]}
+{"type":"node","kind":"character","id":"shamrock","name":"Shamrock","lines":[411,415]}
+{"type":"node","kind":"character","id":"sommers","name":"Sommers","lines":[1979,1979]}
+{"type":"node","kind":"character","id":"yasopp","name":"Yasopp","lines":[1833,1833]}
+{"type":"edge","layer":"canon","subject":"e1","predicate":"recorded_in","id":"e1.recorded_in.15_31","value":"Ch. 1138","lines":[31,31]}
+{"type":"edge","layer":"canon","subject":"e1","predicate":"time_window","id":"e1.time_window.15_31","value":"Undated mythic past","lines":[31,31]}
+{"type":"edge","layer":"canon","subject":"e1","predicate":"concerns","id":"e1.concerns.elbaph","object":"elbaph","lines":[29,33]}
+{"type":"edge","layer":"canon","subject":"e4","predicate":"recorded_in","id":"e4.recorded_in.15_49","value":"Ch. 1144","lines":[49,49]}
+{"type":"edge","layer":"canon","subject":"e4","predicate":"time_window","id":"e4.time_window.15_49","value":"About 3,000 years ago","lines":[49,49]}
+{"type":"edge","layer":"canon","subject":"e4","predicate":"concerns","id":"e4.concerns.elbaph","object":"elbaph","lines":[47,51]}
+{"type":"edge","layer":"canon","subject":"e4","predicate":"concerns","id":"e4.concerns.lilith","object":"lilith","lines":[47,51]}
+{"type":"edge","layer":"canon","subject":"e9","predicate":"recorded_in","id":"e9.recorded_in.15_79","value":"Ch. 395, 649, 1066, 1114–1115, 1138, 1164","lines":[79,79]}
+{"type":"edge","layer":"canon","subject":"e9","predicate":"time_window","id":"e9.time_window.15_79","value":"About 900–800 years ago","lines":[79,79]}
+{"type":"edge","layer":"canon","subject":"e9","predicate":"concerns","id":"e9.concerns.joy_boy","object":"joy_boy","lines":[77,81]}
+{"type":"edge","layer":"canon","subject":"e9","predicate":"concerns","id":"e9.concerns.vegapunk","object":"vegapunk","lines":[77,81]}
+{"type":"edge","layer":"canon","subject":"e10","predicate":"recorded_in","id":"e10.recorded_in.15_85","value":"Ch. 1084–1086, 1200","lines":[85,85]}
+{"type":"edge","layer":"canon","subject":"e10","predicate":"time_window","id":"e10.time_window.15_85","value":"During the Void Century","lines":[85,85]}
+{"type":"edge","layer":"canon","subject":"e10","predicate":"concerns","id":"e10.concerns.lily","object":"lily","lines":[83,87]}
+{"type":"edge","layer":"canon","subject":"e10","predicate":"concerns","id":"e10.concerns.imu","object":"imu","lines":[83,87]}
+{"type":"edge","layer":"canon","subject":"e10","predicate":"concerns","id":"e10.concerns.joy_boy","object":"joy_boy","lines":[83,87]}
+{"type":"edge","layer":"canon","subject":"e11","predicate":"recorded_in","id":"e11.recorded_in.15_91","value":"Ch. 1188","lines":[91,91]}
+{"type":"edge","layer":"canon","subject":"e11","predicate":"time_window","id":"e11.time_window.15_91","value":"Ancient past, exact date uncertain","lines":[91,91]}
+{"type":"edge","layer":"canon","subject":"e11","predicate":"concerns","id":"e11.concerns.imu","object":"imu","lines":[89,93]}
+{"type":"edge","layer":"canon","subject":"e11","predicate":"concerns","id":"e11.concerns.joy_boy","object":"joy_boy","lines":[89,93]}
+{"type":"edge","layer":"canon","subject":"e12","predicate":"recorded_in","id":"e12.recorded_in.15_97","value":"Ch. 628, 649–650, 1200","lines":[97,97]}
+{"type":"edge","layer":"canon","subject":"e12","predicate":"time_window","id":"e12.time_window.15_97","value":"During the Void Century","lines":[97,97]}
+{"type":"edge","layer":"canon","subject":"e12","predicate":"concerns","id":"e12.concerns.joy_boy","object":"joy_boy","lines":[95,99]}
+{"type":"edge","layer":"canon","subject":"e12","predicate":"concerns","id":"e12.concerns.noah","object":"noah","lines":[95,99]}
+{"type":"edge","layer":"canon","subject":"e12","predicate":"concerns","id":"e12.concerns.fish_man_island","object":"fish_man_island","lines":[95,99]}
+{"type":"edge","layer":"canon","subject":"e15","predicate":"recorded_in","id":"e15.recorded_in.15_115","value":"Ch. 261, 275, 395, 818, 1084–1086, 1115–1116, 1200","lines":[115,115]}
+{"type":"edge","layer":"canon","subject":"e15","predicate":"time_window","id":"e15.time_window.15_115","value":"Near the end of the Void Century","lines":[115,115]}
+{"type":"edge","layer":"canon","subject":"e15","predicate":"concerns","id":"e15.concerns.ancient_weapons","object":"ancient_weapons","lines":[113,117]}
+{"type":"edge","layer":"canon","subject":"e16","predicate":"recorded_in","id":"e16.recorded_in.15_121","value":"Ch. 395, 497, 1055, 1084–1086, 1189, 1200","lines":[121,121]}
+{"type":"edge","layer":"canon","subject":"e16","predicate":"time_window","id":"e16.time_window.15_121","value":"About 800 years ago","lines":[121,121]}
+{"type":"edge","layer":"canon","subject":"e16","predicate":"concerns","id":"e16.concerns.world_government","object":"world_government","lines":[119,123]}
+{"type":"edge","layer":"canon","subject":"e16","predicate":"concerns","id":"e16.concerns.mary_geoise","object":"mary_geoise","lines":[119,123]}
+{"type":"edge","layer":"canon","subject":"e16","predicate":"concerns","id":"e16.concerns.lily","object":"lily","lines":[119,123]}
+{"type":"edge","layer":"canon","subject":"e28","predicate":"recorded_in","id":"e28.recorded_in.15_197","value":"Ch. 1152","lines":[197,197]}
+{"type":"edge","layer":"canon","subject":"e28","predicate":"time_window","id":"e28.time_window.15_197","value":"113 years ago","lines":[197,197]}
+{"type":"edge","layer":"canon","subject":"e28","predicate":"concerns","id":"e28.concerns.harald","object":"harald","lines":[195,199]}
+{"type":"edge","layer":"canon","subject":"e28","predicate":"concerns","id":"e28.concerns.elbaph","object":"elbaph","lines":[195,199]}
+{"type":"edge","layer":"canon","subject":"e29","predicate":"recorded_in","id":"e29.recorded_in.15_203","value":"Ch. 1152–1153","lines":[203,203]}
+{"type":"edge","layer":"canon","subject":"e29","predicate":"time_window","id":"e29.time_window.15_203","value":"109 years ago","lines":[203,203]}
+{"type":"edge","layer":"canon","subject":"e29","predicate":"concerns","id":"e29.concerns.harald","object":"harald","lines":[201,205]}
+{"type":"edge","layer":"canon","subject":"e29","predicate":"concerns","id":"e29.concerns.ida","object":"ida","lines":[201,205]}
+{"type":"edge","layer":"canon","subject":"e30","predicate":"recorded_in","id":"e30.recorded_in.15_209","value":"Ch. 1153","lines":[209,209]}
+{"type":"edge","layer":"canon","subject":"e30","predicate":"time_window","id":"e30.time_window.15_209","value":"105 years ago","lines":[209,209]}
+{"type":"edge","layer":"canon","subject":"e30","predicate":"concerns","id":"e30.concerns.elbaph","object":"elbaph","lines":[207,211]}
+{"type":"edge","layer":"canon","subject":"e30","predicate":"concerns","id":"e30.concerns.harald","object":"harald","lines":[207,211]}
+{"type":"edge","layer":"canon","subject":"e33","predicate":"recorded_in","id":"e33.recorded_in.15_227","value":"Ch. 1153","lines":[227,227]}
+{"type":"edge","layer":"canon","subject":"e33","predicate":"time_window","id":"e33.time_window.15_227","value":"81 years ago","lines":[227,227]}
+{"type":"edge","layer":"canon","subject":"e33","predicate":"concerns","id":"e33.concerns.hajrudin","object":"hajrudin","lines":[225,229]}
+{"type":"edge","layer":"canon","subject":"e33","predicate":"concerns","id":"e33.concerns.harald","object":"harald","lines":[225,229]}
+{"type":"edge","layer":"canon","subject":"e33","predicate":"concerns","id":"e33.concerns.ida","object":"ida","lines":[225,229]}
+{"type":"edge","layer":"canon","subject":"e34","predicate":"recorded_in","id":"e34.recorded_in.15_233","value":"Ch. 1184","lines":[233,233]}
+{"type":"edge","layer":"canon","subject":"e34","predicate":"time_window","id":"e34.time_window.15_233","value":"79 years ago","lines":[233,233]}
+{"type":"edge","layer":"canon","subject":"e34","predicate":"concerns","id":"e34.concerns.reuven","object":"reuven","lines":[231,235]}
+{"type":"edge","layer":"canon","subject":"e34","predicate":"concerns","id":"e34.concerns.brook","object":"brook","lines":[231,235]}
+{"type":"edge","layer":"canon","subject":"e34","predicate":"concerns","id":"e34.concerns.esperia","object":"esperia","lines":[231,235]}
+{"type":"edge","layer":"canon","subject":"e35","predicate":"recorded_in","id":"e35.recorded_in.15_239","value":"Ch. 1185–1186","lines":[239,239]}
+{"type":"edge","layer":"canon","subject":"e35","predicate":"time_window","id":"e35.time_window.15_239","value":"About 77 years ago","lines":[239,239]}
+{"type":"edge","layer":"canon","subject":"e35","predicate":"concerns","id":"e35.concerns.esperia","object":"esperia","lines":[237,241]}
+{"type":"edge","layer":"canon","subject":"e35","predicate":"concerns","id":"e35.concerns.reuven","object":"reuven","lines":[237,241]}
+{"type":"edge","layer":"canon","subject":"e35","predicate":"concerns","id":"e35.concerns.gunko","object":"gunko","lines":[237,241]}
+{"type":"edge","layer":"canon","subject":"e36","predicate":"recorded_in","id":"e36.recorded_in.15_245","value":"Ch. 1149, 1173, 1183–1184, 1195","lines":[245,245]}
+{"type":"edge","layer":"canon","subject":"e36","predicate":"time_window","id":"e36.time_window.15_245","value":"70 years ago","lines":[245,245]}
+{"type":"edge","layer":"canon","subject":"e36","predicate":"concerns","id":"e36.concerns.brook","object":"brook","lines":[243,247]}
+{"type":"edge","layer":"canon","subject":"e36","predicate":"concerns","id":"e36.concerns.esperia","object":"esperia","lines":[243,247]}
+{"type":"edge","layer":"canon","subject":"e36","predicate":"concerns","id":"e36.concerns.gunko","object":"gunko","lines":[243,247]}
+{"type":"edge","layer":"canon","subject":"e38","predicate":"recorded_in","id":"e38.recorded_in.15_257","value":"Ch. 1153–1154, 1157","lines":[257,257]}
+{"type":"edge","layer":"canon","subject":"e38","predicate":"time_window","id":"e38.time_window.15_257","value":"63 years ago","lines":[257,257]}
+{"type":"edge","layer":"canon","subject":"e38","predicate":"concerns","id":"e38.concerns.loki","object":"loki","lines":[255,259]}
+{"type":"edge","layer":"canon","subject":"e38","predicate":"concerns","id":"e38.concerns.elbaph","object":"elbaph","lines":[255,259]}
+{"type":"edge","layer":"canon","subject":"e39","predicate":"recorded_in","id":"e39.recorded_in.15_263","value":"Ch. 1184–1185","lines":[263,263]}
+{"type":"edge","layer":"canon","subject":"e39","predicate":"time_window","id":"e39.time_window.15_263","value":"63 years ago","lines":[263,263]}
+{"type":"edge","layer":"canon","subject":"e39","predicate":"concerns","id":"e39.concerns.gunko","object":"gunko","lines":[261,265]}
+{"type":"edge","layer":"canon","subject":"e39","predicate":"concerns","id":"e39.concerns.brook","object":"brook","lines":[261,265]}
+{"type":"edge","layer":"canon","subject":"e40","predicate":"recorded_in","id":"e40.recorded_in.15_269","value":"Ch. 1185–1186, 1195, 1201","lines":[269,269]}
+{"type":"edge","layer":"canon","subject":"e40","predicate":"time_window","id":"e40.time_window.15_269","value":"62 years ago","lines":[269,269]}
+{"type":"edge","layer":"canon","subject":"e40","predicate":"concerns","id":"e40.concerns.gunko","object":"gunko","lines":[267,271]}
+{"type":"edge","layer":"canon","subject":"e40","predicate":"concerns","id":"e40.concerns.esperia","object":"esperia","lines":[267,271]}
+{"type":"edge","layer":"canon","subject":"e41","predicate":"recorded_in","id":"e41.recorded_in.15_275","value":"Ch. 1143","lines":[275,275]}
+{"type":"edge","layer":"canon","subject":"e41","predicate":"time_window","id":"e41.time_window.15_275","value":"During Loki and Hajrudin’s childhood","lines":[275,275]}
+{"type":"edge","layer":"canon","subject":"e41","predicate":"concerns","id":"e41.concerns.harald","object":"harald","lines":[273,277]}
+{"type":"edge","layer":"canon","subject":"e41","predicate":"concerns","id":"e41.concerns.loki","object":"loki","lines":[273,277]}
+{"type":"edge","layer":"canon","subject":"e41","predicate":"concerns","id":"e41.concerns.hajrudin","object":"hajrudin","lines":[273,277]}
+{"type":"edge","layer":"canon","subject":"e42","predicate":"recorded_in","id":"e42.recorded_in.15_281","value":"Ch. 1154–1155","lines":[281,281]}
+{"type":"edge","layer":"canon","subject":"e42","predicate":"time_window","id":"e42.time_window.15_281","value":"56 years ago","lines":[281,281]}
+{"type":"edge","layer":"canon","subject":"e42","predicate":"concerns","id":"e42.concerns.rocks","object":"rocks","lines":[279,283]}
+{"type":"edge","layer":"canon","subject":"e42","predicate":"concerns","id":"e42.concerns.harald","object":"harald","lines":[279,283]}
+{"type":"edge","layer":"canon","subject":"e42","predicate":"concerns","id":"e42.concerns.reverie","object":"reverie","lines":[279,283]}
+{"type":"edge","layer":"canon","subject":"e51","predicate":"recorded_in","id":"e51.recorded_in.15_335","value":"Ch. 1145, 1154–1155","lines":[335,335]}
+{"type":"edge","layer":"canon","subject":"e51","predicate":"time_window","id":"e51.time_window.15_335","value":"48 years ago","lines":[335,335]}
+{"type":"edge","layer":"canon","subject":"e51","predicate":"concerns","id":"e51.concerns.rocks","object":"rocks","lines":[333,337]}
+{"type":"edge","layer":"canon","subject":"e51","predicate":"concerns","id":"e51.concerns.loki","object":"loki","lines":[333,337]}
+{"type":"edge","layer":"canon","subject":"e51","predicate":"concerns","id":"e51.concerns.harald","object":"harald","lines":[333,337]}
+{"type":"edge","layer":"canon","subject":"e55","predicate":"recorded_in","id":"e55.recorded_in.15_359","value":"Ch. 1155–1156","lines":[359,359]}
+{"type":"edge","layer":"canon","subject":"e55","predicate":"time_window","id":"e55.time_window.15_359","value":"44 years ago","lines":[359,359]}
+{"type":"edge","layer":"canon","subject":"e55","predicate":"concerns","id":"e55.concerns.rocks_pirates","object":"rocks_pirates","lines":[357,361]}
+{"type":"edge","layer":"canon","subject":"e55","predicate":"concerns","id":"e55.concerns.hachinosu","object":"hachinosu","lines":[357,361]}
+{"type":"edge","layer":"canon","subject":"e58","predicate":"recorded_in","id":"e58.recorded_in.15_377","value":"Ch. 1157","lines":[377,377]}
+{"type":"edge","layer":"canon","subject":"e58","predicate":"time_window","id":"e58.time_window.15_377","value":"42 years ago","lines":[377,377]}
+{"type":"edge","layer":"canon","subject":"e58","predicate":"concerns","id":"e58.concerns.shakky","object":"shakky","lines":[375,379]}
+{"type":"edge","layer":"canon","subject":"e58","predicate":"concerns","id":"e58.concerns.hachinosu","object":"hachinosu","lines":[375,379]}
+{"type":"edge","layer":"canon","subject":"e61","predicate":"recorded_in","id":"e61.recorded_in.15_395","value":"Ch. 1158","lines":[395,395]}
+{"type":"edge","layer":"canon","subject":"e61","predicate":"time_window","id":"e61.time_window.15_395","value":"40 years ago","lines":[395,395]}
+{"type":"edge","layer":"canon","subject":"e61","predicate":"concerns","id":"e61.concerns.garling","object":"garling","lines":[393,397]}
+{"type":"edge","layer":"canon","subject":"e61","predicate":"concerns","id":"e61.concerns.god_valley","object":"god_valley","lines":[393,397]}
+{"type":"edge","layer":"canon","subject":"e64","predicate":"recorded_in","id":"e64.recorded_in.15_413","value":"Ch. 1158–1159","lines":[413,413]}
+{"type":"edge","layer":"canon","subject":"e64","predicate":"time_window","id":"e64.time_window.15_413","value":"39 years ago","lines":[413,413]}
+{"type":"edge","layer":"canon","subject":"e64","predicate":"concerns","id":"e64.concerns.shanks","object":"shanks","lines":[411,415]}
+{"type":"edge","layer":"canon","subject":"e64","predicate":"concerns","id":"e64.concerns.shamrock","object":"shamrock","lines":[411,415]}
+{"type":"edge","layer":"canon","subject":"e64","predicate":"concerns","id":"e64.concerns.god_valley","object":"god_valley","lines":[411,415]}
+{"type":"edge","layer":"canon","subject":"e64","predicate":"concerns","id":"e64.concerns.shakky","object":"shakky","lines":[411,415]}
+{"type":"edge","layer":"canon","subject":"e66","predicate":"recorded_in","id":"e66.recorded_in.15_425","value":"Ch. 957, 1095–1096, 1159–1166","lines":[425,425]}
+{"type":"edge","layer":"canon","subject":"e66","predicate":"time_window","id":"e66.time_window.15_425","value":"38 years ago","lines":[425,425]}
+{"type":"edge","layer":"canon","subject":"e66","predicate":"concerns","id":"e66.concerns.rocks","object":"rocks","lines":[423,429]}
+{"type":"edge","layer":"canon","subject":"e66","predicate":"concerns","id":"e66.concerns.god_valley","object":"god_valley","lines":[423,429]}
+{"type":"edge","layer":"canon","subject":"e66","predicate":"concerns","id":"e66.concerns.garp","object":"garp","lines":[423,429]}
+{"type":"edge","layer":"canon","subject":"e66","predicate":"concerns","id":"e66.concerns.roger","object":"roger","lines":[423,429]}
+{"type":"edge","layer":"canon","subject":"e66","predicate":"concerns","id":"e66.concerns.imu","object":"imu","lines":[423,429]}
+{"type":"edge","layer":"canon","subject":"e66","predicate":"concerns","id":"e66.concerns.kuma","object":"kuma","lines":[423,429]}
+{"type":"edge","layer":"canon","subject":"e67","predicate":"recorded_in","id":"e67.recorded_in.15_433","value":"Ch. 1166","lines":[433,433]}
+{"type":"edge","layer":"canon","subject":"e67","predicate":"time_window","id":"e67.time_window.15_433","value":"After God Valley, 38 years ago","lines":[433,433]}
+{"type":"edge","layer":"canon","subject":"e67","predicate":"concerns","id":"e67.concerns.harald","object":"harald","lines":[431,435]}
+{"type":"edge","layer":"canon","subject":"e67","predicate":"concerns","id":"e67.concerns.garp","object":"garp","lines":[431,435]}
+{"type":"edge","layer":"canon","subject":"e67","predicate":"concerns","id":"e67.concerns.rocks","object":"rocks","lines":[431,435]}
+{"type":"edge","layer":"canon","subject":"e73","predicate":"recorded_in","id":"e73.recorded_in.15_469","value":"Ch. 1167","lines":[469,469]}
+{"type":"edge","layer":"canon","subject":"e73","predicate":"time_window","id":"e73.time_window.15_469","value":"33 years ago","lines":[469,469]}
+{"type":"edge","layer":"canon","subject":"e73","predicate":"concerns","id":"e73.concerns.harald","object":"harald","lines":[467,471]}
+{"type":"edge","layer":"canon","subject":"e73","predicate":"concerns","id":"e73.concerns.marines","object":"marines","lines":[467,471]}
+{"type":"edge","layer":"canon","subject":"e87","predicate":"recorded_in","id":"e87.recorded_in.15_553","value":"Ch. 1139","lines":[553,553]}
+{"type":"edge","layer":"canon","subject":"e87","predicate":"time_window","id":"e87.time_window.15_553","value":"During the Roger Pirates’ voyages, before 24 years ago","lines":[553,553]}
+{"type":"edge","layer":"canon","subject":"e87","predicate":"concerns","id":"e87.concerns.gaban","object":"gaban","lines":[551,555]}
+{"type":"edge","layer":"canon","subject":"e87","predicate":"concerns","id":"e87.concerns.roger","object":"roger","lines":[551,555]}
+{"type":"edge","layer":"canon","subject":"e95","predicate":"recorded_in","id":"e95.recorded_in.15_605","value":"Ch. 1167","lines":[605,605]}
+{"type":"edge","layer":"canon","subject":"e95","predicate":"time_window","id":"e95.time_window.15_605","value":"24 years ago","lines":[605,605]}
+{"type":"edge","layer":"canon","subject":"e95","predicate":"concerns","id":"e95.concerns.harald","object":"harald","lines":[603,607]}
+{"type":"edge","layer":"canon","subject":"e95","predicate":"concerns","id":"e95.concerns.five_elders","object":"five_elders","lines":[603,607]}
+{"type":"edge","layer":"canon","subject":"e97","predicate":"recorded_in","id":"e97.recorded_in.15_617","value":"Ch. 909, 969, 1158 (cover)","lines":[617,617]}
+{"type":"edge","layer":"canon","subject":"e97","predicate":"time_window","id":"e97.time_window.15_617","value":"23 years ago","lines":[617,617]}
+{"type":"edge","layer":"canon","subject":"e97","predicate":"concerns","id":"e97.concerns.moria","object":"moria","lines":[615,619]}
+{"type":"edge","layer":"canon","subject":"e97","predicate":"concerns","id":"e97.concerns.kaido","object":"kaido","lines":[615,619]}
+{"type":"edge","layer":"canon","subject":"e97","predicate":"concerns","id":"e97.concerns.wano","object":"wano","lines":[615,619]}
+{"type":"edge","layer":"canon","subject":"e103","predicate":"recorded_in","id":"e103.recorded_in.15_653","value":"Ch. 1133","lines":[653,653]}
+{"type":"edge","layer":"canon","subject":"e103","predicate":"time_window","id":"e103.time_window.15_653","value":"22 years ago and the years that follow","lines":[653,653]}
+{"type":"edge","layer":"canon","subject":"e103","predicate":"concerns","id":"e103.concerns.saul","object":"saul","lines":[651,655]}
+{"type":"edge","layer":"canon","subject":"e103","predicate":"concerns","id":"e103.concerns.robin","object":"robin","lines":[651,655]}
+{"type":"edge","layer":"canon","subject":"e103","predicate":"concerns","id":"e103.concerns.ohara","object":"ohara","lines":[651,655]}
+{"type":"edge","layer":"canon","subject":"e108","predicate":"recorded_in","id":"e108.recorded_in.15_683","value":"Ch. 1134, 1149, 1167","lines":[683,683]}
+{"type":"edge","layer":"canon","subject":"e108","predicate":"time_window","id":"e108.time_window.15_683","value":"20 years ago","lines":[683,683]}
+{"type":"edge","layer":"canon","subject":"e108","predicate":"concerns","id":"e108.concerns.elbaph","object":"elbaph","lines":[681,685]}
+{"type":"edge","layer":"canon","subject":"e108","predicate":"concerns","id":"e108.concerns.saul","object":"saul","lines":[681,685]}
+{"type":"edge","layer":"canon","subject":"e108","predicate":"concerns","id":"e108.concerns.harald","object":"harald","lines":[681,685]}
+{"type":"edge","layer":"canon","subject":"e109","predicate":"recorded_in","id":"e109.recorded_in.15_689","value":"Ch. 1201","lines":[689,689]}
+{"type":"edge","layer":"canon","subject":"e109","predicate":"time_window","id":"e109.time_window.15_689","value":"During Harald’s service, before his death","lines":[689,689]}
+{"type":"edge","layer":"canon","subject":"e109","predicate":"concerns","id":"e109.concerns.gunko","object":"gunko","lines":[687,691]}
+{"type":"edge","layer":"canon","subject":"e109","predicate":"concerns","id":"e109.concerns.harald","object":"harald","lines":[687,691]}
+{"type":"edge","layer":"canon","subject":"e116","predicate":"recorded_in","id":"e116.recorded_in.15_731","value":"Ch. 521, 620–622, 1167","lines":[731,731]}
+{"type":"edge","layer":"canon","subject":"e116","predicate":"time_window","id":"e116.time_window.15_731","value":"15 years ago","lines":[731,731]}
+{"type":"edge","layer":"canon","subject":"e116","predicate":"concerns","id":"e116.concerns.tiger","object":"tiger","lines":[729,733]}
+{"type":"edge","layer":"canon","subject":"e116","predicate":"concerns","id":"e116.concerns.mary_geoise","object":"mary_geoise","lines":[729,733]}
+{"type":"edge","layer":"canon","subject":"e116","predicate":"concerns","id":"e116.concerns.shanks","object":"shanks","lines":[729,733]}
+{"type":"edge","layer":"canon","subject":"e117","predicate":"recorded_in","id":"e117.recorded_in.15_737","value":"Ch. 1167–1168","lines":[737,737]}
+{"type":"edge","layer":"canon","subject":"e117","predicate":"time_window","id":"e117.time_window.15_737","value":"15 years ago","lines":[737,737]}
+{"type":"edge","layer":"canon","subject":"e117","predicate":"concerns","id":"e117.concerns.ida","object":"ida","lines":[735,739]}
+{"type":"edge","layer":"canon","subject":"e117","predicate":"concerns","id":"e117.concerns.loki","object":"loki","lines":[735,739]}
+{"type":"edge","layer":"canon","subject":"e120","predicate":"recorded_in","id":"e120.recorded_in.15_755","value":"Ch. 1130, 1137, 1152, 1168–1171","lines":[755,755]}
+{"type":"edge","layer":"canon","subject":"e120","predicate":"time_window","id":"e120.time_window.15_755","value":"14 years ago","lines":[755,755]}
+{"type":"edge","layer":"canon","subject":"e120","predicate":"concerns","id":"e120.concerns.loki","object":"loki","lines":[753,757]}
+{"type":"edge","layer":"canon","subject":"e120","predicate":"concerns","id":"e120.concerns.harald","object":"harald","lines":[753,757]}
+{"type":"edge","layer":"canon","subject":"e120","predicate":"concerns","id":"e120.concerns.imu","object":"imu","lines":[753,757]}
+{"type":"edge","layer":"canon","subject":"e121","predicate":"recorded_in","id":"e121.recorded_in.15_761","value":"Ch. 1189","lines":[761,761]}
+{"type":"edge","layer":"canon","subject":"e121","predicate":"time_window","id":"e121.time_window.15_761","value":"After Harald’s death, roughly 14 years ago","lines":[761,761]}
+{"type":"edge","layer":"canon","subject":"e121","predicate":"concerns","id":"e121.concerns.shanks","object":"shanks","lines":[759,763]}
+{"type":"edge","layer":"canon","subject":"e121","predicate":"concerns","id":"e121.concerns.loki","object":"loki","lines":[759,763]}
+{"type":"edge","layer":"canon","subject":"e158","predicate":"recorded_in","id":"e158.recorded_in.15_987","value":"Ch. 1131, 1136","lines":[987,987]}
+{"type":"edge","layer":"canon","subject":"e158","predicate":"time_window","id":"e158.time_window.15_987","value":"About 6 years ago","lines":[987,987]}
+{"type":"edge","layer":"canon","subject":"e158","predicate":"concerns","id":"e158.concerns.shanks","object":"shanks","lines":[985,989]}
+{"type":"edge","layer":"canon","subject":"e158","predicate":"concerns","id":"e158.concerns.loki","object":"loki","lines":[985,989]}
+{"type":"edge","layer":"canon","subject":"e247","predicate":"recorded_in","id":"e247.recorded_in.15_1535","value":"Ch. 1194, 1195–1196","lines":[1535,1535]}
+{"type":"edge","layer":"canon","subject":"e247","predicate":"time_window","id":"e247.time_window.15_1535","value":"During the two-year separation","lines":[1535,1535]}
+{"type":"edge","layer":"canon","subject":"e247","predicate":"concerns","id":"e247.concerns.zoro","object":"zoro","lines":[1533,1537]}
+{"type":"edge","layer":"canon","subject":"e247","predicate":"concerns","id":"e247.concerns.sanji","object":"sanji","lines":[1533,1537]}
+{"type":"edge","layer":"canon","subject":"e303","predicate":"recorded_in","id":"e303.recorded_in.15_1879","value":"Ch. 1109–1162","lines":[1879,1879]}
+{"type":"edge","layer":"canon","subject":"e303","predicate":"concerns","id":"e303.concerns.yamato","object":"yamato","lines":[1877,1881]}
+{"type":"edge","layer":"canon","subject":"e303","predicate":"concerns","id":"e303.concerns.wano","object":"wano","lines":[1877,1881]}
+{"type":"edge","layer":"canon","subject":"e316","predicate":"recorded_in","id":"e316.recorded_in.15_1965","value":"Ch. 1127–1133","lines":[1965,1965]}
+{"type":"edge","layer":"canon","subject":"e316","predicate":"concerns","id":"e316.concerns.elbaph","object":"elbaph","lines":[1963,1967]}
+{"type":"edge","layer":"canon","subject":"e316","predicate":"concerns","id":"e316.concerns.road","object":"road","lines":[1963,1967]}
+{"type":"edge","layer":"canon","subject":"e316","predicate":"concerns","id":"e316.concerns.loki","object":"loki","lines":[1963,1967]}
+{"type":"edge","layer":"canon","subject":"e317","predicate":"recorded_in","id":"e317.recorded_in.15_1971","value":"Ch. 1134–1144","lines":[1971,1971]}
+{"type":"edge","layer":"canon","subject":"e317","predicate":"concerns","id":"e317.concerns.harley","object":"harley","lines":[1969,1973]}
+{"type":"edge","layer":"canon","subject":"e317","predicate":"concerns","id":"e317.concerns.gunko","object":"gunko","lines":[1969,1973]}
+{"type":"edge","layer":"canon","subject":"e317","predicate":"concerns","id":"e317.concerns.shamrock","object":"shamrock","lines":[1969,1973]}
+{"type":"edge","layer":"canon","subject":"e318","predicate":"recorded_in","id":"e318.recorded_in.15_1977","value":"Ch. 1145–1152","lines":[1977,1977]}
+{"type":"edge","layer":"canon","subject":"e318","predicate":"concerns","id":"e318.concerns.gaban","object":"gaban","lines":[1975,1979]}
+{"type":"edge","layer":"canon","subject":"e318","predicate":"concerns","id":"e318.concerns.imu","object":"imu","lines":[1975,1979]}
+{"type":"edge","layer":"canon","subject":"e318","predicate":"concerns","id":"e318.concerns.gunko","object":"gunko","lines":[1975,1979]}
+{"type":"edge","layer":"canon","subject":"e319","predicate":"recorded_in","id":"e319.recorded_in.15_1983","value":"Ch. 1171–1178","lines":[1983,1983]}
+{"type":"edge","layer":"canon","subject":"e319","predicate":"concerns","id":"e319.concerns.loki","object":"loki","lines":[1981,1985]}
+{"type":"edge","layer":"canon","subject":"e319","predicate":"concerns","id":"e319.concerns.hajrudin","object":"hajrudin","lines":[1981,1985]}
+{"type":"edge","layer":"canon","subject":"e320","predicate":"recorded_in","id":"e320.recorded_in.15_1989","value":"Ch. 1179–1183, 1186–1190","lines":[1989,1989]}
+{"type":"edge","layer":"canon","subject":"e320","predicate":"concerns","id":"e320.concerns.imu","object":"imu","lines":[1987,1991]}
+{"type":"edge","layer":"canon","subject":"e320","predicate":"concerns","id":"e320.concerns.brook","object":"brook","lines":[1987,1991]}
+{"type":"edge","layer":"canon","subject":"e320","predicate":"concerns","id":"e320.concerns.gunko","object":"gunko","lines":[1987,1991]}
+{"type":"edge","layer":"canon","subject":"e321","predicate":"recorded_in","id":"e321.recorded_in.15_1995","value":"Ch. 1191–1198","lines":[1995,1995]}
+{"type":"edge","layer":"canon","subject":"e321","predicate":"concerns","id":"e321.concerns.sanji","object":"sanji","lines":[1993,1997]}
+{"type":"edge","layer":"canon","subject":"e321","predicate":"concerns","id":"e321.concerns.zoro","object":"zoro","lines":[1993,1997]}
+{"type":"edge","layer":"canon","subject":"e321","predicate":"concerns","id":"e321.concerns.imu","object":"imu","lines":[1993,1997]}
+{"type":"edge","layer":"canon","subject":"e322","predicate":"recorded_in","id":"e322.recorded_in.15_2001","value":"Ch. 1199–1201","lines":[2001,2001]}
+{"type":"edge","layer":"canon","subject":"e322","predicate":"concerns","id":"e322.concerns.lily","object":"lily","lines":[1999,2003]}
+{"type":"edge","layer":"canon","subject":"e322","predicate":"concerns","id":"e322.concerns.gunko","object":"gunko","lines":[1999,2003]}
+{"type":"edge","layer":"canon","subject":"e322","predicate":"concerns","id":"e322.concerns.robin","object":"robin","lines":[1999,2003]}
+{"type":"edge","layer":"canon","subject":"e323","predicate":"recorded_in","id":"e323.recorded_in.15_2011","value":"Ch. 1200 (ongoing)","lines":[2011,2011]}
+{"type":"edge","layer":"canon","subject":"e323","predicate":"time_window","id":"e323.time_window.15_2011","value":"Undated as of chapter 1201","lines":[2011,2011]}
+{"type":"edge","layer":"canon","subject":"e323","predicate":"concerns","id":"e323.concerns.mystery_waitress","object":"mystery_waitress","lines":[2009,2013]}
+{"type":"edge","layer":"canon","subject":"rocks","predicate":"father_of","id":"rocks.father_of.blackbeard","object":"blackbeard","lines":[427,427]}
+{"type":"edge","layer":"canon","subject":"garling","predicate":"killed","id":"garling.killed.rocks","object":"rocks","lines":[429,429]}
+{"type":"edge","layer":"canon","subject":"garp","predicate":"fought_alongside","id":"garp.fought_alongside.roger","object":"roger","lines":[429,429]}
+{"type":"edge","layer":"canon","subject":"rayleigh","predicate":"rescued","id":"rayleigh.rescued.shakky","object":"shakky","lines":[429,429]}
+{"type":"edge","layer":"canon","subject":"robin","predicate":"reunited_with","id":"robin.reunited_with.saul","object":"saul","lines":[1967,1967]}
+{"type":"edge","layer":"canon","subject":"imu","predicate":"possessed","id":"imu.possessed.gunko","object":"gunko","lines":[1979,1979]}
+{"type":"edge","layer":"canon","subject":"loki","predicate":"fought_alongside","id":"loki.fought_alongside.luffy","object":"luffy","lines":[1985,1985]}
+{"type":"edge","layer":"canon","subject":"robin","predicate":"read_account_by","id":"robin.read_account_by.lily","object":"lily","lines":[2003,2003]}
+{"type":"edge","layer":"canon","subject":"knights","predicate":"threatened","id":"knights.threatened.15_2003","value":"Elbaph’s children. Their fate remains unresolved at chapter 1201.","lines":[2003,2003]}
+{"type":"edge","layer":"canon","subject":"rocks","predicate":"also_known_as","id":"rocks.also_known_as.15_427","value":"Davy D. Xebec","lines":[427,427]}
+{"type":"edge","layer":"canon","subject":"luffy","predicate":"struggled_for_control_with","id":"luffy.struggled_for_control_with.nika","object":"nika","lines":[2003,2003]}
+{"type":"edge","layer":"canon","subject":"gurou","predicate":"father_of","id":"gurou.father_of.gunko","object":"gunko","lines":[241,241]}
+{"type":"edge","layer":"canon","subject":"reuven","predicate":"raised","id":"reuven.raised.gunko","object":"gunko","lines":[241,241]}
+{"type":"edge","layer":"canon","subject":"brook","predicate":"protected","id":"brook.protected.candelle","object":"candelle","lines":[247,247]}
+{"type":"edge","layer":"canon","subject":"gaban","predicate":"wounded","id":"gaban.wounded.sommers","object":"sommers","lines":[1979,1979]}
+{"type":"edge","layer":"canon","subject":"gaban","predicate":"yielded_to_protect","id":"gaban.yielded_to_protect.colon","object":"colon","lines":[1979,1979]}
+{"type":"edge","layer":"canon","subject":"mystery_waitress","predicate":"status","id":"mystery_waitress.status.15_2013","value":"Identity and date remain unresolved in the first installment.","lines":[2013,2013]}
+{"type":"edge","layer":"canon","subject":"e66","predicate":"concerns","id":"e66.concerns.eris","object":"eris","lines":[423,429]}
+{"type":"edge","layer":"canon","subject":"e66","predicate":"concerns","id":"e66.concerns.roger_pirates","object":"roger_pirates","lines":[423,429]}
+{"type":"edge","layer":"canon","subject":"e295","predicate":"concerns","id":"e295.concerns.yasopp","object":"yasopp","lines":[1829,1833]}
+{"type":"edge","layer":"canon","subject":"e317","predicate":"concerns","id":"e317.concerns.owl_library","object":"owl_library","lines":[1969,1973]}
+{"type":"edge","layer":"canon","subject":"e322","predicate":"concerns","id":"e322.concerns.galleila","object":"galleila","lines":[1999,2003]}

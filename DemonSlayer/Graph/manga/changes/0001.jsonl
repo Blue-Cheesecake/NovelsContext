@@ -1,0 +1,118 @@
+{"type":"save","v":1,"project":"DemonSlayer","run":"manga","save":1,"path":"DemonSlayer/Canon/story/manga_001_053.md","lines":[21,21]}
+{"type":"node","id":"tanjiro","kind":"character","name":"Tanjiro Kamado","aliases":["P001","竈門炭治郎","Tanjiro","Tanjirō"],"path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[13,13]}
+{"type":"node","id":"nezuko","kind":"character","name":"Nezuko Kamado","aliases":["P002","竈門禰豆子","Nezuko"],"path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[14,14]}
+{"type":"node","id":"kanao","kind":"character","name":"Kanao Tsuyuri","aliases":["P005","栗花落カナヲ","Kanao"],"path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[17,17]}
+{"type":"node","id":"genya","kind":"character","name":"Genya Shinazugawa","aliases":["P006","不死川玄弥","Genya"],"path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[18,18]}
+{"type":"node","id":"giyu","kind":"character","name":"Giyu Tomioka","aliases":["P010","冨岡義勇","Giyu","Giyuu","Giyū"],"path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[24,24]}
+{"type":"node","id":"kiriya","kind":"character","name":"Kiriya Ubuyashiki","aliases":["P024","産屋敷輝利哉","Kiriya"],"path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[42,42]}
+{"type":"node","id":"kanata","kind":"character","name":"Kanata Ubuyashiki","aliases":["P026","産屋敷かなた","Kanata"],"path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[44,44]}
+{"type":"node","id":"urokodaki","kind":"character","name":"Sakonji Urokodaki","aliases":["P030","鱗滝左近次","Sakonji"],"path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[50,50]}
+{"type":"node","id":"sabito","kind":"character","name":"Sabito","aliases":["P031","錆兎"],"path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[51,51]}
+{"type":"node","id":"makomo","kind":"character","name":"Makomo","aliases":["P032","真菰"],"path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[52,52]}
+{"type":"node","id":"haganezuka","kind":"character","name":"Hotaru Haganezuka","aliases":["P060","鋼鐵塚蛍","Hotaru"],"path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[87,87]}
+{"type":"node","id":"kie","kind":"character","name":"Kie Kamado","aliases":["P081","竈門葵枝","Kie"],"path":"DemonSlayer/Canon/characters/roster_households.md","lines":[14,14]}
+{"type":"node","id":"takeo","kind":"character","name":"Takeo Kamado","aliases":["P082","竈門竹雄","Takeo"],"path":"DemonSlayer/Canon/characters/roster_households.md","lines":[15,15]}
+{"type":"node","id":"hanako","kind":"character","name":"Hanako Kamado","aliases":["P083","竈門花子","Hanako"],"path":"DemonSlayer/Canon/characters/roster_households.md","lines":[16,16]}
+{"type":"node","id":"shigeru","kind":"character","name":"Shigeru Kamado","aliases":["P084","竈門茂","Shigeru"],"path":"DemonSlayer/Canon/characters/roster_households.md","lines":[17,17]}
+{"type":"node","id":"rokuta","kind":"character","name":"Rokuta Kamado","aliases":["P085","竈門六太","Rokuta"],"path":"DemonSlayer/Canon/characters/roster_households.md","lines":[18,18]}
+{"type":"node","id":"saburo","kind":"character","name":"Saburo","aliases":["P150","三郎"],"path":"DemonSlayer/Canon/characters/roster_civilians.md","lines":[13,13]}
+{"type":"node","id":"temple_demon","kind":"character","name":"Temple Demon","aliases":["P230","お堂の鬼"],"path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[54,54]}
+{"type":"node","id":"hand_demon","kind":"character","name":"Hand Demon","aliases":["P231","手鬼"],"path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[55,55]}
+{"type":"node","id":"matsuemon","kind":"character","name":"Matsuemon Tennoji","aliases":["P300","天王寺松衛門","Matsuemon"],"path":"DemonSlayer/Canon/characters/roster_animals.md","lines":[13,13]}
+{"type":"node","id":"c001","kind":"chapter","name":"Chapter 1","aliases":["C001"],"lines":[13,13]}
+{"type":"node","id":"c002","kind":"chapter","name":"Chapter 2","aliases":["C002"],"lines":[14,14]}
+{"type":"node","id":"c003","kind":"chapter","name":"Chapter 3","aliases":["C003"],"lines":[15,15]}
+{"type":"node","id":"c004","kind":"chapter","name":"Chapter 4","aliases":["C004"],"lines":[16,16]}
+{"type":"node","id":"c005","kind":"chapter","name":"Chapter 5","aliases":["C005"],"lines":[17,17]}
+{"type":"node","id":"c006","kind":"chapter","name":"Chapter 6","aliases":["C006"],"lines":[18,18]}
+{"type":"node","id":"c007","kind":"chapter","name":"Chapter 7","aliases":["C007"],"lines":[19,19]}
+{"type":"node","id":"c008","kind":"chapter","name":"Chapter 8","aliases":["C008"],"lines":[20,20]}
+{"type":"node","id":"c009","kind":"chapter","name":"Chapter 9","aliases":["C009"],"lines":[21,21]}
+{"type":"node","id":"kamado_home","kind":"place","name":"Kamado mountain home","path":"DemonSlayer/Canon/locations/roads.md","lines":[5,7]}
+{"type":"node","id":"sagiri","kind":"place","name":"Mount Sagiri","lines":[15,15]}
+{"type":"node","id":"fujikasane","kind":"place","name":"Mount Fujikasane","lines":[18,18]}
+{"type":"node","id":"selection","kind":"event","name":"Final Selection","path":"DemonSlayer/Canon/locations/roads.md","lines":[17,19]}
+{"type":"node","id":"corps","kind":"organization","name":"Demon Slayer Corps","path":"DemonSlayer/Canon/institutions/index.md","lines":[7,7]}
+{"type":"node","id":"demon","kind":"species","name":"Demon","path":"DemonSlayer/Canon/laws/demons.md","lines":[12,12]}
+{"type":"node","id":"nichirin","kind":"item","name":"Nichirin sword","path":"DemonSlayer/Canon/laws/supernatural.md","lines":[72,72]}
+{"type":"node","id":"fox_mask","kind":"item","name":"Fox mask","path":"DemonSlayer/Canon/laws/supernatural.md","lines":[75,75]}
+{"type":"node","id":"breathing","kind":"discipline","name":"Total Concentration Breathing","path":"DemonSlayer/Canon/laws/breathing.md","lines":[11,11]}
+{"type":"node","id":"water_breathing","kind":"discipline","name":"Water Breathing","path":"DemonSlayer/Canon/laws/breathing.md","lines":[29,29]}
+{"type":"node","id":"japan","kind":"place","name":"Taishō Japan","path":"DemonSlayer/Canon/01_world_baseline.md","lines":[5,5]}
+{"type":"edge","id":"c001_summary","subject":"c001","predicate":"summary","value":"A charcoal seller returns to a slaughtered household. Nezuko shields the brother Giyu has subdued.","layer":"canon","lines":[13,13]}
+{"type":"edge","id":"c001_mentions_nezuko","subject":"c001","predicate":"mentions","object":"nezuko","layer":"canon","lines":[13,13]}
+{"type":"edge","id":"c001_mentions_giyu","subject":"c001","predicate":"mentions","object":"giyu","layer":"canon","lines":[13,13]}
+{"type":"edge","id":"c002_summary","subject":"c002","predicate":"summary","value":"Tanjiro arranges daytime cover for Nezuko. Blood draws the pair to a temple after dark.","layer":"canon","lines":[14,14]}
+{"type":"edge","id":"c002_mentions_tanjiro","subject":"c002","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[14,14]}
+{"type":"edge","id":"c002_mentions_nezuko","subject":"c002","predicate":"mentions","object":"nezuko","layer":"canon","lines":[14,14]}
+{"type":"edge","id":"c003_summary","subject":"c003","predicate":"summary","value":"Urokodaki observes Tanjiro's hesitation at the temple and tests his return down Mount Sagiri before daylight.","layer":"canon","lines":[15,15]}
+{"type":"edge","id":"c003_mentions_tanjiro","subject":"c003","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[15,15]}
+{"type":"edge","id":"c004_summary","subject":"c004","predicate":"summary","value":"A training journal records Nezuko's prolonged sleep. Urokodaki makes splitting a boulder a condition for entering Selection.","layer":"canon","lines":[16,16]}
+{"type":"edge","id":"c004_mentions_nezuko","subject":"c004","predicate":"mentions","object":"nezuko","layer":"canon","lines":[16,16]}
+{"type":"edge","id":"c005_summary","subject":"c005","predicate":"summary","value":"Sabito and Makomo supply different kinds of correction. The apparent contest with Sabito ends at a split rock.","layer":"canon","lines":[17,17]}
+{"type":"edge","id":"c005_mentions_sabito","subject":"c005","predicate":"mentions","object":"sabito","layer":"canon","lines":[17,17]}
+{"type":"edge","id":"c005_mentions_makomo","subject":"c005","predicate":"mentions","object":"makomo","layer":"canon","lines":[17,17]}
+{"type":"edge","id":"c006_summary","subject":"c006","predicate":"summary","value":"Urokodaki relents. Tanjiro enters the seven-night test at Fujikasane and meets an unusually large demon.","layer":"canon","lines":[18,18]}
+{"type":"edge","id":"c006_mentions_tanjiro","subject":"c006","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[18,18]}
+{"type":"edge","id":"c007_summary","subject":"c007","predicate":"summary","value":"The Hand Demon associates the fox masks with Urokodaki and claims Sabito and Makomo among its victims.","layer":"canon","lines":[19,19]}
+{"type":"edge","id":"c007_mentions_hand_demon","subject":"c007","predicate":"mentions","object":"hand_demon","layer":"canon","lines":[19,19]}
+{"type":"edge","id":"c007_mentions_sabito","subject":"c007","predicate":"mentions","object":"sabito","layer":"canon","lines":[19,19]}
+{"type":"edge","id":"c007_mentions_makomo","subject":"c007","predicate":"mentions","object":"makomo","layer":"canon","lines":[19,19]}
+{"type":"edge","id":"c008_summary","subject":"c008","predicate":"summary","value":"The demon recalls its brother. Four candidates stand at the closing ceremony, while five survivors are reported elsewhere.","layer":"canon","lines":[20,20]}
+{"type":"edge","id":"c009_summary","subject":"c009","predicate":"summary","value":"Nezuko is awake on Tanjiro's return. Haganezuka visits, and a crow announces the first assignment.","layer":"canon","lines":[21,21]}
+{"type":"edge","id":"c009_mentions_tanjiro","subject":"c009","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[21,21]}
+{"type":"edge","id":"c009_mentions_nezuko","subject":"c009","predicate":"mentions","object":"nezuko","layer":"canon","lines":[21,21]}
+{"type":"edge","id":"c003_location_sagiri","subject":"c003","predicate":"location","object":"sagiri","layer":"canon","lines":[15,15]}
+{"type":"edge","id":"c006_location_fujikasane","subject":"c006","predicate":"location","object":"fujikasane","layer":"canon","lines":[18,18]}
+{"type":"edge","id":"c008_features_selection","subject":"c008","predicate":"features","object":"selection","layer":"canon","lines":[20,20]}
+{"type":"edge","id":"selection_held_at_fujikasane","subject":"selection","predicate":"held_at","object":"fujikasane","layer":"canon","path":"DemonSlayer/Canon/institutions/index.md","lines":[24,24]}
+{"type":"edge","id":"selection_criterion","subject":"selection","predicate":"criterion","value":"Survive seven days among captured demons on Mount Fujikasane.","layer":"canon","path":"DemonSlayer/Canon/institutions/index.md","lines":[24,24]}
+{"type":"edge","id":"corps_intake","subject":"corps","predicate":"intake","value":"Survivors receive a grade, uniform measurements and a messenger, and select ore for a weapon.","layer":"canon","path":"DemonSlayer/Canon/institutions/index.md","lines":[25,25]}
+{"type":"edge","id":"corps_grade_order","subject":"corps","predicate":"grade_order","value":"Mizunoto, Mizunoe, Kanoto, Kanoe, Tsuchinoto, Tsuchinoe, Hinoto, Hinoe, Kinoto, Kinoe.","layer":"canon","path":"DemonSlayer/Canon/institutions/index.md","lines":[28,34]}
+{"type":"edge","id":"demon_usual_vulnerability","subject":"demon","predicate":"usual_vulnerability","value":"Direct sunlight is normally lethal.","layer":"canon","path":"DemonSlayer/Canon/laws/demons.md","lines":[40,40]}
+{"type":"edge","id":"demon_deterrent","subject":"demon","predicate":"deterrent","value":"Wisteria forms the barrier at Fujikasane.","layer":"canon","path":"DemonSlayer/Canon/laws/demons.md","lines":[44,44]}
+{"type":"edge","id":"nichirin_material","subject":"nichirin","predicate":"material","value":"Selected ore has a special relation to sunlight. The sword may change color with the bearer.","layer":"canon","path":"DemonSlayer/Canon/laws/supernatural.md","lines":[72,72]}
+{"type":"edge","id":"hand_demon_recognizes_fox_mask","subject":"hand_demon","predicate":"recognizes","object":"fox_mask","layer":"canon","path":"DemonSlayer/Canon/laws/supernatural.md","lines":[75,75]}
+{"type":"edge","id":"breathing_function","subject":"breathing","predicate":"function","value":"Sustained focus supports unusual physical exertion. Tanjiro trained for roughly two years.","layer":"canon","path":"DemonSlayer/Canon/laws/breathing.md","lines":[11,11]}
+{"type":"edge","id":"tanjiro_trained_by_urokodaki","subject":"tanjiro","predicate":"trained_by","object":"urokodaki","layer":"canon","path":"DemonSlayer/Canon/laws/breathing.md","lines":[29,29]}
+{"type":"edge","id":"tanjiro_trained_by_sabito","subject":"tanjiro","predicate":"trained_by","object":"sabito","layer":"canon","path":"DemonSlayer/Canon/laws/breathing.md","lines":[29,29]}
+{"type":"edge","id":"tanjiro_trained_by_makomo","subject":"tanjiro","predicate":"trained_by","object":"makomo","layer":"canon","path":"DemonSlayer/Canon/laws/breathing.md","lines":[29,29]}
+{"type":"edge","id":"tanjiro_practices_water_breathing","subject":"tanjiro","predicate":"practices","object":"water_breathing","layer":"canon","path":"DemonSlayer/Canon/laws/breathing.md","lines":[29,29]}
+{"type":"edge","id":"sabito_trained_by_urokodaki","subject":"sabito","predicate":"trained_by","object":"urokodaki","layer":"canon","path":"DemonSlayer/Canon/laws/breathing.md","lines":[29,29]}
+{"type":"edge","id":"makomo_trained_by_urokodaki","subject":"makomo","predicate":"trained_by","object":"urokodaki","layer":"canon","path":"DemonSlayer/Canon/laws/breathing.md","lines":[29,29]}
+{"type":"edge","id":"hand_demon_claims_victim_sabito","subject":"hand_demon","predicate":"claims_victim","object":"sabito","layer":"canon","lines":[19,19]}
+{"type":"edge","id":"hand_demon_claims_victim_makomo","subject":"hand_demon","predicate":"claims_victim","object":"makomo","layer":"canon","lines":[19,19]}
+{"type":"edge","id":"nezuko_younger_sibling_of_tanjiro","subject":"nezuko","predicate":"younger_sibling_of","object":"tanjiro","layer":"canon","path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[14,14]}
+{"type":"edge","id":"kie_mother_of_tanjiro","subject":"kie","predicate":"mother_of","object":"tanjiro","layer":"canon","path":"DemonSlayer/Canon/characters/roster_households.md","lines":[14,14]}
+{"type":"edge","id":"kie_mother_of_nezuko","subject":"kie","predicate":"mother_of","object":"nezuko","layer":"canon","path":"DemonSlayer/Canon/characters/roster_households.md","lines":[14,14]}
+{"type":"edge","id":"kie_mother_of_takeo","subject":"kie","predicate":"mother_of","object":"takeo","layer":"canon","path":"DemonSlayer/Canon/characters/roster_households.md","lines":[14,14]}
+{"type":"edge","id":"kie_mother_of_hanako","subject":"kie","predicate":"mother_of","object":"hanako","layer":"canon","path":"DemonSlayer/Canon/characters/roster_households.md","lines":[14,14]}
+{"type":"edge","id":"kie_mother_of_shigeru","subject":"kie","predicate":"mother_of","object":"shigeru","layer":"canon","path":"DemonSlayer/Canon/characters/roster_households.md","lines":[14,14]}
+{"type":"edge","id":"kie_mother_of_rokuta","subject":"kie","predicate":"mother_of","object":"rokuta","layer":"canon","path":"DemonSlayer/Canon/characters/roster_households.md","lines":[14,14]}
+{"type":"edge","id":"nezuko_protects_tanjiro","subject":"nezuko","predicate":"protects","object":"tanjiro","layer":"canon","lines":[13,13]}
+{"type":"edge","id":"nezuko_early_adaptation","subject":"nezuko","predicate":"early_adaptation","value":"Prolonged sleep during Tanjiro's training.","layer":"canon","path":"DemonSlayer/Canon/laws/demons.md","lines":[30,30]}
+{"type":"edge","id":"haganezuka_smith_for_tanjiro","subject":"haganezuka","predicate":"smith_for","object":"tanjiro","layer":"canon","path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[87,87]}
+{"type":"edge","id":"matsuemon_messenger_for_tanjiro","subject":"matsuemon","predicate":"messenger_for","object":"tanjiro","layer":"canon","path":"DemonSlayer/Canon/characters/roster_animals.md","lines":[13,13]}
+{"type":"edge","id":"kiriya_guides_selection","subject":"kiriya","predicate":"guides","object":"selection","layer":"canon","path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[42,42]}
+{"type":"edge","id":"kanata_guides_selection","subject":"kanata","predicate":"guides","object":"selection","layer":"canon","path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[44,44]}
+{"type":"edge","id":"tanjiro_age_at_attack","subject":"tanjiro","predicate":"age_at_attack","value":"13","layer":"canon","path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[13,13]}
+{"type":"edge","id":"nezuko_age_at_attack","subject":"nezuko","predicate":"age_at_attack","value":"12","layer":"canon","path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[14,14]}
+{"type":"edge","id":"c009_first_assignment_for_tanjiro","subject":"c009","predicate":"first_assignment_for","object":"tanjiro","layer":"canon","lines":[21,21]}
+{"type":"edge","id":"tanjiro_home_kamado_home","subject":"tanjiro","predicate":"home","object":"kamado_home","layer":"canon","path":"DemonSlayer/Canon/locations/roads.md","lines":[7,7]}
+{"type":"edge","id":"nezuko_home_kamado_home","subject":"nezuko","predicate":"home","object":"kamado_home","layer":"canon","path":"DemonSlayer/Canon/locations/roads.md","lines":[7,7]}
+{"type":"edge","id":"saburo_sheltered_tanjiro","subject":"saburo","predicate":"sheltered","object":"tanjiro","layer":"canon","path":"DemonSlayer/Canon/locations/roads.md","lines":[7,7]}
+{"type":"edge","id":"corps_communication","subject":"corps","predicate":"communication","value":"Kasugai birds relay assignments and news.","layer":"canon","path":"DemonSlayer/Canon/institutions/work.md","lines":[22,22]}
+{"type":"edge","id":"demon_healing","subject":"demon","predicate":"healing","value":"Major injuries can heal. A successful Nichirin decapitation is ordinarily fatal.","layer":"canon","path":"DemonSlayer/Canon/laws/demons.md","lines":[41,41]}
+{"type":"edge","id":"kie_fate","subject":"kie","predicate":"fate","value":"Dies in the attack on the Kamado household.","layer":"canon","path":"DemonSlayer/Canon/characters/roster_households.md","lines":[14,14]}
+{"type":"edge","id":"takeo_fate","subject":"takeo","predicate":"fate","value":"Dies in the attack on the Kamado household.","layer":"canon","path":"DemonSlayer/Canon/characters/roster_households.md","lines":[15,15]}
+{"type":"edge","id":"hanako_fate","subject":"hanako","predicate":"fate","value":"Dies in the attack on the Kamado household.","layer":"canon","path":"DemonSlayer/Canon/characters/roster_households.md","lines":[16,16]}
+{"type":"edge","id":"shigeru_fate","subject":"shigeru","predicate":"fate","value":"Dies in the attack on the Kamado household.","layer":"canon","path":"DemonSlayer/Canon/characters/roster_households.md","lines":[17,17]}
+{"type":"edge","id":"rokuta_fate","subject":"rokuta","predicate":"fate","value":"Dies in the attack on the Kamado household.","layer":"canon","path":"DemonSlayer/Canon/characters/roster_households.md","lines":[18,18]}
+{"type":"edge","id":"nezuko_demon","subject":"nezuko","predicate":"form","object":"demon","layer":"canon","path":"DemonSlayer/Canon/laws/demons.md","lines":[12,12]}
+{"type":"edge","id":"kamado_home_located_in_japan","subject":"kamado_home","predicate":"located_in","object":"japan","layer":"canon","path":"DemonSlayer/Canon/01_world_baseline.md","lines":[5,5]}
+{"type":"edge","id":"c001_location_kamado_home","subject":"c001","predicate":"location","object":"kamado_home","layer":"canon","path":"DemonSlayer/Canon/locations/roads.md","lines":[7,7]}
+{"type":"edge","id":"temple_demon_fate","subject":"temple_demon","predicate":"fate","value":"Dies at sunrise on the siblings’ journey toward Sagiri.","layer":"canon","path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[54,54]}
+{"type":"edge","id":"temple_demon_encountered_tanjiro","subject":"temple_demon","predicate":"encountered","object":"tanjiro","layer":"canon","path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[54,54]}
+{"type":"edge","id":"tanjiro_passed_selection","subject":"tanjiro","predicate":"passed","object":"selection","layer":"canon","path":"DemonSlayer/Canon/history/journey.md","lines":[43,43]}
+{"type":"edge","id":"kanao_passed_selection","subject":"kanao","predicate":"passed","object":"selection","layer":"canon","path":"DemonSlayer/Canon/history/journey.md","lines":[43,43]}
+{"type":"edge","id":"genya_passed_selection","subject":"genya","predicate":"passed","object":"selection","layer":"canon","path":"DemonSlayer/Canon/history/journey.md","lines":[43,43]}

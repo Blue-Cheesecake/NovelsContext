@@ -1,0 +1,68 @@
+{"type":"save","v":1,"project":"DemonSlayer","run":"manga","save":7,"path":"DemonSlayer/Canon/story/manga_100_139.md","lines":[45,45]}
+{"type":"node","id":"en_kanamori","kind":"character","name":"En Kanamori","aliases":["P062","鉄穴森鉛"],"path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[89,89]}
+{"type":"node","id":"tetsutani","kind":"character","name":"Tetsutani","aliases":["P067","鉄谷"],"path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[94,94]}
+{"type":"node","id":"tetsudoji","kind":"character","name":"Tetsudoji","aliases":["P068","鉄導寺"],"path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[95,95]}
+{"type":"node","id":"tetsumotonaka","kind":"character","name":"Tetsumotonaka","aliases":["P069","鉄本中"],"path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[96,96]}
+{"type":"node","id":"heian_physician","kind":"character","name":"Heian physician","aliases":["P201","医師"],"path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[14,14]}
+{"type":"node","id":"hantengu_judge","kind":"character","name":"Official judging Hantengu","aliases":["P262","奉行所の侍"],"path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[90,90]}
+{"type":"node","id":"urami","kind":"character","name":"Urami","path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[30,30]}
+{"type":"node","id":"c121","kind":"chapter","name":"Chapter 121","aliases":["C121"],"lines":[39,39]}
+{"type":"node","id":"c122","kind":"chapter","name":"Chapter 122","aliases":["C122"],"lines":[40,40]}
+{"type":"node","id":"c123","kind":"chapter","name":"Chapter 123","aliases":["C123"],"lines":[41,41]}
+{"type":"node","id":"c124","kind":"chapter","name":"Chapter 124","aliases":["C124"],"lines":[42,42]}
+{"type":"node","id":"c125","kind":"chapter","name":"Chapter 125","aliases":["C125"],"lines":[43,43]}
+{"type":"node","id":"c126","kind":"chapter","name":"Chapter 126","aliases":["C126"],"lines":[44,44]}
+{"type":"node","id":"c127","kind":"chapter","name":"Chapter 127","aliases":["C127"],"lines":[45,45]}
+{"type":"node","id":"village_dawn","kind":"event","name":"Pursuit at dawn","lines":[44,44]}
+{"type":"node","id":"love_breathing","kind":"discipline","name":"Love Breathing","path":"DemonSlayer/Canon/laws/breathing.md","lines":[32,32]}
+{"type":"edge","id":"urami_manifestation_of_hantengu","subject":"urami","predicate":"manifestation_of","object":"hantengu","layer":"canon","path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[30,30]}
+{"type":"edge","id":"c121_summary","subject":"c121","predicate":"summary","value":"Gyokko displays the new form's effects. Muichiro's Mist Breathing confounds his perception, and Gyokko dies.","layer":"canon","lines":[39,39]}
+{"type":"edge","id":"c121_mentions_muichiro","subject":"c121","predicate":"mentions","object":"muichiro","layer":"canon","lines":[39,39]}
+{"type":"edge","id":"c121_mentions_gyokko","subject":"c121","predicate":"mentions","object":"gyokko","layer":"canon","lines":[39,39]}
+{"type":"edge","id":"c122_summary","subject":"c122","predicate":"summary","value":"Poison catches up with Muichiro. Kotetsu's survival is explained. The account returns to Tanjiro's front as Mitsuri intervenes.","layer":"canon","lines":[40,40]}
+{"type":"edge","id":"c122_mentions_muichiro","subject":"c122","predicate":"mentions","object":"muichiro","layer":"canon","lines":[40,40]}
+{"type":"edge","id":"c122_mentions_tanjiro","subject":"c122","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[40,40]}
+{"type":"edge","id":"c122_mentions_mitsuri","subject":"c122","predicate":"mentions","object":"mitsuri","layer":"canon","lines":[40,40]}
+{"type":"edge","id":"c122_mentions_kotetsu","subject":"c122","predicate":"mentions","object":"kotetsu","layer":"canon","lines":[40,40]}
+{"type":"edge","id":"c123_summary","subject":"c123","predicate":"summary","value":"Mitsuri learns that the visible foe is a manifestation. A moment of unconsciousness discloses the price of trying to appear ordinary.","layer":"canon","lines":[41,41]}
+{"type":"edge","id":"c123_mentions_mitsuri","subject":"c123","predicate":"mentions","object":"mitsuri","layer":"canon","lines":[41,41]}
+{"type":"edge","id":"c124_summary","subject":"c124","predicate":"summary","value":"Reassured that she belongs, Mitsuri manifests a mark and holds Zohakuten while the others pursue the source.","layer":"canon","lines":[42,42]}
+{"type":"edge","id":"c124_mentions_zohakuten","subject":"c124","predicate":"mentions","object":"zohakuten","layer":"canon","lines":[42,42]}
+{"type":"edge","id":"c124_mentions_mitsuri","subject":"c124","predicate":"mentions","object":"mitsuri","layer":"canon","lines":[42,42]}
+{"type":"edge","id":"c125_summary","subject":"c125","predicate":"summary","value":"As dawn approaches, Tanjiro remembers a lesson from Zenitsu while pursuing the fleeing body.","layer":"canon","lines":[43,43]}
+{"type":"edge","id":"c125_mentions_tanjiro","subject":"c125","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[43,43]}
+{"type":"edge","id":"c125_mentions_zenitsu","subject":"c125","predicate":"mentions","object":"zenitsu","layer":"canon","lines":[43,43]}
+{"type":"edge","id":"c126_summary","subject":"c126","predicate":"summary","value":"Nezuko pushes Tanjiro toward the threatened smiths. He finds the hidden core, wins and grieves before hearing her greet him.","layer":"canon","lines":[44,44]}
+{"type":"edge","id":"c126_mentions_tanjiro","subject":"c126","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[44,44]}
+{"type":"edge","id":"c126_mentions_nezuko","subject":"c126","predicate":"mentions","object":"nezuko","layer":"canon","lines":[44,44]}
+{"type":"edge","id":"c127_summary","subject":"c127","predicate":"summary","value":"Nezuko stands in the sun and can speak a little. Tamayo's letter, Muzan's change of purpose and his medical past supply separate explanations.","layer":"canon","lines":[45,45]}
+{"type":"edge","id":"c127_mentions_nezuko","subject":"c127","predicate":"mentions","object":"nezuko","layer":"canon","lines":[45,45]}
+{"type":"edge","id":"c127_mentions_tamayo","subject":"c127","predicate":"mentions","object":"tamayo","layer":"canon","lines":[45,45]}
+{"type":"edge","id":"c127_mentions_muzan","subject":"c127","predicate":"mentions","object":"muzan","layer":"canon","lines":[45,45]}
+{"type":"edge","id":"mark_limit","subject":"mark","predicate":"limit","value":"Greater exertion does not cancel poisoning.","layer":"canon","path":"DemonSlayer/Canon/laws/states.md","lines":[24,24]}
+{"type":"edge","id":"muichiro_defeated_gyokko","subject":"muichiro","predicate":"defeated","object":"gyokko","layer":"canon","lines":[39,39]}
+{"type":"edge","id":"gyokko_transformed_ability","subject":"gyokko","predicate":"transformed_ability","value":"The new body shows increased speed and a contact-linked fish transformation.","layer":"canon","path":"DemonSlayer/Canon/laws/supernatural.md","lines":[32,32]}
+{"type":"edge","id":"muichiro_suffered","subject":"muichiro","predicate":"suffered","value":"Poison catches up after his duel.","layer":"canon","lines":[40,40]}
+{"type":"edge","id":"mitsuri_held_off_zohakuten","subject":"mitsuri","predicate":"held_off","object":"zohakuten","layer":"canon","lines":[42,42]}
+{"type":"edge","id":"nezuko_redirected_tanjiro","subject":"nezuko","predicate":"redirected","object":"tanjiro","layer":"canon","lines":[44,44]}
+{"type":"edge","id":"nezuko_daylight","subject":"nezuko","predicate":"daylight","value":"She can stand in sunlight and speak a little.","layer":"canon","lines":[45,45]}
+{"type":"edge","id":"muzan_gained_information_through_hantengu","subject":"muzan","predicate":"gained_information_through","object":"hantengu","layer":"canon","path":"DemonSlayer/Canon/laws/control.md","lines":[36,36]}
+{"type":"edge","id":"muzan_learned","subject":"muzan","predicate":"learned","value":"Nezuko tolerates sunlight.","layer":"canon","path":"DemonSlayer/Canon/laws/control.md","lines":[36,36]}
+{"type":"edge","id":"heian_physician_treated_muzan","subject":"heian_physician","predicate":"treated","object":"muzan","layer":"canon","path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[14,14]}
+{"type":"edge","id":"muzan_killed_heian_physician","subject":"muzan","predicate":"killed","object":"heian_physician","layer":"canon","path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[14,14]}
+{"type":"edge","id":"heian_physician_treatment_ingredient_blue_spider_lily","subject":"heian_physician","predicate":"treatment_ingredient","object":"blue_spider_lily","layer":"canon","path":"DemonSlayer/Canon/laws/supernatural.md","lines":[73,73]}
+{"type":"edge","id":"asakusa_man_recovery","subject":"asakusa_man","predicate":"recovery","value":"Tamayo reports restored self-control while he remains a demon.","layer":"canon","path":"DemonSlayer/Canon/laws/demons.md","lines":[50,50]}
+{"type":"edge","id":"genya_ability","subject":"genya","predicate":"ability","value":"His unusual constitution allows temporary use of demonic traits.","layer":"canon","path":"DemonSlayer/Canon/laws/demons.md","lines":[17,17]}
+{"type":"edge","id":"en_kanamori_married_to_kanamori","subject":"en_kanamori","predicate":"married_to","object":"kanamori","layer":"canon","path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[89,89]}
+{"type":"edge","id":"hantengu_judge_judged_hantengu","subject":"hantengu_judge","predicate":"judged","object":"hantengu","layer":"canon","path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[90,90]}
+{"type":"edge","id":"tetsutani_threatened_by_hantengu","subject":"tetsutani","predicate":"threatened_by","object":"hantengu","layer":"canon","path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[94,94]}
+{"type":"edge","id":"tetsudoji_threatened_by_hantengu","subject":"tetsudoji","predicate":"threatened_by","object":"hantengu","layer":"canon","path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[95,95]}
+{"type":"edge","id":"tetsumotonaka_threatened_by_hantengu","subject":"tetsumotonaka","predicate":"threatened_by","object":"hantengu","layer":"canon","path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[96,96]}
+{"type":"edge","id":"love_breathing_derived_from_flame_breathing","subject":"love_breathing","predicate":"derived_from","object":"flame_breathing","layer":"canon","path":"DemonSlayer/Canon/laws/breathing.md","lines":[32,32]}
+{"type":"edge","id":"mitsuri_practices_love_breathing","subject":"mitsuri","predicate":"practices","object":"love_breathing","layer":"canon","path":"DemonSlayer/Canon/laws/breathing.md","lines":[32,32]}
+{"type":"edge","id":"mitsuri_manifested_mark","subject":"mitsuri","predicate":"manifested","object":"mark","layer":"canon","path":"DemonSlayer/Canon/laws/states.md","lines":[34,34]}
+{"type":"edge","id":"gyokko_death","subject":"gyokko","predicate":"fate","value":"Dies in the duel against Muichiro.","layer":"canon","lines":[39,39]}
+{"type":"edge","id":"hantengu_death","subject":"hantengu","predicate":"fate","value":"Falls at dawn while threatening the smiths.","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[103,103]}
+{"type":"edge","id":"village_dawn_involves_nezuko","subject":"village_dawn","predicate":"involves","object":"nezuko","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[101,103]}
+{"type":"edge","id":"village_dawn_involves_tanjiro","subject":"village_dawn","predicate":"involves","object":"tanjiro","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[101,103]}
+{"type":"edge","id":"village_dawn_involves_hantengu","subject":"village_dawn","predicate":"involves","object":"hantengu","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[101,103]}

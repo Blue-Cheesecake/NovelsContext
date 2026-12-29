@@ -1,0 +1,206 @@
+{"type":"save","v":1,"project":"OnePiece","run":"manga","save":1,"path":"OnePiece/Canon/op_base_timeline.md","lines":[1069,1077]}
+{"type":"node","kind":"place","id":"all_blue","name":"All Blue","lines":[150,150],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"character","id":"alvida","name":"Alvida","lines":[1077,1077]}
+{"type":"node","kind":"character","id":"arlong","name":"Arlong","lines":[1149,1149]}
+{"type":"node","kind":"character","id":"bell_mere","name":"Bell-mère","lines":[657,661]}
+{"type":"node","kind":"character","id":"boodle","name":"Boodle","lines":[363,367]}
+{"type":"node","kind":"character","id":"buggy","name":"Buggy","lines":[527,531]}
+{"type":"node","kind":"character","id":"chouchou","name":"Chouchou","lines":[1063,1067]}
+{"type":"node","kind":"character","id":"don_krieg","name":"Don Krieg","lines":[1131,1131]}
+{"type":"node","kind":"character","id":"dragon","name":"Dragon","lines":[1163,1167]}
+{"type":"node","kind":"event","id":"e104","name":"Bell-mère adopts Nami and Nojiko","lines":[657,661]}
+{"type":"node","kind":"event","id":"e128","name":"The Red Hair Pirates stay in Foosha Village","lines":[801,805]}
+{"type":"node","kind":"event","id":"e137","name":"Zeff saves Sanji and opens the Baratie","lines":[855,859]}
+{"type":"node","kind":"event","id":"e141","name":"Arlong takes over Cocoyasi Village","lines":[879,883]}
+{"type":"node","kind":"event","id":"e146","name":"Usopp begins crying that pirates are coming","lines":[913,917]}
+{"type":"node","kind":"event","id":"e152","name":"Usopp forms his childhood pirate crew","lines":[949,953]}
+{"type":"node","kind":"event","id":"e159","name":"Kuro fakes his execution","lines":[991,995]}
+{"type":"node","kind":"event","id":"e168","name":"Usopp begins visiting Kaya","lines":[1045,1049]}
+{"type":"node","kind":"event","id":"e171","name":"Chouchou begins guarding his owner’s shop","lines":[1063,1067]}
+{"type":"node","kind":"event","id":"e172","name":"Luffy sets sail and recruits Zoro","lines":[1073,1077]}
+{"type":"node","kind":"event","id":"e174","name":"Nami and Buggy","lines":[1085,1089]}
+{"type":"node","kind":"event","id":"e176","name":"Orange Town is freed","lines":[1097,1101]}
+{"type":"node","kind":"event","id":"e177","name":"Buggy finds his crew","lines":[1103,1107]}
+{"type":"node","kind":"event","id":"e178","name":"Kuro's plot in Syrup Village","lines":[1115,1119]}
+{"type":"node","kind":"event","id":"e179","name":"The Going Merry","lines":[1121,1125]}
+{"type":"node","kind":"event","id":"e180","name":"Baratie and Mihawk","lines":[1127,1131]}
+{"type":"node","kind":"event","id":"e181","name":"Sanji joins","lines":[1133,1137]}
+{"type":"node","kind":"event","id":"e183","name":"Nami's bargain falls apart","lines":[1145,1149]}
+{"type":"node","kind":"event","id":"e184","name":"Arlong Park falls","lines":[1151,1155]}
+{"type":"node","kind":"event","id":"e186","name":"Loguetown and the escape to the Grand Line","lines":[1163,1167]}
+{"type":"node","kind":"event","id":"e324","name":"Luffy meets Gaimon","lines":[1109,1113]}
+{"type":"node","kind":"event","id":"e56","name":"Boodle and the refugees found Orange Town","lines":[363,367]}
+{"type":"node","kind":"event","id":"e83","name":"Buggy swallows his Devil Fruit","lines":[527,531]}
+{"type":"node","kind":"event","id":"e93","name":"Roger’s execution begins the Great Pirate Era","lines":[591,595]}
+{"type":"node","kind":"event","id":"e99","name":"Gaimon gets stuck inside a treasure chest","lines":[627,631]}
+{"type":"node","kind":"people","id":"fish_men","name":"Fish-men","lines":[186,186],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"character","id":"fullbody","name":"Fullbody","lines":[18,18],"path":"OnePiece/Canon/Marines/characters_02_field_and_local_marines.md"}
+{"type":"node","kind":"character","id":"gaimon","name":"Gaimon","lines":[627,631]}
+{"type":"node","kind":"item","id":"going_merry","name":"Going Merry","lines":[1121,1125]}
+{"type":"node","kind":"character","id":"helmeppo","name":"Helmeppo","lines":[23,23],"path":"OnePiece/Canon/Marines/characters_02_field_and_local_marines.md"}
+{"type":"node","kind":"people","id":"humans","name":"Humans","lines":[185,185],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"character","id":"jango","name":"Jango","aliases":["Django"],"lines":[24,24],"path":"OnePiece/Canon/Marines/characters_02_field_and_local_marines.md"}
+{"type":"node","kind":"character","id":"kaya","name":"Kaya","lines":[1045,1049]}
+{"type":"node","kind":"character","id":"koby","name":"Koby","aliases":["Coby"],"lines":[22,22],"path":"OnePiece/Canon/Marines/characters_02_field_and_local_marines.md"}
+{"type":"node","kind":"character","id":"kuina","name":"Kuina","lines":[853,853]}
+{"type":"node","kind":"character","id":"kuro","name":"Kuro","lines":[991,995]}
+{"type":"node","kind":"character","id":"luffy","name":"Luffy","aliases":["Monkey D. Luffy"],"lines":[1073,1077]}
+{"type":"node","kind":"character","id":"makino","name":"Makino","lines":[43,43],"path":"OnePiece/Canon/Marines/locations_01_east_blue.md"}
+{"type":"node","kind":"character","id":"mihawk","name":"Dracule Mihawk","aliases":["Mihawk"],"lines":[105,105],"path":"OnePiece/Canon/Marines/05_world_government.md"}
+{"type":"node","kind":"character","id":"morgan","name":"Morgan","lines":[19,19],"path":"OnePiece/Canon/Marines/characters_02_field_and_local_marines.md"}
+{"type":"node","kind":"character","id":"nami","name":"Nami","lines":[657,661]}
+{"type":"node","kind":"character","id":"nezumi","name":"Nezumi","lines":[20,20],"path":"OnePiece/Canon/Marines/characters_02_field_and_local_marines.md"}
+{"type":"node","kind":"character","id":"nojiko","name":"Nojiko","lines":[657,661]}
+{"type":"node","kind":"character","id":"ripper","name":"Ripper","lines":[21,21],"path":"OnePiece/Canon/Marines/characters_02_field_and_local_marines.md"}
+{"type":"node","kind":"character","id":"roger","name":"Roger","lines":[591,595]}
+{"type":"node","kind":"character","id":"sanji","name":"Sanji","lines":[855,859]}
+{"type":"node","kind":"character","id":"shanks","name":"Shanks","lines":[805,805]}
+{"type":"node","kind":"character","id":"smoker","name":"Smoker","lines":[15,15],"path":"OnePiece/Canon/Marines/characters_02_field_and_local_marines.md"}
+{"type":"node","kind":"item","id":"straw_hat","name":"Luffy’s straw hat","lines":[805,805]}
+{"type":"node","kind":"group","id":"straw_hats","name":"Straw Hat Pirates","aliases":["Straw Hats"],"lines":[1155,1155]}
+{"type":"node","kind":"character","id":"tashigi","name":"Tashigi","lines":[16,16],"path":"OnePiece/Canon/Marines/characters_02_field_and_local_marines.md"}
+{"type":"node","kind":"character","id":"usopp","name":"Usopp","lines":[913,917]}
+{"type":"node","kind":"character","id":"woop_slap","name":"Woop Slap","lines":[43,43],"path":"OnePiece/Canon/Marines/locations_01_east_blue.md"}
+{"type":"node","kind":"character","id":"zeff","name":"Zeff","lines":[855,859]}
+{"type":"node","kind":"character","id":"zoro","name":"Zoro","aliases":["Roronoa Zoro"],"lines":[1073,1077]}
+{"type":"edge","layer":"canon","subject":"luffy","predicate":"demonstrated_limit","id":"luffy.demonstrated_limit.1_243","value":"Immersion leaves him helpless, but others can still stretch his neck.","lines":[243,243],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"mihawk","predicate":"member_of","id":"mihawk.member_of.warlords","object":"warlords","lines":[103,105],"path":"OnePiece/Canon/Marines/05_world_government.md"}
+{"type":"edge","layer":"canon","subject":"smoker","predicate":"rank","id":"smoker.rank.captain","object":"captain","lines":[15,15],"path":"OnePiece/Canon/Marines/characters_02_field_and_local_marines.md"}
+{"type":"edge","layer":"canon","subject":"smoker","predicate":"opening_post","id":"smoker.opening_post.loguetown","object":"loguetown","lines":[15,15],"path":"OnePiece/Canon/Marines/characters_02_field_and_local_marines.md"}
+{"type":"edge","layer":"canon","subject":"tashigi","predicate":"reports_to","id":"tashigi.reports_to.smoker","object":"smoker","lines":[16,16],"path":"OnePiece/Canon/Marines/characters_02_field_and_local_marines.md"}
+{"type":"edge","layer":"canon","subject":"tashigi","predicate":"rank","id":"tashigi.rank.master_chief_petty_officer","object":"master_chief_petty_officer","lines":[16,16],"path":"OnePiece/Canon/Marines/characters_02_field_and_local_marines.md"}
+{"type":"edge","layer":"canon","subject":"fullbody","predicate":"rank_at_baratie","id":"fullbody.rank_at_baratie.lieutenant","object":"lieutenant","lines":[18,18],"path":"OnePiece/Canon/Marines/characters_02_field_and_local_marines.md"}
+{"type":"edge","layer":"canon","subject":"morgan","predicate":"formerly_commanded","id":"morgan.formerly_commanded.branch_153","object":"branch_153","lines":[19,19],"path":"OnePiece/Canon/Marines/characters_02_field_and_local_marines.md"}
+{"type":"edge","layer":"canon","subject":"nezumi","predicate":"commanded","id":"nezumi.commanded.branch_16","object":"branch_16","lines":[20,20],"path":"OnePiece/Canon/Marines/characters_02_field_and_local_marines.md"}
+{"type":"edge","layer":"canon","subject":"nezumi","predicate":"colluded_with","id":"nezumi.colluded_with.arlong","object":"arlong","lines":[20,20],"path":"OnePiece/Canon/Marines/characters_02_field_and_local_marines.md"}
+{"type":"edge","layer":"canon","subject":"ripper","predicate":"succeeded","id":"ripper.succeeded.morgan","object":"morgan","lines":[21,21],"path":"OnePiece/Canon/Marines/characters_02_field_and_local_marines.md"}
+{"type":"edge","layer":"canon","subject":"helmeppo","predicate":"son_of","id":"helmeppo.son_of.morgan","object":"morgan","lines":[23,23],"path":"OnePiece/Canon/Marines/characters_02_field_and_local_marines.md"}
+{"type":"edge","layer":"canon","subject":"koby","predicate":"former_captor","id":"koby.former_captor.alvida","object":"alvida","lines":[112,112],"path":"OnePiece/Canon/Marines/characters_02_field_and_local_marines.md"}
+{"type":"edge","layer":"canon","subject":"mihawk","predicate":"profession","id":"mihawk.profession.1_105","value":"Swordsman","lines":[105,105],"path":"OnePiece/Canon/Marines/05_world_government.md"}
+{"type":"edge","layer":"canon","subject":"e56","predicate":"recorded_in","id":"e56.recorded_in.1_365","value":"Ch. 14","lines":[365,365]}
+{"type":"edge","layer":"canon","subject":"e56","predicate":"time_window","id":"e56.time_window.1_365","value":"About 42 years ago","lines":[365,365]}
+{"type":"edge","layer":"canon","subject":"e56","predicate":"concerns","id":"e56.concerns.boodle","object":"boodle","lines":[363,367]}
+{"type":"edge","layer":"canon","subject":"e56","predicate":"concerns","id":"e56.concerns.orange_town","object":"orange_town","lines":[363,367]}
+{"type":"edge","layer":"canon","subject":"e83","predicate":"recorded_in","id":"e83.recorded_in.1_529","value":"Ch. 19, 434","lines":[529,529]}
+{"type":"edge","layer":"canon","subject":"e83","predicate":"time_window","id":"e83.time_window.1_529","value":"While Shanks and Buggy are Roger’s apprentices","lines":[529,529]}
+{"type":"edge","layer":"canon","subject":"e83","predicate":"concerns","id":"e83.concerns.buggy","object":"buggy","lines":[527,531]}
+{"type":"edge","layer":"canon","subject":"e83","predicate":"concerns","id":"e83.concerns.shanks","object":"shanks","lines":[527,531]}
+{"type":"edge","layer":"canon","subject":"e93","predicate":"recorded_in","id":"e93.recorded_in.1_593","value":"Ch. 0, 1, 434, 506, 968, 1082","lines":[593,593]}
+{"type":"edge","layer":"canon","subject":"e93","predicate":"time_window","id":"e93.time_window.1_593","value":"24 years ago","lines":[593,593]}
+{"type":"edge","layer":"canon","subject":"e93","predicate":"concerns","id":"e93.concerns.roger","object":"roger","lines":[591,595]}
+{"type":"edge","layer":"canon","subject":"e93","predicate":"concerns","id":"e93.concerns.loguetown","object":"loguetown","lines":[591,595]}
+{"type":"edge","layer":"canon","subject":"e99","predicate":"recorded_in","id":"e99.recorded_in.1_629","value":"Ch. 22","lines":[629,629]}
+{"type":"edge","layer":"canon","subject":"e99","predicate":"time_window","id":"e99.time_window.1_629","value":"22 years ago","lines":[629,629]}
+{"type":"edge","layer":"canon","subject":"e99","predicate":"concerns","id":"e99.concerns.gaimon","object":"gaimon","lines":[627,631]}
+{"type":"edge","layer":"canon","subject":"e104","predicate":"recorded_in","id":"e104.recorded_in.1_659","value":"Ch. 77, 95","lines":[659,659]}
+{"type":"edge","layer":"canon","subject":"e104","predicate":"time_window","id":"e104.time_window.1_659","value":"About 22 years ago","lines":[659,659]}
+{"type":"edge","layer":"canon","subject":"e104","predicate":"concerns","id":"e104.concerns.bell_mere","object":"bell_mere","lines":[657,661]}
+{"type":"edge","layer":"canon","subject":"e104","predicate":"concerns","id":"e104.concerns.nami","object":"nami","lines":[657,661]}
+{"type":"edge","layer":"canon","subject":"e104","predicate":"concerns","id":"e104.concerns.nojiko","object":"nojiko","lines":[657,661]}
+{"type":"edge","layer":"canon","subject":"e128","predicate":"recorded_in","id":"e128.recorded_in.1_803","value":"Ch. 1, 25, 506","lines":[803,803]}
+{"type":"edge","layer":"canon","subject":"e128","predicate":"time_window","id":"e128.time_window.1_803","value":"Around 12 years ago","lines":[803,803]}
+{"type":"edge","layer":"canon","subject":"e128","predicate":"concerns","id":"e128.concerns.shanks","object":"shanks","lines":[801,805]}
+{"type":"edge","layer":"canon","subject":"e128","predicate":"concerns","id":"e128.concerns.luffy","object":"luffy","lines":[801,805]}
+{"type":"edge","layer":"canon","subject":"e128","predicate":"concerns","id":"e128.concerns.foosha_village","object":"foosha_village","lines":[801,805]}
+{"type":"edge","layer":"canon","subject":"e137","predicate":"recorded_in","id":"e137.recorded_in.1_857","value":"Ch. 56–58, 68","lines":[857,857]}
+{"type":"edge","layer":"canon","subject":"e137","predicate":"time_window","id":"e137.time_window.1_857","value":"11 years ago","lines":[857,857]}
+{"type":"edge","layer":"canon","subject":"e137","predicate":"concerns","id":"e137.concerns.zeff","object":"zeff","lines":[855,859]}
+{"type":"edge","layer":"canon","subject":"e137","predicate":"concerns","id":"e137.concerns.sanji","object":"sanji","lines":[855,859]}
+{"type":"edge","layer":"canon","subject":"e137","predicate":"concerns","id":"e137.concerns.baratie","object":"baratie","lines":[855,859]}
+{"type":"edge","layer":"canon","subject":"e141","predicate":"recorded_in","id":"e141.recorded_in.1_881","value":"Ch. 77–79","lines":[881,881]}
+{"type":"edge","layer":"canon","subject":"e141","predicate":"time_window","id":"e141.time_window.1_881","value":"10 years ago","lines":[881,881]}
+{"type":"edge","layer":"canon","subject":"e141","predicate":"concerns","id":"e141.concerns.arlong","object":"arlong","lines":[879,883]}
+{"type":"edge","layer":"canon","subject":"e141","predicate":"concerns","id":"e141.concerns.cocoyasi_village","object":"cocoyasi_village","lines":[879,883]}
+{"type":"edge","layer":"canon","subject":"e141","predicate":"concerns","id":"e141.concerns.nami","object":"nami","lines":[879,883]}
+{"type":"edge","layer":"canon","subject":"e146","predicate":"recorded_in","id":"e146.recorded_in.1_915","value":"Ch. 41","lines":[915,915]}
+{"type":"edge","layer":"canon","subject":"e146","predicate":"time_window","id":"e146.time_window.1_915","value":"During Usopp’s childhood, exact year unknown","lines":[915,915]}
+{"type":"edge","layer":"canon","subject":"e146","predicate":"concerns","id":"e146.concerns.usopp","object":"usopp","lines":[913,917]}
+{"type":"edge","layer":"canon","subject":"e152","predicate":"recorded_in","id":"e152.recorded_in.1_951","value":"Ch. 40","lines":[951,951]}
+{"type":"edge","layer":"canon","subject":"e152","predicate":"time_window","id":"e152.time_window.1_951","value":"During Usopp’s childhood","lines":[951,951]}
+{"type":"edge","layer":"canon","subject":"e152","predicate":"concerns","id":"e152.concerns.usopp","object":"usopp","lines":[949,953]}
+{"type":"edge","layer":"canon","subject":"e152","predicate":"concerns","id":"e152.concerns.syrup_village","object":"syrup_village","lines":[949,953]}
+{"type":"edge","layer":"canon","subject":"e159","predicate":"recorded_in","id":"e159.recorded_in.1_993","value":"Ch. 37","lines":[993,993]}
+{"type":"edge","layer":"canon","subject":"e159","predicate":"time_window","id":"e159.time_window.1_993","value":"About 5 years ago","lines":[993,993]}
+{"type":"edge","layer":"canon","subject":"e159","predicate":"concerns","id":"e159.concerns.kuro","object":"kuro","lines":[991,995]}
+{"type":"edge","layer":"canon","subject":"e159","predicate":"concerns","id":"e159.concerns.jango","object":"jango","lines":[991,995]}
+{"type":"edge","layer":"canon","subject":"e159","predicate":"concerns","id":"e159.concerns.morgan","object":"morgan","lines":[991,995]}
+{"type":"edge","layer":"canon","subject":"e168","predicate":"recorded_in","id":"e168.recorded_in.1_1047","value":"Ch. 26","lines":[1047,1047]}
+{"type":"edge","layer":"canon","subject":"e168","predicate":"time_window","id":"e168.time_window.1_1047","value":"About 3 years ago","lines":[1047,1047]}
+{"type":"edge","layer":"canon","subject":"e168","predicate":"concerns","id":"e168.concerns.usopp","object":"usopp","lines":[1045,1049]}
+{"type":"edge","layer":"canon","subject":"e168","predicate":"concerns","id":"e168.concerns.kaya","object":"kaya","lines":[1045,1049]}
+{"type":"edge","layer":"canon","subject":"e171","predicate":"recorded_in","id":"e171.recorded_in.1_1065","value":"Ch. 12","lines":[1065,1065]}
+{"type":"edge","layer":"canon","subject":"e171","predicate":"time_window","id":"e171.time_window.1_1065","value":"Shortly before Orange Town","lines":[1065,1065]}
+{"type":"edge","layer":"canon","subject":"e171","predicate":"concerns","id":"e171.concerns.chouchou","object":"chouchou","lines":[1063,1067]}
+{"type":"edge","layer":"canon","subject":"e172","predicate":"recorded_in","id":"e172.recorded_in.1_1075","value":"Ch. 1–7, 589","lines":[1075,1075]}
+{"type":"edge","layer":"canon","subject":"e172","predicate":"concerns","id":"e172.concerns.luffy","object":"luffy","lines":[1073,1077]}
+{"type":"edge","layer":"canon","subject":"e172","predicate":"concerns","id":"e172.concerns.zoro","object":"zoro","lines":[1073,1077]}
+{"type":"edge","layer":"canon","subject":"e172","predicate":"concerns","id":"e172.concerns.koby","object":"koby","lines":[1073,1077]}
+{"type":"edge","layer":"canon","subject":"e174","predicate":"recorded_in","id":"e174.recorded_in.1_1087","value":"Ch. 8–14","lines":[1087,1087]}
+{"type":"edge","layer":"canon","subject":"e174","predicate":"concerns","id":"e174.concerns.nami","object":"nami","lines":[1085,1089]}
+{"type":"edge","layer":"canon","subject":"e174","predicate":"concerns","id":"e174.concerns.buggy","object":"buggy","lines":[1085,1089]}
+{"type":"edge","layer":"canon","subject":"e174","predicate":"concerns","id":"e174.concerns.orange_town","object":"orange_town","lines":[1085,1089]}
+{"type":"edge","layer":"canon","subject":"e176","predicate":"recorded_in","id":"e176.recorded_in.1_1099","value":"Ch. 15–21","lines":[1099,1099]}
+{"type":"edge","layer":"canon","subject":"e176","predicate":"concerns","id":"e176.concerns.orange_town","object":"orange_town","lines":[1097,1101]}
+{"type":"edge","layer":"canon","subject":"e176","predicate":"concerns","id":"e176.concerns.buggy","object":"buggy","lines":[1097,1101]}
+{"type":"edge","layer":"canon","subject":"e176","predicate":"concerns","id":"e176.concerns.luffy","object":"luffy","lines":[1097,1101]}
+{"type":"edge","layer":"canon","subject":"e177","predicate":"recorded_in","id":"e177.recorded_in.1_1105","value":"Ch. 35–75","lines":[1105,1105]}
+{"type":"edge","layer":"canon","subject":"e177","predicate":"concerns","id":"e177.concerns.buggy","object":"buggy","lines":[1103,1107]}
+{"type":"edge","layer":"canon","subject":"e177","predicate":"concerns","id":"e177.concerns.alvida","object":"alvida","lines":[1103,1107]}
+{"type":"edge","layer":"canon","subject":"e324","predicate":"recorded_in","id":"e324.recorded_in.1_1111","value":"Ch. 22","lines":[1111,1111]}
+{"type":"edge","layer":"canon","subject":"e324","predicate":"concerns","id":"e324.concerns.luffy","object":"luffy","lines":[1109,1113]}
+{"type":"edge","layer":"canon","subject":"e324","predicate":"concerns","id":"e324.concerns.gaimon","object":"gaimon","lines":[1109,1113]}
+{"type":"edge","layer":"canon","subject":"e178","predicate":"recorded_in","id":"e178.recorded_in.1_1117","value":"Ch. 23–28","lines":[1117,1117]}
+{"type":"edge","layer":"canon","subject":"e178","predicate":"concerns","id":"e178.concerns.kuro","object":"kuro","lines":[1115,1119]}
+{"type":"edge","layer":"canon","subject":"e178","predicate":"concerns","id":"e178.concerns.syrup_village","object":"syrup_village","lines":[1115,1119]}
+{"type":"edge","layer":"canon","subject":"e178","predicate":"concerns","id":"e178.concerns.usopp","object":"usopp","lines":[1115,1119]}
+{"type":"edge","layer":"canon","subject":"e179","predicate":"recorded_in","id":"e179.recorded_in.1_1123","value":"Ch. 29–41","lines":[1123,1123]}
+{"type":"edge","layer":"canon","subject":"e179","predicate":"concerns","id":"e179.concerns.going_merry","object":"going_merry","lines":[1121,1125]}
+{"type":"edge","layer":"canon","subject":"e179","predicate":"concerns","id":"e179.concerns.usopp","object":"usopp","lines":[1121,1125]}
+{"type":"edge","layer":"canon","subject":"e179","predicate":"concerns","id":"e179.concerns.kaya","object":"kaya","lines":[1121,1125]}
+{"type":"edge","layer":"canon","subject":"e180","predicate":"recorded_in","id":"e180.recorded_in.1_1129","value":"Ch. 42–52","lines":[1129,1129]}
+{"type":"edge","layer":"canon","subject":"e180","predicate":"concerns","id":"e180.concerns.baratie","object":"baratie","lines":[1127,1131]}
+{"type":"edge","layer":"canon","subject":"e180","predicate":"concerns","id":"e180.concerns.mihawk","object":"mihawk","lines":[1127,1131]}
+{"type":"edge","layer":"canon","subject":"e180","predicate":"concerns","id":"e180.concerns.zoro","object":"zoro","lines":[1127,1131]}
+{"type":"edge","layer":"canon","subject":"e181","predicate":"recorded_in","id":"e181.recorded_in.1_1135","value":"Ch. 53–68","lines":[1135,1135]}
+{"type":"edge","layer":"canon","subject":"e181","predicate":"concerns","id":"e181.concerns.sanji","object":"sanji","lines":[1133,1137]}
+{"type":"edge","layer":"canon","subject":"e181","predicate":"concerns","id":"e181.concerns.zeff","object":"zeff","lines":[1133,1137]}
+{"type":"edge","layer":"canon","subject":"e181","predicate":"concerns","id":"e181.concerns.luffy","object":"luffy","lines":[1133,1137]}
+{"type":"edge","layer":"canon","subject":"e183","predicate":"recorded_in","id":"e183.recorded_in.1_1147","value":"Ch. 69–81","lines":[1147,1147]}
+{"type":"edge","layer":"canon","subject":"e183","predicate":"concerns","id":"e183.concerns.nami","object":"nami","lines":[1145,1149]}
+{"type":"edge","layer":"canon","subject":"e183","predicate":"concerns","id":"e183.concerns.arlong","object":"arlong","lines":[1145,1149]}
+{"type":"edge","layer":"canon","subject":"e183","predicate":"concerns","id":"e183.concerns.cocoyasi_village","object":"cocoyasi_village","lines":[1145,1149]}
+{"type":"edge","layer":"canon","subject":"e184","predicate":"recorded_in","id":"e184.recorded_in.1_1153","value":"Ch. 82–95","lines":[1153,1153]}
+{"type":"edge","layer":"canon","subject":"e184","predicate":"concerns","id":"e184.concerns.arlong_park","object":"arlong_park","lines":[1151,1155]}
+{"type":"edge","layer":"canon","subject":"e184","predicate":"concerns","id":"e184.concerns.luffy","object":"luffy","lines":[1151,1155]}
+{"type":"edge","layer":"canon","subject":"e184","predicate":"concerns","id":"e184.concerns.nami","object":"nami","lines":[1151,1155]}
+{"type":"edge","layer":"canon","subject":"e186","predicate":"recorded_in","id":"e186.recorded_in.1_1165","value":"Ch. 96–100","lines":[1165,1165]}
+{"type":"edge","layer":"canon","subject":"e186","predicate":"concerns","id":"e186.concerns.loguetown","object":"loguetown","lines":[1163,1167]}
+{"type":"edge","layer":"canon","subject":"e186","predicate":"concerns","id":"e186.concerns.dragon","object":"dragon","lines":[1163,1167]}
+{"type":"edge","layer":"canon","subject":"e186","predicate":"concerns","id":"e186.concerns.luffy","object":"luffy","lines":[1163,1167]}
+{"type":"edge","layer":"canon","subject":"e186","predicate":"concerns","id":"e186.concerns.smoker","object":"smoker","lines":[1163,1167]}
+{"type":"edge","layer":"canon","subject":"all_blue","predicate":"status","id":"all_blue.status.1_150","value":"A sought-after meeting place for fish of all four seas. Its location is unconfirmed.","lines":[150,150],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"humans","predicate":"variation","id":"humans.variation.1_185","value":"Wide differences in height, proportions, strength and longevity.","lines":[185,185],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"woop_slap","predicate":"mayor_of","id":"woop_slap.mayor_of.foosha_village","object":"foosha_village","lines":[43,43],"path":"OnePiece/Canon/Marines/locations_01_east_blue.md"}
+{"type":"edge","layer":"canon","subject":"makino","predicate":"runs","id":"makino.runs.1_43","value":"A bar in Foosha Village.","lines":[43,43],"path":"OnePiece/Canon/Marines/locations_01_east_blue.md"}
+{"type":"edge","layer":"canon","subject":"shanks","predicate":"saved","id":"shanks.saved.luffy","object":"luffy","lines":[805,805]}
+{"type":"edge","layer":"canon","subject":"shanks","predicate":"gave_straw_hat_to","id":"shanks.gave_straw_hat_to.luffy","object":"luffy","lines":[805,805]}
+{"type":"edge","layer":"canon","subject":"bell_mere","predicate":"raised","id":"bell_mere.raised.nami","object":"nami","lines":[661,661]}
+{"type":"edge","layer":"canon","subject":"arlong","predicate":"killed","id":"arlong.killed.bell_mere","object":"bell_mere","lines":[883,883]}
+{"type":"edge","layer":"canon","subject":"arlong","predicate":"forced_to_draw_maps","id":"arlong.forced_to_draw_maps.nami","object":"nami","lines":[883,883]}
+{"type":"edge","layer":"canon","subject":"luffy","predicate":"freed","id":"luffy.freed.koby","object":"koby","lines":[1077,1077]}
+{"type":"edge","layer":"canon","subject":"luffy","predicate":"sailed_from","id":"luffy.sailed_from.foosha_village","object":"foosha_village","lines":[1077,1077]}
+{"type":"edge","layer":"canon","subject":"luffy","predicate":"fought_alongside","id":"luffy.fought_alongside.zoro","object":"zoro","lines":[1077,1077]}
+{"type":"edge","layer":"canon","subject":"luffy","predicate":"recruited","id":"luffy.recruited.zoro","object":"zoro","lines":[1073,1077]}
+{"type":"edge","layer":"canon","subject":"kaya","predicate":"gifted_ship","id":"kaya.gifted_ship.going_merry","object":"going_merry","lines":[1125,1125]}
+{"type":"edge","layer":"canon","subject":"mihawk","predicate":"defeated","id":"mihawk.defeated.zoro","object":"zoro","lines":[1131,1131]}
+{"type":"edge","layer":"canon","subject":"sanji","predicate":"seeks","id":"sanji.seeks.all_blue","object":"all_blue","lines":[1137,1137]}
+{"type":"edge","layer":"canon","subject":"straw_hats","predicate":"defeated_crew_of","id":"straw_hats.defeated_crew_of.arlong","object":"arlong","lines":[1155,1155]}
+{"type":"edge","layer":"canon","subject":"luffy","predicate":"first_bounty","id":"luffy.first_bounty.1_1167","value":"30,000,000 berries","lines":[1167,1167]}
+{"type":"edge","layer":"canon","subject":"dragon","predicate":"intervened_against","id":"dragon.intervened_against.smoker","object":"smoker","lines":[1167,1167]}
+{"type":"edge","layer":"canon","subject":"usopp","predicate":"joined","id":"usopp.joined.straw_hats","object":"straw_hats","lines":[1125,1125]}
+{"type":"edge","layer":"canon","subject":"sanji","predicate":"joined","id":"sanji.joined.straw_hats","object":"straw_hats","lines":[1137,1137]}
+{"type":"edge","layer":"canon","subject":"nami","predicate":"joined","id":"nami.joined.straw_hats","object":"straw_hats","lines":[1155,1155]}
+{"type":"edge","layer":"canon","subject":"luffy","predicate":"set_sail_at_age","id":"luffy.set_sail_at_age.1_1077","value":"17","lines":[1077,1077]}
+{"type":"edge","layer":"canon","subject":"straw_hat","predicate":"given_by","id":"straw_hat.given_by.shanks","object":"shanks","lines":[805,805]}
+{"type":"edge","layer":"canon","subject":"straw_hat","predicate":"given_to","id":"straw_hat.given_to.luffy","object":"luffy","lines":[805,805]}
+{"type":"edge","layer":"canon","subject":"e180","predicate":"concerns","id":"e180.concerns.don_krieg","object":"don_krieg","lines":[1127,1131]}

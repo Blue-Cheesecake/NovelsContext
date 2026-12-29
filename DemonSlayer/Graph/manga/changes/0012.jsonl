@@ -1,0 +1,166 @@
+{"type":"save","v":1,"project":"DemonSlayer","run":"manga","save":12,"path":"DemonSlayer/Canon/story/manga_180_205.md","lines":[43,43]}
+{"type":"node","id":"uta","kind":"character","name":"Uta","aliases":["P093","うた"],"path":"DemonSlayer/Canon/characters/roster_households.md","lines":[28,28]}
+{"type":"node","id":"suyako","kind":"character","name":"Suyako","aliases":["P099","すやこ"],"path":"DemonSlayer/Canon/characters/roster_households.md","lines":[34,34]}
+{"type":"node","id":"sumire","kind":"character","name":"Sumire","aliases":["P100","すみれ"],"path":"DemonSlayer/Canon/characters/roster_households.md","lines":[35,35]}
+{"type":"node","id":"snake_demon","kind":"character","name":"Snake Demon","aliases":["P244","蛇鬼"],"path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[68,68]}
+{"type":"node","id":"c180","kind":"chapter","name":"Chapter 180","aliases":["C180"],"lines":[13,13]}
+{"type":"node","id":"c181","kind":"chapter","name":"Chapter 181","aliases":["C181"],"lines":[14,14]}
+{"type":"node","id":"c182","kind":"chapter","name":"Chapter 182","aliases":["C182"],"lines":[15,15]}
+{"type":"node","id":"c183","kind":"chapter","name":"Chapter 183","aliases":["C183"],"lines":[16,16]}
+{"type":"node","id":"c184","kind":"chapter","name":"Chapter 184","aliases":["C184"],"lines":[22,22]}
+{"type":"node","id":"c185","kind":"chapter","name":"Chapter 185","aliases":["C185"],"lines":[23,23]}
+{"type":"node","id":"c186","kind":"chapter","name":"Chapter 186","aliases":["C186"],"lines":[24,24]}
+{"type":"node","id":"c187","kind":"chapter","name":"Chapter 187","aliases":["C187"],"lines":[25,25]}
+{"type":"node","id":"c188","kind":"chapter","name":"Chapter 188","aliases":["C188"],"lines":[26,26]}
+{"type":"node","id":"c189","kind":"chapter","name":"Chapter 189","aliases":["C189"],"lines":[27,27]}
+{"type":"node","id":"c190","kind":"chapter","name":"Chapter 190","aliases":["C190"],"lines":[28,28]}
+{"type":"node","id":"c191","kind":"chapter","name":"Chapter 191","aliases":["C191"],"lines":[29,29]}
+{"type":"node","id":"c192","kind":"chapter","name":"Chapter 192","aliases":["C192"],"lines":[30,30]}
+{"type":"node","id":"c193","kind":"chapter","name":"Chapter 193","aliases":["C193"],"lines":[31,31]}
+{"type":"node","id":"c194","kind":"chapter","name":"Chapter 194","aliases":["C194"],"lines":[32,32]}
+{"type":"node","id":"c195","kind":"chapter","name":"Chapter 195","aliases":["C195"],"lines":[33,33]}
+{"type":"node","id":"c196","kind":"chapter","name":"Chapter 196","aliases":["C196"],"lines":[34,34]}
+{"type":"node","id":"c197","kind":"chapter","name":"Chapter 197","aliases":["C197"],"lines":[35,35]}
+{"type":"node","id":"c198","kind":"chapter","name":"Chapter 198","aliases":["C198"],"lines":[36,36]}
+{"type":"node","id":"c199","kind":"chapter","name":"Chapter 199","aliases":["C199"],"lines":[37,37]}
+{"type":"node","id":"c200","kind":"chapter","name":"Chapter 200","aliases":["C200"],"lines":[43,43]}
+{"type":"node","id":"final_street","kind":"place","name":"Street before sunrise","path":"DemonSlayer/Canon/history/last.md","lines":[235,237]}
+{"type":"end","target":"nezuko_demon","reason":"changed","lines":[34,34]}
+{"type":"end","target":"nakime_controls_infinity_castle","reason":"changed","lines":[16,16]}
+{"type":"edge","id":"c180_summary","subject":"c180","predicate":"summary","value":"Tanjiro hears of the losses and recalls Senjuro's clue about thirteen forms. Muzan emerges, kills the first arrivals and ends Tamayo's resistance.","layer":"canon","lines":[13,13]}
+{"type":"edge","id":"c180_mentions_tanjiro","subject":"c180","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[13,13]}
+{"type":"edge","id":"c180_mentions_senjuro","subject":"c180","predicate":"mentions","object":"senjuro","layer":"canon","lines":[13,13]}
+{"type":"edge","id":"c180_mentions_tamayo","subject":"c180","predicate":"mentions","object":"tamayo","layer":"canon","lines":[13,13]}
+{"type":"edge","id":"c180_mentions_muzan","subject":"c180","predicate":"mentions","object":"muzan","layer":"canon","lines":[13,13]}
+{"type":"edge","id":"c181_summary","subject":"c181","predicate":"summary","value":"Kiriya recovers his ability to direct the survivors with his sister's help. Muzan compares his killings to disasters when facing Tanjiro and Giyu.","layer":"canon","lines":[14,14]}
+{"type":"edge","id":"c181_mentions_tanjiro","subject":"c181","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[14,14]}
+{"type":"edge","id":"c181_mentions_kiriya","subject":"c181","predicate":"mentions","object":"kiriya","layer":"canon","lines":[14,14]}
+{"type":"edge","id":"c181_mentions_muzan","subject":"c181","predicate":"mentions","object":"muzan","layer":"canon","lines":[14,14]}
+{"type":"edge","id":"c181_mentions_giyu","subject":"c181","predicate":"mentions","object":"giyu","layer":"canon","lines":[14,14]}
+{"type":"edge","id":"c182_summary","subject":"c182","predicate":"summary","value":"Tanjiro suffers a right-eye injury. Muzan announces the loss of Mitsuri and Obanai, only to see them intervene alive.","layer":"canon","lines":[15,15]}
+{"type":"edge","id":"c182_mentions_tanjiro","subject":"c182","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[15,15]}
+{"type":"edge","id":"c182_mentions_mitsuri","subject":"c182","predicate":"mentions","object":"mitsuri","layer":"canon","lines":[15,15]}
+{"type":"edge","id":"c182_mentions_obanai","subject":"c182","predicate":"mentions","object":"obanai","layer":"canon","lines":[15,15]}
+{"type":"edge","id":"c182_mentions_muzan","subject":"c182","predicate":"mentions","object":"muzan","layer":"canon","lines":[15,15]}
+{"type":"edge","id":"c183_summary","subject":"c183","predicate":"summary","value":"Yushiro contests control through Nakime. Muzan kills her and the castle collapses as Yushiro tries to bring everyone outside.","layer":"canon","lines":[16,16]}
+{"type":"edge","id":"c183_mentions_yushiro","subject":"c183","predicate":"mentions","object":"yushiro","layer":"canon","lines":[16,16]}
+{"type":"edge","id":"c183_mentions_nakime","subject":"c183","predicate":"mentions","object":"nakime","layer":"canon","lines":[16,16]}
+{"type":"edge","id":"c183_mentions_muzan","subject":"c183","predicate":"mentions","object":"muzan","layer":"canon","lines":[16,16]}
+{"type":"edge","id":"c184_summary","subject":"c184","predicate":"summary","value":"Survivors emerge away from the intended point with about ninety minutes until sunrise. Junior members interpose themselves. Tanjiro collapses.","layer":"canon","lines":[22,22]}
+{"type":"edge","id":"c184_mentions_tanjiro","subject":"c184","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[22,22]}
+{"type":"edge","id":"c185_summary","subject":"c185","predicate":"summary","value":"Nezuko wakes and runs. Kiriya lets her go. Giyu entrusts Tanjiro to Murata, and the unconscious boy enters a strangely scentless experience.","layer":"canon","lines":[23,23]}
+{"type":"edge","id":"c185_mentions_tanjiro","subject":"c185","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[23,23]}
+{"type":"edge","id":"c185_mentions_nezuko","subject":"c185","predicate":"mentions","object":"nezuko","layer":"canon","lines":[23,23]}
+{"type":"edge","id":"c185_mentions_kiriya","subject":"c185","predicate":"mentions","object":"kiriya","layer":"canon","lines":[23,23]}
+{"type":"edge","id":"c185_mentions_murata","subject":"c185","predicate":"mentions","object":"murata","layer":"canon","lines":[23,23]}
+{"type":"edge","id":"c185_mentions_giyu","subject":"c185","predicate":"mentions","object":"giyu","layer":"canon","lines":[23,23]}
+{"type":"edge","id":"c186_summary","subject":"c186","predicate":"summary","value":"Through Sumiyoshi, Tanjiro encounters Yoriichi's account of leaving home, life with Uta and the loss that brought him to the Corps.","layer":"canon","lines":[24,24]}
+{"type":"edge","id":"c186_mentions_sumiyoshi","subject":"c186","predicate":"mentions","object":"sumiyoshi","layer":"canon","lines":[24,24]}
+{"type":"edge","id":"c186_mentions_yoriichi","subject":"c186","predicate":"mentions","object":"yoriichi","layer":"canon","lines":[24,24]}
+{"type":"edge","id":"c186_mentions_tanjiro","subject":"c186","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[24,24]}
+{"type":"edge","id":"c186_mentions_uta","subject":"c186","predicate":"mentions","object":"uta","layer":"canon","lines":[24,24]}
+{"type":"edge","id":"c187_summary","subject":"c187","predicate":"summary","value":"Yoriichi describes confronting Muzan, his seven hearts and five brains, the escape, Tamayo and his own disgrace.","layer":"canon","lines":[25,25]}
+{"type":"edge","id":"c187_mentions_yoriichi","subject":"c187","predicate":"mentions","object":"yoriichi","layer":"canon","lines":[25,25]}
+{"type":"edge","id":"c187_mentions_tamayo","subject":"c187","predicate":"mentions","object":"tamayo","layer":"canon","lines":[25,25]}
+{"type":"edge","id":"c187_mentions_muzan","subject":"c187","predicate":"mentions","object":"muzan","layer":"canon","lines":[25,25]}
+{"type":"edge","id":"c188_summary","subject":"c188","predicate":"summary","value":"Mitsuri is taken out of the fight. Obanai recalls his family's crimes, captivity, escape and longing for a different life with her.","layer":"canon","lines":[26,26]}
+{"type":"edge","id":"c188_mentions_mitsuri","subject":"c188","predicate":"mentions","object":"mitsuri","layer":"canon","lines":[26,26]}
+{"type":"edge","id":"c188_mentions_obanai","subject":"c188","predicate":"mentions","object":"obanai","layer":"canon","lines":[26,26]}
+{"type":"edge","id":"c189_summary","subject":"c189","predicate":"summary","value":"Chachamaru brings relief to the poisoned Hashira and is struck. Obanai seeks a red effect. About seventy-four minutes remain.","layer":"canon","lines":[27,27]}
+{"type":"edge","id":"c189_mentions_chachamaru","subject":"c189","predicate":"mentions","object":"chachamaru","layer":"canon","lines":[27,27]}
+{"type":"edge","id":"c189_mentions_obanai","subject":"c189","predicate":"mentions","object":"obanai","layer":"canon","lines":[27,27]}
+{"type":"edge","id":"c190_summary","subject":"c190","predicate":"summary","value":"Obanai nearly collapses. Kanao, Zenitsu and Inosuke reveal their presence after intervening under concealment. About sixty-three minutes remain.","layer":"canon","lines":[28,28]}
+{"type":"edge","id":"c190_mentions_zenitsu","subject":"c190","predicate":"mentions","object":"zenitsu","layer":"canon","lines":[28,28]}
+{"type":"edge","id":"c190_mentions_inosuke","subject":"c190","predicate":"mentions","object":"inosuke","layer":"canon","lines":[28,28]}
+{"type":"edge","id":"c190_mentions_obanai","subject":"c190","predicate":"mentions","object":"obanai","layer":"canon","lines":[28,28]}
+{"type":"edge","id":"c190_mentions_kanao","subject":"c190","predicate":"mentions","object":"kanao","layer":"canon","lines":[28,28]}
+{"type":"edge","id":"c191_summary","subject":"c191","predicate":"summary","value":"Gyomei perceives multiple moving organs. Obanai briefly sees through. Gyomei loses part of his left leg and Giyu his right arm as the group is scattered. Tanjiro returns for Kanao.","layer":"canon","lines":[29,29]}
+{"type":"edge","id":"c191_mentions_tanjiro","subject":"c191","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[29,29]}
+{"type":"edge","id":"c191_mentions_obanai","subject":"c191","predicate":"mentions","object":"obanai","layer":"canon","lines":[29,29]}
+{"type":"edge","id":"c191_mentions_gyomei","subject":"c191","predicate":"mentions","object":"gyomei","layer":"canon","lines":[29,29]}
+{"type":"edge","id":"c191_mentions_kanao","subject":"c191","predicate":"mentions","object":"kanao","layer":"canon","lines":[29,29]}
+{"type":"edge","id":"c191_mentions_giyu","subject":"c191","predicate":"mentions","object":"giyu","layer":"canon","lines":[29,29]}
+{"type":"edge","id":"c192_summary","subject":"c192","predicate":"summary","value":"Tanjiro recalls the dance as Yoriichi performed it and the earrings' passage to Sumiyoshi. He deduces how the twelve forms could make thirteen.","layer":"canon","lines":[30,30]}
+{"type":"edge","id":"c192_mentions_sumiyoshi","subject":"c192","predicate":"mentions","object":"sumiyoshi","layer":"canon","lines":[30,30]}
+{"type":"edge","id":"c192_mentions_yoriichi","subject":"c192","predicate":"mentions","object":"yoriichi","layer":"canon","lines":[30,30]}
+{"type":"edge","id":"c192_mentions_tanjiro","subject":"c192","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[30,30]}
+{"type":"edge","id":"c193_summary","subject":"c193","predicate":"summary","value":"Tanjiro struggles to continue. Muzan discovers an aging effect and estimates roughly nine millennia of accumulated aging.","layer":"canon","lines":[31,31]}
+{"type":"edge","id":"c193_mentions_tanjiro","subject":"c193","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[31,31]}
+{"type":"edge","id":"c193_mentions_muzan","subject":"c193","predicate":"mentions","object":"muzan","layer":"canon","lines":[31,31]}
+{"type":"edge","id":"c194_summary","subject":"c194","predicate":"summary","value":"Yushiro recovers the living Chachamaru and finds Gyomei missing a leg. Blinded Obanai returns with Kaburamaru. Old scars appear on Muzan.","layer":"canon","lines":[32,32]}
+{"type":"edge","id":"c194_mentions_chachamaru","subject":"c194","predicate":"mentions","object":"chachamaru","layer":"canon","lines":[32,32]}
+{"type":"edge","id":"c194_mentions_kaburamaru","subject":"c194","predicate":"mentions","object":"kaburamaru","layer":"canon","lines":[32,32]}
+{"type":"edge","id":"c194_mentions_yushiro","subject":"c194","predicate":"mentions","object":"yushiro","layer":"canon","lines":[32,32]}
+{"type":"edge","id":"c194_mentions_obanai","subject":"c194","predicate":"mentions","object":"obanai","layer":"canon","lines":[32,32]}
+{"type":"edge","id":"c194_mentions_gyomei","subject":"c194","predicate":"mentions","object":"gyomei","layer":"canon","lines":[32,32]}
+{"type":"edge","id":"c194_mentions_muzan","subject":"c194","predicate":"mentions","object":"muzan","layer":"canon","lines":[32,32]}
+{"type":"edge","id":"c195_summary","subject":"c195","predicate":"summary","value":"At roughly forty minutes to dawn Muzan runs. Tanjiro and Obanai pursue as Nezuko comes within sight of town.","layer":"canon","lines":[33,33]}
+{"type":"edge","id":"c195_mentions_tanjiro","subject":"c195","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[33,33]}
+{"type":"edge","id":"c195_mentions_nezuko","subject":"c195","predicate":"mentions","object":"nezuko","layer":"canon","lines":[33,33]}
+{"type":"edge","id":"c195_mentions_obanai","subject":"c195","predicate":"mentions","object":"obanai","layer":"canon","lines":[33,33]}
+{"type":"edge","id":"c195_mentions_muzan","subject":"c195","predicate":"mentions","object":"muzan","layer":"canon","lines":[33,33]}
+{"type":"edge","id":"c196_summary","subject":"c196","predicate":"summary","value":"Nezuko recovers human memories and features. With roughly thirty-five minutes left, Muzan discovers the failure of division and the fourth drug effect.","layer":"canon","lines":[34,34]}
+{"type":"edge","id":"c196_mentions_nezuko","subject":"c196","predicate":"mentions","object":"nezuko","layer":"canon","lines":[34,34]}
+{"type":"edge","id":"c196_mentions_muzan","subject":"c196","predicate":"mentions","object":"muzan","layer":"canon","lines":[34,34]}
+{"type":"edge","id":"c197_summary","subject":"c197","predicate":"summary","value":"A shock from Muzan disrupts even the distant command post. Tanjiro is incapacitated as Inosuke and Zenitsu resist.","layer":"canon","lines":[35,35]}
+{"type":"edge","id":"c197_mentions_tanjiro","subject":"c197","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[35,35]}
+{"type":"edge","id":"c197_mentions_zenitsu","subject":"c197","predicate":"mentions","object":"zenitsu","layer":"canon","lines":[35,35]}
+{"type":"edge","id":"c197_mentions_inosuke","subject":"c197","predicate":"mentions","object":"inosuke","layer":"canon","lines":[35,35]}
+{"type":"edge","id":"c197_mentions_muzan","subject":"c197","predicate":"mentions","object":"muzan","layer":"canon","lines":[35,35]}
+{"type":"edge","id":"c198_summary","subject":"c198","predicate":"summary","value":"Tanjiro rejoins the effort. Several badly injured Hashira return as dawn approaches.","layer":"canon","lines":[36,36]}
+{"type":"edge","id":"c198_mentions_tanjiro","subject":"c198","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[36,36]}
+{"type":"edge","id":"c199_summary","subject":"c199","predicate":"summary","value":"Sunlight reaches the fight. Tanjiro loses his left arm. Muzan takes a huge infant-like form as the survivors struggle to keep him exposed.","layer":"canon","lines":[37,37]}
+{"type":"edge","id":"c199_mentions_tanjiro","subject":"c199","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[37,37]}
+{"type":"edge","id":"c199_mentions_muzan","subject":"c199","predicate":"mentions","object":"muzan","layer":"canon","lines":[37,37]}
+{"type":"edge","id":"c200_summary","subject":"c200","predicate":"summary","value":"Muzan disintegrates. Gyomei, Mitsuri and Obanai die. Sanemi is drawn back to life. Giyu finds Tanjiro unresponsive and apparently dead.","layer":"canon","lines":[43,43]}
+{"type":"edge","id":"c200_mentions_tanjiro","subject":"c200","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[43,43]}
+{"type":"edge","id":"c200_mentions_mitsuri","subject":"c200","predicate":"mentions","object":"mitsuri","layer":"canon","lines":[43,43]}
+{"type":"edge","id":"c200_mentions_obanai","subject":"c200","predicate":"mentions","object":"obanai","layer":"canon","lines":[43,43]}
+{"type":"edge","id":"c200_mentions_sanemi","subject":"c200","predicate":"mentions","object":"sanemi","layer":"canon","lines":[43,43]}
+{"type":"edge","id":"c200_mentions_gyomei","subject":"c200","predicate":"mentions","object":"gyomei","layer":"canon","lines":[43,43]}
+{"type":"edge","id":"c200_mentions_muzan","subject":"c200","predicate":"mentions","object":"muzan","layer":"canon","lines":[43,43]}
+{"type":"edge","id":"c200_mentions_giyu","subject":"c200","predicate":"mentions","object":"giyu","layer":"canon","lines":[43,43]}
+{"type":"edge","id":"muzan_killed_nakime","subject":"muzan","predicate":"killed","object":"nakime","layer":"canon","lines":[16,16]}
+{"type":"edge","id":"yushiro_contested_control_of_infinity_castle","subject":"yushiro","predicate":"contested_control_of","object":"infinity_castle","layer":"canon","lines":[16,16]}
+{"type":"edge","id":"c184_time_to_sunrise","subject":"c184","predicate":"time_to_sunrise","value":"About 90 minutes.","layer":"canon","lines":[22,22]}
+{"type":"edge","id":"giyu_entrusted_tanjiro_to_murata","subject":"giyu","predicate":"entrusted_tanjiro_to","object":"murata","layer":"canon","lines":[23,23]}
+{"type":"edge","id":"yoriichi_shared_history_with_sumiyoshi","subject":"yoriichi","predicate":"shared_history_with","object":"sumiyoshi","layer":"canon","lines":[24,24]}
+{"type":"edge","id":"yoriichi_described","subject":"yoriichi","predicate":"described","value":"Muzan had seven hearts and five brains.","layer":"canon","lines":[25,25]}
+{"type":"edge","id":"chachamaru_brought_relief_to_hashira","subject":"chachamaru","predicate":"brought_relief_to","object":"hashira","layer":"canon","lines":[27,27]}
+{"type":"edge","id":"gyomei_injury","subject":"gyomei","predicate":"injury","value":"Loses part of his left leg.","layer":"canon","lines":[29,29]}
+{"type":"edge","id":"giyu_injury","subject":"giyu","predicate":"injury","value":"Loses his right arm.","layer":"canon","lines":[29,29]}
+{"type":"edge","id":"yoriichi_entrusted_earrings_to_sumiyoshi","subject":"yoriichi","predicate":"entrusted_earrings_to","object":"sumiyoshi","layer":"canon","lines":[30,30]}
+{"type":"edge","id":"tanjiro_deduced","subject":"tanjiro","predicate":"deduced","value":"How to make thirteen from the twelve forms.","layer":"canon","lines":[30,30]}
+{"type":"edge","id":"kaburamaru_assisted_obanai","subject":"kaburamaru","predicate":"assisted","object":"obanai","layer":"canon","lines":[32,32]}
+{"type":"edge","id":"nezuko_reversal","subject":"nezuko","predicate":"reversal","value":"Regains human memories and features.","layer":"canon","lines":[34,34]}
+{"type":"edge","id":"shinobu_collaborated_with_tamayo","subject":"shinobu","predicate":"collaborated_with","object":"tamayo","layer":"canon","path":"DemonSlayer/Canon/laws/demons.md","lines":[51,51]}
+{"type":"edge","id":"tamayo_drug_effects","subject":"tamayo","predicate":"drug_effects","value":"Humanization, aging, suppression of division and cellular destruction.","layer":"canon","path":"DemonSlayer/Canon/laws/demons.md","lines":[51,51]}
+{"type":"edge","id":"obanai_acknowledged_reciprocal_feelings_with_mitsuri","subject":"obanai","predicate":"acknowledged_reciprocal_feelings_with","object":"mitsuri","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[259,259]}
+{"type":"edge","id":"giyu_observed","subject":"giyu","predicate":"observed","value":"Tanjiro is unresponsive and apparently dead at the end of the struggle against Muzan.","layer":"canon","lines":[43,43]}
+{"type":"edge","id":"snake_demon_threatened_obanai","subject":"snake_demon","predicate":"threatened","object":"obanai","layer":"canon","path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[68,68]}
+{"type":"edge","id":"chachamaru_late_transformation","subject":"chachamaru","predicate":"late_transformation","value":"The courier’s survival is revealed long after the earlier use of concealment.","layer":"canon","path":"DemonSlayer/Canon/laws/demons.md","lines":[16,16]}
+{"type":"edge","id":"muzan_ability","subject":"muzan","predicate":"ability","value":"Rapid recovery, moving organs and fragmentation.","layer":"canon","path":"DemonSlayer/Canon/laws/supernatural.md","lines":[37,37]}
+{"type":"edge","id":"yoriichi_practiced_sun_breathing","subject":"yoriichi","predicate":"practiced","object":"sun_breathing","layer":"canon","path":"DemonSlayer/Canon/laws/breathing.md","lines":[27,27]}
+{"type":"edge","id":"hinokami_kagura_preserves_sun_breathing","subject":"hinokami_kagura","predicate":"preserves","object":"sun_breathing","layer":"canon","path":"DemonSlayer/Canon/laws/breathing.md","lines":[27,27]}
+{"type":"edge","id":"water_breathing_rooted_in_sun_breathing","subject":"water_breathing","predicate":"rooted_in","object":"sun_breathing","layer":"canon","path":"DemonSlayer/Canon/laws/breathing.md","lines":[23,36]}
+{"type":"edge","id":"flame_breathing_rooted_in_sun_breathing","subject":"flame_breathing","predicate":"rooted_in","object":"sun_breathing","layer":"canon","path":"DemonSlayer/Canon/laws/breathing.md","lines":[23,36]}
+{"type":"edge","id":"thunder_breathing_rooted_in_sun_breathing","subject":"thunder_breathing","predicate":"rooted_in","object":"sun_breathing","layer":"canon","path":"DemonSlayer/Canon/laws/breathing.md","lines":[23,36]}
+{"type":"edge","id":"wind_breathing_rooted_in_sun_breathing","subject":"wind_breathing","predicate":"rooted_in","object":"sun_breathing","layer":"canon","path":"DemonSlayer/Canon/laws/breathing.md","lines":[23,36]}
+{"type":"edge","id":"stone_breathing_rooted_in_sun_breathing","subject":"stone_breathing","predicate":"rooted_in","object":"sun_breathing","layer":"canon","path":"DemonSlayer/Canon/laws/breathing.md","lines":[23,36]}
+{"type":"edge","id":"obanai_manifested_mark","subject":"obanai","predicate":"manifested","object":"mark","layer":"canon","path":"DemonSlayer/Canon/laws/states.md","lines":[38,38]}
+{"type":"edge","id":"tamayo_death","subject":"tamayo","predicate":"fate","value":"Dies in the Castle.","layer":"canon","path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[17,17]}
+{"type":"edge","id":"nakime_death","subject":"nakime","predicate":"fate","value":"Killed by Muzan as control of the Castle is contested.","layer":"canon","lines":[16,16]}
+{"type":"edge","id":"gyomei_death","subject":"gyomei","predicate":"fate","value":"Dies in the aftermath of the sunrise battle.","layer":"canon","lines":[43,43]}
+{"type":"edge","id":"mitsuri_death","subject":"mitsuri","predicate":"fate","value":"Dies in the aftermath of the sunrise battle.","layer":"canon","lines":[43,43]}
+{"type":"edge","id":"obanai_death","subject":"obanai","predicate":"fate","value":"Dies in the aftermath of the sunrise battle.","layer":"canon","lines":[43,43]}
+{"type":"edge","id":"muzan_death","subject":"muzan","predicate":"fate","value":"Disintegrates at sunrise.","layer":"canon","lines":[43,43]}
+{"type":"edge","id":"nezuko_human","subject":"nezuko","predicate":"form","value":"Human","layer":"canon","path":"DemonSlayer/Canon/laws/demons.md","lines":[34,34]}
+{"type":"edge","id":"uta_married_to_yoriichi","subject":"uta","predicate":"married_to","object":"yoriichi","layer":"canon","path":"DemonSlayer/Canon/characters/roster_households.md","lines":[28,28]}
+{"type":"edge","id":"suyako_married_to_sumiyoshi","subject":"suyako","predicate":"married_to","object":"sumiyoshi","layer":"canon","path":"DemonSlayer/Canon/characters/roster_households.md","lines":[34,34]}
+{"type":"edge","id":"sumire_daughter_of_sumiyoshi","subject":"sumire","predicate":"daughter_of","object":"sumiyoshi","layer":"canon","path":"DemonSlayer/Canon/characters/roster_households.md","lines":[35,35]}
+{"type":"edge","id":"yoriichi_held_sumire","subject":"yoriichi","predicate":"held","object":"sumire","layer":"canon","path":"DemonSlayer/Canon/characters/roster_households.md","lines":[35,35]}
+{"type":"edge","id":"final_street_battle_involved_tanjiro","subject":"final_street","predicate":"battle_involved","object":"tanjiro","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[235,237]}
+{"type":"edge","id":"final_street_battle_involved_muzan","subject":"final_street","predicate":"battle_involved","object":"muzan","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[235,237]}
+{"type":"edge","id":"final_street_battle_involved_murata","subject":"final_street","predicate":"battle_involved","object":"murata","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[235,237]}
+{"type":"edge","id":"final_street_battle_involved_yushiro","subject":"final_street","predicate":"battle_involved","object":"yushiro","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[235,237]}
+{"type":"edge","id":"c184_location_final_street","subject":"c184","predicate":"location","object":"final_street","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[235,237]}

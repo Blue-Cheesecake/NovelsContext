@@ -1,0 +1,118 @@
+{"lines":[1,3],"path":"Projects/DMS - Arie/Saves/dms_arie_save_point_29.md","project":"DMS - Arie","run":"main","save":29,"type":"save","v":1}
+{"aliases":["2.557"],"id":"e557","kind":"event","lines":[72,72],"name":"§2.557","type":"node"}
+{"id":"seq_557","layer":"story","lines":[72,78],"object":"e556","predicate":"follows","subject":"e557","type":"edge"}
+{"id":"title_557","layer":"narrator","lines":[72,72],"predicate":"section_title","subject":"e557","type":"edge","value":"A little more water"}
+{"aliases":["2.558"],"id":"e558","kind":"event","lines":[82,82],"name":"§2.558","type":"node"}
+{"id":"seq_558","layer":"story","lines":[82,88],"object":"e557","predicate":"follows","subject":"e558","type":"edge"}
+{"id":"title_558","layer":"narrator","lines":[82,82],"predicate":"section_title","subject":"e558","type":"edge","value":"Leaving the table and the smell on the bedding"}
+{"aliases":["2.559"],"id":"e559","kind":"event","lines":[92,92],"name":"§2.559","type":"node"}
+{"id":"seq_559","layer":"story","lines":[92,96],"object":"e558","predicate":"follows","subject":"e559","type":"edge"}
+{"id":"title_559","layer":"narrator","lines":[92,92],"predicate":"section_title","subject":"e559","type":"edge","value":"The grilled-meat theory"}
+{"aliases":["2.560"],"id":"e560","kind":"event","lines":[100,100],"name":"§2.560","type":"node"}
+{"id":"seq_560","layer":"story","lines":[100,104],"object":"e559","predicate":"follows","subject":"e560","type":"edge"}
+{"id":"title_560","layer":"narrator","lines":[100,100],"predicate":"section_title","subject":"e560","type":"edge","value":"A question about baths"}
+{"aliases":["2.561"],"id":"e561","kind":"event","lines":[108,108],"name":"§2.561","type":"node"}
+{"id":"seq_561","layer":"story","lines":[108,114],"object":"e560","predicate":"follows","subject":"e561","type":"edge"}
+{"id":"title_561","layer":"narrator","lines":[108,108],"predicate":"section_title","subject":"e561","type":"edge","value":"Clean bedding, then another towel"}
+{"aliases":["2.562"],"id":"e562","kind":"event","lines":[118,118],"name":"§2.562","type":"node"}
+{"id":"seq_562","layer":"story","lines":[118,122],"object":"e561","predicate":"follows","subject":"e562","type":"edge"}
+{"id":"title_562","layer":"narrator","lines":[118,118],"predicate":"section_title","subject":"e562","type":"edge","value":"A price for drying hair"}
+{"aliases":["2.563"],"id":"e563","kind":"event","lines":[126,126],"name":"§2.563","type":"node"}
+{"id":"seq_563","layer":"story","lines":[126,130],"object":"e562","predicate":"follows","subject":"e563","type":"edge"}
+{"id":"title_563","layer":"narrator","lines":[126,126],"predicate":"section_title","subject":"e563","type":"edge","value":"A separate tip"}
+{"aliases":["2.564"],"id":"e564","kind":"event","lines":[134,134],"name":"§2.564","type":"node"}
+{"id":"seq_564","layer":"story","lines":[134,138],"object":"e563","predicate":"follows","subject":"e564","type":"edge"}
+{"id":"title_564","layer":"narrator","lines":[134,134],"predicate":"section_title","subject":"e564","type":"edge","value":"Two visits would not cancel"}
+{"aliases":["2.565"],"id":"e565","kind":"event","lines":[142,142],"name":"§2.565","type":"node"}
+{"id":"seq_565","layer":"story","lines":[142,146],"object":"e564","predicate":"follows","subject":"e565","type":"edge"}
+{"id":"title_565","layer":"narrator","lines":[142,142],"predicate":"section_title","subject":"e565","type":"edge","value":"The lesson in whispering"}
+{"aliases":["2.566"],"id":"e566","kind":"event","lines":[150,150],"name":"§2.566","type":"node"}
+{"id":"seq_566","layer":"story","lines":[150,154],"object":"e565","predicate":"follows","subject":"e566","type":"edge"}
+{"id":"title_566","layer":"narrator","lines":[150,150],"predicate":"section_title","subject":"e566","type":"edge","value":"Which part needed practice?"}
+{"aliases":["2.567"],"id":"e567","kind":"event","lines":[158,158],"name":"§2.567","type":"node"}
+{"id":"seq_567","layer":"story","lines":[158,166],"object":"e566","predicate":"follows","subject":"e567","type":"edge"}
+{"id":"title_567","layer":"narrator","lines":[158,158],"predicate":"section_title","subject":"e567","type":"edge","value":"The invented name and the bedtime distinction"}
+{"aliases":["2.568"],"id":"e568","kind":"event","lines":[170,170],"name":"§2.568","type":"node"}
+{"id":"seq_568","layer":"story","lines":[170,174],"object":"e567","predicate":"follows","subject":"e568","type":"edge"}
+{"id":"title_568","layer":"narrator","lines":[170,170],"predicate":"section_title","subject":"e568","type":"edge","value":"When did the pretense end?"}
+{"aliases":["2.569"],"id":"e569","kind":"event","lines":[178,178],"name":"§2.569","type":"node"}
+{"id":"seq_569","layer":"story","lines":[178,184],"object":"e568","predicate":"follows","subject":"e569","type":"edge"}
+{"id":"title_569","layer":"narrator","lines":[178,178],"predicate":"section_title","subject":"e569","type":"edge","value":"“At first”"}
+{"aliases":["2.570"],"id":"e570","kind":"event","lines":[188,188],"name":"§2.570","type":"node"}
+{"id":"seq_570","layer":"story","lines":[188,194],"object":"e569","predicate":"follows","subject":"e570","type":"edge"}
+{"id":"title_570","layer":"narrator","lines":[188,188],"predicate":"section_title","subject":"e570","type":"edge","value":"Why it mattered who asked first"}
+{"aliases":["2.571"],"id":"e571","kind":"event","lines":[198,198],"name":"§2.571","type":"node"}
+{"id":"seq_571","layer":"story","lines":[198,202],"object":"e570","predicate":"follows","subject":"e571","type":"edge"}
+{"id":"title_571","layer":"narrator","lines":[198,198],"predicate":"section_title","subject":"e571","type":"edge","value":"An ordinary night at home"}
+{"aliases":["2.572"],"id":"e572","kind":"event","lines":[206,206],"name":"§2.572","type":"node"}
+{"id":"seq_572","layer":"story","lines":[206,210],"object":"e571","predicate":"follows","subject":"e572","type":"edge"}
+{"id":"title_572","layer":"narrator","lines":[206,206],"predicate":"section_title","subject":"e572","type":"edge","value":"Calling without a story to tell"}
+{"aliases":["2.573"],"id":"e573","kind":"event","lines":[214,214],"name":"§2.573","type":"node"}
+{"id":"seq_573","layer":"story","lines":[214,218],"object":"e572","predicate":"follows","subject":"e573","type":"edge"}
+{"id":"title_573","layer":"narrator","lines":[214,214],"predicate":"section_title","subject":"e573","type":"edge","value":"The next night and calls in both directions"}
+{"aliases":["2.574"],"id":"e574","kind":"event","lines":[222,222],"name":"§2.574","type":"node"}
+{"id":"seq_574","layer":"story","lines":[222,226],"object":"e573","predicate":"follows","subject":"e574","type":"edge"}
+{"id":"title_574","layer":"narrator","lines":[222,222],"predicate":"section_title","subject":"e574","type":"edge","value":"A rehearsal, with the full name"}
+{"aliases":["2.575"],"id":"e575","kind":"event","lines":[230,230],"name":"§2.575","type":"node"}
+{"id":"seq_575","layer":"story","lines":[230,236],"object":"e574","predicate":"follows","subject":"e575","type":"edge"}
+{"id":"title_575","layer":"narrator","lines":[230,230],"predicate":"section_title","subject":"e575","type":"edge","value":"Sleep"}
+{"aliases":["2.576"],"id":"e576","kind":"event","lines":[240,240],"name":"§2.576","type":"node"}
+{"id":"seq_576","layer":"story","lines":[240,244],"object":"e575","predicate":"follows","subject":"e576","type":"edge"}
+{"id":"title_576","layer":"narrator","lines":[240,240],"predicate":"section_title","subject":"e576","type":"edge","value":"Good night and good morning"}
+{"aliases":["2.577"],"id":"e577","kind":"event","lines":[248,248],"name":"§2.577","type":"node"}
+{"id":"seq_577","layer":"story","lines":[248,252],"object":"e576","predicate":"follows","subject":"e577","type":"edge"}
+{"id":"title_577","layer":"narrator","lines":[248,248],"predicate":"section_title","subject":"e577","type":"edge","value":"The blanket’s advantage"}
+{"aliases":["2.578"],"id":"e578","kind":"event","lines":[256,256],"name":"§2.578","type":"node"}
+{"id":"seq_578","layer":"story","lines":[256,260],"object":"e577","predicate":"follows","subject":"e578","type":"edge"}
+{"id":"title_578","layer":"narrator","lines":[256,256],"predicate":"section_title","subject":"e578","type":"edge","value":"The proposed substitution"}
+{"aliases":["2.579"],"id":"e579","kind":"event","lines":[264,264],"name":"§2.579","type":"node"}
+{"id":"seq_579","layer":"story","lines":[264,270],"object":"e578","predicate":"follows","subject":"e579","type":"edge"}
+{"id":"title_579","layer":"narrator","lines":[264,264],"predicate":"section_title","subject":"e579","type":"edge","value":"06:20 and a knock at the other door"}
+{"aliases":["2.580"],"id":"e580","kind":"event","lines":[274,274],"name":"§2.580","type":"node"}
+{"id":"seq_580","layer":"story","lines":[274,280],"object":"e579","predicate":"follows","subject":"e580","type":"edge"}
+{"id":"title_580","layer":"narrator","lines":[274,274],"predicate":"section_title","subject":"e580","type":"edge","value":"The first thing Genya could practice"}
+{"id":"index_580_genya","layer":"narrator","lines":[274,274],"object":"ds:genya","predicate":"title_mentions","subject":"e580","type":"edge"}
+{"aliases":["2.581"],"id":"e581","kind":"event","lines":[284,284],"name":"§2.581","type":"node"}
+{"id":"seq_581","layer":"story","lines":[284,296],"object":"e580","predicate":"follows","subject":"e581","type":"edge"}
+{"id":"title_581","layer":"narrator","lines":[284,284],"predicate":"section_title","subject":"e581","type":"edge","value":"Strong opponents and the space beyond the arm"}
+{"aliases":["2.582"],"id":"e582","kind":"event","lines":[300,300],"name":"§2.582","type":"node"}
+{"id":"seq_582","layer":"story","lines":[300,310],"object":"e581","predicate":"follows","subject":"e582","type":"edge"}
+{"id":"title_582","layer":"narrator","lines":[300,300],"predicate":"section_title","subject":"e582","type":"edge","value":"Coating first, breakfast and the request"}
+{"lines":[3,3],"reason":"changed","target":"s28_037","type":"end"}
+{"id":"s29_054","layer":"narrator","lines":[3,3],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
+{"lines":[3,3],"reason":"changed","target":"s28_038","type":"end"}
+{"id":"s29_055","layer":"narrator","lines":[3,3],"predicate":"setting","subject":"scene","type":"edge","value":"Paused in Interactive Mode · Egghead Day 75 · Breakfast aboard the Ubuyashiki two-master · Arie’s turn"}
+{"lines":[5,9],"reason":"changed","target":"s28_039","type":"end"}
+{"extract":true,"id":"s29_056","layer":"narrator","lines":[5,9],"predicate":"handoff","subject":"scene","type":"edge"}
+{"lines":[3,9],"reason":"changed","target":"s28_040","type":"end"}
+{"id":"s29_057","layer":"narrator","lines":[3,9],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
+{"lines":[300,310],"reason":"changed","target":"s28_041","type":"end"}
+{"id":"s29_058","layer":"narrator","lines":[300,310],"object":"e582","predicate":"last_event","subject":"scene","type":"edge"}
+{"lines":[3,9],"reason":"changed","target":"s28_042","type":"end"}
+{"id":"s29_059","layer":"story","lines":[3,9],"object":"ship","predicate":"at","subject":"arie","type":"edge"}
+{"id":"s29_060","layer":"narrator","lines":[15,15],"predicate":"clock","subject":"scene","type":"edge","value":"Day 75. Awake at 06:20. Gathered about 06:40 for breakfast. Exact minute of request unknown."}
+{"id":"s29_061","layer":"narrator","lines":[16,16],"predicate":"offstage","subject":"scene","type":"edge","value":"Garp, Koby and Helmeppo have no established morning locations."}
+{"id":"s29_062","layer":"story","lines":[18,18],"predicate":"intended_call","subject":"ds:muichiro","type":"edge","value":"Tonight to say good night to Arie. No long-distance call or fixed schedule yet."}
+{"id":"s29_063","layer":"story","lines":[182,194],"predicate":"family_conversation","subject":"ds:muichiro","type":"edge","value":"The brother names became real for them. No exact starting point established."}
+{"id":"s29_064","layer":"story","lines":[274,304],"object":"ds:genya","predicate":"explained_armament_to","subject":"arie","type":"edge"}
+{"basis":"Heard Arie’s verbal instruction before breakfast.","holder":"ds:genya","id":"s29_065","layer":"pov","lines":[274,304],"predicate":"training_priority","stance":"knows","subject":"op:armament","type":"edge","value":"Learn the coating first. Extending power beyond the body is more advanced."}
+{"basis":"Heard Arie’s verbal instruction before breakfast.","holder":"ds:muichiro","id":"s29_066","layer":"pov","lines":[274,304],"predicate":"training_priority","stance":"knows","subject":"op:armament","type":"edge","value":"Learn the coating first. Extending power beyond the body is more advanced."}
+{"id":"s29_067","layer":"story","lines":[308,308],"object":"ds:sanemi","predicate":"began_relaying_lesson_to","subject":"ds:genya","type":"edge"}
+{"id":"s29_068","layer":"narrator","lines":[19,19],"predicate":"demonstration_boundary","subject":"ds:genya","type":"edge","value":"Verbal advice only. No awakening established."}
+{"id":"s29_069","layer":"story","lines":[5,9],"object":"parcels","predicate":"asked_arie_to_carry","subject":"ds:zenitsu","type":"edge"}
+{"id":"s29_070","layer":"story","lines":[5,5],"object":"op:koby","predicate":"intended_for","subject":"parcels","type":"edge"}
+{"id":"s29_071","layer":"story","lines":[5,5],"object":"op:helmeppo","predicate":"intended_for","subject":"parcels","type":"edge"}
+{"id":"s29_072","layer":"story","lines":[5,5],"object":"parcels","predicate":"helped_wrap","subject":"ds:kanao","type":"edge"}
+{"lines":[5,9],"reason":"changed","target":"s28_050","type":"end"}
+{"id":"s29_073","layer":"story","lines":[5,9],"predicate":"status","subject":"parcels","type":"edge","value":"Beside Arie’s plate at breakfast. No response or delivery yet."}
+{"id":"s29_074","layer":"narrator","lines":[20,20],"predicate":"scope","subject":"parcels","type":"edge","value":"Food only. Separate from two patient searches and the proposed number handoff."}
+{"basis":"In the cabin Arie explained his broad use of sibling terms and said he rarely refused requests.","holder":"ds:muichiro","id":"late_promise","layer":"pov","lines":[182,192],"path":"Projects/DMS - Arie/Saves/dms_arie_save_point_29.md","predicate":"earlier_promise","stance":"thought","subject":"arie","type":"edge","value":"Muichiro wondered whether Arie would have agreed to return for anyone else who asked."}
+{"basis":"He asked whether Arie would call and heard that Arie would need to hear his voice.","holder":"ds:muichiro","id":"late_calling","layer":"pov","lines":[218,226],"path":"Projects/DMS - Arie/Saves/dms_arie_save_point_29.md","predicate":"anticipating_separation","stance":"believes","subject":"arie","type":"edge","value":"Muichiro took Arie's reply as a sign that Arie would miss him too."}
+{"basis":"She was unsure how often he would find it in Marine life.","holder":"ds:mitsuri","id":"late_food","layer":"pov","lines":[306,306],"path":"Projects/DMS - Arie/Saves/dms_arie_save_point_29.md","predicate":"breakfast","stance":"thought","subject":"arie","type":"edge","value":"Mitsuri wanted Arie to have familiar Japanese food while he could."}
+{"basis":"Nezuko accompanied Zenitsu and spoke up to credit Kanao for helping wrap them.","holder":"ds:nezuko","id":"late_parcels","layer":"pov","lines":[310,310],"path":"Projects/DMS - Arie/Saves/dms_arie_save_point_29.md","predicate":"gift_request","stance":"knows","subject":"ds:zenitsu","type":"edge","value":"Zenitsu asked Arie to take two rice-ball parcels aboard as thanks to the Marines. The request was still unanswered at breakfast."}
+{"basis":"Obanai had woken him to locate the charcoal.","holder":"ds:giyu","id":"late_charcoal","layer":"pov","lines":[475,475],"path":"Projects/DMS - Arie/Saves/dms_arie_save_point_29.md","predicate":"breakfast_help","stance":"knows","subject":"ds:obanai","type":"edge","value":"Giyu knew Obanai had helped with breakfast despite Obanai playing down his role."}
+{"lines":[323,323],"reason":"changed","target":"s27_065","type":"end"}
+{"id":"s29_075","layer":"story","lines":[323,323],"predicate":"condition_record","subject":"arie","type":"edge","value":"Back, solar plexus, shin and one shoulder affected in the spar. Active after resting. Recovery unconfirmed."}
+{"lines":[412,412],"reason":"changed","target":"s27_066","type":"end"}
+{"id":"s29_076","layer":"story","lines":[412,412],"predicate":"condition_record","subject":"op:garp","type":"edge","value":"Recent bruising, guarding right ribs when laughing. No new treatment established."}
+{"id":"s29_077","layer":"narrator","lines":[362,362],"predicate":"service_boundary","subject":"proposal","type":"edge","value":"No appointment, ship assignment or leave confirmed. Each companion decides separately."}

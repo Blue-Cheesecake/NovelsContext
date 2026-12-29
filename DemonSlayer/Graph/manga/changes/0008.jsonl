@@ -1,0 +1,88 @@
+{"type":"save","v":1,"project":"DemonSlayer","run":"manga","save":8,"path":"DemonSlayer/Canon/story/manga_100_139.md","lines":[58,58]}
+{"type":"node","id":"tsutako","kind":"character","name":"Tsutako Tomioka","aliases":["P120","冨岡蔦子","Tsutako"],"path":"DemonSlayer/Canon/characters/roster_households.md","lines":[56,56]}
+{"type":"node","id":"sayo","kind":"character","name":"Sayo","aliases":["P144","沙代"],"path":"DemonSlayer/Canon/characters/roster_households.md","lines":[80,80]}
+{"type":"node","id":"temple_attacker","kind":"character","name":"Demon at Gyomei’s temple","aliases":["P246"],"path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[70,70]}
+{"type":"node","id":"kagaya_crow","kind":"character","name":"Kagaya’s messenger","aliases":["P314","鎹鴉"],"path":"DemonSlayer/Canon/characters/roster_animals.md","lines":[27,27]}
+{"type":"node","id":"c128","kind":"chapter","name":"Chapter 128","aliases":["C128"],"lines":[51,51]}
+{"type":"node","id":"c129","kind":"chapter","name":"Chapter 129","aliases":["C129"],"lines":[52,52]}
+{"type":"node","id":"c130","kind":"chapter","name":"Chapter 130","aliases":["C130"],"lines":[53,53]}
+{"type":"node","id":"c131","kind":"chapter","name":"Chapter 131","aliases":["C131"],"lines":[54,54]}
+{"type":"node","id":"c132","kind":"chapter","name":"Chapter 132","aliases":["C132"],"lines":[55,55]}
+{"type":"node","id":"c133","kind":"chapter","name":"Chapter 133","aliases":["C133"],"lines":[56,56]}
+{"type":"node","id":"c134","kind":"chapter","name":"Chapter 134","aliases":["C134"],"lines":[57,57]}
+{"type":"node","id":"c135","kind":"chapter","name":"Chapter 135","aliases":["C135"],"lines":[58,58]}
+{"type":"node","id":"hashira_training","kind":"event","name":"Hashira Training","path":"DemonSlayer/Canon/history/last.md","lines":[133,139]}
+{"type":"node","id":"repetitive_action","kind":"discipline","name":"Repetitive Action","path":"DemonSlayer/Canon/laws/breathing.md","lines":[15,15]}
+{"type":"node","id":"serpent_breathing","kind":"discipline","name":"Serpent Breathing","path":"DemonSlayer/Canon/laws/breathing.md","lines":[31,31]}
+{"type":"node","id":"stone_breathing","kind":"discipline","name":"Stone Breathing","path":"DemonSlayer/Canon/laws/breathing.md","lines":[36,36]}
+{"type":"edge","id":"c128_summary","subject":"c128","predicate":"summary","value":"The village shifts operations. The survivors recover at differing rates. Amane leads the Hashira discussion of marks.","layer":"canon","lines":[51,51]}
+{"type":"edge","id":"c128_mentions_amane","subject":"c128","predicate":"mentions","object":"amane","layer":"canon","lines":[51,51]}
+{"type":"edge","id":"c129_summary","subject":"c129","predicate":"summary","value":"Muichiro reports his remembered physiological conditions. Amane flags a cost. The Corps considers how to prepare others.","layer":"canon","lines":[52,52]}
+{"type":"edge","id":"c129_mentions_muichiro","subject":"c129","predicate":"mentions","object":"muichiro","layer":"canon","lines":[52,52]}
+{"type":"edge","id":"c129_mentions_amane","subject":"c129","predicate":"mentions","object":"amane","layer":"canon","lines":[52,52]}
+{"type":"edge","id":"c130_summary","subject":"c130","predicate":"summary","value":"Demon sightings decline and group training begins. At Kagaya's request Tanjiro keeps visiting Giyu, who discloses his debt to Sabito.","layer":"canon","lines":[53,53]}
+{"type":"edge","id":"c130_mentions_tanjiro","subject":"c130","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[53,53]}
+{"type":"edge","id":"c130_mentions_sabito","subject":"c130","predicate":"mentions","object":"sabito","layer":"canon","lines":[53,53]}
+{"type":"edge","id":"c130_mentions_kagaya","subject":"c130","predicate":"mentions","object":"kagaya","layer":"canon","lines":[53,53]}
+{"type":"edge","id":"c130_mentions_giyu","subject":"c130","predicate":"mentions","object":"giyu","layer":"canon","lines":[53,53]}
+{"type":"edge","id":"c131_summary","subject":"c131","predicate":"summary","value":"Tanjiro's question revives Sabito's advice for Giyu. Shinobu starts a private conversation with Kanao. A crow invites Tamayo to collaborate.","layer":"canon","lines":[54,54]}
+{"type":"edge","id":"c131_mentions_tanjiro","subject":"c131","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[54,54]}
+{"type":"edge","id":"c131_mentions_shinobu","subject":"c131","predicate":"mentions","object":"shinobu","layer":"canon","lines":[54,54]}
+{"type":"edge","id":"c131_mentions_sabito","subject":"c131","predicate":"mentions","object":"sabito","layer":"canon","lines":[54,54]}
+{"type":"edge","id":"c131_mentions_tamayo","subject":"c131","predicate":"mentions","object":"tamayo","layer":"canon","lines":[54,54]}
+{"type":"edge","id":"c131_mentions_kanao","subject":"c131","predicate":"mentions","object":"kanao","layer":"canon","lines":[54,54]}
+{"type":"edge","id":"c131_mentions_giyu","subject":"c131","predicate":"mentions","object":"giyu","layer":"canon","lines":[54,54]}
+{"type":"edge","id":"c132_summary","subject":"c132","predicate":"summary","value":"Cleared to train, Tanjiro progresses through stations including retired Tengen's and Muichiro's.","layer":"canon","lines":[55,55]}
+{"type":"edge","id":"c132_mentions_muichiro","subject":"c132","predicate":"mentions","object":"muichiro","layer":"canon","lines":[55,55]}
+{"type":"edge","id":"c132_mentions_tanjiro","subject":"c132","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[55,55]}
+{"type":"edge","id":"c132_mentions_tengen","subject":"c132","predicate":"mentions","object":"tengen","layer":"canon","lines":[55,55]}
+{"type":"edge","id":"c133_summary","subject":"c133","predicate":"summary","value":"After Mitsuri and Obanai's instruction, Tanjiro intervenes when Genya tells Sanemi about eating demons. A confrontation cuts short his training there.","layer":"canon","lines":[56,56]}
+{"type":"edge","id":"c133_mentions_tanjiro","subject":"c133","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[56,56]}
+{"type":"edge","id":"c133_mentions_mitsuri","subject":"c133","predicate":"mentions","object":"mitsuri","layer":"canon","lines":[56,56]}
+{"type":"edge","id":"c133_mentions_obanai","subject":"c133","predicate":"mentions","object":"obanai","layer":"canon","lines":[56,56]}
+{"type":"edge","id":"c133_mentions_sanemi","subject":"c133","predicate":"mentions","object":"sanemi","layer":"canon","lines":[56,56]}
+{"type":"edge","id":"c133_mentions_genya","subject":"c133","predicate":"mentions","object":"genya","layer":"canon","lines":[56,56]}
+{"type":"edge","id":"c134_summary","subject":"c134","predicate":"summary","value":"At Gyomei's station, training strains the whole group. Genya supplies a lead about repetitive action. Elsewhere Nakime is tracking hunters.","layer":"canon","lines":[57,57]}
+{"type":"edge","id":"c134_mentions_gyomei","subject":"c134","predicate":"mentions","object":"gyomei","layer":"canon","lines":[57,57]}
+{"type":"edge","id":"c134_mentions_nakime","subject":"c134","predicate":"mentions","object":"nakime","layer":"canon","lines":[57,57]}
+{"type":"edge","id":"c134_mentions_genya","subject":"c134","predicate":"mentions","object":"genya","layer":"canon","lines":[57,57]}
+{"type":"edge","id":"c135_summary","subject":"c135","predicate":"summary","value":"Tanjiro moves the boulder. Gyomei acknowledges him and recounts the children at the temple and the accusation that followed.","layer":"canon","lines":[58,58]}
+{"type":"edge","id":"c135_mentions_tanjiro","subject":"c135","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[58,58]}
+{"type":"edge","id":"c135_mentions_gyomei","subject":"c135","predicate":"mentions","object":"gyomei","layer":"canon","lines":[58,58]}
+{"type":"edge","id":"amane_chaired","subject":"amane","predicate":"chaired","value":"The discussion of marks after the village raid.","layer":"canon","lines":[51,51]}
+{"type":"edge","id":"swordsmith_village_relocation","subject":"swordsmith_village","predicate":"relocation","value":"The smiths relocate after the raid.","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[115,115]}
+{"type":"edge","id":"tanjiro_recovery_after_raid","subject":"tanjiro","predicate":"recovery_after_raid","value":"Roughly a week unconscious followed by additional recovery.","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[115,115]}
+{"type":"edge","id":"mark_account","subject":"mark","predicate":"account","value":"Amane describes a historical cluster of marks. No precise trigger radius is established.","layer":"canon","path":"DemonSlayer/Canon/laws/states.md","lines":[20,20]}
+{"type":"edge","id":"muichiro_reported","subject":"muichiro","predicate":"reported","value":"He recalls a heart rate over 200 beats per minute and estimates a temperature of at least 39 °C when marked.","layer":"canon","path":"DemonSlayer/Canon/laws/states.md","lines":[22,22]}
+{"type":"edge","id":"kagaya_crow_invited_tamayo","subject":"kagaya_crow","predicate":"invited","object":"tamayo","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[125,125]}
+{"type":"edge","id":"kagaya_crow_messenger_for_kagaya","subject":"kagaya_crow","predicate":"messenger_for","object":"kagaya","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[125,125]}
+{"type":"edge","id":"giyu_acknowledged_debt_to_sabito","subject":"giyu","predicate":"acknowledged_debt_to","object":"sabito","layer":"canon","lines":[53,53]}
+{"type":"edge","id":"tanjiro_visited_giyu","subject":"tanjiro","predicate":"visited","object":"giyu","layer":"canon","lines":[53,53]}
+{"type":"edge","id":"shinobu_privately_addressed_kanao","subject":"shinobu","predicate":"privately_addressed","object":"kanao","layer":"canon","lines":[54,54]}
+{"type":"edge","id":"giyu_trained_by_urokodaki","subject":"giyu","predicate":"trained_by","object":"urokodaki","layer":"canon","path":"DemonSlayer/Canon/laws/breathing.md","lines":[29,29]}
+{"type":"edge","id":"genya_disclosed_demon_consumption_to_sanemi","subject":"genya","predicate":"disclosed_demon_consumption_to","object":"sanemi","layer":"canon","lines":[56,56]}
+{"type":"edge","id":"nakime_tracked_corps","subject":"nakime","predicate":"tracked","object":"corps","layer":"canon","lines":[57,57]}
+{"type":"edge","id":"hashira_training_participant_tanjiro","subject":"hashira_training","predicate":"participant","object":"tanjiro","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[135,135]}
+{"type":"edge","id":"genya_explained_repetitive_action","subject":"genya","predicate":"explained","object":"repetitive_action","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[145,145]}
+{"type":"edge","id":"gyomei_acknowledged_tanjiro","subject":"gyomei","predicate":"acknowledged","object":"tanjiro","layer":"canon","lines":[58,58]}
+{"type":"edge","id":"genya_mentored_by_gyomei","subject":"genya","predicate":"mentored_by","object":"gyomei","layer":"canon","path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[32,32]}
+{"type":"edge","id":"hashira_training_station_instructor_tengen","subject":"hashira_training","predicate":"station_instructor","object":"tengen","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[133,135]}
+{"type":"edge","id":"tengen_training_focus","subject":"tengen","predicate":"training_focus","value":"Fitness and repetition","layer":"canon","path":"DemonSlayer/Canon/locations/changing.md","lines":[22,22]}
+{"type":"edge","id":"hashira_training_station_instructor_muichiro","subject":"hashira_training","predicate":"station_instructor","object":"muichiro","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[133,135]}
+{"type":"edge","id":"muichiro_training_focus","subject":"muichiro","predicate":"training_focus","value":"Movement","layer":"canon","path":"DemonSlayer/Canon/locations/changing.md","lines":[23,23]}
+{"type":"edge","id":"hashira_training_station_instructor_mitsuri","subject":"hashira_training","predicate":"station_instructor","object":"mitsuri","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[133,135]}
+{"type":"edge","id":"mitsuri_training_focus","subject":"mitsuri","predicate":"training_focus","value":"Flexibility","layer":"canon","path":"DemonSlayer/Canon/locations/changing.md","lines":[24,24]}
+{"type":"edge","id":"hashira_training_station_instructor_obanai","subject":"hashira_training","predicate":"station_instructor","object":"obanai","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[133,135]}
+{"type":"edge","id":"obanai_training_focus","subject":"obanai","predicate":"training_focus","value":"Precision","layer":"canon","path":"DemonSlayer/Canon/locations/changing.md","lines":[25,25]}
+{"type":"edge","id":"hashira_training_station_instructor_sanemi","subject":"hashira_training","predicate":"station_instructor","object":"sanemi","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[133,135]}
+{"type":"edge","id":"sanemi_training_focus","subject":"sanemi","predicate":"training_focus","value":"Endurance","layer":"canon","path":"DemonSlayer/Canon/locations/changing.md","lines":[26,26]}
+{"type":"edge","id":"hashira_training_station_instructor_gyomei","subject":"hashira_training","predicate":"station_instructor","object":"gyomei","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[133,135]}
+{"type":"edge","id":"gyomei_training_focus","subject":"gyomei","predicate":"training_focus","value":"Water, cold, work and stone","layer":"canon","path":"DemonSlayer/Canon/locations/changing.md","lines":[27,27]}
+{"type":"edge","id":"serpent_breathing_derived_from_water_breathing","subject":"serpent_breathing","predicate":"derived_from","object":"water_breathing","layer":"canon","path":"DemonSlayer/Canon/laws/breathing.md","lines":[31,31]}
+{"type":"edge","id":"obanai_practices_serpent_breathing","subject":"obanai","predicate":"practices","object":"serpent_breathing","layer":"canon","path":"DemonSlayer/Canon/laws/breathing.md","lines":[31,31]}
+{"type":"edge","id":"gyomei_practices_stone_breathing","subject":"gyomei","predicate":"practices","object":"stone_breathing","layer":"canon","path":"DemonSlayer/Canon/laws/breathing.md","lines":[36,36]}
+{"type":"edge","id":"tsutako_protected_giyu","subject":"tsutako","predicate":"protected","object":"giyu","layer":"canon","path":"DemonSlayer/Canon/characters/roster_households.md","lines":[56,56]}
+{"type":"edge","id":"tsutako_older_sibling_of_giyu","subject":"tsutako","predicate":"older_sibling_of","object":"giyu","layer":"canon","path":"DemonSlayer/Canon/characters/roster_households.md","lines":[56,56]}
+{"type":"edge","id":"gyomei_protected_sayo","subject":"gyomei","predicate":"protected","object":"sayo","layer":"canon","path":"DemonSlayer/Canon/characters/roster_households.md","lines":[80,80]}
+{"type":"edge","id":"temple_attacker_attacked","subject":"temple_attacker","predicate":"attacked","value":"Children in Gyomei’s care.","layer":"canon","path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[70,70]}
+{"type":"edge","id":"c135_features_temple_attacker","subject":"c135","predicate":"features","object":"temple_attacker","layer":"canon","path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[70,70]}

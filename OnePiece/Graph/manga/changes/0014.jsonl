@@ -1,0 +1,271 @@
+{"type":"save","v":1,"project":"OnePiece","run":"manga","save":14,"path":"OnePiece/Canon/op_base_timeline.md","lines":[1883,1897]}
+{"type":"node","kind":"item","id":"ancient_weapons","name":"Ancient Weapons","lines":[446,446],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"character","id":"atlas","name":"Atlas","lines":[526,526],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"node","kind":"character","id":"bepo","name":"Bepo","lines":[1899,1903]}
+{"type":"node","kind":"people","id":"buccaneers","name":"Buccaneers","lines":[192,192],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"character","id":"clover","name":"Clover","lines":[545,549]}
+{"type":"node","kind":"group","id":"cross_guild","name":"Cross Guild","lines":[1799,1803]}
+{"type":"node","kind":"event","id":"e102","name":"Ohara’s books and the Revolutionary Army","lines":[645,649]}
+{"type":"node","kind":"event","id":"e119","name":"Ginny is abducted","lines":[747,751]}
+{"type":"node","kind":"event","id":"e13","name":"Joy Boy’s allies Emet and Zunesha","lines":[101,105]}
+{"type":"node","kind":"event","id":"e132","name":"Kuma adopts Bonney","lines":[825,829]}
+{"type":"node","kind":"event","id":"e153","name":"Bonney develops Sapphire Scales","lines":[955,959]}
+{"type":"node","kind":"event","id":"e166","name":"Kuma bargains for Bonney’s treatment","lines":[1033,1037]}
+{"type":"node","kind":"event","id":"e169","name":"Bonney’s treatment and Kuma’s new role","lines":[1051,1055]}
+{"type":"node","kind":"event","id":"e17","name":"The bridge projects begin","lines":[125,129]}
+{"type":"node","kind":"event","id":"e173","name":"Bonney escapes Sorbet","lines":[1079,1083]}
+{"type":"node","kind":"event","id":"e217","name":"Dorry and Brogy return to Elbaph","lines":[1349,1353]}
+{"type":"node","kind":"event","id":"e224","name":"Kuma gives the Straw Hats a chance to grow","lines":[1391,1395]}
+{"type":"node","kind":"event","id":"e236","name":"Kuma gives up his free will","lines":[1463,1467]}
+{"type":"node","kind":"event","id":"e252","name":"York secretly contacts the Five Elders","lines":[1563,1567]}
+{"type":"node","kind":"event","id":"e26","name":"Emet attacks Mary Geoise","lines":[179,183]}
+{"type":"node","kind":"event","id":"e282","name":"The Revolutionaries strike and Cobra is killed","lines":[1751,1755]}
+{"type":"node","kind":"event","id":"e283","name":"Vivi escapes and the Warlords lose their status","lines":[1757,1761]}
+{"type":"node","kind":"event","id":"e285","name":"Germa rescues the Vinsmokes","lines":[1769,1773]}
+{"type":"node","kind":"event","id":"e290","name":"The Marines hunt the former Warlords","lines":[1799,1803]}
+{"type":"node","kind":"event","id":"e295","name":"Shanks confronts the Barto Club","lines":[1829,1833]}
+{"type":"node","kind":"event","id":"e299","name":"Vegapunk prepares his last message","lines":[1853,1857]}
+{"type":"node","kind":"event","id":"e301","name":"Yamato stays and Marco leaves","lines":[1865,1869]}
+{"type":"node","kind":"event","id":"e304","name":"Lulusia is erased","lines":[1887,1891]}
+{"type":"node","kind":"event","id":"e305","name":"Bonney and the island of the future","lines":[1893,1897]}
+{"type":"node","kind":"event","id":"e306","name":"Blackbeard defeats Law at Winner Island","lines":[1899,1903]}
+{"type":"node","kind":"event","id":"e307","name":"Shanks defeats Kid at Elbaph","lines":[1905,1909]}
+{"type":"node","kind":"event","id":"e308","name":"Lucci, Stussy and the Seraphim","lines":[1911,1915]}
+{"type":"node","kind":"event","id":"e309","name":"Garp rescues Koby on Hachinosu","lines":[1917,1921]}
+{"type":"node","kind":"event","id":"e310","name":"Sabo returns and recounts the Levely","lines":[1923,1927]}
+{"type":"node","kind":"event","id":"e311","name":"Saturn and Kizaru besiege Egghead","lines":[1929,1933]}
+{"type":"node","kind":"event","id":"e312","name":"Kuma saves Bonney","lines":[1935,1939]}
+{"type":"node","kind":"event","id":"e313","name":"Vegapunk broadcasts the forbidden history","lines":[1941,1945]}
+{"type":"node","kind":"event","id":"e314","name":"Bonney and Emet enable the escape","lines":[1947,1951]}
+{"type":"node","kind":"event","id":"e315","name":"The survivors sail for Elbaph","lines":[1953,1957]}
+{"type":"node","kind":"event","id":"e52","name":"Kuma is born and enslaved","lines":[339,343]}
+{"type":"node","kind":"event","id":"e65","name":"The original MADS research group","lines":[417,421]}
+{"type":"node","kind":"event","id":"e69","name":"Garp trains Kuzan","lines":[443,447]}
+{"type":"node","kind":"event","id":"e76","name":"Kuma becomes a priest","lines":[485,489]}
+{"type":"node","kind":"event","id":"e86","name":"Clover asks Vegapunk for help","lines":[545,549]}
+{"type":"node","kind":"event","id":"e90","name":"Ginny proposes","lines":[569,573]}
+{"type":"node","kind":"event","id":"e96","name":"After Roger’s execution","lines":[609,613]}
+{"type":"node","kind":"character","id":"edison","name":"Edison","lines":[526,526],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"node","kind":"character","id":"emet","name":"Emet","lines":[101,105]}
+{"type":"node","kind":"character","id":"garling","name":"Garling","lines":[1953,1957]}
+{"type":"node","kind":"group","id":"germa","name":"Germa","lines":[1769,1773]}
+{"type":"node","kind":"character","id":"ginny","name":"Ginny","lines":[569,573]}
+{"type":"node","kind":"character","id":"grus","name":"Prince Grus","lines":[1921,1921]}
+{"type":"node","kind":"character","id":"lilith","name":"Lilith","lines":[526,526],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"node","kind":"place","id":"lulusia","name":"Lulusia","lines":[1887,1891]}
+{"type":"node","kind":"group","id":"mads","name":"MADS","lines":[417,421]}
+{"type":"node","kind":"item","id":"mother_flame","name":"Mother Flame","lines":[1857,1857]}
+{"type":"node","kind":"character","id":"ochoku","name":"Ochoku","aliases":["Wang Zhi"],"lines":[393,393],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"node","kind":"character","id":"pizarro","name":"Pizarro","lines":[1921,1921]}
+{"type":"node","kind":"character","id":"pythagoras","name":"Pythagoras","lines":[1857,1857]}
+{"type":"node","kind":"character","id":"saturn","name":"Saturn","lines":[1929,1933]}
+{"type":"node","kind":"group","id":"seraphim","name":"Seraphim","lines":[1915,1915]}
+{"type":"node","kind":"character","id":"shaka","name":"Shaka","lines":[1857,1857]}
+{"type":"node","kind":"place","id":"sorbet","name":"Sorbet Kingdom","lines":[339,343]}
+{"type":"node","kind":"place","id":"sphinx","name":"Sphinx","lines":[394,394],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"node","kind":"character","id":"stussy","name":"Stussy","lines":[1911,1915]}
+{"type":"node","kind":"item","id":"uranus","name":"Uranus","lines":[446,446],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"character","id":"van_augur","name":"Van Augur","lines":[1773,1773]}
+{"type":"node","kind":"concept","id":"void_century","name":"Void Century","lines":[443,443],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"character","id":"york","name":"York","lines":[1567,1567]}
+{"type":"edge","layer":"canon","subject":"haki","predicate":"limitation","id":"haki.limitation.14_248","value":"Specific cases establish resistance to some imposed effects, not blanket immunity.","lines":[248,248],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"joy_boy","predicate":"stored","id":"joy_boy.stored.haki","object":"haki","lines":[275,275],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"sentomaru","predicate":"shared_meals_with","id":"sentomaru.shared_meals_with.borsalino","object":"borsalino","lines":[510,510],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"vegapunk","predicate":"shared_meals_with","id":"vegapunk.shared_meals_with.kuma","object":"kuma","lines":[510,510],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"egghead","predicate":"held","id":"egghead.held.14_515","value":"A copy of Kuma’s memories and a birthday gift for Bonney.","lines":[515,515],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"bonney","predicate":"command_priority","id":"bonney.command_priority.14_516","value":"Above all other orders for Pacifistas bearing Kuma’s likeness.","lines":[516,516],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"sentomaru","predicate":"mobilized","id":"sentomaru.mobilized.14_528","value":"Fifty Mark III Pacifistas with defensive bubble shields.","lines":[528,528],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"e13","predicate":"recorded_in","id":"e13.recorded_in.14_103","value":"Ch. 821, 1040, 1122","lines":[103,103]}
+{"type":"edge","layer":"canon","subject":"e13","predicate":"time_window","id":"e13.time_window.14_103","value":"During the Void Century","lines":[103,103]}
+{"type":"edge","layer":"canon","subject":"e13","predicate":"concerns","id":"e13.concerns.joy_boy","object":"joy_boy","lines":[101,105]}
+{"type":"edge","layer":"canon","subject":"e13","predicate":"concerns","id":"e13.concerns.emet","object":"emet","lines":[101,105]}
+{"type":"edge","layer":"canon","subject":"e13","predicate":"concerns","id":"e13.concerns.zunesha","object":"zunesha","lines":[101,105]}
+{"type":"edge","layer":"canon","subject":"e17","predicate":"recorded_in","id":"e17.recorded_in.14_127","value":"Ch. 524, 1125","lines":[127,127]}
+{"type":"edge","layer":"canon","subject":"e17","predicate":"time_window","id":"e17.time_window.14_127","value":"About 700 years ago","lines":[127,127]}
+{"type":"edge","layer":"canon","subject":"e17","predicate":"concerns","id":"e17.concerns.world_government","object":"world_government","lines":[125,129]}
+{"type":"edge","layer":"canon","subject":"e17","predicate":"concerns","id":"e17.concerns.tequila_wolf","object":"tequila_wolf","lines":[125,129]}
+{"type":"edge","layer":"canon","subject":"e26","predicate":"recorded_in","id":"e26.recorded_in.14_181","value":"Ch. 1067","lines":[181,181]}
+{"type":"edge","layer":"canon","subject":"e26","predicate":"time_window","id":"e26.time_window.14_181","value":"About 200 years ago","lines":[181,181]}
+{"type":"edge","layer":"canon","subject":"e26","predicate":"concerns","id":"e26.concerns.emet","object":"emet","lines":[179,183]}
+{"type":"edge","layer":"canon","subject":"e26","predicate":"concerns","id":"e26.concerns.mary_geoise","object":"mary_geoise","lines":[179,183]}
+{"type":"edge","layer":"canon","subject":"e52","predicate":"recorded_in","id":"e52.recorded_in.14_341","value":"Ch. 1095–1096","lines":[341,341]}
+{"type":"edge","layer":"canon","subject":"e52","predicate":"time_window","id":"e52.time_window.14_341","value":"47 years ago and the years that follow","lines":[341,341]}
+{"type":"edge","layer":"canon","subject":"e52","predicate":"concerns","id":"e52.concerns.kuma","object":"kuma","lines":[339,343]}
+{"type":"edge","layer":"canon","subject":"e52","predicate":"concerns","id":"e52.concerns.sorbet","object":"sorbet","lines":[339,343]}
+{"type":"edge","layer":"canon","subject":"e52","predicate":"concerns","id":"e52.concerns.world_government","object":"world_government","lines":[339,343]}
+{"type":"edge","layer":"canon","subject":"e65","predicate":"recorded_in","id":"e65.recorded_in.14_419","value":"Ch. 1068–1075","lines":[419,419]}
+{"type":"edge","layer":"canon","subject":"e65","predicate":"time_window","id":"e65.time_window.14_419","value":"Decades before the voyage, exact date uncertain","lines":[419,419]}
+{"type":"edge","layer":"canon","subject":"e65","predicate":"concerns","id":"e65.concerns.mads","object":"mads","lines":[417,421]}
+{"type":"edge","layer":"canon","subject":"e65","predicate":"concerns","id":"e65.concerns.vegapunk","object":"vegapunk","lines":[417,421]}
+{"type":"edge","layer":"canon","subject":"e65","predicate":"concerns","id":"e65.concerns.caesar","object":"caesar","lines":[417,421]}
+{"type":"edge","layer":"canon","subject":"e65","predicate":"concerns","id":"e65.concerns.judge","object":"judge","lines":[417,421]}
+{"type":"edge","layer":"canon","subject":"e65","predicate":"concerns","id":"e65.concerns.queen","object":"queen","lines":[417,421]}
+{"type":"edge","layer":"canon","subject":"e69","predicate":"recorded_in","id":"e69.recorded_in.14_445","value":"Ch. 1087","lines":[445,445]}
+{"type":"edge","layer":"canon","subject":"e69","predicate":"time_window","id":"e69.time_window.14_445","value":"Years before the main voyage, exact dates unknown","lines":[445,445]}
+{"type":"edge","layer":"canon","subject":"e69","predicate":"concerns","id":"e69.concerns.garp","object":"garp","lines":[443,447]}
+{"type":"edge","layer":"canon","subject":"e69","predicate":"concerns","id":"e69.concerns.kuzan","object":"kuzan","lines":[443,447]}
+{"type":"edge","layer":"canon","subject":"e76","predicate":"recorded_in","id":"e76.recorded_in.14_487","value":"Ch. 1097","lines":[487,487]}
+{"type":"edge","layer":"canon","subject":"e76","predicate":"time_window","id":"e76.time_window.14_487","value":"30 years ago","lines":[487,487]}
+{"type":"edge","layer":"canon","subject":"e76","predicate":"concerns","id":"e76.concerns.kuma","object":"kuma","lines":[485,489]}
+{"type":"edge","layer":"canon","subject":"e86","predicate":"recorded_in","id":"e86.recorded_in.14_547","value":"Ch. 1120","lines":[547,547]}
+{"type":"edge","layer":"canon","subject":"e86","predicate":"time_window","id":"e86.time_window.14_547","value":"26 years ago","lines":[547,547]}
+{"type":"edge","layer":"canon","subject":"e86","predicate":"concerns","id":"e86.concerns.clover","object":"clover","lines":[545,549]}
+{"type":"edge","layer":"canon","subject":"e86","predicate":"concerns","id":"e86.concerns.vegapunk","object":"vegapunk","lines":[545,549]}
+{"type":"edge","layer":"canon","subject":"e90","predicate":"recorded_in","id":"e90.recorded_in.14_571","value":"Ch. 1097","lines":[571,571]}
+{"type":"edge","layer":"canon","subject":"e90","predicate":"time_window","id":"e90.time_window.14_571","value":"25 years ago","lines":[571,571]}
+{"type":"edge","layer":"canon","subject":"e90","predicate":"concerns","id":"e90.concerns.ginny","object":"ginny","lines":[569,573]}
+{"type":"edge","layer":"canon","subject":"e90","predicate":"concerns","id":"e90.concerns.kuma","object":"kuma","lines":[569,573]}
+{"type":"edge","layer":"canon","subject":"e96","predicate":"recorded_in","id":"e96.recorded_in.14_611","value":"Ch. 968–969, 878, 1082","lines":[611,611]}
+{"type":"edge","layer":"canon","subject":"e96","predicate":"time_window","id":"e96.time_window.14_611","value":"24 years ago","lines":[611,611]}
+{"type":"edge","layer":"canon","subject":"e96","predicate":"concerns","id":"e96.concerns.oden","object":"oden","lines":[609,613]}
+{"type":"edge","layer":"canon","subject":"e96","predicate":"concerns","id":"e96.concerns.buggy","object":"buggy","lines":[609,613]}
+{"type":"edge","layer":"canon","subject":"e96","predicate":"concerns","id":"e96.concerns.shanks","object":"shanks","lines":[609,613]}
+{"type":"edge","layer":"canon","subject":"e102","predicate":"recorded_in","id":"e102.recorded_in.14_647","value":"Ch. 1066, 1097, 1120","lines":[647,647]}
+{"type":"edge","layer":"canon","subject":"e102","predicate":"time_window","id":"e102.time_window.14_647","value":"22 years ago, after the Ohara Buster Call","lines":[647,647]}
+{"type":"edge","layer":"canon","subject":"e102","predicate":"concerns","id":"e102.concerns.ohara","object":"ohara","lines":[645,649]}
+{"type":"edge","layer":"canon","subject":"e102","predicate":"concerns","id":"e102.concerns.saul","object":"saul","lines":[645,649]}
+{"type":"edge","layer":"canon","subject":"e102","predicate":"concerns","id":"e102.concerns.vegapunk","object":"vegapunk","lines":[645,649]}
+{"type":"edge","layer":"canon","subject":"e119","predicate":"recorded_in","id":"e119.recorded_in.14_749","value":"Ch. 1097–1098","lines":[749,749]}
+{"type":"edge","layer":"canon","subject":"e119","predicate":"time_window","id":"e119.time_window.14_749","value":"14 years ago","lines":[749,749]}
+{"type":"edge","layer":"canon","subject":"e119","predicate":"concerns","id":"e119.concerns.ginny","object":"ginny","lines":[747,751]}
+{"type":"edge","layer":"canon","subject":"e132","predicate":"recorded_in","id":"e132.recorded_in.14_827","value":"Ch. 1098","lines":[827,827]}
+{"type":"edge","layer":"canon","subject":"e132","predicate":"time_window","id":"e132.time_window.14_827","value":"12 years ago","lines":[827,827]}
+{"type":"edge","layer":"canon","subject":"e132","predicate":"concerns","id":"e132.concerns.kuma","object":"kuma","lines":[825,829]}
+{"type":"edge","layer":"canon","subject":"e132","predicate":"concerns","id":"e132.concerns.bonney","object":"bonney","lines":[825,829]}
+{"type":"edge","layer":"canon","subject":"e132","predicate":"concerns","id":"e132.concerns.ginny","object":"ginny","lines":[825,829]}
+{"type":"edge","layer":"canon","subject":"e153","predicate":"recorded_in","id":"e153.recorded_in.14_957","value":"Ch. 1098","lines":[957,957]}
+{"type":"edge","layer":"canon","subject":"e153","predicate":"time_window","id":"e153.time_window.14_957","value":"About 7 years ago","lines":[957,957]}
+{"type":"edge","layer":"canon","subject":"e153","predicate":"concerns","id":"e153.concerns.bonney","object":"bonney","lines":[955,959]}
+{"type":"edge","layer":"canon","subject":"e153","predicate":"concerns","id":"e153.concerns.kuma","object":"kuma","lines":[955,959]}
+{"type":"edge","layer":"canon","subject":"e166","predicate":"recorded_in","id":"e166.recorded_in.14_1035","value":"Ch. 1098–1100","lines":[1035,1035]}
+{"type":"edge","layer":"canon","subject":"e166","predicate":"time_window","id":"e166.time_window.14_1035","value":"About 4 years ago","lines":[1035,1035]}
+{"type":"edge","layer":"canon","subject":"e166","predicate":"concerns","id":"e166.concerns.kuma","object":"kuma","lines":[1033,1037]}
+{"type":"edge","layer":"canon","subject":"e166","predicate":"concerns","id":"e166.concerns.vegapunk","object":"vegapunk","lines":[1033,1037]}
+{"type":"edge","layer":"canon","subject":"e166","predicate":"concerns","id":"e166.concerns.bonney","object":"bonney","lines":[1033,1037]}
+{"type":"edge","layer":"canon","subject":"e169","predicate":"recorded_in","id":"e169.recorded_in.14_1053","value":"Ch. 1100–1101","lines":[1053,1053]}
+{"type":"edge","layer":"canon","subject":"e169","predicate":"time_window","id":"e169.time_window.14_1053","value":"About 3 years ago","lines":[1053,1053]}
+{"type":"edge","layer":"canon","subject":"e169","predicate":"concerns","id":"e169.concerns.bonney","object":"bonney","lines":[1051,1055]}
+{"type":"edge","layer":"canon","subject":"e169","predicate":"concerns","id":"e169.concerns.vegapunk","object":"vegapunk","lines":[1051,1055]}
+{"type":"edge","layer":"canon","subject":"e169","predicate":"concerns","id":"e169.concerns.kuma","object":"kuma","lines":[1051,1055]}
+{"type":"edge","layer":"canon","subject":"e173","predicate":"recorded_in","id":"e173.recorded_in.14_1081","value":"Ch. 1101–1102","lines":[1081,1081]}
+{"type":"edge","layer":"canon","subject":"e173","predicate":"concerns","id":"e173.concerns.bonney","object":"bonney","lines":[1079,1083]}
+{"type":"edge","layer":"canon","subject":"e173","predicate":"concerns","id":"e173.concerns.sorbet","object":"sorbet","lines":[1079,1083]}
+{"type":"edge","layer":"canon","subject":"e217","predicate":"recorded_in","id":"e217.recorded_in.14_1351","value":"Ch. 490, 633, 1079, 1126","lines":[1351,1351]}
+{"type":"edge","layer":"canon","subject":"e217","predicate":"concerns","id":"e217.concerns.dorry","object":"dorry","lines":[1349,1353]}
+{"type":"edge","layer":"canon","subject":"e217","predicate":"concerns","id":"e217.concerns.brogy","object":"brogy","lines":[1349,1353]}
+{"type":"edge","layer":"canon","subject":"e217","predicate":"concerns","id":"e217.concerns.elbaph","object":"elbaph","lines":[1349,1353]}
+{"type":"edge","layer":"canon","subject":"e224","predicate":"recorded_in","id":"e224.recorded_in.14_1393","value":"Ch. 512–513, 1102","lines":[1393,1393]}
+{"type":"edge","layer":"canon","subject":"e224","predicate":"concerns","id":"e224.concerns.kuma","object":"kuma","lines":[1391,1395]}
+{"type":"edge","layer":"canon","subject":"e224","predicate":"concerns","id":"e224.concerns.straw_hats","object":"straw_hats","lines":[1391,1395]}
+{"type":"edge","layer":"canon","subject":"e236","predicate":"recorded_in","id":"e236.recorded_in.14_1465","value":"Ch. 1102","lines":[1465,1465]}
+{"type":"edge","layer":"canon","subject":"e236","predicate":"concerns","id":"e236.concerns.kuma","object":"kuma","lines":[1463,1467]}
+{"type":"edge","layer":"canon","subject":"e236","predicate":"concerns","id":"e236.concerns.vegapunk","object":"vegapunk","lines":[1463,1467]}
+{"type":"edge","layer":"canon","subject":"e252","predicate":"recorded_in","id":"e252.recorded_in.14_1565","value":"Ch. 1078, 1123","lines":[1565,1565]}
+{"type":"edge","layer":"canon","subject":"e252","predicate":"time_window","id":"e252.time_window.14_1565","value":"Before Egghead, beginning three months earlier","lines":[1565,1565]}
+{"type":"edge","layer":"canon","subject":"e252","predicate":"concerns","id":"e252.concerns.york","object":"york","lines":[1563,1567]}
+{"type":"edge","layer":"canon","subject":"e252","predicate":"concerns","id":"e252.concerns.five_elders","object":"five_elders","lines":[1563,1567]}
+{"type":"edge","layer":"canon","subject":"e282","predicate":"recorded_in","id":"e282.recorded_in.14_1753","value":"Ch. 1083–1085","lines":[1753,1753]}
+{"type":"edge","layer":"canon","subject":"e282","predicate":"concerns","id":"e282.concerns.sabo","object":"sabo","lines":[1751,1755]}
+{"type":"edge","layer":"canon","subject":"e282","predicate":"concerns","id":"e282.concerns.cobra","object":"cobra","lines":[1751,1755]}
+{"type":"edge","layer":"canon","subject":"e282","predicate":"concerns","id":"e282.concerns.imu","object":"imu","lines":[1751,1755]}
+{"type":"edge","layer":"canon","subject":"e283","predicate":"recorded_in","id":"e283.recorded_in.14_1759","value":"Ch. 956–957, 1085–1086, 1117","lines":[1759,1759]}
+{"type":"edge","layer":"canon","subject":"e283","predicate":"concerns","id":"e283.concerns.vivi","object":"vivi","lines":[1757,1761]}
+{"type":"edge","layer":"canon","subject":"e283","predicate":"concerns","id":"e283.concerns.warlords","object":"warlords","lines":[1757,1761]}
+{"type":"edge","layer":"canon","subject":"e283","predicate":"concerns","id":"e283.concerns.wapol","object":"wapol","lines":[1757,1761]}
+{"type":"edge","layer":"canon","subject":"e285","predicate":"recorded_in","id":"e285.recorded_in.14_1771","value":"Ch. 1035–1078","lines":[1771,1771]}
+{"type":"edge","layer":"canon","subject":"e285","predicate":"concerns","id":"e285.concerns.germa","object":"germa","lines":[1769,1773]}
+{"type":"edge","layer":"canon","subject":"e285","predicate":"concerns","id":"e285.concerns.kuzan","object":"kuzan","lines":[1769,1773]}
+{"type":"edge","layer":"canon","subject":"e285","predicate":"concerns","id":"e285.concerns.pudding","object":"pudding","lines":[1769,1773]}
+{"type":"edge","layer":"canon","subject":"e290","predicate":"recorded_in","id":"e290.recorded_in.14_1801","value":"Ch. 956–957, 1058–1059, 1081","lines":[1801,1801]}
+{"type":"edge","layer":"canon","subject":"e290","predicate":"concerns","id":"e290.concerns.koby","object":"koby","lines":[1799,1803]}
+{"type":"edge","layer":"canon","subject":"e290","predicate":"concerns","id":"e290.concerns.blackbeard","object":"blackbeard","lines":[1799,1803]}
+{"type":"edge","layer":"canon","subject":"e290","predicate":"concerns","id":"e290.concerns.cross_guild","object":"cross_guild","lines":[1799,1803]}
+{"type":"edge","layer":"canon","subject":"e295","predicate":"recorded_in","id":"e295.recorded_in.14_1831","value":"Ch. 1126","lines":[1831,1831]}
+{"type":"edge","layer":"canon","subject":"e295","predicate":"concerns","id":"e295.concerns.shanks","object":"shanks","lines":[1829,1833]}
+{"type":"edge","layer":"canon","subject":"e295","predicate":"concerns","id":"e295.concerns.bartolomeo","object":"bartolomeo","lines":[1829,1833]}
+{"type":"edge","layer":"canon","subject":"e299","predicate":"recorded_in","id":"e299.recorded_in.14_1855","value":"Ch. 1123","lines":[1855,1855]}
+{"type":"edge","layer":"canon","subject":"e299","predicate":"concerns","id":"e299.concerns.vegapunk","object":"vegapunk","lines":[1853,1857]}
+{"type":"edge","layer":"canon","subject":"e299","predicate":"concerns","id":"e299.concerns.york","object":"york","lines":[1853,1857]}
+{"type":"edge","layer":"canon","subject":"e301","predicate":"recorded_in","id":"e301.recorded_in.14_1867","value":"Ch. 1059","lines":[1867,1867]}
+{"type":"edge","layer":"canon","subject":"e301","predicate":"concerns","id":"e301.concerns.yamato","object":"yamato","lines":[1865,1869]}
+{"type":"edge","layer":"canon","subject":"e301","predicate":"concerns","id":"e301.concerns.marco","object":"marco","lines":[1865,1869]}
+{"type":"edge","layer":"canon","subject":"e304","predicate":"recorded_in","id":"e304.recorded_in.14_1889","value":"Ch. 1060, 1089, 1116","lines":[1889,1889]}
+{"type":"edge","layer":"canon","subject":"e304","predicate":"concerns","id":"e304.concerns.lulusia","object":"lulusia","lines":[1887,1891]}
+{"type":"edge","layer":"canon","subject":"e304","predicate":"concerns","id":"e304.concerns.imu","object":"imu","lines":[1887,1891]}
+{"type":"edge","layer":"canon","subject":"e305","predicate":"recorded_in","id":"e305.recorded_in.14_1895","value":"Ch. 1060–1068","lines":[1895,1895]}
+{"type":"edge","layer":"canon","subject":"e305","predicate":"concerns","id":"e305.concerns.bonney","object":"bonney","lines":[1893,1897]}
+{"type":"edge","layer":"canon","subject":"e305","predicate":"concerns","id":"e305.concerns.egghead","object":"egghead","lines":[1893,1897]}
+{"type":"edge","layer":"canon","subject":"e305","predicate":"concerns","id":"e305.concerns.vegapunk","object":"vegapunk","lines":[1893,1897]}
+{"type":"edge","layer":"canon","subject":"e306","predicate":"recorded_in","id":"e306.recorded_in.14_1901","value":"Ch. 1063–1064, 1081","lines":[1901,1901]}
+{"type":"edge","layer":"canon","subject":"e306","predicate":"concerns","id":"e306.concerns.law","object":"law","lines":[1899,1903]}
+{"type":"edge","layer":"canon","subject":"e306","predicate":"concerns","id":"e306.concerns.blackbeard","object":"blackbeard","lines":[1899,1903]}
+{"type":"edge","layer":"canon","subject":"e306","predicate":"concerns","id":"e306.concerns.bepo","object":"bepo","lines":[1899,1903]}
+{"type":"edge","layer":"canon","subject":"e307","predicate":"recorded_in","id":"e307.recorded_in.14_1907","value":"Ch. 1071, 1076, 1079","lines":[1907,1907]}
+{"type":"edge","layer":"canon","subject":"e307","predicate":"concerns","id":"e307.concerns.shanks","object":"shanks","lines":[1905,1909]}
+{"type":"edge","layer":"canon","subject":"e307","predicate":"concerns","id":"e307.concerns.kid","object":"kid","lines":[1905,1909]}
+{"type":"edge","layer":"canon","subject":"e307","predicate":"concerns","id":"e307.concerns.elbaph","object":"elbaph","lines":[1905,1909]}
+{"type":"edge","layer":"canon","subject":"e308","predicate":"recorded_in","id":"e308.recorded_in.14_1913","value":"Ch. 1069–1078","lines":[1913,1913]}
+{"type":"edge","layer":"canon","subject":"e308","predicate":"concerns","id":"e308.concerns.lucci","object":"lucci","lines":[1911,1915]}
+{"type":"edge","layer":"canon","subject":"e308","predicate":"concerns","id":"e308.concerns.stussy","object":"stussy","lines":[1911,1915]}
+{"type":"edge","layer":"canon","subject":"e308","predicate":"concerns","id":"e308.concerns.york","object":"york","lines":[1911,1915]}
+{"type":"edge","layer":"canon","subject":"e309","predicate":"recorded_in","id":"e309.recorded_in.14_1919","value":"Ch. 1080–1082, 1087–1088","lines":[1919,1919]}
+{"type":"edge","layer":"canon","subject":"e309","predicate":"concerns","id":"e309.concerns.garp","object":"garp","lines":[1917,1921]}
+{"type":"edge","layer":"canon","subject":"e309","predicate":"concerns","id":"e309.concerns.koby","object":"koby","lines":[1917,1921]}
+{"type":"edge","layer":"canon","subject":"e309","predicate":"concerns","id":"e309.concerns.kuzan","object":"kuzan","lines":[1917,1921]}
+{"type":"edge","layer":"canon","subject":"e309","predicate":"concerns","id":"e309.concerns.hachinosu","object":"hachinosu","lines":[1917,1921]}
+{"type":"edge","layer":"canon","subject":"e310","predicate":"recorded_in","id":"e310.recorded_in.14_1925","value":"Ch. 1082–1083, 1086","lines":[1925,1925]}
+{"type":"edge","layer":"canon","subject":"e310","predicate":"concerns","id":"e310.concerns.sabo","object":"sabo","lines":[1923,1927]}
+{"type":"edge","layer":"canon","subject":"e310","predicate":"concerns","id":"e310.concerns.reverie","object":"reverie","lines":[1923,1927]}
+{"type":"edge","layer":"canon","subject":"e311","predicate":"recorded_in","id":"e311.recorded_in.14_1931","value":"Ch. 1089–1094","lines":[1931,1931]}
+{"type":"edge","layer":"canon","subject":"e311","predicate":"concerns","id":"e311.concerns.saturn","object":"saturn","lines":[1929,1933]}
+{"type":"edge","layer":"canon","subject":"e311","predicate":"concerns","id":"e311.concerns.borsalino","object":"borsalino","lines":[1929,1933]}
+{"type":"edge","layer":"canon","subject":"e311","predicate":"concerns","id":"e311.concerns.egghead","object":"egghead","lines":[1929,1933]}
+{"type":"edge","layer":"canon","subject":"e312","predicate":"recorded_in","id":"e312.recorded_in.14_1937","value":"Ch. 1095, 1103–1108","lines":[1937,1937]}
+{"type":"edge","layer":"canon","subject":"e312","predicate":"concerns","id":"e312.concerns.kuma","object":"kuma","lines":[1935,1939]}
+{"type":"edge","layer":"canon","subject":"e312","predicate":"concerns","id":"e312.concerns.bonney","object":"bonney","lines":[1935,1939]}
+{"type":"edge","layer":"canon","subject":"e312","predicate":"concerns","id":"e312.concerns.vegapunk","object":"vegapunk","lines":[1935,1939]}
+{"type":"edge","layer":"canon","subject":"e313","predicate":"recorded_in","id":"e313.recorded_in.14_1943","value":"Ch. 1109–1117","lines":[1943,1943]}
+{"type":"edge","layer":"canon","subject":"e313","predicate":"concerns","id":"e313.concerns.vegapunk","object":"vegapunk","lines":[1941,1945]}
+{"type":"edge","layer":"canon","subject":"e313","predicate":"concerns","id":"e313.concerns.five_elders","object":"five_elders","lines":[1941,1945]}
+{"type":"edge","layer":"canon","subject":"e314","predicate":"recorded_in","id":"e314.recorded_in.14_1949","value":"Ch. 1118–1122","lines":[1949,1949]}
+{"type":"edge","layer":"canon","subject":"e314","predicate":"concerns","id":"e314.concerns.bonney","object":"bonney","lines":[1947,1951]}
+{"type":"edge","layer":"canon","subject":"e314","predicate":"concerns","id":"e314.concerns.emet","object":"emet","lines":[1947,1951]}
+{"type":"edge","layer":"canon","subject":"e315","predicate":"recorded_in","id":"e315.recorded_in.14_1955","value":"Ch. 1123–1126","lines":[1955,1955]}
+{"type":"edge","layer":"canon","subject":"e315","predicate":"concerns","id":"e315.concerns.elbaph","object":"elbaph","lines":[1953,1957]}
+{"type":"edge","layer":"canon","subject":"e315","predicate":"concerns","id":"e315.concerns.saturn","object":"saturn","lines":[1953,1957]}
+{"type":"edge","layer":"canon","subject":"e315","predicate":"concerns","id":"e315.concerns.garling","object":"garling","lines":[1953,1957]}
+{"type":"edge","layer":"canon","subject":"lilith","predicate":"satellite_of","id":"lilith.satellite_of.vegapunk","object":"vegapunk","lines":[526,526],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"edison","predicate":"satellite_of","id":"edison.satellite_of.vegapunk","object":"vegapunk","lines":[526,526],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"pythagoras","predicate":"satellite_of","id":"pythagoras.satellite_of.vegapunk","object":"vegapunk","lines":[526,526],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"atlas","predicate":"satellite_of","id":"atlas.satellite_of.vegapunk","object":"vegapunk","lines":[526,526],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"york","predicate":"satellite_of","id":"york.satellite_of.vegapunk","object":"vegapunk","lines":[526,526],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"shaka","predicate":"satellite_of","id":"shaka.satellite_of.vegapunk","object":"vegapunk","lines":[526,526],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"ancient_weapons","predicate":"includes","id":"ancient_weapons.includes.pluton","object":"pluton","lines":[446,446],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"ancient_weapons","predicate":"includes","id":"ancient_weapons.includes.poseidon","object":"poseidon","lines":[446,446],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"ancient_weapons","predicate":"includes","id":"ancient_weapons.includes.uranus","object":"uranus","lines":[446,446],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"kuma","predicate":"ancestry","id":"kuma.ancestry.buccaneers","object":"buccaneers","lines":[192,192],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"void_century","predicate":"time_window","id":"void_century.time_window.14_443","value":"Roughly 900 to 800 years before the post-separation era.","lines":[443,443],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"joy_boy","predicate":"fought_in","id":"joy_boy.fought_in.void_century","object":"void_century","lines":[443,443],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"mother_flame","predicate":"classification","id":"mother_flame.classification.14_446","value":"An energy source. The weapon used at Lulusia is not conclusively identified as Uranus.","lines":[446,446],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"lucci","predicate":"member_of","id":"lucci.member_of.cp0","object":"cp0","lines":[372,372],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"kaku","predicate":"member_of","id":"kaku.member_of.cp0","object":"cp0","lines":[372,372],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"ochoku","predicate":"lost_control_of","id":"ochoku.lost_control_of.hachinosu","object":"hachinosu","lines":[393,393],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"whitebeard","predicate":"supported","id":"whitebeard.supported.sphinx","object":"sphinx","lines":[394,394],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"marco","predicate":"practices_medicine_in","id":"marco.practices_medicine_in.sphinx","object":"sphinx","lines":[394,394],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"imu","predicate":"ordered_destruction_of","id":"imu.ordered_destruction_of.lulusia","object":"lulusia","lines":[1891,1891]}
+{"type":"edge","layer":"canon","subject":"shanks","predicate":"incapacitated","id":"shanks.incapacitated.kid","object":"kid","lines":[1909,1909]}
+{"type":"edge","layer":"canon","subject":"garp","predicate":"led_rescue_of","id":"garp.led_rescue_of.koby","object":"koby","lines":[1921,1921]}
+{"type":"edge","layer":"canon","subject":"garp","predicate":"fought","id":"garp.fought.kuzan","object":"kuzan","lines":[1921,1921]}
+{"type":"edge","layer":"canon","subject":"garp","predicate":"trained","id":"garp.trained.kuzan","object":"kuzan","lines":[1921,1921]}
+{"type":"edge","layer":"canon","subject":"grus","predicate":"caught","id":"grus.caught.14_1921","value":"Debris falling toward the evacuation ship.","lines":[1921,1921]}
+{"type":"edge","layer":"canon","subject":"borsalino","predicate":"fought","id":"borsalino.fought.luffy","object":"luffy","lines":[1933,1933]}
+{"type":"edge","layer":"canon","subject":"kuma","predicate":"protected","id":"kuma.protected.bonney","object":"bonney","lines":[1939,1939]}
+{"type":"edge","layer":"canon","subject":"vegapunk","predicate":"broadcast_warning","id":"vegapunk.broadcast_warning.14_1945","value":"The world may sink again.","lines":[1945,1945]}
+{"type":"edge","layer":"canon","subject":"emet","predicate":"released_stored_haki_of","id":"emet.released_stored_haki_of.joy_boy","object":"joy_boy","lines":[1951,1951]}
+{"type":"edge","layer":"canon","subject":"imu","predicate":"killed","id":"imu.killed.saturn","object":"saturn","lines":[1957,1957]}
+{"type":"edge","layer":"canon","subject":"garling","predicate":"replaced","id":"garling.replaced.saturn","object":"saturn","lines":[1957,1957]}
+{"type":"edge","layer":"canon","subject":"garp","predicate":"stayed_behind_on","id":"garp.stayed_behind_on.hachinosu","object":"hachinosu","lines":[1921,1921]}
+{"type":"edge","layer":"canon","subject":"kuma","predicate":"raised","id":"kuma.raised.bonney","object":"bonney","lines":[829,829]}
+{"type":"edge","layer":"canon","subject":"e285","predicate":"concerns","id":"e285.concerns.van_augur","object":"van_augur","lines":[1769,1773]}
+{"type":"edge","layer":"canon","subject":"e308","predicate":"concerns","id":"e308.concerns.seraphim","object":"seraphim","lines":[1911,1915]}
+{"type":"edge","layer":"canon","subject":"e309","predicate":"concerns","id":"e309.concerns.pizarro","object":"pizarro","lines":[1917,1921]}

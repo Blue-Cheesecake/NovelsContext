@@ -1,0 +1,88 @@
+{"lines":[17152,17154],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","project":"DMS - Arie","run":"main","save":24,"type":"save","v":1}
+{"aliases":["2.484"],"id":"e484","kind":"event","lines":[17220,17220],"name":"§2.484","type":"node"}
+{"id":"seq_484","layer":"story","lines":[17220,17228],"object":"e483","predicate":"follows","subject":"e484","type":"edge"}
+{"id":"title_484","layer":"narrator","lines":[17220,17220],"predicate":"section_title","subject":"e484","type":"edge","value":"What the coat would limit"}
+{"aliases":["2.485"],"id":"e485","kind":"event","lines":[17232,17232],"name":"§2.485","type":"node"}
+{"id":"seq_485","layer":"story","lines":[17232,17238],"object":"e484","predicate":"follows","subject":"e485","type":"edge"}
+{"id":"title_485","layer":"narrator","lines":[17232,17232],"predicate":"section_title","subject":"e485","type":"edge","value":"A joking expedition and a serious warning about orders"}
+{"aliases":["2.486"],"id":"e486","kind":"event","lines":[17242,17242],"name":"§2.486","type":"node"}
+{"id":"seq_486","layer":"story","lines":[17242,17248],"object":"e485","predicate":"follows","subject":"e486","type":"edge"}
+{"id":"title_486","layer":"narrator","lines":[17242,17242],"predicate":"section_title","subject":"e486","type":"edge","value":"Leaving Kaidou very much alone"}
+{"id":"index_486_kaido","layer":"narrator","lines":[17242,17242],"object":"op:kaido","predicate":"title_mentions","subject":"e486","type":"edge"}
+{"aliases":["2.487"],"id":"e487","kind":"event","lines":[17252,17252],"name":"§2.487","type":"node"}
+{"id":"seq_487","layer":"story","lines":[17252,17256],"object":"e486","predicate":"follows","subject":"e487","type":"edge"}
+{"id":"title_487","layer":"narrator","lines":[17252,17252],"predicate":"section_title","subject":"e487","type":"edge","value":"Who answers for the ship"}
+{"aliases":["2.488"],"id":"e488","kind":"event","lines":[17260,17260],"name":"§2.488","type":"node"}
+{"id":"seq_488","layer":"story","lines":[17260,17270],"object":"e487","predicate":"follows","subject":"e488","type":"edge"}
+{"id":"title_488","layer":"narrator","lines":[17260,17260],"predicate":"section_title","subject":"e488","type":"edge","value":"What is the fight for?"}
+{"aliases":["2.489"],"id":"e489","kind":"event","lines":[17274,17274],"name":"§2.489","type":"node"}
+{"id":"seq_489","layer":"story","lines":[17274,17278],"object":"e488","predicate":"follows","subject":"e489","type":"edge"}
+{"id":"title_489","layer":"narrator","lines":[17274,17274],"predicate":"section_title","subject":"e489","type":"edge","value":"Enough strength to get home"}
+{"aliases":["2.490"],"id":"e490","kind":"event","lines":[17282,17282],"name":"§2.490","type":"node"}
+{"id":"seq_490","layer":"story","lines":[17282,17286],"object":"e489","predicate":"follows","subject":"e490","type":"edge"}
+{"id":"title_490","layer":"narrator","lines":[17282,17282],"predicate":"section_title","subject":"e490","type":"edge","value":"Agreement by swimming"}
+{"aliases":["2.491"],"id":"e491","kind":"event","lines":[17290,17290],"name":"§2.491","type":"node"}
+{"id":"seq_491","layer":"story","lines":[17290,17302],"object":"e490","predicate":"follows","subject":"e491","type":"edge"}
+{"id":"title_491","layer":"narrator","lines":[17290,17290],"predicate":"section_title","subject":"e491","type":"edge","value":"The applicant interviews Garp"}
+{"id":"index_491_garp","layer":"narrator","lines":[17290,17290],"object":"op:garp","predicate":"title_mentions","subject":"e491","type":"edge"}
+{"aliases":["2.492"],"id":"e492","kind":"event","lines":[17306,17306],"name":"§2.492","type":"node"}
+{"id":"seq_492","layer":"story","lines":[17306,17318],"object":"e491","predicate":"follows","subject":"e492","type":"edge"}
+{"id":"title_492","layer":"narrator","lines":[17306,17306],"predicate":"section_title","subject":"e492","type":"edge","value":"Personal grief, justice and what a Vice Admiral can change"}
+{"aliases":["2.493"],"id":"e493","kind":"event","lines":[17322,17322],"name":"§2.493","type":"node"}
+{"id":"seq_493","layer":"story","lines":[17322,17328],"object":"e492","predicate":"follows","subject":"e493","type":"edge"}
+{"id":"title_493","layer":"narrator","lines":[17322,17322],"predicate":"section_title","subject":"e493","type":"edge","value":"Two vacancies and the five-page draft"}
+{"aliases":["2.494"],"id":"e494","kind":"event","lines":[17332,17332],"name":"§2.494","type":"node"}
+{"id":"seq_494","layer":"story","lines":[17332,17336],"object":"e493","predicate":"follows","subject":"e494","type":"edge"}
+{"id":"title_494","layer":"narrator","lines":[17332,17332],"predicate":"section_title","subject":"e494","type":"edge","value":"Plenty enough"}
+{"aliases":["2.495"],"id":"e495","kind":"event","lines":[17340,17340],"name":"§2.495","type":"node"}
+{"id":"seq_495","layer":"story","lines":[17340,17352],"object":"e494","predicate":"follows","subject":"e495","type":"edge"}
+{"id":"title_495","layer":"narrator","lines":[17340,17340],"predicate":"section_title","subject":"e495","type":"edge","value":"The answer on command and Garp's opinion of the Celestial Dragons"}
+{"id":"index_495_garp","layer":"narrator","lines":[17340,17340],"object":"op:garp","predicate":"title_mentions","subject":"e495","type":"edge"}
+{"aliases":["2.496"],"id":"e496","kind":"event","lines":[17356,17356],"name":"§2.496","type":"node"}
+{"id":"seq_496","layer":"story","lines":[17356,17358],"object":"e495","predicate":"follows","subject":"e496","type":"edge"}
+{"id":"title_496","layer":"narrator","lines":[17356,17356],"predicate":"section_title","subject":"e496","type":"edge","value":"“I know.” and the overlapping account"}
+{"aliases":["2.497"],"id":"e497","kind":"event","lines":[17362,17362],"name":"§2.497","type":"node"}
+{"id":"seq_497","layer":"story","lines":[17362,17370],"object":"e496","predicate":"follows","subject":"e497","type":"edge"}
+{"id":"title_497","layer":"narrator","lines":[17362,17362],"predicate":"section_title","subject":"e497","type":"edge","value":"What Garp would refuse and whom refusal leaves exposed"}
+{"id":"index_497_garp","layer":"narrator","lines":[17362,17362],"object":"op:garp","predicate":"title_mentions","subject":"e497","type":"edge"}
+{"aliases":["2.498"],"id":"e498","kind":"event","lines":[17374,17374],"name":"§2.498","type":"node"}
+{"id":"seq_498","layer":"story","lines":[17374,17460],"object":"e497","predicate":"follows","subject":"e498","type":"edge"}
+{"id":"title_498","layer":"narrator","lines":[17374,17374],"predicate":"section_title","subject":"e498","type":"edge","value":"The question turned back on Arie"}
+{"id":"index_498_arie","layer":"narrator","lines":[17374,17374],"object":"arie","predicate":"title_mentions","subject":"e498","type":"edge"}
+{"lines":[17154,17154],"reason":"changed","target":"s23_070","type":"end"}
+{"id":"s24_036","layer":"narrator","lines":[17154,17154],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
+{"lines":[17154,17154],"reason":"changed","target":"s23_071","type":"end"}
+{"id":"s24_037","layer":"narrator","lines":[17154,17154],"predicate":"setting","subject":"scene","type":"edge","value":"PAUSED · Interactive Mode · Egghead, Day 74, morning after breakfast · Arie’s turn"}
+{"lines":[17156,17158],"reason":"changed","target":"s23_072","type":"end"}
+{"extract":true,"id":"s24_038","layer":"narrator","lines":[17156,17158],"predicate":"handoff","subject":"scene","type":"edge"}
+{"lines":[17154,17158],"reason":"changed","target":"s23_073","type":"end"}
+{"id":"s24_039","layer":"narrator","lines":[17154,17158],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
+{"lines":[17374,17460],"reason":"changed","target":"s23_074","type":"end"}
+{"id":"s24_040","layer":"narrator","lines":[17374,17460],"object":"e498","predicate":"last_event","subject":"scene","type":"edge"}
+{"lines":[17154,17158],"reason":"changed","target":"s23_075","type":"end"}
+{"id":"s24_041","layer":"story","lines":[17154,17158],"object":"op:egghead","predicate":"at","subject":"arie","type":"edge"}
+{"lines":[17164,17164],"reason":"changed","target":"s23_089","type":"end"}
+{"id":"s24_042","layer":"story","lines":[17164,17164],"predicate":"terms","subject":"proposal","type":"edge","value":"Arie assented to proposed Vice Admiral rank and command. Garp to relay his answer to Tsuru."}
+{"id":"s24_043","layer":"narrator","lines":[17158,17158],"predicate":"hypothetical","subject":"assessment","type":"edge","value":"Would Arie obey an order to return an escaped child to an enslaver? No actual child or order."}
+{"id":"s24_044","layer":"story","lines":[17166,17166],"object":"op:fleet_admiral","overrides":"op:sakazuki.rank.admiral","predicate":"rank","subject":"op:sakazuki","type":"edge"}
+{"id":"s24_045","layer":"story","lines":[17166,17166],"overrides":"op:kuzan.rank.admiral","predicate":"rank","subject":"op:kuzan","type":"edge","value":"Left the Marines."}
+{"id":"s24_046","layer":"story","lines":[17298,17298],"overrides":"op:sengoku.rank.fleet_admiral","predicate":"rank","subject":"op:sengoku","type":"edge","value":"Succeeded as Fleet Admiral by Sakazuki."}
+{"id":"s24_047","layer":"story","lines":[17298,17298],"object":"op:kuzan","predicate":"won_succession_duel_against","subject":"op:sakazuki","type":"edge"}
+{"lines":[17166,17166],"reason":"changed","target":"s22_023","type":"end"}
+{"id":"s24_048","layer":"story","lines":[17166,17166],"predicate":"admiral_seats","subject":"op:marines","type":"edge","value":"Borsalino alone. Two vacancies. Gion and Tokikake are Garp’s suggestions."}
+{"basis":"Garp explained the outcome and vacancies directly.","holder":"arie","id":"s24_049","layer":"pov","lines":[17298,17298],"object":"op:fleet_admiral","predicate":"rank","stance":"knows","subject":"op:sakazuki","type":"edge"}
+{"basis":"He heard the end of Koby's account and asked Gyomei how it compared with his hearing.","holder":"ds:genya","id":"late_envy","layer":"pov","lines":[17440,17440],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"envy","stance":"thought","subject":"op:koby","type":"edge","value":"Genya briefly envied Koby for awakening Haki, then felt guilty."}
+{"basis":"Zenitsu checked where the real Muichiro was after hearing the line.","holder":"ds:zenitsu","id":"late_voice","layer":"pov","lines":[17663,17663],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"voice_imitation","stance":"suspects","subject":"op:garp","type":"edge","value":"The speaker next door using Muichiro's voice seemed to be Garp."}
+{"basis":"He listened through the wall. A chair obscured part of the account.","holder":"ds:zenitsu","id":"late_koby","layer":"pov","lines":[17665,17665],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"danger_report","stance":"knows","subject":"op:koby","type":"edge","value":"Zenitsu heard Garp say Sakazuki tried to kill Koby and Red-Hair saved him."}
+{"basis":"He overheard Garp say he had asked Sengoku to restrain him. Muichiro saw the tears without hearing why.","holder":"ds:gyomei","id":"late_grief","layer":"pov","lines":[17666,17666],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"grief","stance":"thought","subject":"op:garp","type":"edge","value":"Gyomei grieved as he connected the grandson and Sakazuki references with the ruins and the clipping."}
+{"basis":"He heard papers, a remark about Vice Admiral and apparent assent after an incomplete question.","holder":"ds:gyomei","id":"late_papers","layer":"pov","lines":[17667,17667],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"service_decision","stance":"suspects","subject":"travelers","type":"edge","value":"The time for the company to decide about service seemed close."}
+{"basis":"Garp reconsidered his assumptions after hearing Arie's explanation during the interview.","holder":"op:garp","id":"late_freedom","layer":"pov","lines":[17680,17680],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"reason_for_rank","stance":"believes","subject":"arie","type":"edge","value":"Arie appeared to seek limits on his own freedom and would likely examine the wording of orders closely."}
+{"basis":"Garp heard the answers in the interview.","holder":"op:garp","id":"late_responsibility","layer":"pov","lines":[17681,17681],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"command_answer","stance":"knows","subject":"arie","type":"edge","value":"Arie took responsibility in the imaginary ship incident and distinguished setting a clear objective from allowing a subordinate discretion."}
+{"basis":"Sanemi listened to Genya and watched his hand.","holder":"ds:sanemi","id":"late_interest","layer":"pov","lines":[17697,17697],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"service_interest","stance":"suspects","subject":"ds:genya","type":"edge","value":"Genya might be considering a Marine career, though he distinguished asking questions from committing."}
+{"basis":"Tanjiro smelled it during Koby's account.","holder":"ds:tanjiro","id":"late_fear","layer":"pov","lines":[17705,17705],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"fear","stance":"knows","subject":"op:koby","type":"edge","value":"Fear still clung to Koby as he described the voices. Its precise cause was unclear."}
+{"id":"s24_050","layer":"story","lines":[17523,17523],"predicate":"appointment_condition","subject":"proposal","type":"edge","value":"Approval and entry into service required. Training would follow appointment."}
+{"id":"s24_051","layer":"story","lines":[17529,17535],"predicate":"companions","subject":"proposal","type":"edge","value":"Volunteers individually accepted and ranked would serve in his unit. Promotion alone would not trigger reassignment."}
+{"id":"s24_052","layer":"story","lines":[17539,17545],"predicate":"permanent_transfer","subject":"proposal","type":"edge","value":"Consult Arie and obtain Headquarters authorization. Consultation gives no veto."}
+{"id":"s24_053","layer":"story","lines":[17551,17555],"predicate":"orders","subject":"proposal","type":"edge","value":"Ordinary orders through Arie. General orders, emergency action and disciplinary authority still apply."}
+{"id":"s24_054","layer":"story","lines":[17559,17561],"predicate":"war_limit","subject":"proposal","type":"edge","value":"Authorization required to risk war with an Emperor, including Kaidou. Immediate defense and protection of life excepted."}
+{"id":"s24_055","layer":"story","lines":[17563,17563],"predicate":"outstanding_terms","subject":"proposal","type":"edge","value":"Station, resources, further training and arrangements for civilians. No guaranteed berth."}
