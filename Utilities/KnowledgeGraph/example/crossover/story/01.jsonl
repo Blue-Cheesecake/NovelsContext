@@ -1,0 +1,4 @@
+{"type":"save","v":1,"project":"Crossing","run":"demo","save":1,"path":"Utilities/KnowledgeGraph/example/crossover/story/source.md","lines":[1,3],"inherits":[{"as":"sea","path":"Utilities/KnowledgeGraph/example/crossover/sea/graph.jsonl","project":"Sea","run":"canon","at":1},{"as":"sky","path":"Utilities/KnowledgeGraph/example/crossover/sky/graph.jsonl","project":"Sky","run":"canon","at":1}]}
+{"type":"edge","id":"arrival","subject":"sea:keeper","predicate":"at","object":"sky:observatory","layer":"story","lines":[4,4]}
+{"type":"edge","id":"greeting","subject":"sea:keeper","predicate":"greeted","object":"sky:keeper","layer":"story","lines":[4,4]}
+{"type":"edge","id":"ticket","subject":"sea:keeper","predicate":"came_from","object":"sea:pier","layer":"pov","holder":"sky:keeper","stance":"suspects","basis":"Ivo saw the Salt Pier ferry ticket in her hand.","lines":[5,5]}

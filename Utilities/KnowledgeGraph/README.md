@@ -2,7 +2,7 @@
 
 Use the graph to answer three different questions about the same scene. **What happened? Who learned it? Where is the passage?** The graph points back to the Markdown that supports each answer. A new conversation still needs the exact stopping point, any later play and the player’s corrections.
 
-[JSONL specification](SPEC.md) · [Reusable prompts](PROMPTS.md) · [Sample changes](example/02.jsonl) · [Compiled graph](example/graph.jsonl)
+[Shared canon](#share-canon-across-stories) · [JSONL specification](SPEC.md) · [Reusable prompts](PROMPTS.md) · [Sample changes](example/02.jsonl) · [Compiled graph](example/graph.jsonl)
 
 ## Try two saves
 
@@ -30,6 +30,51 @@ The compiled example ships with this repository. Replaying it should report `new
 | What has Kit seen? | `--pov kit --predicate fuel` | Knows full, after checking the reservoir |
 | What does the outline call for? | `--layer canon` | Kit is scheduled to light it |
 | Who has the next reply? | `--layer narrator` | Mali owes a reply to Kit |
+
+## Share canon across stories
+
+Build a shared graph once for each edition or research scope. A story save names the graphs it uses and the last approved checkpoint in each. Later saves inherit those selections automatically. The story stores its own events and knowledge plus references to shared IDs. The shared sources remain read-only when updating the story.
+
+### Try the crossover
+
+[Sea](example/crossover/sea/source.md) and [Sky](example/crossover/sky/source.md) each have a character called Keeper. In [Crossing](example/crossover/story/source.md), Nila leaves her pier and meets Ivo at his observatory. The [story input](example/crossover/story/01.jsonl) has one header and three claims. The `check` and `update` summaries count local nodes and active edges separately from `inherited_nodes` and `canon_cutoffs`. The story contains **zero copied nodes or canon edges**.
+
+```sh
+kg=Utilities/KnowledgeGraph/kg.py
+demo=Utilities/KnowledgeGraph/example/crossover
+story="$demo/story/graph.jsonl"
+python3 "$kg" check "$story"
+python3 "$kg" query "$story" --project Crossing --run demo --layer canon
+python3 "$kg" query "$story" --project Crossing --run demo --canon sea --entity Keeper
+python3 "$kg" query "$story" --project Crossing --run demo --layer effective --predicate at
+python3 "$kg" query "$story" --project Crossing --run demo --pov sky:keeper
+```
+
+| Selection | What the narrator gets |
+| --- | --- |
+| `--layer canon` | The two original locations with separate IDs, `sea:post` and `sky:post`. Sea chapter 2 is outside the approved range. |
+| `--canon sea --entity Keeper` | Only Nila at Salt Pier. Unscoped `Keeper` is ambiguous. |
+| `--layer effective --predicate at` | Nila and Ivo at Glass Observatory. The story supersedes Nila's original location. Each row keeps its source layer. |
+| `--pov sky:keeper` | Ivo suspects where Nila came from because he saw her ticket. |
+| No view flag | Only the two played story facts. |
+
+To use the GitHub copy, append `--repo Blue-Cheesecake/NovelsContext --ref codex/novel-knowledge-graph` to a query before merge. Use `--ref main` after merge.
+
+### Set up DMS - Arie or another crossover
+
+1. Read the project index, applicable player instructions and approved sources. Define the edition and scope for each collection. For instance, a project may use one world's full chronology and only another world's geography. Build a narrower shared graph when only part of an edition applies. A reference includes **all** canon claims through its cutoff.
+2. Use the [shared canon prompt](PROMPTS.md#build-a-shared-canon) with each collection's `Canon/` Markdown. Store reviewed changes under `<collection>/Graph/<edition>/changes/` and generate `graph.jsonl` beside that folder. For these standalone inputs, `project` identifies the collection, `run` identifies the edition, and every edge has `layer` set to `canon`. Map numbered checkpoints to the edition's timeline and document that mapping. Do not infer a chapter number from a story save number.
+3. Add `inherits` to the first applicable story change file. Use real graph paths, identities and approved cutoffs. The following **illustrative** header assumes two already-built manga graphs, a run named `main` and the specified source range. Replace the example numbers and citation with reviewed values. This PR does not create these project graphs.
+
+```jsonl
+{"type":"save","v":1,"project":"DMS - Arie","run":"main","save":28,"path":"Projects/DMS - Arie/Saves/dms_arie_save_point_28.md","lines":[1,3],"inherits":[{"as":"ds","path":"DemonSlayer/Graph/manga/graph.jsonl","project":"DemonSlayer","run":"manga","at":12},{"as":"op","path":"OnePiece/Graph/manga/graph.jsonl","project":"OnePiece","run":"manga","at":8}]}
+```
+
+4. Reference shared characters directly, for instance `ds:muichiro` and `op:garp` if those IDs exist. Keep Arie and run-specific events local. A story edge can use shared IDs as subject, object or POV holder. Avoid a second node for a character already in a parent.
+5. Build the story with `update` as usual. Use `--layer canon` to consult both sources, `--canon op` for One Piece alone, `--layer effective` for the baseline with played changes, and `--pov op:garp` for Garp's own records. A baseline event is still a possibility until play confirms it.
+6. For the next save, omit `inherits` to carry everything forward. To advance only One Piece, include just its full reference with a higher `at`. Keep the existing alias, path and identity. Run `check` and compare both saves. The [specification](SPEC.md#shared-canon-inheritance) explains cutoff changes, corrections and overrides.
+
+For an existing story with duplicated canon, start with a fresh build from reviewed changes. Match IDs deliberately, replace duplicate references, keep unique story and POV rows, then compare before and after snapshots. Keep older Git revisions for review. A new import by itself never deduplicates historical rows.
 
 ## Generate a graph from existing Markdown
 
@@ -64,7 +109,7 @@ The [WH – Aurora handoff](../../Projects/WH%20-%20Aurora/Saves/wh_aurora_save_
 {"type":"edge","id":"turn_02","subject":"scene","predicate":"next_turn","object":"aurora","layer":"narrator","lines":[5,7]}
 ```
 
-Use it in a separate trial graph if you want to check that mapping. Read the cited passage before reusing line numbers in another revision. This utility ships only the fictional Lantern graph.
+Use it in a separate trial graph if you want to check that mapping. Read the cited passage before reusing line numbers in another revision. The included graphs use fictional examples.
 
 ### Consolidated archives
 
@@ -82,11 +127,11 @@ python3 Utilities/KnowledgeGraph/kg.py query Utilities/KnowledgeGraph/example/gr
   --project Lantern --run demo --at 2 --entity lantern --pov kit
 ```
 
-The reader resolves the [commit](https://docs.github.com/en/rest/commits/commits#get-a-commit), downloads one graph via the [Contents API](https://docs.github.com/en/rest/repos/contents#get-repository-content) at that SHA and filters it in memory. Results include the revision and links to the source lines at the same SHA. Reuse that revision for follow-up queries. Public repositories work without credentials. For private repositories set `GITHUB_TOKEN` in the environment with read access to contents. Keep credentials out of project files.
+The reader resolves the [commit](https://docs.github.com/en/rest/commits/commits#get-a-commit), downloads the story and each distinct shared graph once via the [Contents API](https://docs.github.com/en/rest/repos/contents#get-repository-content) at that SHA and filters it in memory. Results include the revision and links to the source lines at the same SHA. Reuse that revision for follow-up queries. Public repositories work without credentials. For private repositories set `GITHUB_TOKEN` in the environment with read access to contents. Keep credentials out of project files.
 
-- **With a GitHub connector only**, resolve the desired branch once, fetch the exact graph at that SHA and use the [lookup prompt](PROMPTS.md#look-up-a-scene). Follow each match to its Markdown range. Use a checkout or the CLI if a connector truncates the graph. Search snippets can miss the row that ended a fact.
-- **For large graphs**, use a local checkout. The remote reader caps a graph at 32 MiB. Each query reads the entire graph. For repeated lookups, reuse a loaded `Graph` in Python. A missing or inaccessible graph means use the source records and report the gap.
-- **For narration**, check freshness against the latest relevant save and subsequent conversation. Remote `query` checks graph structure and marks the evidence `unverified` until you inspect the sources. Local `query` and `check` read the Markdown and verify every recorded digest. A matching digest confirms that the cited text is unchanged. It cannot confirm the interpretation or discover unindexed events.
+- **With a GitHub connector only**, resolve the desired branch once, fetch the exact graph and its declared parents at that SHA and use the [lookup prompt](PROMPTS.md#look-up-a-scene). Follow each match to its Markdown range. Use a checkout or the CLI if a connector truncates the graph. Search snippets can miss the row that ended a fact.
+- **For large graphs**, use a local checkout. The remote reader caps each file at 32 MiB. A query loads the entire story and its referenced canon files. For repeated lookups, reuse the `Graph` returned by `kg.checked(path, Sources())` in Python. A missing or inaccessible graph means use the source records and report the gap.
+- **For narration**, check freshness against the latest relevant save and subsequent conversation. Remote `query` checks graph structure and marks the evidence `unverified` until you inspect the sources. Local `query` and `check` read the Markdown and verify the story citations and every inherited citation up to each selected cutoff. A matching digest confirms that the cited text is unchanged. It cannot confirm the interpretation or discover unindexed events.
 
 ## Update after each save point
 
@@ -112,4 +157,4 @@ A save created only in ChatGPT stays outside GitHub until its publication is aut
 python3 -B -m unittest discover -s Utilities/KnowledgeGraph -v
 ```
 
-The tests run offline, including mocked GitHub responses. The pull request check runs the tests and verifies Markdown citations for the sample and graphs in the conventional project layout when the utility, workflow or graph files change. For branches in the same public repository the workflow also runs a live GitHub query against the PR commit. Run `check` locally after moving or editing any cited Markdown.
+The tests run offline, including mocked GitHub responses. The pull request check runs the tests and verifies Markdown citations for the examples, shared canon and project graphs in the conventional layout when the utility, workflow or graph files change. For branches in the same public repository the workflow also runs a live GitHub query against the PR commit. Run `check` locally after moving or editing any cited Markdown.

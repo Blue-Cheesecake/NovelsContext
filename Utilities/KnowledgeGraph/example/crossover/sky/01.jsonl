@@ -1,0 +1,4 @@
+{"type":"save","v":1,"project":"Sky","run":"canon","save":1,"path":"Utilities/KnowledgeGraph/example/crossover/sky/source.md","lines":[1,1]}
+{"type":"node","id":"keeper","kind":"character","name":"Ivo Gale","aliases":["Keeper"],"lines":[3,3]}
+{"type":"node","id":"observatory","kind":"place","name":"Glass Observatory","lines":[3,3]}
+{"type":"edge","id":"post","subject":"keeper","predicate":"at","object":"observatory","layer":"canon","lines":[3,3]}

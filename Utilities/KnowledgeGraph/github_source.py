@@ -1,4 +1,4 @@
-"""Fetch one JSONL snapshot from GitHub.com at a reproducible revision."""
+"""Fetch JSONL snapshots from GitHub.com at a single reproducible revision."""
 
 import os
 import re
@@ -36,21 +36,33 @@ def _get(url: str, accept: str, limit: int) -> str:
         raise ValueError("GitHub response is not UTF-8.") from None
 
 
+def _relative(value: str) -> bool:
+    return (isinstance(value, str) and not re.search(r"[\x00-\x1f\x7f\\]", value)
+            and all(part not in {"", ".", ".."} for part in value.split("/")))
+
+
+def _base(repo: str, path: str) -> str:
+    if (not isinstance(repo, str) or not re.fullmatch(r"[\w-]+/[\w.-]+", repo, re.ASCII)
+            or repo.split("/")[1] in {".", ".."}):
+        raise ValueError("Expected an owner/repository name on GitHub.com.")
+    if not _relative(path) or not path.endswith(".jsonl"):
+        raise ValueError("Expected a repository-relative .jsonl file path.")
+    return f"https://api.github.com/repos/{repo}"
+
+
+def read_github_at(repo: str, revision: str, path: str) -> str:
+    """Read one graph at an already resolved commit without looking up a ref."""
+    base = _base(repo, path)
+    if not isinstance(revision, str) or not re.fullmatch(r"[0-9a-f]{40}", revision):
+        raise ValueError("Expected a full GitHub commit SHA.")
+    return _get(f"{base}/contents/{quote(path)}?ref={revision}",
+                "application/vnd.github.raw+json", MAX_BYTES)
+
+
 def read_github(repo: str, ref: str, path: str) -> tuple[str, str]:
     """Resolve a branch, tag or SHA once and return (commit SHA, UTF-8 text)."""
-    if not re.fullmatch(r"[\w-]+/[\w.-]+", repo, re.ASCII) or repo.split("/")[1] in {".", ".."}:
-        raise ValueError("Expected an owner/repository name on GitHub.com.")
-    for value in (ref, path):
-        if any(part in {"", ".", ".."} for part in value.split("/")) or re.search(
-            r"[\x00-\x1f\x7f\\]", value
-        ):
-            raise ValueError("Expected a Git ref and a repository-relative file path.")
-    if not path.endswith(".jsonl") or any(c.isspace() for c in ref):
-        raise ValueError("Expected a .jsonl file and a ref without spaces.")
-
-    base = f"https://api.github.com/repos/{repo}"
+    base = _base(repo, path)
+    if not _relative(ref) or any(c.isspace() for c in ref):
+        raise ValueError("Expected a Git ref without spaces.")
     sha = _get(f"{base}/commits/{quote(ref, safe='')}", "application/vnd.github.sha", 128).strip()
-    if not re.fullmatch(r"[0-9a-f]{40}", sha):
-        raise ValueError("GitHub did not return a full commit SHA.")
-    text = _get(f"{base}/contents/{quote(path)}?ref={sha}", "application/vnd.github.raw+json", MAX_BYTES)
-    return sha, text
+    return sha, read_github_at(repo, sha, path)

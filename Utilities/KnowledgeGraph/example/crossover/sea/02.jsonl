@@ -1,0 +1,3 @@
+{"type":"save","v":1,"project":"Sea","run":"canon","save":2,"path":"Utilities/KnowledgeGraph/example/crossover/sea/source.md","lines":[5,5]}
+{"type":"node","id":"hatch","kind":"item","name":"Bronze hatch","lines":[7,7]}
+{"type":"edge","id":"discovery","subject":"keeper","predicate":"found","object":"hatch","layer":"canon","lines":[7,7]}

@@ -8,7 +8,8 @@ from pathlib import Path
 from tempfile import NamedTemporaryFile
 from urllib.parse import quote
 
-from github_source import read_github
+from canon import Catalog
+from github_source import read_github, read_github_at
 from graph import Graph, Sources, compile_save, encode, folded, parse, require
 
 
@@ -24,9 +25,9 @@ def scan(args):
                              ensure_ascii=False))
 
 
-def checked(path, sources):
+def checked(path, sources, catalog=None):
     rows = parse(path.read_text(encoding="utf-8"))
-    graph = Graph(rows)
+    graph = Graph(rows, catalog or Catalog(sources=sources))
     sources.verify(rows)
     return graph, rows
 
@@ -46,14 +47,15 @@ def write_atomic(path, rows):
 def update(path, changes, dry_run=False):
     require(path.suffix == ".jsonl", "output must be a .jsonl file")
     sources = Sources()
+    catalog = Catalog(sources=sources)
     rows, saves = [], {}
     if path.exists():
-        graph, rows = checked(path, sources)
+        graph, rows = checked(path, sources, catalog)
         saves = graph.saves.copy()
     before = len(rows)
     for change in changes:
         try:
-            block = compile_save(parse(change.read_text(encoding="utf-8")), sources)
+            block = compile_save(parse(change.read_text(encoding="utf-8")), sources, catalog)
             n = block[0].get("save")
             require(type(n) is int, "invalid save number")
             if n in saves:
@@ -63,7 +65,7 @@ def update(path, changes, dry_run=False):
             saves[n] = block
         except ValueError as exc:
             raise ValueError(f"{change}: {exc}") from exc
-    graph = Graph(rows)
+    graph = Graph(rows, catalog)
     if len(rows) != before and not dry_run:
         write_atomic(path, rows)
     return graph, len(rows) - before
@@ -72,12 +74,14 @@ def update(path, changes, dry_run=False):
 def query(args):
     if args.repo:
         revision, text = read_github(args.repo, args.ref or "main", args.path)
-        graph = Graph(parse(text))
+        catalog = Catalog(fetch=lambda path: read_github_at(args.repo, revision, path))
+        graph = Graph(parse(text), catalog)
     else:
         require(args.ref is None, "--ref requires --repo")
         graph, _ = checked(Path(args.path), Sources())
     result = graph.query(args.project, args.run, at=args.at, layer=args.layer, pov=args.pov,
-                         entity=args.entity, predicate=args.predicate, history=args.history)
+                         canon=args.canon, entity=args.entity, predicate=args.predicate,
+                         history=args.history)
     result["evidence"] = "unverified" if args.repo else "verified"
     if args.repo:
         result.update(repository=args.repo, revision=revision)
@@ -118,7 +122,8 @@ def cli():
     lookup.add_argument("--history", action="store_true", help="include ended edges")
     view = lookup.add_mutually_exclusive_group()
     view.add_argument("--pov", help="character ID, name or alias")
-    view.add_argument("--layer", choices=["story", "canon", "narrator"])
+    view.add_argument("--canon", help="select one inherited canon by alias")
+    view.add_argument("--layer", choices=["story", "canon", "narrator", "effective"])
     args = parser.parse_args()
     if args.command == "scan":
         return scan(args)
@@ -130,8 +135,12 @@ def cli():
     else:
         graph, count = update(args.path, args.changes, args.dry_run)
         extra = {"new_rows": count, "dry_run": args.dry_run}
+    inherited = sum(":" in key for key in graph.nodes)
+    if graph.parents:
+        extra["inherited_nodes"] = inherited
+        extra["canon_cutoffs"] = {key: ref["at"] for key, ref in graph.scopes[graph.latest].items()}
     return {"project": graph.project, "run": graph.run, "latest": graph.latest,
-            "nodes": len(graph.nodes), "active_edges": len(graph.active), **extra}
+            "nodes": len(graph.nodes) - inherited, "active_edges": len(graph.active), **extra}
 
 
 if __name__ == "__main__":

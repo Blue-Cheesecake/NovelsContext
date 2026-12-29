@@ -12,7 +12,7 @@ Give each character, group, item, place, event, scene, obligation or other recur
 
 ## File contract
 
-Use UTF-8, one JSON object per physical line, LF on write and a trailing newline. Escape newlines inside strings. Blank lines, duplicate keys, comments, unknown record types and extra fields are invalid. IDs, node kinds and predicates match `[a-z][a-z0-9_.-]*`. All text fields must be nonblank. Node and edge IDs share a namespace and are never reused.
+Use UTF-8, one JSON object per physical line, LF on write and a trailing newline. Escape newlines inside strings. Blank lines, duplicate keys, comments, unknown record types and extra fields are invalid. Locally declared IDs, node kinds and predicates match `[a-z][a-z0-9_.-]*`. All text fields must be nonblank. Node and edge IDs share a namespace and are never reused.
 
 There are two representations.
 
@@ -21,9 +21,9 @@ There are two representations.
 
 | `type` | Additional required fields | Meaning |
 | --- | --- | --- |
-| `save` | `v` integer 1, `project`, `run`, `save` nonnegative integer | Boundary of a baseline or completed checkpoint. Cite the identity or handoff. The first number defines earliest coverage. Subsequent numbers increase by one. |
+| `save` | `v` integer 1, `project`, `run`, `save` nonnegative integer | Boundary of a baseline or completed checkpoint. Cite the identity or handoff. Optional `inherits` selects shared canon. The first number defines earliest coverage. Subsequent numbers increase by one. |
 | `node` | `id`, `kind`, `name` | Entity declared before use. Optional `aliases` is an array of strings. Use `kind: character` for POV holders. |
-| `edge` | `id`, `subject`, `predicate`, `layer`, one of `object` or `value` | A directed claim. Subject and object are node IDs. Value is literal text. Only POV edges also require `holder`, `stance` and `basis`. |
+| `edge` | `id`, `subject`, `predicate`, `layer`, one of `object` or `value` | A directed claim. Subject and object are node IDs. Value is literal text. Story edges may specify `overrides`. Only POV edges also require `holder`, `stance` and `basis`. |
 | `end` | `target`, `reason` | Closes one active edge by ID. Reason is `changed`, `resolved`, `corrected` or `withdrawn`. Cite the change. |
 
 A change file may use `"extract":true` in place of both `object` and `value`. Python copies the exact normalized excerpt into `value` and removes `extract`. Use this only for intentionally quoted material, such as a short player-supplied line. An entire paragraph can include details a listener never heard.
@@ -31,6 +31,38 @@ A change file may use `"extract":true` in place of both `object` and `value`. Py
 **Evidence** uses a repository-relative path with forward slashes and a one-based inclusive pair `[first,last]`. The target is a nonblank Markdown passage. Count physical lines, including blanks and table separators. The digest is the lowercase SHA-256 hex of the selected UTF-8 lines joined by LF, without an additional final newline. The reader strips a leading UTF-8 BOM and normalizes line endings. The digest covers the passage, not unrelated edits elsewhere in the file.
 
 Cite the passage that supports this particular claim. To represent several grounds for a complex conclusion, create an event node and individual edges with their own citations. Project evidence under `Projects/` must match the selected project. The curator must confirm the scope of shared sources. Avoid templates, duplicate exports, unsupported deductions and research from another adaptation.
+
+## Shared canon inheritance
+
+A story can reference several **read-only canon graphs in the same repository**. A parent is a standalone v1 graph containing only canon edges and shared evidence. Its project identifies the collection and its run identifies the edition or curated subset. Keep the graph and its evidence outside `Projects/`. Nested imports are rejected, including cycles. Local graphs without imports keep their existing format and default behavior.
+
+### Declare and pin sources
+
+The optional `inherits` field on a `save` header is a nonempty list of references. The [crossover example](example/crossover/story/01.jsonl) declares two. Each input reference has exactly these fields.
+
+| Field | Contract |
+| --- | --- |
+| `as` | A short unique alias using the ID syntax, such as `ds` or `op` |
+| `path` | Repository-relative path to the compiled shared `.jsonl` graph |
+| `project`, `run` | Exact parent identity, checked against the file |
+| `at` | Nonnegative integer naming an existing checkpoint in **that parent** |
+
+The compiler adds `sha256` to each reference. It hashes the canonical JSONL bytes of the parent from the first header through the selected block inclusive, using the same sorted keys, compact separators and final LF as `encode`. This pin is distinct from the source excerpt digest on the story header. Appending later chapters leaves earlier pins valid. A change inside the pinned range, including a relocated citation, requires a reviewed rebuild of the affected story. Check the diff against the previous revision before accepting new pins. To preserve incompatible editions, keep separate parent paths and run IDs.
+
+At each save, omitted aliases carry forward. Add an alias at its first applicable save, or repeat its reference with the same or a higher cutoff. Never rebind an alias, lower its cutoff or mount one identity twice. Start a separate run for a different continuity. An unavailable dependency, invalid reference, wrong identity or pin mismatch fails validation. No write occurs on a failed update.
+
+### Resolve identities and changes
+
+- An inherited ID is `alias:local_id`. Node declarations and original edge IDs stay in their home graph. A story may reference imported nodes directly using `subject`, `object` and `holder` from the first story save that exposes them. Names and aliases are searchable. Ambiguous results require a qualified ID or `--canon <alias>`.
+- A story may never close a parent edge with `end`. Give a changed state its own `story` edge and cite the story passage. In the **effective** view, an active story claim shadows the same subject and predicate for single-valued fields (`at`, `mode`, `next_turn`). For other predicates, an identical active target or literal is shown once. Distinct targets can coexist.
+- For a specific exception on a multi-valued predicate, add `"overrides":"alias:edge_id"` to the replacing story edge. The original must be active when the override begins and have the same subject and predicate. This hides only that original edge while the replacement is active. Closing the replacement exposes the current baseline again. If the divergence persists, record the continuing exception. The original canon view always preserves its own answer.
+- The effective view applies these rules before filtering by entity. Each row retains its original `layer`. Canon plans can appear in this view. Use the story view to check what actually happened and a POV query to check who learned it.
+
+### Read across worlds
+
+`--at` always selects a story checkpoint when querying a story. Its declarations select the corresponding canon checkpoints. `--layer canon` combines local canon rows with the approved parents. `--canon <alias>` restricts the result to one parent and accepts that parent's bare IDs or aliases. `--layer effective` returns one snapshot. Use `--history` separately on story and canon to inspect how each changed. POV and narrator queries never include inherited claims automatically.
+
+Canon and effective results list the selected references under `inherits`. Each inherited match has a `canon` alias and qualified IDs. Its `since` and `ended.save` numbers refer to the parent timeline. Story matches use the story timeline. Citations point to the original Markdown in either case. The GitHub reader resolves a single commit for the whole query. It verifies parent pins at that commit. Local reads additionally verify the actual Markdown excerpts.
 
 ## What is true, and for whom?
 
@@ -73,7 +105,7 @@ The following conventions are extensible. Define and reuse a project's terms to 
 
 ## Read contract
 
-A query selects the exact project and run, one covered checkpoint and one layer. The default is the latest indexed story snapshot. `--pov` selects only rows for one holder, including the stance and basis. Treat an `unaware` row as a constraint. `--history` additionally returns ended matches and their closing evidence up to the requested save. No later closure is exposed.
+A query selects the exact project and run, one covered checkpoint and one view. The default is the latest indexed story snapshot. `--pov` selects only rows for one holder, including the stance and basis. Treat an `unaware` row as a constraint. `--history` additionally returns ended matches and their closing evidence up to the requested save. No later closure is exposed.
 
 `--entity` selects incident edges in either direction. An exact node ID wins, otherwise lookup uses NFC-normalized, case-insensitive names and aliases from that checkpoint. Ambiguity fails. `--predicate` is exact. For a second hop, query the returned endpoint ID in the same project, run, layer, save and Git revision. A connection does not establish a new fact by transitivity.
 
