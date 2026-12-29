@@ -57,7 +57,7 @@ def update(path, changes, dry_run=False):
             n = block[0].get("save")
             require(type(n) is int, "invalid save number")
             if n in saves:
-                require(saves[n] == block, f"conflicting replay of save {n}")
+                require(encode(saves[n]) == encode(block), f"conflicting replay of save {n}")
                 continue
             rows.extend(block)
             saves[n] = block
@@ -72,12 +72,13 @@ def update(path, changes, dry_run=False):
 def query(args):
     if args.repo:
         revision, text = read_github(args.repo, args.ref or "main", args.path)
+        graph = Graph(parse(text))
     else:
         require(args.ref is None, "--ref requires --repo")
-        text = Path(args.path).read_text(encoding="utf-8")
-    graph = Graph(parse(text))
+        graph, _ = checked(Path(args.path), Sources())
     result = graph.query(args.project, args.run, at=args.at, layer=args.layer, pov=args.pov,
                          entity=args.entity, predicate=args.predicate, history=args.history)
+    result["evidence"] = "unverified" if args.repo else "verified"
     if args.repo:
         result.update(repository=args.repo, revision=revision)
         for match in result["matches"]:

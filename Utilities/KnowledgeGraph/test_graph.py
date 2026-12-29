@@ -81,6 +81,14 @@ class StoryTests(unittest.TestCase):
         kg.update(path, CHANGES[1:])
         self.assertEqual(path.read_bytes(), self.out.read_bytes())
 
+    def test_replay_is_type_sensitive(self):
+        rows = read(CHANGES[0])
+        rows[0]["v"] = True
+        change = self.out.parent / "wrong-version.jsonl"
+        change.write_text(encode(rows), encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "conflicting replay"):
+            kg.update(self.out, [change])
+
     def test_bad_links_duplicates_and_hidden_fields(self):
         for key, edit in [("kit", {"id": "mali"}), ("kit_check", {"holder": "pier"}),
                           ("in_boathouse", {"object": "moon"}), ("on_pier", {"value": "also"}),
