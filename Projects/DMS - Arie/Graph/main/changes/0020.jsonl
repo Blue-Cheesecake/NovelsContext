@@ -1,0 +1,73 @@
+{"inherits":[{"as":"op","at":8,"path":"OnePiece/Graph/manga/graph.jsonl","project":"OnePiece","run":"manga"}],"lines":[25703,25705],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_13_to_20.md","project":"DMS - Arie","run":"main","save":20,"type":"save","v":1}
+{"aliases":["2.416"],"id":"e416","kind":"event","lines":[25766,25766],"name":"§2.416","type":"node"}
+{"id":"seq_416","layer":"story","lines":[25766,25812],"object":"e415","predicate":"follows","subject":"e416","type":"edge"}
+{"id":"title_416","layer":"narrator","lines":[25766,25766],"predicate":"section_title","subject":"e416","type":"edge","value":"A borrowed snail, thirteen at the table and Giyu’s question"}
+{"id":"index_416_giyu","layer":"narrator","lines":[25766,25766],"object":"ds:giyu","predicate":"title_mentions","subject":"e416","type":"edge"}
+{"aliases":["2.417"],"id":"e417","kind":"event","lines":[25816,25816],"name":"§2.417","type":"node"}
+{"id":"seq_417","layer":"story","lines":[25816,25834],"object":"e416","predicate":"follows","subject":"e417","type":"edge"}
+{"id":"title_417","layer":"narrator","lines":[25816,25816],"predicate":"section_title","subject":"e417","type":"edge","value":"A failed arrest, two judgments about Nezuko and a test of principle"}
+{"id":"index_417_nezuko","layer":"narrator","lines":[25816,25816],"object":"ds:nezuko","predicate":"title_mentions","subject":"e417","type":"edge"}
+{"aliases":["2.418"],"id":"e418","kind":"event","lines":[25838,25838],"name":"§2.418","type":"node"}
+{"id":"seq_418","layer":"story","lines":[25838,25859],"object":"e417","predicate":"follows","subject":"e418","type":"edge"}
+{"id":"title_418","layer":"narrator","lines":[25838,25838],"predicate":"section_title","subject":"e418","type":"edge","value":"Permission to disagree, time to choose and the ship they only just got"}
+{"aliases":["2.419"],"id":"e419","kind":"event","lines":[25863,25863],"name":"§2.419","type":"node"}
+{"id":"seq_419","layer":"story","lines":[25863,25876],"object":"e418","predicate":"follows","subject":"e419","type":"edge"}
+{"id":"title_419","layer":"narrator","lines":[25863,25863],"predicate":"section_title","subject":"e419","type":"edge","value":"Keeping the two-master and imagining the crossing"}
+{"aliases":["2.420"],"id":"e420","kind":"event","lines":[25880,25880],"name":"§2.420","type":"node"}
+{"id":"seq_420","layer":"story","lines":[25880,25904],"object":"e419","predicate":"follows","subject":"e420","type":"edge"}
+{"id":"title_420","layer":"narrator","lines":[25880,25880],"predicate":"section_title","subject":"e420","type":"edge","value":"Muichiro’s call, the two Poses and the cost of coating"}
+{"id":"index_420_muichiro","layer":"narrator","lines":[25880,25880],"object":"ds:muichiro","predicate":"title_mentions","subject":"e420","type":"edge"}
+{"aliases":["2.421"],"id":"e421","kind":"event","lines":[25908,25908],"name":"§2.421","type":"node"}
+{"id":"seq_421","layer":"story","lines":[25908,25923],"object":"e420","predicate":"follows","subject":"e421","type":"edge"}
+{"id":"title_421","layer":"narrator","lines":[25908,25908],"predicate":"section_title","subject":"e421","type":"edge","value":"The man with the tightest lips in the world"}
+{"aliases":["2.422"],"id":"e422","kind":"event","lines":[25927,25927],"name":"§2.422","type":"node"}
+{"id":"seq_422","layer":"story","lines":[25927,25946],"object":"e421","predicate":"follows","subject":"e422","type":"edge"}
+{"id":"title_422","layer":"narrator","lines":[25927,25927],"predicate":"section_title","subject":"e422","type":"edge","value":"Captain for now and the visitor with the axe"}
+{"aliases":["2.423"],"id":"e423","kind":"event","lines":[25950,25950],"name":"§2.423","type":"node"}
+{"id":"seq_423","layer":"story","lines":[25950,26082],"object":"e422","predicate":"follows","subject":"e423","type":"edge"}
+{"id":"title_423","layer":"narrator","lines":[25950,25950],"predicate":"section_title","subject":"e423","type":"edge","value":"“That's right. That's me.” From the evening sailing to two reports of survival"}
+{"aliases":["2.424"],"id":"e424","kind":"event","lines":[26086,26086],"name":"§2.424","type":"node"}
+{"id":"seq_424","layer":"story","lines":[26086,26097],"object":"e423","predicate":"follows","subject":"e424","type":"edge"}
+{"id":"title_424","layer":"narrator","lines":[26086,26086],"predicate":"section_title","subject":"e424","type":"edge","value":"The answer through the wall"}
+{"aliases":["2.425"],"id":"e425","kind":"event","lines":[26101,26101],"name":"§2.425","type":"node"}
+{"id":"seq_425","layer":"story","lines":[26101,26173],"object":"e424","predicate":"follows","subject":"e425","type":"edge"}
+{"id":"title_425","layer":"narrator","lines":[26101,26101],"predicate":"section_title","subject":"e425","type":"edge","value":"The stakes of a gamble, thirteen Vivre Cards and the first dive"}
+{"aliases":["2.426"],"id":"e426","kind":"event","lines":[26177,26177],"name":"§2.426","type":"node"}
+{"id":"seq_426","layer":"story","lines":[26177,26219],"object":"e425","predicate":"follows","subject":"e426","type":"edge"}
+{"id":"title_426","layer":"narrator","lines":[26177,26177],"predicate":"section_title","subject":"e426","type":"edge","value":"Muichiro’s answer about life at sea and a heartbeat in the dark"}
+{"id":"index_426_muichiro","layer":"narrator","lines":[26177,26177],"object":"ds:muichiro","predicate":"title_mentions","subject":"e426","type":"edge"}
+{"aliases":["2.427"],"id":"e427","kind":"event","lines":[26223,26223],"name":"§2.427","type":"node"}
+{"id":"seq_427","layer":"story","lines":[26223,26248],"object":"e426","predicate":"follows","subject":"e427","type":"edge"}
+{"id":"title_427","layer":"narrator","lines":[26223,26223],"predicate":"section_title","subject":"e427","type":"edge","value":"Directed Supreme King’s Haki saves the two ships"}
+{"id":"index_427_haki","layer":"narrator","lines":[26223,26223],"object":"op:haki","predicate":"title_mentions","subject":"e427","type":"edge"}
+{"aliases":["2.428"],"id":"e428","kind":"event","lines":[26252,26252],"name":"§2.428","type":"node"}
+{"id":"seq_428","layer":"story","lines":[26252,26267],"object":"e427","predicate":"follows","subject":"e428","type":"edge"}
+{"id":"title_428","layer":"narrator","lines":[26252,26252],"predicate":"section_title","subject":"e428","type":"edge","value":"A hand on Muichiro’s head and a request to practice"}
+{"id":"index_428_muichiro","layer":"narrator","lines":[26252,26252],"object":"ds:muichiro","predicate":"title_mentions","subject":"e428","type":"edge"}
+{"aliases":["2.429"],"id":"e429","kind":"event","lines":[26271,26271],"name":"§2.429","type":"node"}
+{"id":"seq_429","layer":"story","lines":[26271,26289],"object":"e428","predicate":"follows","subject":"e429","type":"edge"}
+{"id":"title_429","layer":"narrator","lines":[26271,26271],"predicate":"section_title","subject":"e429","type":"edge","value":"A yes to training and the first sight of Fish-Man Island on this voyage"}
+{"id":"index_429_fish_man_island","layer":"narrator","lines":[26271,26271],"object":"op:fish_man_island","predicate":"title_mentions","subject":"e429","type":"edge"}
+{"lines":[25705,25705],"reason":"changed","target":"s19_050","type":"end"}
+{"id":"s20_036","layer":"narrator","lines":[25705,25705],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
+{"lines":[25705,25705],"reason":"changed","target":"s19_051","type":"end"}
+{"id":"s20_037","layer":"narrator","lines":[25705,25705],"predicate":"setting","subject":"scene","type":"edge","value":"Paused · Interactive Mode · Fish-Man Island, outside the entrance · Arie’s turn"}
+{"lines":[25707,25711],"reason":"changed","target":"s19_052","type":"end"}
+{"extract":true,"id":"s20_038","layer":"narrator","lines":[25707,25711],"predicate":"handoff","subject":"scene","type":"edge"}
+{"lines":[25705,25711],"reason":"changed","target":"s19_053","type":"end"}
+{"id":"s20_039","layer":"narrator","lines":[25705,25711],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
+{"lines":[26271,26289],"reason":"changed","target":"s19_054","type":"end"}
+{"id":"s20_040","layer":"narrator","lines":[26271,26289],"object":"e429","predicate":"last_event","subject":"scene","type":"edge"}
+{"lines":[25705,25711],"reason":"changed","target":"s19_055","type":"end"}
+{"id":"s20_041","layer":"story","lines":[25705,25711],"object":"ship","predicate":"at","subject":"arie","type":"edge"}
+{"lines":[25717,25717],"reason":"changed","target":"s18_074","type":"end"}
+{"id":"s20_042","layer":"story","lines":[25717,25717],"predicate":"at","subject":"ship","type":"edge","value":"Outside Fish-Man Island under the Red Line. No clearance yet."}
+{"id":"s20_043","layer":"story","lines":[25719,25719],"object":"arie","predicate":"provisional_captain_for_dive","subject":"ship","type":"edge"}
+{"id":"s20_044","layer":"story","lines":[25719,25719],"object":"ship","predicate":"additional_passenger_on","subject":"op:sentomaru","type":"edge"}
+{"id":"s20_045","layer":"story","lines":[25721,25721],"object":"op:vivre_card","predicate":"exchanged","subject":"travelers","type":"edge"}
+{"lines":[25721,25721],"reason":"resolved","target":"s18_062","type":"end"}
+{"id":"s20_046","layer":"story","lines":[25721,25721],"predicate":"news","subject":"arie","type":"edge","value":"Survival of the White Reaper reported in print."}
+{"id":"s20_047","layer":"story","lines":[25722,25722],"object":"travelers","predicate":"held_egghead_pose_for","subject":"op:sentomaru","type":"edge"}
+{"id":"s20_048","layer":"story","lines":[25718,25718],"predicate":"learned_at_sabaody","subject":"travelers","type":"edge","value":"News of Luffy’s return and the sixteen bells after the war."}
+{"id":"s20_049","layer":"story","lines":[26223,26248],"object":"op:conquerors","predicate":"repelled_kraken_with","subject":"arie","type":"edge"}
+{"id":"s20_050","layer":"story","lines":[26252,26289],"object":"ds:muichiro","predicate":"agreed_to_resistance_drill_with","subject":"arie","type":"edge"}

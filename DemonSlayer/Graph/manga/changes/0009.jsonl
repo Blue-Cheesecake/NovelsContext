@@ -1,0 +1,33 @@
+{"type":"save","v":1,"project":"DemonSlayer","run":"manga","save":9,"path":"DemonSlayer/Canon/story/manga_100_139.md","lines":[62,62]}
+{"type":"node","id":"c136","kind":"chapter","name":"Chapter 136","aliases":["C136"],"lines":[59,59]}
+{"type":"node","id":"c137","kind":"chapter","name":"Chapter 137","aliases":["C137"],"lines":[60,60]}
+{"type":"node","id":"c138","kind":"chapter","name":"Chapter 138","aliases":["C138"],"lines":[61,61]}
+{"type":"node","id":"c139","kind":"chapter","name":"Chapter 139","aliases":["C139"],"lines":[62,62]}
+{"type":"node","id":"estate_blast","kind":"event","name":"Destruction of the Ubuyashiki estate","lines":[61,61]}
+{"type":"end","target":"corps_headed_by_kagaya","reason":"changed","path":"DemonSlayer/Canon/history/last.md","lines":[157,157]}
+{"type":"edge","id":"c136_summary","subject":"c136","predicate":"summary","value":"Zenitsu has become privately resolute. Tanjiro misreads a Hashira practice bout. Sanemi finds a watching eye. Muzan reaches Kagaya.","layer":"canon","lines":[59,59]}
+{"type":"edge","id":"c136_mentions_tanjiro","subject":"c136","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[59,59]}
+{"type":"edge","id":"c136_mentions_zenitsu","subject":"c136","predicate":"mentions","object":"zenitsu","layer":"canon","lines":[59,59]}
+{"type":"edge","id":"c136_mentions_sanemi","subject":"c136","predicate":"mentions","object":"sanemi","layer":"canon","lines":[59,59]}
+{"type":"edge","id":"c136_mentions_kagaya","subject":"c136","predicate":"mentions","object":"kagaya","layer":"canon","lines":[59,59]}
+{"type":"edge","id":"c136_mentions_muzan","subject":"c136","predicate":"mentions","object":"muzan","layer":"canon","lines":[59,59]}
+{"type":"edge","id":"c137_summary","subject":"c137","predicate":"summary","value":"Kagaya and Muzan argue over mortality and what survives a person. The dying leader is at home with Amane and two daughters.","layer":"canon","lines":[60,60]}
+{"type":"edge","id":"c137_mentions_kagaya","subject":"c137","predicate":"mentions","object":"kagaya","layer":"canon","lines":[60,60]}
+{"type":"edge","id":"c137_mentions_muzan","subject":"c137","predicate":"mentions","object":"muzan","layer":"canon","lines":[60,60]}
+{"type":"edge","id":"c137_mentions_amane","subject":"c137","predicate":"mentions","object":"amane","layer":"canon","lines":[60,60]}
+{"type":"edge","id":"c138_summary","subject":"c138","predicate":"summary","value":"The estate is destroyed with Kagaya, Amane and the two girls inside. Tamayo intervenes and tells Muzan about the humanizing agent.","layer":"canon","lines":[61,61]}
+{"type":"edge","id":"c138_mentions_tamayo","subject":"c138","predicate":"mentions","object":"tamayo","layer":"canon","lines":[61,61]}
+{"type":"edge","id":"c138_mentions_kagaya","subject":"c138","predicate":"mentions","object":"kagaya","layer":"canon","lines":[61,61]}
+{"type":"edge","id":"c138_mentions_muzan","subject":"c138","predicate":"mentions","object":"muzan","layer":"canon","lines":[61,61]}
+{"type":"edge","id":"c138_mentions_amane","subject":"c138","predicate":"mentions","object":"amane","layer":"canon","lines":[61,61]}
+{"type":"edge","id":"c139_summary","subject":"c139","predicate":"summary","value":"Gyomei finds that Muzan survives the apparent finish. Others converge and the floor opens into the Infinity Castle.","layer":"canon","lines":[62,62]}
+{"type":"edge","id":"c139_mentions_gyomei","subject":"c139","predicate":"mentions","object":"gyomei","layer":"canon","lines":[62,62]}
+{"type":"edge","id":"c139_mentions_muzan","subject":"c139","predicate":"mentions","object":"muzan","layer":"canon","lines":[62,62]}
+{"type":"edge","id":"estate_blast_location_ubuyashiki_estate","subject":"estate_blast","predicate":"location","object":"ubuyashiki_estate","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[155,157]}
+{"type":"edge","id":"kagaya_confronted_muzan","subject":"kagaya","predicate":"confronted","object":"muzan","layer":"canon","lines":[60,60]}
+{"type":"edge","id":"tamayo_administered_agent_to_muzan","subject":"tamayo","predicate":"administered_agent_to","object":"muzan","layer":"canon","lines":[61,61]}
+{"type":"edge","id":"c139_opens_route_to_infinity_castle","subject":"c139","predicate":"opens_route_to","object":"infinity_castle","layer":"canon","lines":[62,62]}
+{"type":"edge","id":"kagaya_death","subject":"kagaya","predicate":"fate","value":"Dies in the destruction of the estate.","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[157,157]}
+{"type":"edge","id":"amane_death","subject":"amane","predicate":"fate","value":"Dies in the destruction of the estate.","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[157,157]}
+{"type":"edge","id":"hinaki_death","subject":"hinaki","predicate":"fate","value":"Dies in the destruction of the estate.","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[157,157]}
+{"type":"edge","id":"nichika_death","subject":"nichika","predicate":"fate","value":"Dies in the destruction of the estate.","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[157,157]}

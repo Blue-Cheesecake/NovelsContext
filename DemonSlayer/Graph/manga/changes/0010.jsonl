@@ -1,0 +1,180 @@
+{"type":"save","v":1,"project":"DemonSlayer","run":"manga","save":10,"path":"DemonSlayer/Canon/story/manga_140_179.md","lines":[46,46]}
+{"type":"node","id":"kuina","kind":"character","name":"Kuina Ubuyashiki","aliases":["P025","産屋敷くいな","Kuina"],"path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[43,43]}
+{"type":"node","id":"takeuchi","kind":"character","name":"Takeuchi","aliases":["P039","竹内"],"path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[59,59]}
+{"type":"node","id":"kotoha","kind":"character","name":"Kotoha Hashibira","aliases":["P110","嘴平琴葉","Kotoha"],"path":"DemonSlayer/Canon/characters/roster_households.md","lines":[43,43]}
+{"type":"node","id":"kaigaku","kind":"character","name":"Kaigaku","aliases":["P218","獪岳"],"path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[35,35]}
+{"type":"node","id":"keizo","kind":"character","name":"Keizo","aliases":["P252","慶蔵"],"path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[80,80]}
+{"type":"node","id":"koyuki","kind":"character","name":"Koyuki","aliases":["P253","恋雪"],"path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[81,81]}
+{"type":"node","id":"c140","kind":"chapter","name":"Chapter 140","aliases":["C140"],"lines":[13,13]}
+{"type":"node","id":"c141","kind":"chapter","name":"Chapter 141","aliases":["C141"],"lines":[14,14]}
+{"type":"node","id":"c142","kind":"chapter","name":"Chapter 142","aliases":["C142"],"lines":[15,15]}
+{"type":"node","id":"c143","kind":"chapter","name":"Chapter 143","aliases":["C143"],"lines":[16,16]}
+{"type":"node","id":"c144","kind":"chapter","name":"Chapter 144","aliases":["C144"],"lines":[17,17]}
+{"type":"node","id":"c145","kind":"chapter","name":"Chapter 145","aliases":["C145"],"lines":[18,18]}
+{"type":"node","id":"c146","kind":"chapter","name":"Chapter 146","aliases":["C146"],"lines":[19,19]}
+{"type":"node","id":"c147","kind":"chapter","name":"Chapter 147","aliases":["C147"],"lines":[25,25]}
+{"type":"node","id":"c148","kind":"chapter","name":"Chapter 148","aliases":["C148"],"lines":[26,26]}
+{"type":"node","id":"c149","kind":"chapter","name":"Chapter 149","aliases":["C149"],"lines":[27,27]}
+{"type":"node","id":"c150","kind":"chapter","name":"Chapter 150","aliases":["C150"],"lines":[28,28]}
+{"type":"node","id":"c151","kind":"chapter","name":"Chapter 151","aliases":["C151"],"lines":[29,29]}
+{"type":"node","id":"c152","kind":"chapter","name":"Chapter 152","aliases":["C152"],"lines":[30,30]}
+{"type":"node","id":"c153","kind":"chapter","name":"Chapter 153","aliases":["C153"],"lines":[31,31]}
+{"type":"node","id":"c154","kind":"chapter","name":"Chapter 154","aliases":["C154"],"lines":[32,32]}
+{"type":"node","id":"c155","kind":"chapter","name":"Chapter 155","aliases":["C155"],"lines":[33,33]}
+{"type":"node","id":"c156","kind":"chapter","name":"Chapter 156","aliases":["C156"],"lines":[34,34]}
+{"type":"node","id":"c157","kind":"chapter","name":"Chapter 157","aliases":["C157"],"lines":[35,35]}
+{"type":"node","id":"c158","kind":"chapter","name":"Chapter 158","aliases":["C158"],"lines":[41,41]}
+{"type":"node","id":"c159","kind":"chapter","name":"Chapter 159","aliases":["C159"],"lines":[42,42]}
+{"type":"node","id":"c160","kind":"chapter","name":"Chapter 160","aliases":["C160"],"lines":[43,43]}
+{"type":"node","id":"c161","kind":"chapter","name":"Chapter 161","aliases":["C161"],"lines":[44,44]}
+{"type":"node","id":"c162","kind":"chapter","name":"Chapter 162","aliases":["C162"],"lines":[45,45]}
+{"type":"node","id":"c163","kind":"chapter","name":"Chapter 163","aliases":["C163"],"lines":[46,46]}
+{"type":"node","id":"transparent_world","kind":"ability","name":"Transparent World","path":"DemonSlayer/Canon/laws/states.md","lines":[12,12]}
+{"type":"node","id":"selfless_state","kind":"ability","name":"Selfless State","path":"DemonSlayer/Canon/laws/states.md","lines":[13,13]}
+{"type":"node","id":"compass","kind":"ability","name":"Compass","path":"DemonSlayer/Canon/laws/supernatural.md","lines":[34,34]}
+{"type":"node","id":"command_post","kind":"place","name":"Castle campaign command post","path":"DemonSlayer/Canon/history/last.md","lines":[165,169]}
+{"type":"edge","id":"c140_summary","subject":"c140","predicate":"summary","value":"Tanjiro and Giyu regain their bearings together. Other pairs move through the changing castle as the Corps reckons with its leader's death.","layer":"canon","lines":[13,13]}
+{"type":"edge","id":"c140_mentions_tanjiro","subject":"c140","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[13,13]}
+{"type":"edge","id":"c140_mentions_giyu","subject":"c140","predicate":"mentions","object":"giyu","layer":"canon","lines":[13,13]}
+{"type":"edge","id":"c141_summary","subject":"c141","predicate":"summary","value":"Shinobu follows the smell of blood to Doma. His appearance and answers connect him to Kanae's death.","layer":"canon","lines":[14,14]}
+{"type":"edge","id":"c141_mentions_shinobu","subject":"c141","predicate":"mentions","object":"shinobu","layer":"canon","lines":[14,14]}
+{"type":"edge","id":"c141_mentions_kanae","subject":"c141","predicate":"mentions","object":"kanae","layer":"canon","lines":[14,14]}
+{"type":"edge","id":"c141_mentions_doma","subject":"c141","predicate":"mentions","object":"doma","layer":"canon","lines":[14,14]}
+{"type":"edge","id":"c142_summary","subject":"c142","predicate":"summary","value":"Doma withstands Shinobu's usual advantage. Injured and struggling to breathe, she recalls her sister urging her on.","layer":"canon","lines":[15,15]}
+{"type":"edge","id":"c142_mentions_shinobu","subject":"c142","predicate":"mentions","object":"shinobu","layer":"canon","lines":[15,15]}
+{"type":"edge","id":"c142_mentions_doma","subject":"c142","predicate":"mentions","object":"doma","layer":"canon","lines":[15,15]}
+{"type":"edge","id":"c143_summary","subject":"c143","predicate":"summary","value":"Kanao arrives in time to receive a signal as Doma absorbs Shinobu. Elsewhere Zenitsu meets Kaigaku, now Upper Six.","layer":"canon","lines":[16,16]}
+{"type":"edge","id":"c143_mentions_zenitsu","subject":"c143","predicate":"mentions","object":"zenitsu","layer":"canon","lines":[16,16]}
+{"type":"edge","id":"c143_mentions_shinobu","subject":"c143","predicate":"mentions","object":"shinobu","layer":"canon","lines":[16,16]}
+{"type":"edge","id":"c143_mentions_kaigaku","subject":"c143","predicate":"mentions","object":"kaigaku","layer":"canon","lines":[16,16]}
+{"type":"edge","id":"c143_mentions_kanao","subject":"c143","predicate":"mentions","object":"kanao","layer":"canon","lines":[16,16]}
+{"type":"edge","id":"c143_mentions_doma","subject":"c143","predicate":"mentions","object":"doma","layer":"canon","lines":[16,16]}
+{"type":"edge","id":"c144_summary","subject":"c144","predicate":"summary","value":"News of Shinobu reaches Tanjiro and Giyu. Kiriya's command network is revealed. Zenitsu confronts Kaigaku about their teacher's death.","layer":"canon","lines":[17,17]}
+{"type":"edge","id":"c144_mentions_tanjiro","subject":"c144","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[17,17]}
+{"type":"edge","id":"c144_mentions_zenitsu","subject":"c144","predicate":"mentions","object":"zenitsu","layer":"canon","lines":[17,17]}
+{"type":"edge","id":"c144_mentions_shinobu","subject":"c144","predicate":"mentions","object":"shinobu","layer":"canon","lines":[17,17]}
+{"type":"edge","id":"c144_mentions_kaigaku","subject":"c144","predicate":"mentions","object":"kaigaku","layer":"canon","lines":[17,17]}
+{"type":"edge","id":"c144_mentions_kiriya","subject":"c144","predicate":"mentions","object":"kiriya","layer":"canon","lines":[17,17]}
+{"type":"edge","id":"c144_mentions_giyu","subject":"c144","predicate":"mentions","object":"giyu","layer":"canon","lines":[17,17]}
+{"type":"edge","id":"c145_summary","subject":"c145","predicate":"summary","value":"Kaigaku recalls surrender to Kokushibo. Zenitsu unveils a seventh Thunder form of his own and defeats his senior.","layer":"canon","lines":[18,18]}
+{"type":"edge","id":"c145_mentions_kokushibo","subject":"c145","predicate":"mentions","object":"kokushibo","layer":"canon","lines":[18,18]}
+{"type":"edge","id":"c145_mentions_zenitsu","subject":"c145","predicate":"mentions","object":"zenitsu","layer":"canon","lines":[18,18]}
+{"type":"edge","id":"c145_mentions_kaigaku","subject":"c145","predicate":"mentions","object":"kaigaku","layer":"canon","lines":[18,18]}
+{"type":"edge","id":"c146_summary","subject":"c146","predicate":"summary","value":"Yushiro helps Zenitsu as Murata stands by. Zenitsu experiences a reunion with Jigoro. Akaza catches up with Tanjiro and Giyu.","layer":"canon","lines":[19,19]}
+{"type":"edge","id":"c146_mentions_tanjiro","subject":"c146","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[19,19]}
+{"type":"edge","id":"c146_mentions_zenitsu","subject":"c146","predicate":"mentions","object":"zenitsu","layer":"canon","lines":[19,19]}
+{"type":"edge","id":"c146_mentions_yushiro","subject":"c146","predicate":"mentions","object":"yushiro","layer":"canon","lines":[19,19]}
+{"type":"edge","id":"c146_mentions_jigoro","subject":"c146","predicate":"mentions","object":"jigoro","layer":"canon","lines":[19,19]}
+{"type":"edge","id":"c146_mentions_murata","subject":"c146","predicate":"mentions","object":"murata","layer":"canon","lines":[19,19]}
+{"type":"edge","id":"c146_mentions_akaza","subject":"c146","predicate":"mentions","object":"akaza","layer":"canon","lines":[19,19]}
+{"type":"edge","id":"c146_mentions_giyu","subject":"c146","predicate":"mentions","object":"giyu","layer":"canon","lines":[19,19]}
+{"type":"edge","id":"c147_summary","subject":"c147","predicate":"summary","value":"Tengen and Shinjuro guard Kiriya and his sisters at command. Urokodaki watches over Nezuko during treatment. Inside the castle Akaza and Giyu reassess Tanjiro.","layer":"canon","lines":[25,25]}
+{"type":"edge","id":"c147_mentions_shinjuro","subject":"c147","predicate":"mentions","object":"shinjuro","layer":"canon","lines":[25,25]}
+{"type":"edge","id":"c147_mentions_tanjiro","subject":"c147","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[25,25]}
+{"type":"edge","id":"c147_mentions_nezuko","subject":"c147","predicate":"mentions","object":"nezuko","layer":"canon","lines":[25,25]}
+{"type":"edge","id":"c147_mentions_kiriya","subject":"c147","predicate":"mentions","object":"kiriya","layer":"canon","lines":[25,25]}
+{"type":"edge","id":"c147_mentions_tengen","subject":"c147","predicate":"mentions","object":"tengen","layer":"canon","lines":[25,25]}
+{"type":"edge","id":"c147_mentions_akaza","subject":"c147","predicate":"mentions","object":"akaza","layer":"canon","lines":[25,25]}
+{"type":"edge","id":"c147_mentions_giyu","subject":"c147","predicate":"mentions","object":"giyu","layer":"canon","lines":[25,25]}
+{"type":"edge","id":"c148_summary","subject":"c148","predicate":"summary","value":"Giyu joins the exchange. Akaza wants his name and speaks of Kyojuro in terms that anger Tanjiro.","layer":"canon","lines":[26,26]}
+{"type":"edge","id":"c148_mentions_tanjiro","subject":"c148","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[26,26]}
+{"type":"edge","id":"c148_mentions_kyojuro","subject":"c148","predicate":"mentions","object":"kyojuro","layer":"canon","lines":[26,26]}
+{"type":"edge","id":"c148_mentions_akaza","subject":"c148","predicate":"mentions","object":"akaza","layer":"canon","lines":[26,26]}
+{"type":"edge","id":"c148_mentions_giyu","subject":"c148","predicate":"mentions","object":"giyu","layer":"canon","lines":[26,26]}
+{"type":"edge","id":"c149_summary","subject":"c149","predicate":"summary","value":"Tanjiro challenges Akaza's contempt for weakness. The demon experiences a troubling fragment of another life.","layer":"canon","lines":[27,27]}
+{"type":"edge","id":"c149_mentions_tanjiro","subject":"c149","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[27,27]}
+{"type":"edge","id":"c149_mentions_akaza","subject":"c149","predicate":"mentions","object":"akaza","layer":"canon","lines":[27,27]}
+{"type":"edge","id":"c150_summary","subject":"c150","predicate":"summary","value":"Giyu manifests a mark. Akaza adapts while Tanjiro wonders how the demon reads fighting spirit.","layer":"canon","lines":[28,28]}
+{"type":"edge","id":"c150_mentions_tanjiro","subject":"c150","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[28,28]}
+{"type":"edge","id":"c150_mentions_akaza","subject":"c150","predicate":"mentions","object":"akaza","layer":"canon","lines":[28,28]}
+{"type":"edge","id":"c150_mentions_giyu","subject":"c150","predicate":"mentions","object":"giyu","layer":"canon","lines":[28,28]}
+{"type":"edge","id":"c151_summary","subject":"c151","predicate":"summary","value":"Tanjiro remembers Tanjuro in the snow and the demonstration involving a bear.","layer":"canon","lines":[29,29]}
+{"type":"edge","id":"c151_mentions_tanjiro","subject":"c151","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[29,29]}
+{"type":"edge","id":"c151_mentions_tanjuro","subject":"c151","predicate":"mentions","object":"tanjuro","layer":"canon","lines":[29,29]}
+{"type":"edge","id":"c152_summary","subject":"c152","predicate":"summary","value":"Tanjiro reaches transparent perception and lets his fighting spirit fall away as Giyu reaches his limit. Akaza's head falls.","layer":"canon","lines":[30,30]}
+{"type":"edge","id":"c152_mentions_tanjiro","subject":"c152","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[30,30]}
+{"type":"edge","id":"c152_mentions_akaza","subject":"c152","predicate":"mentions","object":"akaza","layer":"canon","lines":[30,30]}
+{"type":"edge","id":"c152_mentions_giyu","subject":"c152","predicate":"mentions","object":"giyu","layer":"canon","lines":[30,30]}
+{"type":"edge","id":"c153_summary","subject":"c153","predicate":"summary","value":"Akaza struggles to explain the unregistered presence. His body continues fighting despite the apparent finish.","layer":"canon","lines":[31,31]}
+{"type":"edge","id":"c153_mentions_akaza","subject":"c153","predicate":"mentions","object":"akaza","layer":"canon","lines":[31,31]}
+{"type":"edge","id":"c154_summary","subject":"c154","predicate":"summary","value":"A woman's appeal interrupts Akaza's persistence. He remembers being Hakuji, stealing to support his father and losing him.","layer":"canon","lines":[32,32]}
+{"type":"edge","id":"c154_mentions_akaza","subject":"c154","predicate":"mentions","object":"akaza","layer":"canon","lines":[32,32]}
+{"type":"edge","id":"c155_summary","subject":"c155","predicate":"summary","value":"Keizo's household, Koyuki's promise, the poisoned well and Hakuji's revenge lead back to Muzan's intervention.","layer":"canon","lines":[33,33]}
+{"type":"edge","id":"c155_mentions_koyuki","subject":"c155","predicate":"mentions","object":"koyuki","layer":"canon","lines":[33,33]}
+{"type":"edge","id":"c155_mentions_akaza","subject":"c155","predicate":"mentions","object":"akaza","layer":"canon","lines":[33,33]}
+{"type":"edge","id":"c155_mentions_muzan","subject":"c155","predicate":"mentions","object":"muzan","layer":"canon","lines":[33,33]}
+{"type":"edge","id":"c155_mentions_keizo","subject":"c155","predicate":"mentions","object":"keizo","layer":"canon","lines":[33,33]}
+{"type":"edge","id":"c156_summary","subject":"c156","predicate":"summary","value":"Akaza turns against his own recovery. Koyuki's welcome competes with Muzan's demand that he continue.","layer":"canon","lines":[34,34]}
+{"type":"edge","id":"c156_mentions_koyuki","subject":"c156","predicate":"mentions","object":"koyuki","layer":"canon","lines":[34,34]}
+{"type":"edge","id":"c156_mentions_muzan","subject":"c156","predicate":"mentions","object":"muzan","layer":"canon","lines":[34,34]}
+{"type":"edge","id":"c156_mentions_akaza","subject":"c156","predicate":"mentions","object":"akaza","layer":"canon","lines":[34,34]}
+{"type":"edge","id":"c157_summary","subject":"c157","predicate":"summary","value":"Akaza disappears. The victors collapse and the result is reported. Elsewhere Kanao challenges the authenticity of Doma's grief.","layer":"canon","lines":[35,35]}
+{"type":"edge","id":"c157_mentions_kanao","subject":"c157","predicate":"mentions","object":"kanao","layer":"canon","lines":[35,35]}
+{"type":"edge","id":"c157_mentions_akaza","subject":"c157","predicate":"mentions","object":"akaza","layer":"canon","lines":[35,35]}
+{"type":"edge","id":"c157_mentions_doma","subject":"c157","predicate":"mentions","object":"doma","layer":"canon","lines":[35,35]}
+{"type":"edge","id":"c158_summary","subject":"c158","predicate":"summary","value":"Doma's ice puts Kanao under mounting pressure. Inosuke bursts in from above.","layer":"canon","lines":[41,41]}
+{"type":"edge","id":"c158_mentions_inosuke","subject":"c158","predicate":"mentions","object":"inosuke","layer":"canon","lines":[41,41]}
+{"type":"edge","id":"c158_mentions_kanao","subject":"c158","predicate":"mentions","object":"kanao","layer":"canon","lines":[41,41]}
+{"type":"edge","id":"c158_mentions_doma","subject":"c158","predicate":"mentions","object":"doma","layer":"canon","lines":[41,41]}
+{"type":"edge","id":"c159_summary","subject":"c159","predicate":"summary","value":"Inosuke learns of Shinobu's death from Kanao's reaction. Doma takes an interest in his face.","layer":"canon","lines":[42,42]}
+{"type":"edge","id":"c159_mentions_inosuke","subject":"c159","predicate":"mentions","object":"inosuke","layer":"canon","lines":[42,42]}
+{"type":"edge","id":"c159_mentions_shinobu","subject":"c159","predicate":"mentions","object":"shinobu","layer":"canon","lines":[42,42]}
+{"type":"edge","id":"c159_mentions_kanao","subject":"c159","predicate":"mentions","object":"kanao","layer":"canon","lines":[42,42]}
+{"type":"edge","id":"c159_mentions_doma","subject":"c159","predicate":"mentions","object":"doma","layer":"canon","lines":[42,42]}
+{"type":"edge","id":"c160_summary","subject":"c160","predicate":"summary","value":"Doma identifies Kotoha and describes her fate. Inosuke recognizes a lullaby and a face in his own memories.","layer":"canon","lines":[43,43]}
+{"type":"edge","id":"c160_mentions_inosuke","subject":"c160","predicate":"mentions","object":"inosuke","layer":"canon","lines":[43,43]}
+{"type":"edge","id":"c160_mentions_kotoha","subject":"c160","predicate":"mentions","object":"kotoha","layer":"canon","lines":[43,43]}
+{"type":"edge","id":"c160_mentions_doma","subject":"c160","predicate":"mentions","object":"doma","layer":"canon","lines":[43,43]}
+{"type":"edge","id":"c161_summary","subject":"c161","predicate":"summary","value":"Ice replicas occupy the pair. Kanao asks Inosuke to persist just as Doma begins to disintegrate.","layer":"canon","lines":[44,44]}
+{"type":"edge","id":"c161_mentions_inosuke","subject":"c161","predicate":"mentions","object":"inosuke","layer":"canon","lines":[44,44]}
+{"type":"edge","id":"c161_mentions_kanao","subject":"c161","predicate":"mentions","object":"kanao","layer":"canon","lines":[44,44]}
+{"type":"edge","id":"c161_mentions_doma","subject":"c161","predicate":"mentions","object":"doma","layer":"canon","lines":[44,44]}
+{"type":"edge","id":"c162_summary","subject":"c162","predicate":"summary","value":"Shinobu's earlier plan is disclosed. Kanao risks her sight to press the advantage, and Inosuke helps complete the defeat.","layer":"canon","lines":[45,45]}
+{"type":"edge","id":"c162_mentions_inosuke","subject":"c162","predicate":"mentions","object":"inosuke","layer":"canon","lines":[45,45]}
+{"type":"edge","id":"c162_mentions_shinobu","subject":"c162","predicate":"mentions","object":"shinobu","layer":"canon","lines":[45,45]}
+{"type":"edge","id":"c162_mentions_kanao","subject":"c162","predicate":"mentions","object":"kanao","layer":"canon","lines":[45,45]}
+{"type":"edge","id":"c163_summary","subject":"c163","predicate":"summary","value":"Doma faces dissolution and an imagined or otherworldly exchange with Shinobu. Kanao and Inosuke grieve.","layer":"canon","lines":[46,46]}
+{"type":"edge","id":"c163_mentions_inosuke","subject":"c163","predicate":"mentions","object":"inosuke","layer":"canon","lines":[46,46]}
+{"type":"edge","id":"c163_mentions_shinobu","subject":"c163","predicate":"mentions","object":"shinobu","layer":"canon","lines":[46,46]}
+{"type":"edge","id":"c163_mentions_kanao","subject":"c163","predicate":"mentions","object":"kanao","layer":"canon","lines":[46,46]}
+{"type":"edge","id":"c163_mentions_doma","subject":"c163","predicate":"mentions","object":"doma","layer":"canon","lines":[46,46]}
+{"type":"edge","id":"kiriya_directed_corps","subject":"kiriya","predicate":"directed","object":"corps","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[167,167]}
+{"type":"edge","id":"kiriya_assisted_by_kuina","subject":"kiriya","predicate":"assisted_by","object":"kuina","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[167,167]}
+{"type":"edge","id":"kiriya_assisted_by_kanata","subject":"kiriya","predicate":"assisted_by","object":"kanata","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[167,167]}
+{"type":"edge","id":"kiriya_assisted_by_yushiro","subject":"kiriya","predicate":"assisted_by","object":"yushiro","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[167,167]}
+{"type":"edge","id":"urokodaki_guarded_nezuko","subject":"urokodaki","predicate":"guarded","object":"nezuko","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[167,167]}
+{"type":"edge","id":"shinjuro_guarded_command_post","subject":"shinjuro","predicate":"guarded","object":"command_post","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[167,167]}
+{"type":"edge","id":"tengen_guarded_command_post","subject":"tengen","predicate":"guarded","object":"command_post","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[167,167]}
+{"type":"edge","id":"doma_killed_kanae","subject":"doma","predicate":"killed","object":"kanae","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[177,177]}
+{"type":"edge","id":"shinobu_signaled_kanao","subject":"shinobu","predicate":"signaled","object":"kanao","layer":"canon","lines":[16,16]}
+{"type":"edge","id":"doma_absorbed_shinobu","subject":"doma","predicate":"absorbed","object":"shinobu","layer":"canon","lines":[16,16]}
+{"type":"edge","id":"kaigaku_accepted_demonhood_under_kokushibo","subject":"kaigaku","predicate":"accepted_demonhood_under","object":"kokushibo","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[187,187]}
+{"type":"edge","id":"zenitsu_defeated_kaigaku","subject":"zenitsu","predicate":"defeated","object":"kaigaku","layer":"canon","lines":[18,18]}
+{"type":"edge","id":"zenitsu_developed","subject":"zenitsu","predicate":"developed","value":"A personal seventh Thunder form.","layer":"canon","lines":[18,18]}
+{"type":"edge","id":"yushiro_aided_zenitsu","subject":"yushiro","predicate":"aided","object":"zenitsu","layer":"canon","lines":[19,19]}
+{"type":"edge","id":"tanjiro_reached_transparent_world","subject":"tanjiro","predicate":"reached","object":"transparent_world","layer":"canon","lines":[30,30]}
+{"type":"edge","id":"tanjiro_reached_selfless_state","subject":"tanjiro","predicate":"reached","object":"selfless_state","layer":"canon","path":"DemonSlayer/Canon/laws/states.md","lines":[56,56]}
+{"type":"edge","id":"akaza_uses_compass","subject":"akaza","predicate":"uses","object":"compass","layer":"canon","path":"DemonSlayer/Canon/laws/supernatural.md","lines":[34,34]}
+{"type":"edge","id":"compass_detects","subject":"compass","predicate":"detects","value":"Fighting spirit. Loss of this cue still leaves ordinary sight.","layer":"canon","path":"DemonSlayer/Canon/laws/supernatural.md","lines":[34,34]}
+{"type":"edge","id":"akaza_human_name","subject":"akaza","predicate":"human_name","value":"Hakuji","layer":"canon","lines":[32,32]}
+{"type":"edge","id":"koyuki_engaged_to_akaza","subject":"koyuki","predicate":"engaged_to","object":"akaza","layer":"canon","path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[81,81]}
+{"type":"edge","id":"keizo_father_of_koyuki","subject":"keizo","predicate":"father_of","object":"koyuki","layer":"canon","path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[80,80]}
+{"type":"edge","id":"kotoha_mother_of_inosuke","subject":"kotoha","predicate":"mother_of","object":"inosuke","layer":"canon","path":"DemonSlayer/Canon/characters/roster_households.md","lines":[43,43]}
+{"type":"edge","id":"doma_recounted_fate_of_kotoha","subject":"doma","predicate":"recounted_fate_of","object":"kotoha","layer":"canon","lines":[43,43]}
+{"type":"edge","id":"doma_art","subject":"doma","predicate":"art","value":"Ice and replicas impose physical threats on his opponents.","layer":"canon","path":"DemonSlayer/Canon/laws/supernatural.md","lines":[35,35]}
+{"type":"edge","id":"kanao_coordinated_with_inosuke","subject":"kanao","predicate":"coordinated_with","object":"inosuke","layer":"canon","lines":[45,45]}
+{"type":"edge","id":"akaza_resisted_regeneration","subject":"akaza","predicate":"resisted_regeneration","value":"Recovers human attachments and ceases to sustain his return.","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[197,197]}
+{"type":"edge","id":"jigoro_fate","subject":"jigoro","predicate":"fate","value":"His death prompts Zenitsu’s confrontation with Kaigaku.","layer":"canon","lines":[17,17]}
+{"type":"edge","id":"kaigaku_trained_by_jigoro","subject":"kaigaku","predicate":"trained_by","object":"jigoro","layer":"canon","path":"DemonSlayer/Canon/laws/breathing.md","lines":[33,33]}
+{"type":"edge","id":"giyu_manifested_mark","subject":"giyu","predicate":"manifested","object":"mark","layer":"canon","path":"DemonSlayer/Canon/laws/states.md","lines":[35,35]}
+{"type":"edge","id":"nakime_held_rank","subject":"nakime","predicate":"held_rank","value":"Upper 4","layer":"canon","path":"DemonSlayer/Canon/institutions/demons.md","lines":[15,15]}
+{"type":"edge","id":"nakime_served_in_kizuki","subject":"nakime","predicate":"served_in","object":"kizuki","layer":"canon","path":"DemonSlayer/Canon/institutions/demons.md","lines":[15,15]}
+{"type":"edge","id":"kaigaku_held_rank","subject":"kaigaku","predicate":"held_rank","value":"Upper 6","layer":"canon","path":"DemonSlayer/Canon/institutions/demons.md","lines":[15,15]}
+{"type":"edge","id":"kaigaku_served_in_kizuki","subject":"kaigaku","predicate":"served_in","object":"kizuki","layer":"canon","path":"DemonSlayer/Canon/institutions/demons.md","lines":[15,15]}
+{"type":"edge","id":"shinobu_death","subject":"shinobu","predicate":"fate","value":"Dies when absorbed by Doma.","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[177,179]}
+{"type":"edge","id":"kaigaku_death","subject":"kaigaku","predicate":"fate","value":"Dies in the Infinity Castle.","layer":"canon","path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[35,35]}
+{"type":"edge","id":"akaza_death","subject":"akaza","predicate":"fate","value":"Disappears after rejecting his recovery.","layer":"canon","lines":[35,35]}
+{"type":"edge","id":"doma_death","subject":"doma","predicate":"fate","value":"Disintegrates after the fight with Shinobu, Kanao and Inosuke.","layer":"canon","lines":[46,46]}
+{"type":"edge","id":"corps_headed_by_kiriya","subject":"corps","predicate":"headed_by","object":"kiriya","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[167,167]}
+{"type":"edge","id":"takeuchi_offered_help_to_yushiro","subject":"takeuchi","predicate":"offered_help_to","object":"yushiro","layer":"canon","path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[59,59]}
+{"type":"edge","id":"doma_uses_blood_demon_art","subject":"doma","predicate":"uses","object":"blood_demon_art","layer":"canon","path":"DemonSlayer/Canon/laws/supernatural.md","lines":[35,35]}

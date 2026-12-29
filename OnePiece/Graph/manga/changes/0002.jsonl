@@ -1,0 +1,147 @@
+{"type":"save","v":1,"project":"OnePiece","run":"manga","save":2,"path":"OnePiece/Canon/op_base_timeline.md","lines":[1169,1173]}
+{"type":"node","kind":"character","id":"ace","name":"Ace","aliases":["Portgas D. Ace"],"lines":[1199,1203]}
+{"type":"node","kind":"place","id":"alabasta","name":"Alabasta","aliases":["Arabasta"],"lines":[41,45]}
+{"type":"node","kind":"place","id":"alubarna","name":"Alubarna","lines":[1217,1221]}
+{"type":"node","kind":"group","id":"baroque_works","name":"Baroque Works","lines":[1015,1019]}
+{"type":"node","kind":"character","id":"blackbeard","name":"Blackbeard","aliases":["Teach","Marshall D. Teach"],"lines":[1199,1203]}
+{"type":"node","kind":"character","id":"brogy","name":"Brogy","lines":[213,217]}
+{"type":"node","kind":"character","id":"chopper","name":"Chopper","lines":[931,935]}
+{"type":"node","kind":"character","id":"crocodile","name":"Crocodile","lines":[106,106],"path":"OnePiece/Canon/Marines/05_world_government.md"}
+{"type":"node","kind":"character","id":"crocus","name":"Crocus","lines":[315,319]}
+{"type":"node","kind":"character","id":"dorry","name":"Dorry","lines":[213,217]}
+{"type":"node","kind":"place","id":"drum","name":"Drum Island","lines":[437,441]}
+{"type":"node","kind":"event","id":"e123","name":"Vivi grows up with Koza and Pell","lines":[771,775]}
+{"type":"node","kind":"event","id":"e136","name":"Zoro and Kuina promise to become the best swordsman","lines":[849,853]}
+{"type":"node","kind":"event","id":"e149","name":"Hiriluk takes in Chopper and Dalton recalls the Levely","lines":[931,935]}
+{"type":"node","kind":"event","id":"e151","name":"Hiriluk dies, and Chopper becomes Kureha’s student","lines":[943,947]}
+{"type":"node","kind":"event","id":"e163","name":"Baroque Works takes root in Alabasta","lines":[1015,1019]}
+{"type":"node","kind":"event","id":"e175","name":"Koby and Helmeppo join the Marines","lines":[1091,1095]}
+{"type":"node","kind":"event","id":"e182","name":"Jango and Fullbody join Hina","lines":[1139,1143]}
+{"type":"node","kind":"event","id":"e187","name":"Laboon and the promise to return","lines":[1169,1173]}
+{"type":"node","kind":"event","id":"e188","name":"Vivi and Baroque Works","lines":[1175,1179]}
+{"type":"node","kind":"event","id":"e189","name":"Little Garden","lines":[1181,1185]}
+{"type":"node","kind":"event","id":"e190","name":"Drum Island and Chopper","lines":[1187,1191]}
+{"type":"node","kind":"event","id":"e192","name":"Ace in Arabasta","lines":[1199,1203]}
+{"type":"node","kind":"event","id":"e194","name":"Crocodile springs his trap","lines":[1211,1215]}
+{"type":"node","kind":"event","id":"e195","name":"The battle for Alubarna","lines":[1217,1221]}
+{"type":"node","kind":"event","id":"e196","name":"Vivi stays and Robin boards","lines":[1223,1227]}
+{"type":"node","kind":"event","id":"e3","name":"Alubarna Palace","lines":[41,45]}
+{"type":"node","kind":"event","id":"e31","name":"Dorry and Brogy start their duel","lines":[213,217]}
+{"type":"node","kind":"event","id":"e48","name":"Laboon starts striking the Red Line","lines":[315,319]}
+{"type":"node","kind":"event","id":"e68","name":"Hiriluk sees the cherry blossoms","lines":[437,441]}
+{"type":"node","kind":"character","id":"garp","name":"Monkey D. Garp","aliases":["Garp"],"lines":[10,10],"path":"OnePiece/Canon/Marines/09_character_index.md"}
+{"type":"node","kind":"people","id":"giants","name":"Giants","lines":[187,187],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"character","id":"hina","name":"Hina","lines":[17,17],"path":"OnePiece/Canon/Marines/characters_02_field_and_local_marines.md"}
+{"type":"node","kind":"character","id":"hiriluk","name":"Hiriluk","lines":[437,441]}
+{"type":"node","kind":"character","id":"koza","name":"Koza","lines":[771,775]}
+{"type":"node","kind":"character","id":"kureha","name":"Kureha","lines":[943,947]}
+{"type":"node","kind":"character","id":"laboon","name":"Laboon","lines":[315,319]}
+{"type":"node","kind":"place","id":"little_garden","name":"Little Garden","lines":[213,217]}
+{"type":"node","kind":"character","id":"mr_3","name":"Mr. 3","lines":[1185,1185]}
+{"type":"node","kind":"character","id":"pell","name":"Pell","lines":[771,775]}
+{"type":"node","kind":"item","id":"poneglyph","name":"Poneglyph","lines":[1221,1221]}
+{"type":"node","kind":"character","id":"robin","name":"Robin","lines":[1217,1221]}
+{"type":"node","kind":"character","id":"vivi","name":"Vivi","lines":[41,45]}
+{"type":"node","kind":"character","id":"wapol","name":"Wapol","lines":[1187,1191]}
+{"type":"edge","layer":"canon","subject":"crocodile","predicate":"weakness","id":"crocodile.weakness.2_246","value":"Moisture makes his sand body tangible.","lines":[246,246],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"garp","predicate":"member_of","id":"garp.member_of.marines","object":"marines","lines":[10,10],"path":"OnePiece/Canon/Marines/09_character_index.md"}
+{"type":"edge","layer":"canon","subject":"garp","predicate":"rank","id":"garp.rank.vice_admiral","object":"vice_admiral","lines":[50,50],"path":"OnePiece/Canon/Marines/characters_01_senior_marines.md"}
+{"type":"edge","layer":"canon","subject":"crocodile","predicate":"member_of","id":"crocodile.member_of.warlords","object":"warlords","lines":[103,106],"path":"OnePiece/Canon/Marines/05_world_government.md"}
+{"type":"edge","layer":"canon","subject":"hina","predicate":"rank","id":"hina.rank.captain","object":"captain","lines":[17,17],"path":"OnePiece/Canon/Marines/characters_02_field_and_local_marines.md"}
+{"type":"edge","layer":"canon","subject":"garp","predicate":"pursued","id":"garp.pursued.roger","object":"roger","lines":[50,50],"path":"OnePiece/Canon/Marines/characters_01_senior_marines.md"}
+{"type":"edge","layer":"canon","subject":"garp","predicate":"temperament","id":"garp.temperament.2_52","value":"Boisterous and blunt, capable of turning serious without warning.","lines":[52,52],"path":"OnePiece/Canon/Marines/characters_01_senior_marines.md"}
+{"type":"edge","layer":"canon","subject":"e3","predicate":"recorded_in","id":"e3.recorded_in.2_43","value":"Ch. 188","lines":[43,43]}
+{"type":"edge","layer":"canon","subject":"e3","predicate":"time_window","id":"e3.time_window.2_43","value":"About 4,000 years ago","lines":[43,43]}
+{"type":"edge","layer":"canon","subject":"e3","predicate":"concerns","id":"e3.concerns.alabasta","object":"alabasta","lines":[41,45]}
+{"type":"edge","layer":"canon","subject":"e3","predicate":"concerns","id":"e3.concerns.vivi","object":"vivi","lines":[41,45]}
+{"type":"edge","layer":"canon","subject":"e31","predicate":"recorded_in","id":"e31.recorded_in.2_215","value":"Ch. 116–118, 129","lines":[215,215]}
+{"type":"edge","layer":"canon","subject":"e31","predicate":"time_window","id":"e31.time_window.2_215","value":"About 102 years ago","lines":[215,215]}
+{"type":"edge","layer":"canon","subject":"e31","predicate":"concerns","id":"e31.concerns.dorry","object":"dorry","lines":[213,217]}
+{"type":"edge","layer":"canon","subject":"e31","predicate":"concerns","id":"e31.concerns.brogy","object":"brogy","lines":[213,217]}
+{"type":"edge","layer":"canon","subject":"e31","predicate":"concerns","id":"e31.concerns.little_garden","object":"little_garden","lines":[213,217]}
+{"type":"edge","layer":"canon","subject":"e48","predicate":"recorded_in","id":"e48.recorded_in.2_317","value":"Ch. 104","lines":[317,317]}
+{"type":"edge","layer":"canon","subject":"e48","predicate":"time_window","id":"e48.time_window.2_317","value":"After the Rumbar Pirates disappear","lines":[317,317]}
+{"type":"edge","layer":"canon","subject":"e48","predicate":"concerns","id":"e48.concerns.laboon","object":"laboon","lines":[315,319]}
+{"type":"edge","layer":"canon","subject":"e48","predicate":"concerns","id":"e48.concerns.red_line","object":"red_line","lines":[315,319]}
+{"type":"edge","layer":"canon","subject":"e48","predicate":"concerns","id":"e48.concerns.crocus","object":"crocus","lines":[315,319]}
+{"type":"edge","layer":"canon","subject":"e68","predicate":"recorded_in","id":"e68.recorded_in.2_439","value":"Ch. 143","lines":[439,439]}
+{"type":"edge","layer":"canon","subject":"e68","predicate":"time_window","id":"e68.time_window.2_439","value":"Decades ago, before Chopper meets him","lines":[439,439]}
+{"type":"edge","layer":"canon","subject":"e68","predicate":"concerns","id":"e68.concerns.hiriluk","object":"hiriluk","lines":[437,441]}
+{"type":"edge","layer":"canon","subject":"e68","predicate":"concerns","id":"e68.concerns.drum","object":"drum","lines":[437,441]}
+{"type":"edge","layer":"canon","subject":"e123","predicate":"recorded_in","id":"e123.recorded_in.2_773","value":"Ch. 163–164, 208","lines":[773,773]}
+{"type":"edge","layer":"canon","subject":"e123","predicate":"time_window","id":"e123.time_window.2_773","value":"About 13 years ago, order uncertain","lines":[773,773]}
+{"type":"edge","layer":"canon","subject":"e123","predicate":"concerns","id":"e123.concerns.vivi","object":"vivi","lines":[771,775]}
+{"type":"edge","layer":"canon","subject":"e123","predicate":"concerns","id":"e123.concerns.koza","object":"koza","lines":[771,775]}
+{"type":"edge","layer":"canon","subject":"e123","predicate":"concerns","id":"e123.concerns.pell","object":"pell","lines":[771,775]}
+{"type":"edge","layer":"canon","subject":"e136","predicate":"recorded_in","id":"e136.recorded_in.2_851","value":"Ch. 5, 194–195, 1033","lines":[851,851]}
+{"type":"edge","layer":"canon","subject":"e136","predicate":"time_window","id":"e136.time_window.2_851","value":"About 11 years ago","lines":[851,851]}
+{"type":"edge","layer":"canon","subject":"e136","predicate":"concerns","id":"e136.concerns.zoro","object":"zoro","lines":[849,853]}
+{"type":"edge","layer":"canon","subject":"e136","predicate":"concerns","id":"e136.concerns.kuina","object":"kuina","lines":[849,853]}
+{"type":"edge","layer":"canon","subject":"e149","predicate":"recorded_in","id":"e149.recorded_in.2_933","value":"Ch. 141–142","lines":[933,933]}
+{"type":"edge","layer":"canon","subject":"e149","predicate":"time_window","id":"e149.time_window.2_933","value":"8 years ago","lines":[933,933]}
+{"type":"edge","layer":"canon","subject":"e149","predicate":"concerns","id":"e149.concerns.hiriluk","object":"hiriluk","lines":[931,935]}
+{"type":"edge","layer":"canon","subject":"e149","predicate":"concerns","id":"e149.concerns.chopper","object":"chopper","lines":[931,935]}
+{"type":"edge","layer":"canon","subject":"e151","predicate":"recorded_in","id":"e151.recorded_in.2_945","value":"Ch. 142–145, 151","lines":[945,945]}
+{"type":"edge","layer":"canon","subject":"e151","predicate":"time_window","id":"e151.time_window.2_945","value":"About 7 years ago","lines":[945,945]}
+{"type":"edge","layer":"canon","subject":"e151","predicate":"concerns","id":"e151.concerns.hiriluk","object":"hiriluk","lines":[943,947]}
+{"type":"edge","layer":"canon","subject":"e151","predicate":"concerns","id":"e151.concerns.chopper","object":"chopper","lines":[943,947]}
+{"type":"edge","layer":"canon","subject":"e151","predicate":"concerns","id":"e151.concerns.kureha","object":"kureha","lines":[943,947]}
+{"type":"edge","layer":"canon","subject":"e163","predicate":"recorded_in","id":"e163.recorded_in.2_1017","value":"Ch. 161, 216","lines":[1017,1017]}
+{"type":"edge","layer":"canon","subject":"e163","predicate":"time_window","id":"e163.time_window.2_1017","value":"About 4 years ago","lines":[1017,1017]}
+{"type":"edge","layer":"canon","subject":"e163","predicate":"concerns","id":"e163.concerns.baroque_works","object":"baroque_works","lines":[1015,1019]}
+{"type":"edge","layer":"canon","subject":"e163","predicate":"concerns","id":"e163.concerns.alabasta","object":"alabasta","lines":[1015,1019]}
+{"type":"edge","layer":"canon","subject":"e163","predicate":"concerns","id":"e163.concerns.vivi","object":"vivi","lines":[1015,1019]}
+{"type":"edge","layer":"canon","subject":"e175","predicate":"recorded_in","id":"e175.recorded_in.2_1093","value":"Ch. 83–119","lines":[1093,1093]}
+{"type":"edge","layer":"canon","subject":"e175","predicate":"concerns","id":"e175.concerns.koby","object":"koby","lines":[1091,1095]}
+{"type":"edge","layer":"canon","subject":"e175","predicate":"concerns","id":"e175.concerns.helmeppo","object":"helmeppo","lines":[1091,1095]}
+{"type":"edge","layer":"canon","subject":"e175","predicate":"concerns","id":"e175.concerns.garp","object":"garp","lines":[1091,1095]}
+{"type":"edge","layer":"canon","subject":"e182","predicate":"recorded_in","id":"e182.recorded_in.2_1141","value":"Ch. 126–172","lines":[1141,1141]}
+{"type":"edge","layer":"canon","subject":"e182","predicate":"concerns","id":"e182.concerns.jango","object":"jango","lines":[1139,1143]}
+{"type":"edge","layer":"canon","subject":"e182","predicate":"concerns","id":"e182.concerns.fullbody","object":"fullbody","lines":[1139,1143]}
+{"type":"edge","layer":"canon","subject":"e182","predicate":"concerns","id":"e182.concerns.hina","object":"hina","lines":[1139,1143]}
+{"type":"edge","layer":"canon","subject":"e187","predicate":"recorded_in","id":"e187.recorded_in.2_1171","value":"Ch. 101–105","lines":[1171,1171]}
+{"type":"edge","layer":"canon","subject":"e187","predicate":"concerns","id":"e187.concerns.laboon","object":"laboon","lines":[1169,1173]}
+{"type":"edge","layer":"canon","subject":"e187","predicate":"concerns","id":"e187.concerns.crocus","object":"crocus","lines":[1169,1173]}
+{"type":"edge","layer":"canon","subject":"e187","predicate":"concerns","id":"e187.concerns.luffy","object":"luffy","lines":[1169,1173]}
+{"type":"edge","layer":"canon","subject":"e188","predicate":"recorded_in","id":"e188.recorded_in.2_1177","value":"Ch. 106–114","lines":[1177,1177]}
+{"type":"edge","layer":"canon","subject":"e188","predicate":"concerns","id":"e188.concerns.vivi","object":"vivi","lines":[1175,1179]}
+{"type":"edge","layer":"canon","subject":"e188","predicate":"concerns","id":"e188.concerns.baroque_works","object":"baroque_works","lines":[1175,1179]}
+{"type":"edge","layer":"canon","subject":"e188","predicate":"concerns","id":"e188.concerns.crocodile","object":"crocodile","lines":[1175,1179]}
+{"type":"edge","layer":"canon","subject":"e189","predicate":"recorded_in","id":"e189.recorded_in.2_1183","value":"Ch. 115–129","lines":[1183,1183]}
+{"type":"edge","layer":"canon","subject":"e189","predicate":"concerns","id":"e189.concerns.little_garden","object":"little_garden","lines":[1181,1185]}
+{"type":"edge","layer":"canon","subject":"e189","predicate":"concerns","id":"e189.concerns.dorry","object":"dorry","lines":[1181,1185]}
+{"type":"edge","layer":"canon","subject":"e189","predicate":"concerns","id":"e189.concerns.brogy","object":"brogy","lines":[1181,1185]}
+{"type":"edge","layer":"canon","subject":"e190","predicate":"recorded_in","id":"e190.recorded_in.2_1189","value":"Ch. 130–154","lines":[1189,1189]}
+{"type":"edge","layer":"canon","subject":"e190","predicate":"concerns","id":"e190.concerns.drum","object":"drum","lines":[1187,1191]}
+{"type":"edge","layer":"canon","subject":"e190","predicate":"concerns","id":"e190.concerns.chopper","object":"chopper","lines":[1187,1191]}
+{"type":"edge","layer":"canon","subject":"e190","predicate":"concerns","id":"e190.concerns.wapol","object":"wapol","lines":[1187,1191]}
+{"type":"edge","layer":"canon","subject":"e192","predicate":"recorded_in","id":"e192.recorded_in.2_1201","value":"Ch. 155–166","lines":[1201,1201]}
+{"type":"edge","layer":"canon","subject":"e192","predicate":"concerns","id":"e192.concerns.ace","object":"ace","lines":[1199,1203]}
+{"type":"edge","layer":"canon","subject":"e192","predicate":"concerns","id":"e192.concerns.alabasta","object":"alabasta","lines":[1199,1203]}
+{"type":"edge","layer":"canon","subject":"e192","predicate":"concerns","id":"e192.concerns.luffy","object":"luffy","lines":[1199,1203]}
+{"type":"edge","layer":"canon","subject":"e194","predicate":"recorded_in","id":"e194.recorded_in.2_1213","value":"Ch. 167–187","lines":[1213,1213]}
+{"type":"edge","layer":"canon","subject":"e194","predicate":"concerns","id":"e194.concerns.crocodile","object":"crocodile","lines":[1211,1215]}
+{"type":"edge","layer":"canon","subject":"e194","predicate":"concerns","id":"e194.concerns.luffy","object":"luffy","lines":[1211,1215]}
+{"type":"edge","layer":"canon","subject":"e195","predicate":"recorded_in","id":"e195.recorded_in.2_1219","value":"Ch. 188–209","lines":[1219,1219]}
+{"type":"edge","layer":"canon","subject":"e195","predicate":"concerns","id":"e195.concerns.alubarna","object":"alubarna","lines":[1217,1221]}
+{"type":"edge","layer":"canon","subject":"e195","predicate":"concerns","id":"e195.concerns.crocodile","object":"crocodile","lines":[1217,1221]}
+{"type":"edge","layer":"canon","subject":"e195","predicate":"concerns","id":"e195.concerns.luffy","object":"luffy","lines":[1217,1221]}
+{"type":"edge","layer":"canon","subject":"e195","predicate":"concerns","id":"e195.concerns.robin","object":"robin","lines":[1217,1221]}
+{"type":"edge","layer":"canon","subject":"e196","predicate":"recorded_in","id":"e196.recorded_in.2_1225","value":"Ch. 210–217","lines":[1225,1225]}
+{"type":"edge","layer":"canon","subject":"e196","predicate":"concerns","id":"e196.concerns.vivi","object":"vivi","lines":[1223,1227]}
+{"type":"edge","layer":"canon","subject":"e196","predicate":"concerns","id":"e196.concerns.robin","object":"robin","lines":[1223,1227]}
+{"type":"edge","layer":"canon","subject":"e196","predicate":"concerns","id":"e196.concerns.alabasta","object":"alabasta","lines":[1223,1227]}
+{"type":"edge","layer":"canon","subject":"giants","predicate":"lifespan","id":"giants.lifespan.2_187","value":"Dorry describes a lifespan about three times that of humans.","lines":[187,187],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"garp","predicate":"trained","id":"garp.trained.koby","object":"koby","lines":[1095,1095]}
+{"type":"edge","layer":"canon","subject":"garp","predicate":"trained","id":"garp.trained.helmeppo","object":"helmeppo","lines":[1095,1095]}
+{"type":"edge","layer":"canon","subject":"vivi","predicate":"traveled_with","id":"vivi.traveled_with.straw_hats","object":"straw_hats","lines":[1179,1179]}
+{"type":"edge","layer":"canon","subject":"chopper","predicate":"doctor_of","id":"chopper.doctor_of.straw_hats","object":"straw_hats","lines":[1191,1191]}
+{"type":"edge","layer":"canon","subject":"ace","predicate":"pursued","id":"ace.pursued.blackbeard","object":"blackbeard","lines":[1203,1203]}
+{"type":"edge","layer":"canon","subject":"luffy","predicate":"defeated","id":"luffy.defeated.crocodile","object":"crocodile","lines":[1221,1221]}
+{"type":"edge","layer":"canon","subject":"robin","predicate":"read","id":"robin.read.poneglyph","object":"poneglyph","lines":[1221,1221]}
+{"type":"edge","layer":"canon","subject":"robin","predicate":"asked_to_join","id":"robin.asked_to_join.straw_hats","object":"straw_hats","lines":[1227,1227]}
+{"type":"edge","layer":"canon","subject":"vivi","predicate":"stayed_in","id":"vivi.stayed_in.alabasta","object":"alabasta","lines":[1227,1227]}
+{"type":"edge","layer":"canon","subject":"chopper","predicate":"joined","id":"chopper.joined.straw_hats","object":"straw_hats","lines":[1191,1191]}
+{"type":"edge","layer":"canon","subject":"koby","predicate":"member_of","id":"koby.member_of.marines","object":"marines","lines":[1095,1095]}
+{"type":"edge","layer":"canon","subject":"helmeppo","predicate":"member_of","id":"helmeppo.member_of.marines","object":"marines","lines":[1095,1095]}
+{"type":"edge","layer":"canon","subject":"e189","predicate":"concerns","id":"e189.concerns.mr_3","object":"mr_3","lines":[1181,1185]}

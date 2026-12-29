@@ -1,0 +1,276 @@
+{"type":"save","v":1,"project":"OnePiece","run":"manga","save":13,"path":"OnePiece/Canon/op_base_timeline.md","lines":[1775,1779]}
+{"type":"node","kind":"character","id":"ashura_doji","name":"Ashura Doji","lines":[405,409]}
+{"type":"node","kind":"character","id":"chiffon","name":"Chiffon","lines":[1763,1767]}
+{"type":"node","kind":"event","id":"e106","name":"Wano loses Oden","lines":[669,673]}
+{"type":"node","kind":"event","id":"e126","name":"Hiyori leaves Kawamatsu","lines":[789,793]}
+{"type":"node","kind":"event","id":"e127","name":"Zoro meets the swordsmith","lines":[795,799]}
+{"type":"node","kind":"event","id":"e133","name":"Who’s-Who loses the Devil Fruit","lines":[831,835]}
+{"type":"node","kind":"event","id":"e14","name":"Amatsuki Toki is born","lines":[107,111]}
+{"type":"node","kind":"event","id":"e145","name":"Ashura Doji loses fellow rebels","lines":[903,907]}
+{"type":"node","kind":"event","id":"e157","name":"Tama loses her parents","lines":[979,983]}
+{"type":"node","kind":"event","id":"e165","name":"Ace visits Wano","lines":[1027,1031]}
+{"type":"node","kind":"event","id":"e21","name":"Ryuma defends Wano","lines":[149,153]}
+{"type":"node","kind":"event","id":"e251","name":"The samurai arrive twenty years later","lines":[1557,1561]}
+{"type":"node","kind":"event","id":"e271","name":"The Grand Fleet goes its own way","lines":[1681,1685]}
+{"type":"node","kind":"event","id":"e284","name":"Bege reunites Chiffon and Lola","lines":[1763,1767]}
+{"type":"node","kind":"event","id":"e286","name":"Wano under Kaido and Orochi","lines":[1775,1779]}
+{"type":"node","kind":"event","id":"e287","name":"Kaido defeats Luffy","lines":[1781,1785]}
+{"type":"node","kind":"event","id":"e288","name":"The alliance organizes in secret","lines":[1787,1791]}
+{"type":"node","kind":"event","id":"e289","name":"Yasuie buys time and Udon is liberated","lines":[1793,1797]}
+{"type":"node","kind":"event","id":"e291","name":"Enma, the alliance and a sabotaged rendezvous","lines":[1805,1809]}
+{"type":"node","kind":"event","id":"e292","name":"Kanjuro's betrayal and the raid's first blow","lines":[1811,1815]}
+{"type":"node","kind":"event","id":"e293","name":"The battle spreads and Kaido lifts Onigashima","lines":[1817,1821]}
+{"type":"node","kind":"event","id":"e294","name":"The rookies take the rooftop","lines":[1823,1827]}
+{"type":"node","kind":"event","id":"e296","name":"Yamato holds the roof","lines":[1835,1839]}
+{"type":"node","kind":"event","id":"e297","name":"King, Queen and Big Mom fall","lines":[1841,1845]}
+{"type":"node","kind":"event","id":"e298","name":"Gear Five and Kaido's defeat","lines":[1847,1851]}
+{"type":"node","kind":"event","id":"e300","name":"Momonosuke becomes shogun","lines":[1859,1863]}
+{"type":"node","kind":"event","id":"e302","name":"Three captains go their own ways","lines":[1871,1875]}
+{"type":"node","kind":"event","id":"e43","name":"Kozaburo leaves Wano","lines":[285,289]}
+{"type":"node","kind":"event","id":"e50","name":"Kaido fights for Vodka Kingdom","lines":[327,331]}
+{"type":"node","kind":"event","id":"e53","name":"Vodka Kingdom hands over Kaido","lines":[345,349]}
+{"type":"node","kind":"event","id":"e54","name":"Kaido joins Rocks","lines":[351,355]}
+{"type":"node","kind":"event","id":"e57","name":"Oden’s early exploits","lines":[369,373]}
+{"type":"node","kind":"event","id":"e59","name":"Oden and the Mountain God","lines":[381,385]}
+{"type":"node","kind":"event","id":"e62","name":"Roger reaches Lodestar","lines":[399,403]}
+{"type":"node","kind":"event","id":"e63","name":"Oden becomes daimyo of Kuri","lines":[405,409]}
+{"type":"node","kind":"event","id":"e70","name":"Kaido frees King","lines":[449,453]}
+{"type":"node","kind":"event","id":"e72","name":"Oden’s retainers become samurai","lines":[461,465]}
+{"type":"node","kind":"event","id":"e75","name":"Oden sails with Whitebeard","lines":[479,483]}
+{"type":"node","kind":"event","id":"e81","name":"Orochi takes control in Wano","lines":[515,519]}
+{"type":"node","kind":"event","id":"e84","name":"Cutty Flam arrives in Water Seven","lines":[533,537]}
+{"type":"node","kind":"event","id":"e85","name":"Oden joins Roger’s last voyage","lines":[539,543]}
+{"type":"node","kind":"event","id":"e88","name":"Roger finds out he was too early","lines":[557,561]}
+{"type":"node","kind":"event","id":"e89","name":"Laugh Tale and Oden’s return","lines":[563,567]}
+{"type":"node","kind":"item","id":"enma","name":"Enma","lines":[285,289]}
+{"type":"node","kind":"character","id":"hitetsu","name":"Hitetsu","lines":[979,983]}
+{"type":"node","kind":"character","id":"hiyori","name":"Hiyori","lines":[789,793]}
+{"type":"node","kind":"character","id":"hyogoro","name":"Hyogoro","lines":[1787,1791]}
+{"type":"node","kind":"character","id":"kanjuro","name":"Kanjuro","lines":[1811,1815]}
+{"type":"node","kind":"character","id":"kawamatsu","name":"Kawamatsu","lines":[789,793]}
+{"type":"node","kind":"character","id":"kikunojo","name":"Kikunojo","lines":[1561,1561]}
+{"type":"node","kind":"character","id":"killer","name":"Killer","lines":[1827,1827]}
+{"type":"node","kind":"character","id":"king","name":"King","lines":[449,453]}
+{"type":"node","kind":"character","id":"kozaburo","name":"Kozaburo","lines":[285,289]}
+{"type":"node","kind":"place","id":"kuri","name":"Kuri","lines":[405,409]}
+{"type":"node","kind":"place","id":"lodestar","name":"Lodestar","lines":[399,403]}
+{"type":"node","kind":"people","id":"lunarians","name":"Lunarians","lines":[191,191],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"concept","id":"nika","name":"Nika","lines":[1851,1851]}
+{"type":"node","kind":"character","id":"oden","name":"Oden","lines":[369,373]}
+{"type":"node","kind":"character","id":"queen","name":"Queen","lines":[1841,1845]}
+{"type":"node","kind":"group","id":"red_hair_pirates","name":"Red Hair Pirates","lines":[1543,1543]}
+{"type":"node","kind":"group","id":"rocks_pirates","name":"Rocks Pirates","lines":[351,355]}
+{"type":"node","kind":"character","id":"ryuma","name":"Ryuma","lines":[149,153]}
+{"type":"node","kind":"group","id":"scabbards","name":"Scabbards","lines":[1809,1809]}
+{"type":"node","kind":"item","id":"shusui","name":"Shusui","lines":[149,153]}
+{"type":"node","kind":"character","id":"tama","name":"Tama","lines":[979,983]}
+{"type":"node","kind":"character","id":"toki","name":"Toki","lines":[107,111]}
+{"type":"node","kind":"place","id":"udon","name":"Udon","lines":[1781,1785]}
+{"type":"node","kind":"place","id":"vodka","name":"Vodka Kingdom","lines":[327,331]}
+{"type":"node","kind":"character","id":"whos_who","name":"Who’s-Who","lines":[831,835]}
+{"type":"node","kind":"character","id":"yamato","name":"Yamato","lines":[1027,1031]}
+{"type":"node","kind":"character","id":"yasuie","name":"Yasuie","lines":[461,465]}
+{"type":"end","target":"mihawk.member_of.warlords","reason":"changed","lines":[1761,1761]}
+{"type":"end","target":"kuma.member_of.warlords","reason":"changed","lines":[1761,1761]}
+{"type":"end","target":"hancock.member_of.warlords","reason":"changed","lines":[1761,1761]}
+{"type":"end","target":"buggy.member_of.warlords","reason":"changed","lines":[1761,1761]}
+{"type":"end","target":"weevil.member_of.warlords","reason":"changed","lines":[1761,1761]}
+{"type":"end","target":"warlords.recognized_by.world_government","reason":"changed","lines":[1761,1761]}
+{"type":"edge","layer":"canon","subject":"armament","predicate":"advanced_use","id":"armament.advanced_use.13_268","value":"Projection beyond the surface and internal effects are distinct refinements.","lines":[268,268],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"conquerors","predicate":"advanced_use","id":"conquerors.advanced_use.13_269","value":"A small minority can infuse attacks with this power.","lines":[269,269],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"armament","predicate":"local_teaching","id":"armament.local_teaching.13_271","value":"Wano teaches flow using the word Ryuo for Haki.","lines":[271,271],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"e14","predicate":"recorded_in","id":"e14.recorded_in.13_109","value":"Ch. 964, 973","lines":[109,109]}
+{"type":"edge","layer":"canon","subject":"e14","predicate":"time_window","id":"e14.time_window.13_109","value":"About 830 years ago","lines":[109,109]}
+{"type":"edge","layer":"canon","subject":"e14","predicate":"concerns","id":"e14.concerns.toki","object":"toki","lines":[107,111]}
+{"type":"edge","layer":"canon","subject":"e14","predicate":"concerns","id":"e14.concerns.wano","object":"wano","lines":[107,111]}
+{"type":"edge","layer":"canon","subject":"e21","predicate":"recorded_in","id":"e21.recorded_in.13_151","value":"Ch. 937","lines":[151,151]}
+{"type":"edge","layer":"canon","subject":"e21","predicate":"time_window","id":"e21.time_window.13_151","value":"About 400 years ago","lines":[151,151]}
+{"type":"edge","layer":"canon","subject":"e21","predicate":"concerns","id":"e21.concerns.ryuma","object":"ryuma","lines":[149,153]}
+{"type":"edge","layer":"canon","subject":"e21","predicate":"concerns","id":"e21.concerns.wano","object":"wano","lines":[149,153]}
+{"type":"edge","layer":"canon","subject":"e21","predicate":"concerns","id":"e21.concerns.shusui","object":"shusui","lines":[149,153]}
+{"type":"edge","layer":"canon","subject":"e43","predicate":"recorded_in","id":"e43.recorded_in.13_287","value":"Ch. 1033","lines":[287,287]}
+{"type":"edge","layer":"canon","subject":"e43","predicate":"time_window","id":"e43.time_window.13_287","value":"55 years ago (SBS vol. 104)","lines":[287,287]}
+{"type":"edge","layer":"canon","subject":"e43","predicate":"concerns","id":"e43.concerns.kozaburo","object":"kozaburo","lines":[285,289]}
+{"type":"edge","layer":"canon","subject":"e43","predicate":"concerns","id":"e43.concerns.wano","object":"wano","lines":[285,289]}
+{"type":"edge","layer":"canon","subject":"e43","predicate":"concerns","id":"e43.concerns.enma","object":"enma","lines":[285,289]}
+{"type":"edge","layer":"canon","subject":"e50","predicate":"recorded_in","id":"e50.recorded_in.13_329","value":"Ch. 1049","lines":[329,329]}
+{"type":"edge","layer":"canon","subject":"e50","predicate":"time_window","id":"e50.time_window.13_329","value":"About 49 years ago","lines":[329,329]}
+{"type":"edge","layer":"canon","subject":"e50","predicate":"concerns","id":"e50.concerns.kaido","object":"kaido","lines":[327,331]}
+{"type":"edge","layer":"canon","subject":"e50","predicate":"concerns","id":"e50.concerns.vodka","object":"vodka","lines":[327,331]}
+{"type":"edge","layer":"canon","subject":"e53","predicate":"recorded_in","id":"e53.recorded_in.13_347","value":"Ch. 1049","lines":[347,347]}
+{"type":"edge","layer":"canon","subject":"e53","predicate":"time_window","id":"e53.time_window.13_347","value":"About 46 years ago","lines":[347,347]}
+{"type":"edge","layer":"canon","subject":"e53","predicate":"concerns","id":"e53.concerns.kaido","object":"kaido","lines":[345,349]}
+{"type":"edge","layer":"canon","subject":"e53","predicate":"concerns","id":"e53.concerns.vodka","object":"vodka","lines":[345,349]}
+{"type":"edge","layer":"canon","subject":"e54","predicate":"recorded_in","id":"e54.recorded_in.13_353","value":"Ch. 1049","lines":[353,353]}
+{"type":"edge","layer":"canon","subject":"e54","predicate":"time_window","id":"e54.time_window.13_353","value":"About 44 years ago","lines":[353,353]}
+{"type":"edge","layer":"canon","subject":"e54","predicate":"concerns","id":"e54.concerns.kaido","object":"kaido","lines":[351,355]}
+{"type":"edge","layer":"canon","subject":"e54","predicate":"concerns","id":"e54.concerns.rocks_pirates","object":"rocks_pirates","lines":[351,355]}
+{"type":"edge","layer":"canon","subject":"e54","predicate":"concerns","id":"e54.concerns.whitebeard","object":"whitebeard","lines":[351,355]}
+{"type":"edge","layer":"canon","subject":"e57","predicate":"recorded_in","id":"e57.recorded_in.13_371","value":"Ch. 960","lines":[371,371]}
+{"type":"edge","layer":"canon","subject":"e57","predicate":"time_window","id":"e57.time_window.13_371","value":"Oden’s childhood, before 41 years ago","lines":[371,371]}
+{"type":"edge","layer":"canon","subject":"e57","predicate":"concerns","id":"e57.concerns.oden","object":"oden","lines":[369,373]}
+{"type":"edge","layer":"canon","subject":"e59","predicate":"recorded_in","id":"e59.recorded_in.13_383","value":"Ch. 959–962","lines":[383,383]}
+{"type":"edge","layer":"canon","subject":"e59","predicate":"time_window","id":"e59.time_window.13_383","value":"41 years ago","lines":[383,383]}
+{"type":"edge","layer":"canon","subject":"e59","predicate":"concerns","id":"e59.concerns.oden","object":"oden","lines":[381,385]}
+{"type":"edge","layer":"canon","subject":"e59","predicate":"concerns","id":"e59.concerns.kinemon","object":"kinemon","lines":[381,385]}
+{"type":"edge","layer":"canon","subject":"e62","predicate":"recorded_in","id":"e62.recorded_in.13_401","value":"Ch. 966","lines":[401,401]}
+{"type":"edge","layer":"canon","subject":"e62","predicate":"time_window","id":"e62.time_window.13_401","value":"About 39 years ago","lines":[401,401]}
+{"type":"edge","layer":"canon","subject":"e62","predicate":"concerns","id":"e62.concerns.roger","object":"roger","lines":[399,403]}
+{"type":"edge","layer":"canon","subject":"e62","predicate":"concerns","id":"e62.concerns.lodestar","object":"lodestar","lines":[399,403]}
+{"type":"edge","layer":"canon","subject":"e62","predicate":"concerns","id":"e62.concerns.log_pose","object":"log_pose","lines":[399,403]}
+{"type":"edge","layer":"canon","subject":"e63","predicate":"recorded_in","id":"e63.recorded_in.13_407","value":"Ch. 962","lines":[407,407]}
+{"type":"edge","layer":"canon","subject":"e63","predicate":"time_window","id":"e63.time_window.13_407","value":"39 years ago","lines":[407,407]}
+{"type":"edge","layer":"canon","subject":"e63","predicate":"concerns","id":"e63.concerns.oden","object":"oden","lines":[405,409]}
+{"type":"edge","layer":"canon","subject":"e63","predicate":"concerns","id":"e63.concerns.ashura_doji","object":"ashura_doji","lines":[405,409]}
+{"type":"edge","layer":"canon","subject":"e63","predicate":"concerns","id":"e63.concerns.kuri","object":"kuri","lines":[405,409]}
+{"type":"edge","layer":"canon","subject":"e70","predicate":"recorded_in","id":"e70.recorded_in.13_451","value":"Ch. 1035","lines":[451,451]}
+{"type":"edge","layer":"canon","subject":"e70","predicate":"time_window","id":"e70.time_window.13_451","value":"About 34 years ago","lines":[451,451]}
+{"type":"edge","layer":"canon","subject":"e70","predicate":"concerns","id":"e70.concerns.kaido","object":"kaido","lines":[449,453]}
+{"type":"edge","layer":"canon","subject":"e70","predicate":"concerns","id":"e70.concerns.king","object":"king","lines":[449,453]}
+{"type":"edge","layer":"canon","subject":"e70","predicate":"concerns","id":"e70.concerns.punk_hazard","object":"punk_hazard","lines":[449,453]}
+{"type":"edge","layer":"canon","subject":"e72","predicate":"recorded_in","id":"e72.recorded_in.13_463","value":"Ch. 963","lines":[463,463]}
+{"type":"edge","layer":"canon","subject":"e72","predicate":"time_window","id":"e72.time_window.13_463","value":"33 years ago","lines":[463,463]}
+{"type":"edge","layer":"canon","subject":"e72","predicate":"concerns","id":"e72.concerns.oden","object":"oden","lines":[461,465]}
+{"type":"edge","layer":"canon","subject":"e72","predicate":"concerns","id":"e72.concerns.yasuie","object":"yasuie","lines":[461,465]}
+{"type":"edge","layer":"canon","subject":"e75","predicate":"recorded_in","id":"e75.recorded_in.13_481","value":"Ch. 963–964","lines":[481,481]}
+{"type":"edge","layer":"canon","subject":"e75","predicate":"time_window","id":"e75.time_window.13_481","value":"30 years ago","lines":[481,481]}
+{"type":"edge","layer":"canon","subject":"e75","predicate":"concerns","id":"e75.concerns.oden","object":"oden","lines":[479,483]}
+{"type":"edge","layer":"canon","subject":"e75","predicate":"concerns","id":"e75.concerns.whitebeard","object":"whitebeard","lines":[479,483]}
+{"type":"edge","layer":"canon","subject":"e75","predicate":"concerns","id":"e75.concerns.toki","object":"toki","lines":[479,483]}
+{"type":"edge","layer":"canon","subject":"e81","predicate":"recorded_in","id":"e81.recorded_in.13_517","value":"Ch. 965, 1049","lines":[517,517]}
+{"type":"edge","layer":"canon","subject":"e81","predicate":"time_window","id":"e81.time_window.13_517","value":"28 years ago","lines":[517,517]}
+{"type":"edge","layer":"canon","subject":"e81","predicate":"concerns","id":"e81.concerns.orochi","object":"orochi","lines":[515,519]}
+{"type":"edge","layer":"canon","subject":"e81","predicate":"concerns","id":"e81.concerns.kaido","object":"kaido","lines":[515,519]}
+{"type":"edge","layer":"canon","subject":"e81","predicate":"concerns","id":"e81.concerns.wano","object":"wano","lines":[515,519]}
+{"type":"edge","layer":"canon","subject":"e84","predicate":"recorded_in","id":"e84.recorded_in.13_535","value":"Ch. 353, 967","lines":[535,535]}
+{"type":"edge","layer":"canon","subject":"e84","predicate":"time_window","id":"e84.time_window.13_535","value":"About 26 years ago","lines":[535,535]}
+{"type":"edge","layer":"canon","subject":"e84","predicate":"concerns","id":"e84.concerns.franky","object":"franky","lines":[533,537]}
+{"type":"edge","layer":"canon","subject":"e84","predicate":"concerns","id":"e84.concerns.tom","object":"tom","lines":[533,537]}
+{"type":"edge","layer":"canon","subject":"e84","predicate":"concerns","id":"e84.concerns.iceburg","object":"iceburg","lines":[533,537]}
+{"type":"edge","layer":"canon","subject":"e84","predicate":"concerns","id":"e84.concerns.water_seven","object":"water_seven","lines":[533,537]}
+{"type":"edge","layer":"canon","subject":"e85","predicate":"recorded_in","id":"e85.recorded_in.13_541","value":"Ch. 965–967, 878","lines":[541,541]}
+{"type":"edge","layer":"canon","subject":"e85","predicate":"time_window","id":"e85.time_window.13_541","value":"26 years ago","lines":[541,541]}
+{"type":"edge","layer":"canon","subject":"e85","predicate":"concerns","id":"e85.concerns.oden","object":"oden","lines":[539,543]}
+{"type":"edge","layer":"canon","subject":"e85","predicate":"concerns","id":"e85.concerns.roger","object":"roger","lines":[539,543]}
+{"type":"edge","layer":"canon","subject":"e85","predicate":"concerns","id":"e85.concerns.whitebeard","object":"whitebeard","lines":[539,543]}
+{"type":"edge","layer":"canon","subject":"e88","predicate":"recorded_in","id":"e88.recorded_in.13_559","value":"Ch. 968","lines":[559,559]}
+{"type":"edge","layer":"canon","subject":"e88","predicate":"time_window","id":"e88.time_window.13_559","value":"Before Roger disbands his crew, exact date unknown","lines":[559,559]}
+{"type":"edge","layer":"canon","subject":"e88","predicate":"concerns","id":"e88.concerns.roger","object":"roger","lines":[557,561]}
+{"type":"edge","layer":"canon","subject":"e88","predicate":"concerns","id":"e88.concerns.laugh_tale","object":"laugh_tale","lines":[557,561]}
+{"type":"edge","layer":"canon","subject":"e89","predicate":"recorded_in","id":"e89.recorded_in.13_565","value":"Ch. 957–958, 967–969","lines":[565,565]}
+{"type":"edge","layer":"canon","subject":"e89","predicate":"time_window","id":"e89.time_window.13_565","value":"25 years ago","lines":[565,565]}
+{"type":"edge","layer":"canon","subject":"e89","predicate":"concerns","id":"e89.concerns.laugh_tale","object":"laugh_tale","lines":[563,567]}
+{"type":"edge","layer":"canon","subject":"e89","predicate":"concerns","id":"e89.concerns.oden","object":"oden","lines":[563,567]}
+{"type":"edge","layer":"canon","subject":"e89","predicate":"concerns","id":"e89.concerns.roger","object":"roger","lines":[563,567]}
+{"type":"edge","layer":"canon","subject":"e106","predicate":"recorded_in","id":"e106.recorded_in.13_671","value":"Ch. 919–920, 939, 969–973, 987, 1024","lines":[671,671]}
+{"type":"edge","layer":"canon","subject":"e106","predicate":"time_window","id":"e106.time_window.13_671","value":"20 years ago","lines":[671,671]}
+{"type":"edge","layer":"canon","subject":"e106","predicate":"concerns","id":"e106.concerns.oden","object":"oden","lines":[669,673]}
+{"type":"edge","layer":"canon","subject":"e106","predicate":"concerns","id":"e106.concerns.kaido","object":"kaido","lines":[669,673]}
+{"type":"edge","layer":"canon","subject":"e106","predicate":"concerns","id":"e106.concerns.wano","object":"wano","lines":[669,673]}
+{"type":"edge","layer":"canon","subject":"e126","predicate":"recorded_in","id":"e126.recorded_in.13_791","value":"Ch. 939, 953, 973","lines":[791,791]}
+{"type":"edge","layer":"canon","subject":"e126","predicate":"time_window","id":"e126.time_window.13_791","value":"13 years ago","lines":[791,791]}
+{"type":"edge","layer":"canon","subject":"e126","predicate":"concerns","id":"e126.concerns.hiyori","object":"hiyori","lines":[789,793]}
+{"type":"edge","layer":"canon","subject":"e126","predicate":"concerns","id":"e126.concerns.kawamatsu","object":"kawamatsu","lines":[789,793]}
+{"type":"edge","layer":"canon","subject":"e127","predicate":"recorded_in","id":"e127.recorded_in.13_797","value":"Ch. 1033","lines":[797,797]}
+{"type":"edge","layer":"canon","subject":"e127","predicate":"time_window","id":"e127.time_window.13_797","value":"13 years ago","lines":[797,797]}
+{"type":"edge","layer":"canon","subject":"e127","predicate":"concerns","id":"e127.concerns.zoro","object":"zoro","lines":[795,799]}
+{"type":"edge","layer":"canon","subject":"e127","predicate":"concerns","id":"e127.concerns.kozaburo","object":"kozaburo","lines":[795,799]}
+{"type":"edge","layer":"canon","subject":"e133","predicate":"recorded_in","id":"e133.recorded_in.13_833","value":"Ch. 1017–1018","lines":[833,833]}
+{"type":"edge","layer":"canon","subject":"e133","predicate":"time_window","id":"e133.time_window.13_833","value":"About 12 years ago","lines":[833,833]}
+{"type":"edge","layer":"canon","subject":"e133","predicate":"concerns","id":"e133.concerns.whos_who","object":"whos_who","lines":[831,835]}
+{"type":"edge","layer":"canon","subject":"e133","predicate":"concerns","id":"e133.concerns.shanks","object":"shanks","lines":[831,835]}
+{"type":"edge","layer":"canon","subject":"e133","predicate":"concerns","id":"e133.concerns.nika","object":"nika","lines":[831,835]}
+{"type":"edge","layer":"canon","subject":"e145","predicate":"recorded_in","id":"e145.recorded_in.13_905","value":"Ch. 950","lines":[905,905]}
+{"type":"edge","layer":"canon","subject":"e145","predicate":"time_window","id":"e145.time_window.13_905","value":"10 years ago","lines":[905,905]}
+{"type":"edge","layer":"canon","subject":"e145","predicate":"concerns","id":"e145.concerns.ashura_doji","object":"ashura_doji","lines":[903,907]}
+{"type":"edge","layer":"canon","subject":"e145","predicate":"concerns","id":"e145.concerns.onigashima","object":"onigashima","lines":[903,907]}
+{"type":"edge","layer":"canon","subject":"e157","predicate":"recorded_in","id":"e157.recorded_in.13_981","value":"Ch. 1051","lines":[981,981]}
+{"type":"edge","layer":"canon","subject":"e157","predicate":"time_window","id":"e157.time_window.13_981","value":"During Wano’s occupation, date uncertain","lines":[981,981]}
+{"type":"edge","layer":"canon","subject":"e157","predicate":"concerns","id":"e157.concerns.tama","object":"tama","lines":[979,983]}
+{"type":"edge","layer":"canon","subject":"e157","predicate":"concerns","id":"e157.concerns.hitetsu","object":"hitetsu","lines":[979,983]}
+{"type":"edge","layer":"canon","subject":"e165","predicate":"recorded_in","id":"e165.recorded_in.13_1029","value":"Ch. 912, 999–1000","lines":[1029,1029]}
+{"type":"edge","layer":"canon","subject":"e165","predicate":"time_window","id":"e165.time_window.13_1029","value":"About 4 years ago","lines":[1029,1029]}
+{"type":"edge","layer":"canon","subject":"e165","predicate":"concerns","id":"e165.concerns.ace","object":"ace","lines":[1027,1031]}
+{"type":"edge","layer":"canon","subject":"e165","predicate":"concerns","id":"e165.concerns.wano","object":"wano","lines":[1027,1031]}
+{"type":"edge","layer":"canon","subject":"e165","predicate":"concerns","id":"e165.concerns.yamato","object":"yamato","lines":[1027,1031]}
+{"type":"edge","layer":"canon","subject":"e251","predicate":"recorded_in","id":"e251.recorded_in.13_1559","value":"Ch. 920, 973–975","lines":[1559,1559]}
+{"type":"edge","layer":"canon","subject":"e251","predicate":"time_window","id":"e251.time_window.13_1559","value":"Late in the two-year gap","lines":[1559,1559]}
+{"type":"edge","layer":"canon","subject":"e251","predicate":"concerns","id":"e251.concerns.momonosuke","object":"momonosuke","lines":[1557,1561]}
+{"type":"edge","layer":"canon","subject":"e251","predicate":"concerns","id":"e251.concerns.kinemon","object":"kinemon","lines":[1557,1561]}
+{"type":"edge","layer":"canon","subject":"e251","predicate":"concerns","id":"e251.concerns.wano","object":"wano","lines":[1557,1561]}
+{"type":"edge","layer":"canon","subject":"e271","predicate":"recorded_in","id":"e271.recorded_in.13_1683","value":"Ch. 864–919","lines":[1683,1683]}
+{"type":"edge","layer":"canon","subject":"e271","predicate":"concerns","id":"e271.concerns.grand_fleet","object":"grand_fleet","lines":[1681,1685]}
+{"type":"edge","layer":"canon","subject":"e271","predicate":"concerns","id":"e271.concerns.bartolomeo","object":"bartolomeo","lines":[1681,1685]}
+{"type":"edge","layer":"canon","subject":"e284","predicate":"recorded_in","id":"e284.recorded_in.13_1765","value":"Ch. 948–994","lines":[1765,1765]}
+{"type":"edge","layer":"canon","subject":"e284","predicate":"concerns","id":"e284.concerns.bege","object":"bege","lines":[1763,1767]}
+{"type":"edge","layer":"canon","subject":"e284","predicate":"concerns","id":"e284.concerns.lola","object":"lola","lines":[1763,1767]}
+{"type":"edge","layer":"canon","subject":"e284","predicate":"concerns","id":"e284.concerns.chiffon","object":"chiffon","lines":[1763,1767]}
+{"type":"edge","layer":"canon","subject":"e286","predicate":"recorded_in","id":"e286.recorded_in.13_1777","value":"Ch. 909–919","lines":[1777,1777]}
+{"type":"edge","layer":"canon","subject":"e286","predicate":"concerns","id":"e286.concerns.wano","object":"wano","lines":[1775,1779]}
+{"type":"edge","layer":"canon","subject":"e286","predicate":"concerns","id":"e286.concerns.orochi","object":"orochi","lines":[1775,1779]}
+{"type":"edge","layer":"canon","subject":"e286","predicate":"concerns","id":"e286.concerns.kaido","object":"kaido","lines":[1775,1779]}
+{"type":"edge","layer":"canon","subject":"e287","predicate":"recorded_in","id":"e287.recorded_in.13_1783","value":"Ch. 920–924","lines":[1783,1783]}
+{"type":"edge","layer":"canon","subject":"e287","predicate":"concerns","id":"e287.concerns.kaido","object":"kaido","lines":[1781,1785]}
+{"type":"edge","layer":"canon","subject":"e287","predicate":"concerns","id":"e287.concerns.luffy","object":"luffy","lines":[1781,1785]}
+{"type":"edge","layer":"canon","subject":"e287","predicate":"concerns","id":"e287.concerns.udon","object":"udon","lines":[1781,1785]}
+{"type":"edge","layer":"canon","subject":"e288","predicate":"recorded_in","id":"e288.recorded_in.13_1789","value":"Ch. 925–936","lines":[1789,1789]}
+{"type":"edge","layer":"canon","subject":"e288","predicate":"concerns","id":"e288.concerns.udon","object":"udon","lines":[1787,1791]}
+{"type":"edge","layer":"canon","subject":"e288","predicate":"concerns","id":"e288.concerns.luffy","object":"luffy","lines":[1787,1791]}
+{"type":"edge","layer":"canon","subject":"e288","predicate":"concerns","id":"e288.concerns.hyogoro","object":"hyogoro","lines":[1787,1791]}
+{"type":"edge","layer":"canon","subject":"e289","predicate":"recorded_in","id":"e289.recorded_in.13_1795","value":"Ch. 937–949","lines":[1795,1795]}
+{"type":"edge","layer":"canon","subject":"e289","predicate":"concerns","id":"e289.concerns.yasuie","object":"yasuie","lines":[1793,1797]}
+{"type":"edge","layer":"canon","subject":"e289","predicate":"concerns","id":"e289.concerns.udon","object":"udon","lines":[1793,1797]}
+{"type":"edge","layer":"canon","subject":"e291","predicate":"recorded_in","id":"e291.recorded_in.13_1807","value":"Ch. 950–955, 958–959","lines":[1807,1807]}
+{"type":"edge","layer":"canon","subject":"e291","predicate":"concerns","id":"e291.concerns.enma","object":"enma","lines":[1805,1809]}
+{"type":"edge","layer":"canon","subject":"e291","predicate":"concerns","id":"e291.concerns.zoro","object":"zoro","lines":[1805,1809]}
+{"type":"edge","layer":"canon","subject":"e291","predicate":"concerns","id":"e291.concerns.kaido","object":"kaido","lines":[1805,1809]}
+{"type":"edge","layer":"canon","subject":"e292","predicate":"recorded_in","id":"e292.recorded_in.13_1813","value":"Ch. 974–986","lines":[1813,1813]}
+{"type":"edge","layer":"canon","subject":"e292","predicate":"concerns","id":"e292.concerns.kanjuro","object":"kanjuro","lines":[1811,1815]}
+{"type":"edge","layer":"canon","subject":"e292","predicate":"concerns","id":"e292.concerns.orochi","object":"orochi","lines":[1811,1815]}
+{"type":"edge","layer":"canon","subject":"e292","predicate":"concerns","id":"e292.concerns.momonosuke","object":"momonosuke","lines":[1811,1815]}
+{"type":"edge","layer":"canon","subject":"e293","predicate":"recorded_in","id":"e293.recorded_in.13_1819","value":"Ch. 987–997","lines":[1819,1819]}
+{"type":"edge","layer":"canon","subject":"e293","predicate":"concerns","id":"e293.concerns.kaido","object":"kaido","lines":[1817,1821]}
+{"type":"edge","layer":"canon","subject":"e293","predicate":"concerns","id":"e293.concerns.onigashima","object":"onigashima","lines":[1817,1821]}
+{"type":"edge","layer":"canon","subject":"e294","predicate":"recorded_in","id":"e294.recorded_in.13_1825","value":"Ch. 998–1010","lines":[1825,1825]}
+{"type":"edge","layer":"canon","subject":"e294","predicate":"concerns","id":"e294.concerns.luffy","object":"luffy","lines":[1823,1827]}
+{"type":"edge","layer":"canon","subject":"e294","predicate":"concerns","id":"e294.concerns.kid","object":"kid","lines":[1823,1827]}
+{"type":"edge","layer":"canon","subject":"e294","predicate":"concerns","id":"e294.concerns.law","object":"law","lines":[1823,1827]}
+{"type":"edge","layer":"canon","subject":"e296","predicate":"recorded_in","id":"e296.recorded_in.13_1837","value":"Ch. 1011–1025","lines":[1837,1837]}
+{"type":"edge","layer":"canon","subject":"e296","predicate":"concerns","id":"e296.concerns.yamato","object":"yamato","lines":[1835,1839]}
+{"type":"edge","layer":"canon","subject":"e296","predicate":"concerns","id":"e296.concerns.kaido","object":"kaido","lines":[1835,1839]}
+{"type":"edge","layer":"canon","subject":"e297","predicate":"recorded_in","id":"e297.recorded_in.13_1843","value":"Ch. 1026–1040","lines":[1843,1843]}
+{"type":"edge","layer":"canon","subject":"e297","predicate":"concerns","id":"e297.concerns.king","object":"king","lines":[1841,1845]}
+{"type":"edge","layer":"canon","subject":"e297","predicate":"concerns","id":"e297.concerns.queen","object":"queen","lines":[1841,1845]}
+{"type":"edge","layer":"canon","subject":"e297","predicate":"concerns","id":"e297.concerns.big_mom","object":"big_mom","lines":[1841,1845]}
+{"type":"edge","layer":"canon","subject":"e298","predicate":"recorded_in","id":"e298.recorded_in.13_1849","value":"Ch. 1041–1050","lines":[1849,1849]}
+{"type":"edge","layer":"canon","subject":"e298","predicate":"concerns","id":"e298.concerns.kaido","object":"kaido","lines":[1847,1851]}
+{"type":"edge","layer":"canon","subject":"e298","predicate":"concerns","id":"e298.concerns.luffy","object":"luffy","lines":[1847,1851]}
+{"type":"edge","layer":"canon","subject":"e298","predicate":"concerns","id":"e298.concerns.nika","object":"nika","lines":[1847,1851]}
+{"type":"edge","layer":"canon","subject":"e300","predicate":"recorded_in","id":"e300.recorded_in.13_1861","value":"Ch. 1051–1055","lines":[1861,1861]}
+{"type":"edge","layer":"canon","subject":"e300","predicate":"concerns","id":"e300.concerns.momonosuke","object":"momonosuke","lines":[1859,1863]}
+{"type":"edge","layer":"canon","subject":"e300","predicate":"concerns","id":"e300.concerns.wano","object":"wano","lines":[1859,1863]}
+{"type":"edge","layer":"canon","subject":"e302","predicate":"recorded_in","id":"e302.recorded_in.13_1873","value":"Ch. 1056–1057, 1058","lines":[1873,1873]}
+{"type":"edge","layer":"canon","subject":"e302","predicate":"concerns","id":"e302.concerns.luffy","object":"luffy","lines":[1871,1875]}
+{"type":"edge","layer":"canon","subject":"e302","predicate":"concerns","id":"e302.concerns.law","object":"law","lines":[1871,1875]}
+{"type":"edge","layer":"canon","subject":"e302","predicate":"concerns","id":"e302.concerns.kid","object":"kid","lines":[1871,1875]}
+{"type":"edge","layer":"canon","subject":"king","predicate":"ancestry","id":"king.ancestry.lunarians","object":"lunarians","lines":[191,191],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"oden","predicate":"read_script_of","id":"oden.read_script_of.poneglyph","object":"poneglyph","lines":[458,458],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"poneglyph","predicate":"crafted_by","id":"poneglyph.crafted_by.13_452","value":"Kozuki stonemasons","lines":[452,452],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"reverie","predicate":"abolished","id":"reverie.abolished.warlords","object":"warlords","lines":[1761,1761]}
+{"type":"edge","layer":"canon","subject":"kaido","predicate":"imprisoned","id":"kaido.imprisoned.luffy","object":"luffy","lines":[1785,1785]}
+{"type":"edge","layer":"canon","subject":"luffy","predicate":"studied_advanced","id":"luffy.studied_advanced.armament","object":"armament","lines":[1791,1791]}
+{"type":"edge","layer":"canon","subject":"blackbeard","predicate":"kidnapped","id":"blackbeard.kidnapped.koby","object":"koby","lines":[1803,1803]}
+{"type":"edge","layer":"canon","subject":"big_mom","predicate":"allied_with","id":"big_mom.allied_with.kaido","object":"kaido","lines":[1809,1809]}
+{"type":"edge","layer":"canon","subject":"luffy","predicate":"learned_coating_with","id":"luffy.learned_coating_with.conquerors","object":"conquerors","lines":[1827,1827]}
+{"type":"edge","layer":"canon","subject":"zoro","predicate":"defeated","id":"zoro.defeated.king","object":"king","lines":[1845,1845]}
+{"type":"edge","layer":"canon","subject":"sanji","predicate":"defeated","id":"sanji.defeated.queen","object":"queen","lines":[1845,1845]}
+{"type":"edge","layer":"canon","subject":"luffy","predicate":"defeated","id":"luffy.defeated.kaido","object":"kaido","lines":[1851,1851]}
+{"type":"edge","layer":"canon","subject":"momonosuke","predicate":"prevented_fall_of","id":"momonosuke.prevented_fall_of.onigashima","object":"onigashima","lines":[1851,1851]}
+{"type":"edge","layer":"canon","subject":"luffy","predicate":"member_of","id":"luffy.member_of.emperors","object":"emperors","lines":[1863,1863]}
+{"type":"edge","layer":"canon","subject":"momonosuke","predicate":"rules","id":"momonosuke.rules.wano","object":"wano","lines":[1863,1863]}
+{"type":"edge","layer":"canon","subject":"jinbe","predicate":"joined","id":"jinbe.joined.straw_hats","object":"straw_hats","lines":[1815,1815]}
+{"type":"edge","layer":"canon","subject":"luffy","predicate":"awakened_model","id":"luffy.awakened_model.nika","object":"nika","lines":[1851,1851]}
+{"type":"edge","layer":"canon","subject":"e248","predicate":"concerns","id":"e248.concerns.red_hair_pirates","object":"red_hair_pirates","lines":[1539,1543]}
+{"type":"edge","layer":"canon","subject":"e251","predicate":"concerns","id":"e251.concerns.kikunojo","object":"kikunojo","lines":[1557,1561]}
+{"type":"edge","layer":"canon","subject":"e292","predicate":"concerns","id":"e292.concerns.scabbards","object":"scabbards","lines":[1811,1815]}
+{"type":"edge","layer":"canon","subject":"e294","predicate":"concerns","id":"e294.concerns.killer","object":"killer","lines":[1823,1827]}

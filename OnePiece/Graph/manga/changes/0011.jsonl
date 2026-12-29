@@ -1,0 +1,148 @@
+{"type":"save","v":1,"project":"OnePiece","run":"manga","save":11,"path":"OnePiece/Canon/op_base_timeline.md","lines":[1627,1631]}
+{"type":"node","kind":"material","id":"amber_lead","name":"Amber Lead","lines":[185,189]}
+{"type":"node","kind":"character","id":"baby_5","name":"Baby 5","lines":[675,679]}
+{"type":"node","kind":"character","id":"bartolomeo","name":"Bartolomeo","lines":[103,103],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"node","kind":"character","id":"caribou","name":"Caribou","lines":[1603,1607]}
+{"type":"node","kind":"character","id":"chinjao","name":"Chinjao","lines":[491,495]}
+{"type":"node","kind":"character","id":"diamante","name":"Diamante","lines":[1655,1655]}
+{"type":"node","kind":"group","id":"donquixote_family","name":"Donquixote Family","lines":[455,459]}
+{"type":"node","kind":"group","id":"donquixote_pirates","name":"Donquixote Pirates","lines":[705,709]}
+{"type":"node","kind":"event","id":"e107","name":"Baby 5 is abandoned","lines":[675,679]}
+{"type":"node","kind":"event","id":"e112","name":"Rosinante infiltrates the Donquixote Pirates","lines":[705,709]}
+{"type":"node","kind":"event","id":"e114","name":"Flevance and Law","lines":[717,721]}
+{"type":"node","kind":"event","id":"e115","name":"Rebecca is born","lines":[723,727]}
+{"type":"node","kind":"event","id":"e122","name":"Corazon saves Law","lines":[765,769]}
+{"type":"node","kind":"event","id":"e144","name":"Doflamingo seizes Dressrosa","lines":[897,901]}
+{"type":"node","kind":"event","id":"e147","name":"Señor Pink, Russian and Gimlet","lines":[919,923]}
+{"type":"node","kind":"event","id":"e156","name":"The toy soldier raises Rebecca","lines":[973,977]}
+{"type":"node","kind":"event","id":"e242","name":"Sabo recovers his memories","lines":[1503,1507]}
+{"type":"node","kind":"event","id":"e258","name":"Caribou's New World detour","lines":[1603,1607]}
+{"type":"node","kind":"event","id":"e262","name":"Doflamingo's trap and the Corrida Colosseum","lines":[1627,1631]}
+{"type":"node","kind":"event","id":"e263","name":"The Tontattas' uprising","lines":[1633,1637]}
+{"type":"node","kind":"event","id":"e265","name":"Sugar falls and the Birdcage closes","lines":[1645,1649]}
+{"type":"node","kind":"event","id":"e266","name":"Dressrosa's allies fight back","lines":[1651,1655]}
+{"type":"node","kind":"event","id":"e267","name":"Luffy defeats Doflamingo","lines":[1657,1661]}
+{"type":"node","kind":"event","id":"e268","name":"Jinbe and Wadatsumi recover a Poneglyph","lines":[1663,1667]}
+{"type":"node","kind":"event","id":"e269","name":"Dressrosa rebuilds and the Grand Fleet forms","lines":[1669,1673]}
+{"type":"node","kind":"event","id":"e27","name":"Flevance and Amber Lead","lines":[185,189]}
+{"type":"node","kind":"event","id":"e71","name":"The Donquixotes renounce their titles","lines":[455,459]}
+{"type":"node","kind":"event","id":"e74","name":"The Donquixote brothers take different paths","lines":[473,477]}
+{"type":"node","kind":"event","id":"e77","name":"Garp dents Chinjao’s head","lines":[491,495]}
+{"type":"node","kind":"event","id":"e78","name":"Kyros and King Riku","lines":[497,501]}
+{"type":"node","kind":"event","id":"e8","name":"The Donquixotes enslave the Tontattas","lines":[71,75]}
+{"type":"node","kind":"place","id":"flevance","name":"Flevance","lines":[185,189]}
+{"type":"node","kind":"group","id":"grand_fleet","name":"Straw Hat Grand Fleet","lines":[1673,1673]}
+{"type":"node","kind":"character","id":"kyros","name":"Kyros","lines":[497,501]}
+{"type":"node","kind":"character","id":"rebecca","name":"Rebecca","lines":[723,727]}
+{"type":"node","kind":"character","id":"riku","name":"Riku","lines":[1673,1673]}
+{"type":"node","kind":"character","id":"rosinante","name":"Rosinante","aliases":["Corazon"],"lines":[473,477]}
+{"type":"node","kind":"character","id":"russian","name":"Russian","lines":[919,923]}
+{"type":"node","kind":"character","id":"scarlett","name":"Scarlett","lines":[497,501]}
+{"type":"node","kind":"character","id":"senor_pink","name":"Señor Pink","lines":[919,923]}
+{"type":"node","kind":"character","id":"sugar","name":"Sugar","lines":[897,901]}
+{"type":"node","kind":"people","id":"tontattas","name":"Tontattas","lines":[71,75]}
+{"type":"node","kind":"character","id":"wadatsumi","name":"Wadatsumi","lines":[1663,1667]}
+{"type":"end","target":"doflamingo.member_of.warlords","reason":"changed","lines":[1673,1673]}
+{"type":"end","target":"doflamingo.rules.dressrosa","reason":"changed","lines":[1673,1673]}
+{"type":"edge","layer":"canon","subject":"sengoku","predicate":"role","id":"sengoku.role.11_328","value":"Inspector General","lines":[328,328],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"e8","predicate":"recorded_in","id":"e8.recorded_in.11_73","value":"Ch. 718, 726","lines":[73,73]}
+{"type":"edge","layer":"canon","subject":"e8","predicate":"time_window","id":"e8.time_window.11_73","value":"Before the Void Century","lines":[73,73]}
+{"type":"edge","layer":"canon","subject":"e8","predicate":"concerns","id":"e8.concerns.dressrosa","object":"dressrosa","lines":[71,75]}
+{"type":"edge","layer":"canon","subject":"e8","predicate":"concerns","id":"e8.concerns.tontattas","object":"tontattas","lines":[71,75]}
+{"type":"edge","layer":"canon","subject":"e27","predicate":"recorded_in","id":"e27.recorded_in.11_187","value":"Ch. 762","lines":[187,187]}
+{"type":"edge","layer":"canon","subject":"e27","predicate":"time_window","id":"e27.time_window.11_187","value":"About 116 years ago","lines":[187,187]}
+{"type":"edge","layer":"canon","subject":"e27","predicate":"concerns","id":"e27.concerns.flevance","object":"flevance","lines":[185,189]}
+{"type":"edge","layer":"canon","subject":"e27","predicate":"concerns","id":"e27.concerns.amber_lead","object":"amber_lead","lines":[185,189]}
+{"type":"edge","layer":"canon","subject":"e27","predicate":"concerns","id":"e27.concerns.world_government","object":"world_government","lines":[185,189]}
+{"type":"edge","layer":"canon","subject":"e71","predicate":"recorded_in","id":"e71.recorded_in.11_457","value":"Ch. 760, 763","lines":[457,457]}
+{"type":"edge","layer":"canon","subject":"e71","predicate":"time_window","id":"e71.time_window.11_457","value":"33 years ago","lines":[457,457]}
+{"type":"edge","layer":"canon","subject":"e71","predicate":"concerns","id":"e71.concerns.donquixote_family","object":"donquixote_family","lines":[455,459]}
+{"type":"edge","layer":"canon","subject":"e71","predicate":"concerns","id":"e71.concerns.mary_geoise","object":"mary_geoise","lines":[455,459]}
+{"type":"edge","layer":"canon","subject":"e74","predicate":"recorded_in","id":"e74.recorded_in.11_475","value":"Ch. 763, 767, 782, 798","lines":[475,475]}
+{"type":"edge","layer":"canon","subject":"e74","predicate":"time_window","id":"e74.time_window.11_475","value":"About 31 years ago","lines":[475,475]}
+{"type":"edge","layer":"canon","subject":"e74","predicate":"concerns","id":"e74.concerns.doflamingo","object":"doflamingo","lines":[473,477]}
+{"type":"edge","layer":"canon","subject":"e74","predicate":"concerns","id":"e74.concerns.rosinante","object":"rosinante","lines":[473,477]}
+{"type":"edge","layer":"canon","subject":"e74","predicate":"concerns","id":"e74.concerns.sengoku","object":"sengoku","lines":[473,477]}
+{"type":"edge","layer":"canon","subject":"e77","predicate":"recorded_in","id":"e77.recorded_in.11_493","value":"Ch. 719","lines":[493,493]}
+{"type":"edge","layer":"canon","subject":"e77","predicate":"time_window","id":"e77.time_window.11_493","value":"About 30 years ago","lines":[493,493]}
+{"type":"edge","layer":"canon","subject":"e77","predicate":"concerns","id":"e77.concerns.garp","object":"garp","lines":[491,495]}
+{"type":"edge","layer":"canon","subject":"e77","predicate":"concerns","id":"e77.concerns.chinjao","object":"chinjao","lines":[491,495]}
+{"type":"edge","layer":"canon","subject":"e78","predicate":"recorded_in","id":"e78.recorded_in.11_499","value":"Ch. 740–742","lines":[499,499]}
+{"type":"edge","layer":"canon","subject":"e78","predicate":"time_window","id":"e78.time_window.11_499","value":"From about 29 years ago","lines":[499,499]}
+{"type":"edge","layer":"canon","subject":"e78","predicate":"concerns","id":"e78.concerns.kyros","object":"kyros","lines":[497,501]}
+{"type":"edge","layer":"canon","subject":"e78","predicate":"concerns","id":"e78.concerns.riku","object":"riku","lines":[497,501]}
+{"type":"edge","layer":"canon","subject":"e78","predicate":"concerns","id":"e78.concerns.scarlett","object":"scarlett","lines":[497,501]}
+{"type":"edge","layer":"canon","subject":"e107","predicate":"recorded_in","id":"e107.recorded_in.11_677","value":"Ch. 771","lines":[677,677]}
+{"type":"edge","layer":"canon","subject":"e107","predicate":"time_window","id":"e107.time_window.11_677","value":"Childhood, about 20 years ago","lines":[677,677]}
+{"type":"edge","layer":"canon","subject":"e107","predicate":"concerns","id":"e107.concerns.baby_5","object":"baby_5","lines":[675,679]}
+{"type":"edge","layer":"canon","subject":"e112","predicate":"recorded_in","id":"e112.recorded_in.11_707","value":"Ch. 766","lines":[707,707]}
+{"type":"edge","layer":"canon","subject":"e112","predicate":"time_window","id":"e112.time_window.11_707","value":"About 17 years ago","lines":[707,707]}
+{"type":"edge","layer":"canon","subject":"e112","predicate":"concerns","id":"e112.concerns.rosinante","object":"rosinante","lines":[705,709]}
+{"type":"edge","layer":"canon","subject":"e112","predicate":"concerns","id":"e112.concerns.donquixote_pirates","object":"donquixote_pirates","lines":[705,709]}
+{"type":"edge","layer":"canon","subject":"e114","predicate":"recorded_in","id":"e114.recorded_in.11_719","value":"Ch. 761–763","lines":[719,719]}
+{"type":"edge","layer":"canon","subject":"e114","predicate":"time_window","id":"e114.time_window.11_719","value":"16 years ago","lines":[719,719]}
+{"type":"edge","layer":"canon","subject":"e114","predicate":"concerns","id":"e114.concerns.flevance","object":"flevance","lines":[717,721]}
+{"type":"edge","layer":"canon","subject":"e114","predicate":"concerns","id":"e114.concerns.law","object":"law","lines":[717,721]}
+{"type":"edge","layer":"canon","subject":"e115","predicate":"recorded_in","id":"e115.recorded_in.11_725","value":"Ch. 742, 776","lines":[725,725]}
+{"type":"edge","layer":"canon","subject":"e115","predicate":"time_window","id":"e115.time_window.11_725","value":"16 years ago","lines":[725,725]}
+{"type":"edge","layer":"canon","subject":"e115","predicate":"concerns","id":"e115.concerns.rebecca","object":"rebecca","lines":[723,727]}
+{"type":"edge","layer":"canon","subject":"e115","predicate":"concerns","id":"e115.concerns.kyros","object":"kyros","lines":[723,727]}
+{"type":"edge","layer":"canon","subject":"e115","predicate":"concerns","id":"e115.concerns.scarlett","object":"scarlett","lines":[723,727]}
+{"type":"edge","layer":"canon","subject":"e122","predicate":"recorded_in","id":"e122.recorded_in.11_767","value":"Ch. 764–768, 798","lines":[767,767]}
+{"type":"edge","layer":"canon","subject":"e122","predicate":"time_window","id":"e122.time_window.11_767","value":"About 13 years ago","lines":[767,767]}
+{"type":"edge","layer":"canon","subject":"e122","predicate":"concerns","id":"e122.concerns.rosinante","object":"rosinante","lines":[765,769]}
+{"type":"edge","layer":"canon","subject":"e122","predicate":"concerns","id":"e122.concerns.law","object":"law","lines":[765,769]}
+{"type":"edge","layer":"canon","subject":"e144","predicate":"recorded_in","id":"e144.recorded_in.11_899","value":"Ch. 721, 726–728, 742, 776–777","lines":[899,899]}
+{"type":"edge","layer":"canon","subject":"e144","predicate":"time_window","id":"e144.time_window.11_899","value":"10 years ago","lines":[899,899]}
+{"type":"edge","layer":"canon","subject":"e144","predicate":"concerns","id":"e144.concerns.doflamingo","object":"doflamingo","lines":[897,901]}
+{"type":"edge","layer":"canon","subject":"e144","predicate":"concerns","id":"e144.concerns.dressrosa","object":"dressrosa","lines":[897,901]}
+{"type":"edge","layer":"canon","subject":"e144","predicate":"concerns","id":"e144.concerns.riku","object":"riku","lines":[897,901]}
+{"type":"edge","layer":"canon","subject":"e144","predicate":"concerns","id":"e144.concerns.sugar","object":"sugar","lines":[897,901]}
+{"type":"edge","layer":"canon","subject":"e147","predicate":"recorded_in","id":"e147.recorded_in.11_921","value":"Ch. 775","lines":[921,921]}
+{"type":"edge","layer":"canon","subject":"e147","predicate":"time_window","id":"e147.time_window.11_921","value":"After the Donquixote Pirates form, date uncertain","lines":[921,921]}
+{"type":"edge","layer":"canon","subject":"e147","predicate":"concerns","id":"e147.concerns.senor_pink","object":"senor_pink","lines":[919,923]}
+{"type":"edge","layer":"canon","subject":"e147","predicate":"concerns","id":"e147.concerns.russian","object":"russian","lines":[919,923]}
+{"type":"edge","layer":"canon","subject":"e156","predicate":"recorded_in","id":"e156.recorded_in.11_975","value":"Ch. 721, 733, 776","lines":[975,975]}
+{"type":"edge","layer":"canon","subject":"e156","predicate":"time_window","id":"e156.time_window.11_975","value":"After the Dressrosa takeover, date uncertain","lines":[975,975]}
+{"type":"edge","layer":"canon","subject":"e156","predicate":"concerns","id":"e156.concerns.rebecca","object":"rebecca","lines":[973,977]}
+{"type":"edge","layer":"canon","subject":"e156","predicate":"concerns","id":"e156.concerns.kyros","object":"kyros","lines":[973,977]}
+{"type":"edge","layer":"canon","subject":"e242","predicate":"recorded_in","id":"e242.recorded_in.11_1505","value":"Ch. 751, 794","lines":[1505,1505]}
+{"type":"edge","layer":"canon","subject":"e242","predicate":"time_window","id":"e242.time_window.11_1505","value":"Soon after Marineford","lines":[1505,1505]}
+{"type":"edge","layer":"canon","subject":"e242","predicate":"concerns","id":"e242.concerns.sabo","object":"sabo","lines":[1503,1507]}
+{"type":"edge","layer":"canon","subject":"e242","predicate":"concerns","id":"e242.concerns.ace","object":"ace","lines":[1503,1507]}
+{"type":"edge","layer":"canon","subject":"e242","predicate":"concerns","id":"e242.concerns.dragon","object":"dragon","lines":[1503,1507]}
+{"type":"edge","layer":"canon","subject":"e258","predicate":"recorded_in","id":"e258.recorded_in.11_1605","value":"Ch. 674–731","lines":[1605,1605]}
+{"type":"edge","layer":"canon","subject":"e258","predicate":"concerns","id":"e258.concerns.caribou","object":"caribou","lines":[1603,1607]}
+{"type":"edge","layer":"canon","subject":"e258","predicate":"concerns","id":"e258.concerns.drake","object":"drake","lines":[1603,1607]}
+{"type":"edge","layer":"canon","subject":"e262","predicate":"recorded_in","id":"e262.recorded_in.11_1629","value":"Ch. 701–720","lines":[1629,1629]}
+{"type":"edge","layer":"canon","subject":"e262","predicate":"concerns","id":"e262.concerns.doflamingo","object":"doflamingo","lines":[1627,1631]}
+{"type":"edge","layer":"canon","subject":"e262","predicate":"concerns","id":"e262.concerns.luffy","object":"luffy","lines":[1627,1631]}
+{"type":"edge","layer":"canon","subject":"e263","predicate":"recorded_in","id":"e263.recorded_in.11_1635","value":"Ch. 721–740","lines":[1635,1635]}
+{"type":"edge","layer":"canon","subject":"e263","predicate":"concerns","id":"e263.concerns.tontattas","object":"tontattas","lines":[1633,1637]}
+{"type":"edge","layer":"canon","subject":"e263","predicate":"concerns","id":"e263.concerns.sugar","object":"sugar","lines":[1633,1637]}
+{"type":"edge","layer":"canon","subject":"e263","predicate":"concerns","id":"e263.concerns.sabo","object":"sabo","lines":[1633,1637]}
+{"type":"edge","layer":"canon","subject":"e265","predicate":"recorded_in","id":"e265.recorded_in.11_1647","value":"Ch. 743–759","lines":[1647,1647]}
+{"type":"edge","layer":"canon","subject":"e265","predicate":"concerns","id":"e265.concerns.usopp","object":"usopp","lines":[1645,1649]}
+{"type":"edge","layer":"canon","subject":"e265","predicate":"concerns","id":"e265.concerns.sugar","object":"sugar","lines":[1645,1649]}
+{"type":"edge","layer":"canon","subject":"e265","predicate":"concerns","id":"e265.concerns.sabo","object":"sabo","lines":[1645,1649]}
+{"type":"edge","layer":"canon","subject":"e266","predicate":"recorded_in","id":"e266.recorded_in.11_1653","value":"Ch. 760, 769–781","lines":[1653,1653]}
+{"type":"edge","layer":"canon","subject":"e266","predicate":"concerns","id":"e266.concerns.kyros","object":"kyros","lines":[1651,1655]}
+{"type":"edge","layer":"canon","subject":"e266","predicate":"concerns","id":"e266.concerns.law","object":"law","lines":[1651,1655]}
+{"type":"edge","layer":"canon","subject":"e266","predicate":"concerns","id":"e266.concerns.doflamingo","object":"doflamingo","lines":[1651,1655]}
+{"type":"edge","layer":"canon","subject":"e267","predicate":"recorded_in","id":"e267.recorded_in.11_1659","value":"Ch. 782–790","lines":[1659,1659]}
+{"type":"edge","layer":"canon","subject":"e267","predicate":"concerns","id":"e267.concerns.luffy","object":"luffy","lines":[1657,1661]}
+{"type":"edge","layer":"canon","subject":"e267","predicate":"concerns","id":"e267.concerns.doflamingo","object":"doflamingo","lines":[1657,1661]}
+{"type":"edge","layer":"canon","subject":"e268","predicate":"recorded_in","id":"e268.recorded_in.11_1665","value":"Ch. 751–785","lines":[1665,1665]}
+{"type":"edge","layer":"canon","subject":"e268","predicate":"concerns","id":"e268.concerns.jinbe","object":"jinbe","lines":[1663,1667]}
+{"type":"edge","layer":"canon","subject":"e268","predicate":"concerns","id":"e268.concerns.wadatsumi","object":"wadatsumi","lines":[1663,1667]}
+{"type":"edge","layer":"canon","subject":"e269","predicate":"recorded_in","id":"e269.recorded_in.11_1671","value":"Ch. 791–801","lines":[1671,1671]}
+{"type":"edge","layer":"canon","subject":"e269","predicate":"concerns","id":"e269.concerns.dressrosa","object":"dressrosa","lines":[1669,1673]}
+{"type":"edge","layer":"canon","subject":"e269","predicate":"concerns","id":"e269.concerns.grand_fleet","object":"grand_fleet","lines":[1669,1673]}
+{"type":"edge","layer":"canon","subject":"e269","predicate":"concerns","id":"e269.concerns.issho","object":"issho","lines":[1669,1673]}
+{"type":"edge","layer":"canon","subject":"tontattas","predicate":"specialty","id":"tontattas.specialty.11_189","value":"Cultivation","lines":[189,189],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"sabo","predicate":"inherited_ability_of","id":"sabo.inherited_ability_of.ace","object":"ace","lines":[1649,1649]}
+{"type":"edge","layer":"canon","subject":"usopp","predicate":"incapacitated","id":"usopp.incapacitated.sugar","object":"sugar","lines":[1649,1649]}
+{"type":"edge","layer":"canon","subject":"luffy","predicate":"defeated","id":"luffy.defeated.doflamingo","object":"doflamingo","lines":[1661,1661]}
+{"type":"edge","layer":"canon","subject":"riku","predicate":"rules","id":"riku.rules.dressrosa","object":"dressrosa","lines":[1673,1673]}
+{"type":"edge","layer":"canon","subject":"grand_fleet","predicate":"pledged_to","id":"grand_fleet.pledged_to.luffy","object":"luffy","lines":[1673,1673]}
+{"type":"edge","layer":"canon","subject":"e266","predicate":"concerns","id":"e266.concerns.diamante","object":"diamante","lines":[1651,1655]}

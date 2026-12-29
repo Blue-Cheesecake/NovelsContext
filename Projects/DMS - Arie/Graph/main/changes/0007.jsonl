@@ -1,0 +1,89 @@
+{"lines":[234,236],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_07_to_12.md","project":"DMS - Arie","run":"main","save":7,"type":"save","v":1}
+{"aliases":["2.118"],"id":"e118","kind":"event","lines":[292,292],"name":"§2.118","type":"node"}
+{"id":"seq_118","layer":"story","lines":[292,304],"object":"e117","predicate":"follows","subject":"e118","type":"edge"}
+{"id":"title_118","layer":"narrator","lines":[292,292],"predicate":"section_title","subject":"e118","type":"edge","value":"Two boys who could never have been nine together"}
+{"aliases":["2.119"],"id":"e119","kind":"event","lines":[308,308],"name":"§2.119","type":"node"}
+{"id":"seq_119","layer":"story","lines":[308,314],"object":"e118","predicate":"follows","subject":"e119","type":"edge"}
+{"id":"title_119","layer":"narrator","lines":[308,308],"predicate":"section_title","subject":"e119","type":"edge","value":"What “a cut” meant"}
+{"aliases":["2.120"],"id":"e120","kind":"event","lines":[318,318],"name":"§2.120","type":"node"}
+{"id":"seq_120","layer":"story","lines":[318,322],"object":"e119","predicate":"follows","subject":"e120","type":"edge"}
+{"id":"title_120","layer":"narrator","lines":[318,318],"predicate":"section_title","subject":"e120","type":"edge","value":"Guessing what might come out of the bushes"}
+{"aliases":["2.121"],"id":"e121","kind":"event","lines":[326,326],"name":"§2.121","type":"node"}
+{"id":"seq_121","layer":"story","lines":[326,332],"object":"e120","predicate":"follows","subject":"e121","type":"edge"}
+{"id":"title_121","layer":"narrator","lines":[326,326],"predicate":"section_title","subject":"e121","type":"edge","value":"The list of edible animals"}
+{"aliases":["2.122"],"id":"e122","kind":"event","lines":[336,336],"name":"§2.122","type":"node"}
+{"id":"seq_122","layer":"story","lines":[336,342],"object":"e121","predicate":"follows","subject":"e122","type":"edge"}
+{"id":"title_122","layer":"narrator","lines":[336,336],"predicate":"section_title","subject":"e122","type":"edge","value":"A seat beside the sword"}
+{"aliases":["2.123"],"id":"e123","kind":"event","lines":[346,346],"name":"§2.123","type":"node"}
+{"id":"seq_123","layer":"story","lines":[346,354],"object":"e122","predicate":"follows","subject":"e123","type":"edge"}
+{"id":"title_123","layer":"narrator","lines":[346,346],"predicate":"section_title","subject":"e123","type":"edge","value":"A long chat, a watermelon and eye contact"}
+{"aliases":["2.124"],"id":"e124","kind":"event","lines":[358,358],"name":"§2.124","type":"node"}
+{"id":"seq_124","layer":"story","lines":[358,364],"object":"e123","predicate":"follows","subject":"e124","type":"edge"}
+{"id":"title_124","layer":"narrator","lines":[358,358],"predicate":"section_title","subject":"e124","type":"edge","value":"The rounds and a guarded cheek"}
+{"aliases":["2.125"],"id":"e125","kind":"event","lines":[368,368],"name":"§2.125","type":"node"}
+{"id":"seq_125","layer":"story","lines":[368,374],"object":"e124","predicate":"follows","subject":"e125","type":"edge"}
+{"id":"title_125","layer":"narrator","lines":[368,368],"predicate":"section_title","subject":"e125","type":"edge","value":"“Just in case.”"}
+{"aliases":["2.126"],"id":"e126","kind":"event","lines":[378,378],"name":"§2.126","type":"node"}
+{"id":"seq_126","layer":"story","lines":[378,382],"object":"e125","predicate":"follows","subject":"e126","type":"edge"}
+{"id":"title_126","layer":"narrator","lines":[378,378],"predicate":"section_title","subject":"e126","type":"edge","value":"The brothers reconsidered"}
+{"aliases":["2.127"],"id":"e127","kind":"event","lines":[386,386],"name":"§2.127","type":"node"}
+{"id":"seq_127","layer":"story","lines":[386,392],"object":"e126","predicate":"follows","subject":"e127","type":"edge"}
+{"id":"title_127","layer":"narrator","lines":[386,386],"predicate":"section_title","subject":"e127","type":"edge","value":"Related on only one side"}
+{"aliases":["2.128"],"id":"e128","kind":"event","lines":[396,396],"name":"§2.128","type":"node"}
+{"id":"seq_128","layer":"story","lines":[396,400],"object":"e127","predicate":"follows","subject":"e128","type":"edge"}
+{"id":"title_128","layer":"narrator","lines":[396,396],"predicate":"section_title","subject":"e128","type":"edge","value":"The forbidden hint"}
+{"aliases":["2.129"],"id":"e129","kind":"event","lines":[404,404],"name":"§2.129","type":"node"}
+{"id":"seq_129","layer":"story","lines":[404,408],"object":"e128","predicate":"follows","subject":"e129","type":"edge"}
+{"id":"title_129","layer":"narrator","lines":[404,404],"predicate":"section_title","subject":"e129","type":"edge","value":"A name without help"}
+{"aliases":["2.130"],"id":"e130","kind":"event","lines":[412,412],"name":"§2.130","type":"node"}
+{"id":"seq_130","layer":"story","lines":[412,418],"object":"e129","predicate":"follows","subject":"e130","type":"edge"}
+{"id":"title_130","layer":"narrator","lines":[412,412],"predicate":"section_title","subject":"e130","type":"edge","value":"The smile behind a mask"}
+{"aliases":["2.131"],"id":"e131","kind":"event","lines":[422,422],"name":"§2.131","type":"node"}
+{"id":"seq_131","layer":"story","lines":[422,428],"object":"e130","predicate":"follows","subject":"e131","type":"edge"}
+{"id":"title_131","layer":"narrator","lines":[422,422],"predicate":"section_title","subject":"e131","type":"edge","value":"The end of visiting hours"}
+{"aliases":["2.132"],"id":"e132","kind":"event","lines":[432,432],"name":"§2.132","type":"node"}
+{"id":"seq_132","layer":"story","lines":[432,442],"object":"e131","predicate":"follows","subject":"e132","type":"edge"}
+{"id":"title_132","layer":"narrator","lines":[432,432],"predicate":"section_title","subject":"e132","type":"edge","value":"The view, the walk and a very short elder"}
+{"aliases":["2.133"],"id":"e133","kind":"event","lines":[446,446],"name":"§2.133","type":"node"}
+{"id":"seq_133","layer":"story","lines":[446,452],"object":"e132","predicate":"follows","subject":"e133","type":"edge"}
+{"id":"title_133","layer":"narrator","lines":[446,446],"predicate":"section_title","subject":"e133","type":"edge","value":"The chief bows"}
+{"aliases":["2.134"],"id":"e134","kind":"event","lines":[456,456],"name":"§2.134","type":"node"}
+{"id":"seq_134","layer":"story","lines":[456,462],"object":"e133","predicate":"follows","subject":"e134","type":"edge"}
+{"id":"title_134","layer":"narrator","lines":[456,456],"predicate":"section_title","subject":"e134","type":"edge","value":"A request while the chief is still bowing"}
+{"aliases":["2.135"],"id":"e135","kind":"event","lines":[466,466],"name":"§2.135","type":"node"}
+{"id":"seq_135","layer":"story","lines":[466,472],"object":"e134","predicate":"follows","subject":"e135","type":"edge"}
+{"id":"title_135","layer":"narrator","lines":[466,466],"predicate":"section_title","subject":"e135","type":"edge","value":"Nichirin, with qualifications"}
+{"aliases":["2.136"],"id":"e136","kind":"event","lines":[476,476],"name":"§2.136","type":"node"}
+{"id":"seq_136","layer":"story","lines":[476,484],"object":"e135","predicate":"follows","subject":"e136","type":"edge"}
+{"id":"title_136","layer":"narrator","lines":[476,476],"predicate":"section_title","subject":"e136","type":"edge","value":"What “a little heavy” meant to Mitsuri"}
+{"id":"index_136_mitsuri","layer":"narrator","lines":[476,476],"object":"ds:mitsuri","predicate":"title_mentions","subject":"e136","type":"edge"}
+{"aliases":["2.137"],"id":"e137","kind":"event","lines":[488,488],"name":"§2.137","type":"node"}
+{"id":"seq_137","layer":"story","lines":[488,494],"object":"e136","predicate":"follows","subject":"e137","type":"edge"}
+{"id":"title_137","layer":"narrator","lines":[488,488],"predicate":"section_title","subject":"e137","type":"edge","value":"“And I'll forge it myself.”"}
+{"aliases":["2.138"],"id":"e138","kind":"event","lines":[498,498],"name":"§2.138","type":"node"}
+{"id":"seq_138","layer":"story","lines":[498,504],"object":"e137","predicate":"follows","subject":"e138","type":"edge"}
+{"id":"title_138","layer":"narrator","lines":[498,498],"predicate":"section_title","subject":"e138","type":"edge","value":"A month changes the question"}
+{"aliases":["2.139"],"id":"e139","kind":"event","lines":[508,508],"name":"§2.139","type":"node"}
+{"id":"seq_139","layer":"story","lines":[508,514],"object":"e138","predicate":"follows","subject":"e139","type":"edge"}
+{"id":"title_139","layer":"narrator","lines":[508,508],"predicate":"section_title","subject":"e139","type":"edge","value":"“What's-his-name” and a more precise question"}
+{"aliases":["2.140"],"id":"e140","kind":"event","lines":[518,518],"name":"§2.140","type":"node"}
+{"id":"seq_140","layer":"story","lines":[518,526],"object":"e139","predicate":"follows","subject":"e140","type":"edge"}
+{"id":"title_140","layer":"narrator","lines":[518,518],"predicate":"section_title","subject":"e140","type":"edge","value":"He can finish early after all"}
+{"lines":[236,236],"reason":"changed","target":"s06_058","type":"end"}
+{"id":"s07_048","layer":"narrator","lines":[236,236],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
+{"lines":[236,236],"reason":"changed","target":"s06_059","type":"end"}
+{"id":"s07_049","layer":"narrator","lines":[236,236],"predicate":"setting","subject":"scene","type":"edge","value":"Interactive Mode · Paused · Swordsmith Village · Second morning after the attack · Outside the house where the chief was working"}
+{"lines":[238,240],"reason":"changed","target":"s06_060","type":"end"}
+{"extract":true,"id":"s07_050","layer":"narrator","lines":[238,240],"predicate":"handoff","subject":"scene","type":"edge"}
+{"lines":[236,240],"reason":"changed","target":"s06_061","type":"end"}
+{"id":"s07_051","layer":"narrator","lines":[236,240],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
+{"lines":[518,526],"reason":"changed","target":"s06_062","type":"end"}
+{"id":"s07_052","layer":"narrator","lines":[518,526],"object":"e140","predicate":"last_event","subject":"scene","type":"edge"}
+{"lines":[236,240],"reason":"changed","target":"s06_063","type":"end"}
+{"id":"s07_053","layer":"story","lines":[236,240],"object":"ds:swordsmith_village","predicate":"at","subject":"arie","type":"edge"}
+{"id":"s07_054","layer":"story","lines":[450,450],"object":"arie","predicate":"introduced_as_older_brother","subject":"ds:muichiro","type":"edge"}
+{"lines":[242,242],"reason":"changed","target":"s06_068","type":"end"}
+{"id":"s07_055","layer":"story","lines":[242,242],"predicate":"voyage_promise","subject":"arie","type":"edge","value":"Stay in Japan with Muichiro until Muzan is defeated."}
+{"id":"s07_056","layer":"story","lines":[488,494],"object":"arie","predicate":"undertook_commission_for","subject":"ds:tecchin","type":"edge"}
+{"id":"s07_057","layer":"story","lines":[242,242],"predicate":"sword_commission","subject":"arie","type":"edge","value":"Tecchin accepted the work. One month was the offered wait."}
+{"basis":"Heard the chief accept while she held Arie’s sword.","holder":"ds:mitsuri","id":"s07_058","layer":"pov","lines":[488,494],"predicate":"commission","stance":"knows","subject":"ds:tecchin","type":"edge","value":"He will forge the weapon himself."}

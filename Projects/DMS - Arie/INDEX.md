@@ -1,18 +1,16 @@
 # DMS - Arie
 
-Use this folder for the ChatGPT project **DMS - Arie**. Resume from the latest applicable save in ChatGPT and the conversation since that save.
+Resume from the latest applicable save and any subsequent play or player corrections. The [story graph](Graph/main/README.md) connects both manga references to this run and gives the exact stopping point at each indexed save.
 
-- [Profile](profile.md) records confirmed character details. Place project-specific appearance references in `Images/`.
-- [Continuity](continuity.md) records what changed during play and who knows about it.
-- `Saves/` holds earlier save points in sequence. No save has been archived here yet.
-- Saves dir - Save points as a backup
+- [Arie Arisaka’s profile](dms_arie_ucc_appearance_and_profile_01.md) covers identity, appearance, history, equipment and disclosure limits.
+- [Saves](Saves/) contains the archived checkpoints. The [Save 17 crew reference](Saves/dms_arie_x_op_crew_01.md) describes the party at departure. Later saves take precedence.
+- [Shared narration instructions](../../Shared/base_narration_instructions.md) govern play. Keep Arie’s choices with the player.
 
 ## Research
 
-| Collection | Use in this project | Edition and cutoff |
+| Collection | How it applies | Story graph reference |
 | --- | --- | --- |
-| [Demon Slayer](../../DemonSlayer/INDEX.md) | World, cast and published events | Follow the project’s chosen manga chapter or anime scene. |
+| [Demon Slayer](../../DemonSlayer/INDEX.md) | Start at [SV09](../../DemonSlayer/Canon/checkpoints/sv09.md). Follow the story’s departures from the manga. | [`ds` checkpoints](../../DemonSlayer/Graph/manga/README.md) |
+| [One Piece](../../OnePiece/INDEX.md) | Use the overseas history, Marineford and the opening of the two-year gap as the corresponding saves establish them. | [`op` checkpoints](../../OnePiece/Graph/manga/README.md) |
 
-Add one row for each additional collection and specify which parts apply. Resolve any overlap using this project’s established facts.
-
-[Shared narration instructions](../../Shared/base_narration_instructions.md)
+Use the [cutoff table](Graph/main/README.md#canon-cutoffs) for the save being played. A canon event or a private thought in the record does not tell you which characters know it.

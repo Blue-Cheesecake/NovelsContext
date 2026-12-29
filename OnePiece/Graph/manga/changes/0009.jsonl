@@ -1,0 +1,88 @@
+{"type":"save","v":1,"project":"OnePiece","run":"manga","save":9,"path":"OnePiece/Canon/op_base_timeline.md","lines":[1499,1501]}
+{"type":"node","kind":"character","id":"aramaki","name":"Aramaki","aliases":["Ryokugyu"],"lines":[333,333],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"node","kind":"group","id":"beasts_pirates","name":"Beasts Pirates","lines":[1551,1555]}
+{"type":"node","kind":"character","id":"bege","name":"Bege","lines":[98,98],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"node","kind":"event","id":"duel","name":"Punk Hazard succession duel","lines":[293,298],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"node","kind":"event","id":"e243","name":"The Marines split over their next leader","lines":[1509,1513]}
+{"type":"node","kind":"event","id":"e244","name":"Kuma guards the Thousand Sunny","lines":[1515,1519]}
+{"type":"node","kind":"event","id":"e245","name":"Luffy trains with Rayleigh","lines":[1521,1525]}
+{"type":"node","kind":"event","id":"e246","name":"The balance of power shifts","lines":[1527,1531]}
+{"type":"node","kind":"event","id":"e248","name":"The rookies and Kuzan in the New World","lines":[1539,1543]}
+{"type":"node","kind":"event","id":"e250","name":"Drake joins the Beasts Pirates","lines":[1551,1555]}
+{"type":"node","kind":"place","id":"hachinosu","name":"Hachinosu","lines":[128,128],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"node","kind":"character","id":"issho","name":"Issho","aliases":["Fujitora"],"lines":[333,333],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"node","kind":"character","id":"orochi","name":"Orochi","lines":[395,395],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"node","kind":"event","id":"payback_war","name":"Payback War","lines":[99,99],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"node","kind":"event","id":"rocky_port","name":"Rocky Port Incident","lines":[1545,1549]}
+{"type":"node","kind":"item","id":"smile","name":"SMILE","lines":[89,89],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"node","kind":"place","id":"totto_land","name":"Totto Land","lines":[98,98],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"node","kind":"character","id":"vergo","name":"Vergo","lines":[336,336],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"end","target":"sengoku.rank.fleet_admiral","reason":"changed","lines":[297,297],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"end","target":"sakazuki.rank.admiral","reason":"changed","lines":[297,297],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"end","target":"kuzan.rank.admiral","reason":"changed","lines":[297,297],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"end","target":"kuzan.member_of.marines","reason":"changed","lines":[297,297],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"end","target":"marines.headquarters.marineford","reason":"changed","lines":[317,317],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"end","target":"g1.at.new_marineford","reason":"changed","lines":[316,316],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"duel","predicate":"duration","id":"duel.duration.9_296","value":"Ten days","lines":[296,296],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"duel","predicate":"winner","id":"duel.winner.sakazuki","object":"sakazuki","lines":[296,296],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"duel","predicate":"occurred_at","id":"duel.occurred_at.punk_hazard","object":"punk_hazard","lines":[295,296],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"sakazuki","predicate":"spared","id":"sakazuki.spared.kuzan","object":"kuzan","lines":[296,296],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"punk_hazard","predicate":"terrain_after_duel","id":"punk_hazard.terrain_after_duel.9_295","value":"Fire and freezing conditions divide the island around a new central lake.","lines":[295,297],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"kuzan","predicate":"left","id":"kuzan.left.marines","object":"marines","lines":[297,297],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"sakazuki","predicate":"rank","id":"sakazuki.rank.fleet_admiral","object":"fleet_admiral","lines":[297,297],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"marines","predicate":"headquarters","id":"marines.headquarters.new_marineford","object":"new_marineford","lines":[317,317],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"g1","predicate":"at","id":"g1.at.marineford","object":"marineford","lines":[316,316],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"sabaody","predicate":"effect_of_relocation","id":"sabaody.effect_of_relocation.9_318","value":"Reduced deterrence after the headquarters move.","lines":[318,318],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"issho","predicate":"rank","id":"issho.rank.admiral","object":"admiral","lines":[333,333],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"aramaki","predicate":"rank","id":"aramaki.rank.admiral","object":"admiral","lines":[333,333],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"sentomaru","predicate":"member_of","id":"sentomaru.member_of.marines","object":"marines","lines":[127,127],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"payback_war","predicate":"winner","id":"payback_war.winner.blackbeard","object":"blackbeard","lines":[99,99],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"payback_war","predicate":"opponent","id":"payback_war.opponent.marco","object":"marco","lines":[99,99],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"blackbeard","predicate":"member_of","id":"blackbeard.member_of.emperors","object":"emperors","lines":[99,99],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"duval","predicate":"formerly_guarded","id":"duval.formerly_guarded.thousand_sunny","object":"thousand_sunny","lines":[101,101],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"rayleigh","predicate":"left_training","id":"rayleigh.left_training.9_109","value":"Six months before the reunion.","lines":[109,109],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"law","predicate":"arranged_cooperation_with","id":"law.arranged_cooperation_with.caesar","object":"caesar","lines":[110,110],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"law","predicate":"participated_in","id":"law.participated_in.rocky_port","object":"rocky_port","lines":[128,128],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"rocky_port","predicate":"occurred_at","id":"rocky_port.occurred_at.hachinosu","object":"hachinosu","lines":[128,128],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"koby","predicate":"protected_civilians_at","id":"koby.protected_civilians_at.rocky_port","object":"rocky_port","lines":[128,128],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"blackbeard","predicate":"took_control_of","id":"blackbeard.took_control_of.hachinosu","object":"hachinosu","lines":[128,128],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"buggy","predicate":"member_of","id":"buggy.member_of.warlords","object":"warlords","lines":[446,446],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"law","predicate":"gained_seat_in","id":"law.gained_seat_in.warlords","object":"warlords","lines":[447,447],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"e243","predicate":"recorded_in","id":"e243.recorded_in.9_1511","value":"Ch. 598, 650, 664, 1081","lines":[1511,1511]}
+{"type":"edge","layer":"canon","subject":"e243","predicate":"time_window","id":"e243.time_window.9_1511","value":"Two-year gap","lines":[1511,1511]}
+{"type":"edge","layer":"canon","subject":"e243","predicate":"concerns","id":"e243.concerns.sakazuki","object":"sakazuki","lines":[1509,1513]}
+{"type":"edge","layer":"canon","subject":"e243","predicate":"concerns","id":"e243.concerns.kuzan","object":"kuzan","lines":[1509,1513]}
+{"type":"edge","layer":"canon","subject":"e243","predicate":"concerns","id":"e243.concerns.punk_hazard","object":"punk_hazard","lines":[1509,1513]}
+{"type":"edge","layer":"canon","subject":"e244","predicate":"recorded_in","id":"e244.recorded_in.9_1517","value":"Ch. 603, 1102","lines":[1517,1517]}
+{"type":"edge","layer":"canon","subject":"e244","predicate":"time_window","id":"e244.time_window.9_1517","value":"During the timeskip","lines":[1517,1517]}
+{"type":"edge","layer":"canon","subject":"e244","predicate":"concerns","id":"e244.concerns.kuma","object":"kuma","lines":[1515,1519]}
+{"type":"edge","layer":"canon","subject":"e244","predicate":"concerns","id":"e244.concerns.thousand_sunny","object":"thousand_sunny","lines":[1515,1519]}
+{"type":"edge","layer":"canon","subject":"e245","predicate":"recorded_in","id":"e245.recorded_in.9_1523","value":"Ch. 597, 598, 894","lines":[1523,1523]}
+{"type":"edge","layer":"canon","subject":"e245","predicate":"time_window","id":"e245.time_window.9_1523","value":"Two-year gap · late","lines":[1523,1523]}
+{"type":"edge","layer":"canon","subject":"e245","predicate":"concerns","id":"e245.concerns.luffy","object":"luffy","lines":[1521,1525]}
+{"type":"edge","layer":"canon","subject":"e245","predicate":"concerns","id":"e245.concerns.rayleigh","object":"rayleigh","lines":[1521,1525]}
+{"type":"edge","layer":"canon","subject":"e246","predicate":"recorded_in","id":"e246.recorded_in.9_1529","value":"Ch. 598, 650, 700, 802, 820","lines":[1529,1529]}
+{"type":"edge","layer":"canon","subject":"e246","predicate":"time_window","id":"e246.time_window.9_1529","value":"Two-year gap","lines":[1529,1529]}
+{"type":"edge","layer":"canon","subject":"e246","predicate":"concerns","id":"e246.concerns.blackbeard","object":"blackbeard","lines":[1527,1531]}
+{"type":"edge","layer":"canon","subject":"e246","predicate":"concerns","id":"e246.concerns.marco","object":"marco","lines":[1527,1531]}
+{"type":"edge","layer":"canon","subject":"e246","predicate":"concerns","id":"e246.concerns.big_mom","object":"big_mom","lines":[1527,1531]}
+{"type":"edge","layer":"canon","subject":"e248","predicate":"recorded_in","id":"e248.recorded_in.9_1541","value":"Ch. 957, 1076, 1081","lines":[1541,1541]}
+{"type":"edge","layer":"canon","subject":"e248","predicate":"time_window","id":"e248.time_window.9_1541","value":"Two-year gap","lines":[1541,1541]}
+{"type":"edge","layer":"canon","subject":"e248","predicate":"concerns","id":"e248.concerns.kid","object":"kid","lines":[1539,1543]}
+{"type":"edge","layer":"canon","subject":"e248","predicate":"concerns","id":"e248.concerns.kuzan","object":"kuzan","lines":[1539,1543]}
+{"type":"edge","layer":"canon","subject":"e248","predicate":"concerns","id":"e248.concerns.blackbeard","object":"blackbeard","lines":[1539,1543]}
+{"type":"edge","layer":"canon","subject":"rocky_port","predicate":"recorded_in","id":"rocky_port.recorded_in.9_1547","value":"Ch. 700, 1059","lines":[1547,1547]}
+{"type":"edge","layer":"canon","subject":"rocky_port","predicate":"time_window","id":"rocky_port.time_window.9_1547","value":"During the timeskip, exact date unknown","lines":[1547,1547]}
+{"type":"edge","layer":"canon","subject":"rocky_port","predicate":"concerns","id":"rocky_port.concerns.koby","object":"koby","lines":[1545,1549]}
+{"type":"edge","layer":"canon","subject":"rocky_port","predicate":"concerns","id":"rocky_port.concerns.law","object":"law","lines":[1545,1549]}
+{"type":"edge","layer":"canon","subject":"rocky_port","predicate":"concerns","id":"rocky_port.concerns.blackbeard","object":"blackbeard","lines":[1545,1549]}
+{"type":"edge","layer":"canon","subject":"e250","predicate":"recorded_in","id":"e250.recorded_in.9_1553","value":"Ch. 912, 954","lines":[1553,1553]}
+{"type":"edge","layer":"canon","subject":"e250","predicate":"time_window","id":"e250.time_window.9_1553","value":"About a year before Wano","lines":[1553,1553]}
+{"type":"edge","layer":"canon","subject":"e250","predicate":"concerns","id":"e250.concerns.drake","object":"drake","lines":[1551,1555]}
+{"type":"edge","layer":"canon","subject":"e250","predicate":"concerns","id":"e250.concerns.beasts_pirates","object":"beasts_pirates","lines":[1551,1555]}
+{"type":"edge","layer":"canon","subject":"kaido","predicate":"operated_in","id":"kaido.operated_in.wano","object":"wano","lines":[395,395],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"orochi","predicate":"ruled","id":"orochi.ruled.wano","object":"wano","lines":[395,395],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"law","predicate":"submitted","id":"law.submitted.9_421","value":"One hundred pirates’ hearts to obtain Warlord status.","lines":[421,421],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"brook","predicate":"career","id":"brook.career.9_86","value":"Captivity with the Longarms gives way to a performing career.","lines":[86,86],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"kuma","predicate":"guarded","id":"kuma.guarded.thousand_sunny","object":"thousand_sunny","lines":[1519,1519]}
+{"type":"edge","layer":"canon","subject":"kuzan","predicate":"joined_crew_of","id":"kuzan.joined_crew_of.blackbeard","object":"blackbeard","lines":[1543,1543]}

@@ -1,0 +1,173 @@
+{"type":"save","v":1,"project":"DemonSlayer","run":"manga","save":6,"path":"DemonSlayer/Canon/story/manga_100_139.md","lines":[38,38]}
+{"type":"node","id":"amane","kind":"character","name":"Amane Ubuyashiki","aliases":["P021","産屋敷あまね","Amane"],"path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[39,39]}
+{"type":"node","id":"tecchin","kind":"character","name":"Tecchin Tecchikawahara","aliases":["P063","鉄地河原鉄珍","Tecchin","Tetchin"],"path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[90,90]}
+{"type":"node","id":"kotetsu","kind":"character","name":"Kotetsu","aliases":["P064","小鉄"],"path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[91,91]}
+{"type":"node","id":"tetsuido","kind":"character","name":"Tetsuido","aliases":["P065","鉄井戸"],"path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[92,92]}
+{"type":"node","id":"yoriichi","kind":"character","name":"Yoriichi Tsugikuni","aliases":["P090","継国縁壱","Yoriichi"],"path":"DemonSlayer/Canon/characters/roster_households.md","lines":[25,25]}
+{"type":"node","id":"yuichiro","kind":"character","name":"Yuichiro Tokito","aliases":["P129","時透有一郎","Yuichiro"],"path":"DemonSlayer/Canon/characters/roster_households.md","lines":[65,65]}
+{"type":"node","id":"shizu","kind":"character","name":"Shizu Shinazugawa","aliases":["P138","不死川志津","Shizu"],"path":"DemonSlayer/Canon/characters/roster_households.md","lines":[74,74]}
+{"type":"node","id":"tokito_demon","kind":"character","name":"Demon that attacked the Tokito twins","aliases":["P245"],"path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[69,69]}
+{"type":"node","id":"ginko","kind":"character","name":"Ginko","aliases":["P309","銀子","Muichiro’s crow"],"path":"DemonSlayer/Canon/characters/roster_animals.md","lines":[22,22]}
+{"type":"node","id":"urara","kind":"character","name":"Urara","aliases":["P310","麗"],"path":"DemonSlayer/Canon/characters/roster_animals.md","lines":[23,23]}
+{"type":"node","id":"fish_creatures","kind":"group","name":"Gyokko’s fish creatures","aliases":["P330","金魚の鬼"],"path":"DemonSlayer/Canon/characters/roster_animals.md","lines":[47,47]}
+{"type":"node","id":"sekido","kind":"character","name":"Sekido","path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[30,30]}
+{"type":"node","id":"karaku","kind":"character","name":"Karaku","path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[30,30]}
+{"type":"node","id":"urogi","kind":"character","name":"Urogi","path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[30,30]}
+{"type":"node","id":"aizetsu","kind":"character","name":"Aizetsu","path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[30,30]}
+{"type":"node","id":"zohakuten","kind":"character","name":"Zohakuten","path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[30,30]}
+{"type":"node","id":"c100","kind":"chapter","name":"Chapter 100","aliases":["C100"],"lines":[13,13]}
+{"type":"node","id":"c101","kind":"chapter","name":"Chapter 101","aliases":["C101"],"lines":[14,14]}
+{"type":"node","id":"c102","kind":"chapter","name":"Chapter 102","aliases":["C102"],"lines":[15,15]}
+{"type":"node","id":"c103","kind":"chapter","name":"Chapter 103","aliases":["C103"],"lines":[16,16]}
+{"type":"node","id":"c104","kind":"chapter","name":"Chapter 104","aliases":["C104"],"lines":[17,17]}
+{"type":"node","id":"c105","kind":"chapter","name":"Chapter 105","aliases":["C105"],"lines":[18,18]}
+{"type":"node","id":"c106","kind":"chapter","name":"Chapter 106","aliases":["C106"],"lines":[19,19]}
+{"type":"node","id":"c107","kind":"chapter","name":"Chapter 107","aliases":["C107"],"lines":[25,25]}
+{"type":"node","id":"c108","kind":"chapter","name":"Chapter 108","aliases":["C108"],"lines":[26,26]}
+{"type":"node","id":"c109","kind":"chapter","name":"Chapter 109","aliases":["C109"],"lines":[27,27]}
+{"type":"node","id":"c110","kind":"chapter","name":"Chapter 110","aliases":["C110"],"lines":[28,28]}
+{"type":"node","id":"c111","kind":"chapter","name":"Chapter 111","aliases":["C111"],"lines":[29,29]}
+{"type":"node","id":"c112","kind":"chapter","name":"Chapter 112","aliases":["C112"],"lines":[30,30]}
+{"type":"node","id":"c113","kind":"chapter","name":"Chapter 113","aliases":["C113"],"lines":[31,31]}
+{"type":"node","id":"c114","kind":"chapter","name":"Chapter 114","aliases":["C114"],"lines":[32,32]}
+{"type":"node","id":"c115","kind":"chapter","name":"Chapter 115","aliases":["C115"],"lines":[33,33]}
+{"type":"node","id":"c116","kind":"chapter","name":"Chapter 116","aliases":["C116"],"lines":[34,34]}
+{"type":"node","id":"c117","kind":"chapter","name":"Chapter 117","aliases":["C117"],"lines":[35,35]}
+{"type":"node","id":"c118","kind":"chapter","name":"Chapter 118","aliases":["C118"],"lines":[36,36]}
+{"type":"node","id":"c119","kind":"chapter","name":"Chapter 119","aliases":["C119"],"lines":[37,37]}
+{"type":"node","id":"c120","kind":"chapter","name":"Chapter 120","aliases":["C120"],"lines":[38,38]}
+{"type":"node","id":"swordsmith_village","kind":"place","name":"Swordsmith Village","path":"DemonSlayer/Canon/locations/houses.md","lines":[49,49]}
+{"type":"node","id":"workshop","kind":"place","name":"Isolated workshop","path":"DemonSlayer/Canon/locations/houses.md","lines":[59,59]}
+{"type":"node","id":"type_zero","kind":"item","name":"Yoriichi Type Zero","path":"DemonSlayer/Canon/laws/supernatural.md","lines":[76,76]}
+{"type":"node","id":"old_blade","kind":"item","name":"Old blade from the training doll","lines":[18,18]}
+{"type":"node","id":"molt","kind":"event","name":"Gyokko’s display at the studio","path":"DemonSlayer/Canon/history/last.md","lines":[71,77]}
+{"type":"node","id":"waterpot","kind":"event","name":"Muichiro’s confinement in water","path":"DemonSlayer/Canon/history/last.md","lines":[51,57]}
+{"type":"node","id":"hatred","kind":"event","name":"Zohakuten obstructs the pursuit","path":"DemonSlayer/Canon/history/last.md","lines":[61,67]}
+{"type":"node","id":"wind_breathing","kind":"discipline","name":"Wind Breathing","path":"DemonSlayer/Canon/laws/breathing.md","lines":[34,34]}
+{"type":"node","id":"mist_breathing","kind":"discipline","name":"Mist Breathing","path":"DemonSlayer/Canon/laws/breathing.md","lines":[34,34]}
+{"type":"edge","id":"sekido_manifestation_of_hantengu","subject":"sekido","predicate":"manifestation_of","object":"hantengu","layer":"canon","path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[30,30]}
+{"type":"edge","id":"karaku_manifestation_of_hantengu","subject":"karaku","predicate":"manifestation_of","object":"hantengu","layer":"canon","path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[30,30]}
+{"type":"edge","id":"urogi_manifestation_of_hantengu","subject":"urogi","predicate":"manifestation_of","object":"hantengu","layer":"canon","path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[30,30]}
+{"type":"edge","id":"aizetsu_manifestation_of_hantengu","subject":"aizetsu","predicate":"manifestation_of","object":"hantengu","layer":"canon","path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[30,30]}
+{"type":"edge","id":"zohakuten_manifestation_of_hantengu","subject":"zohakuten","predicate":"manifestation_of","object":"hantengu","layer":"canon","path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[30,30]}
+{"type":"edge","id":"c100_summary","subject":"c100","predicate":"summary","value":"Tanjiro learns where his companions are and receives Haganezuka's furious refusal. A visit to the village is arranged.","layer":"canon","lines":[13,13]}
+{"type":"edge","id":"c100_mentions_tanjiro","subject":"c100","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[13,13]}
+{"type":"edge","id":"c101_summary","subject":"c101","predicate":"summary","value":"The chief meets Tanjiro. Hot springs, Genya's hostility and Mitsuri's conversation complicate an apparently quiet stay.","layer":"canon","lines":[14,14]}
+{"type":"edge","id":"c101_mentions_tanjiro","subject":"c101","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[14,14]}
+{"type":"edge","id":"c101_mentions_mitsuri","subject":"c101","predicate":"mentions","object":"mitsuri","layer":"canon","lines":[14,14]}
+{"type":"edge","id":"c101_mentions_genya","subject":"c101","predicate":"mentions","object":"genya","layer":"canon","lines":[14,14]}
+{"type":"edge","id":"c102_summary","subject":"c102","predicate":"summary","value":"Tanjiro intervenes between Muichiro and Kotetsu over a key. A second figure looks uncannily familiar.","layer":"canon","lines":[15,15]}
+{"type":"edge","id":"c102_mentions_muichiro","subject":"c102","predicate":"mentions","object":"muichiro","layer":"canon","lines":[15,15]}
+{"type":"edge","id":"c102_mentions_tanjiro","subject":"c102","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[15,15]}
+{"type":"edge","id":"c102_mentions_kotetsu","subject":"c102","predicate":"mentions","object":"kotetsu","layer":"canon","lines":[15,15]}
+{"type":"edge","id":"c103_summary","subject":"c103","predicate":"summary","value":"Kotetsu explains the mechanism modeled on a swordsman. He proposes an inherited memory to explain Tanjiro's recognition.","layer":"canon","lines":[16,16]}
+{"type":"edge","id":"c103_mentions_tanjiro","subject":"c103","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[16,16]}
+{"type":"edge","id":"c103_mentions_kotetsu","subject":"c103","predicate":"mentions","object":"kotetsu","layer":"canon","lines":[16,16]}
+{"type":"edge","id":"c104_summary","subject":"c104","predicate":"summary","value":"The damaged Yoriichi Type Zero still works. Kotetsu directs relentless practice and Tanjiro develops a new anticipatory sense.","layer":"canon","lines":[17,17]}
+{"type":"edge","id":"c104_mentions_tanjiro","subject":"c104","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[17,17]}
+{"type":"edge","id":"c104_mentions_kotetsu","subject":"c104","predicate":"mentions","object":"kotetsu","layer":"canon","lines":[17,17]}
+{"type":"edge","id":"c105_summary","subject":"c105","predicate":"summary","value":"An old blade emerges from the doll. Haganezuka claims the restoration work. Tanjiro tries to befriend Genya.","layer":"canon","lines":[18,18]}
+{"type":"edge","id":"c105_mentions_tanjiro","subject":"c105","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[18,18]}
+{"type":"edge","id":"c105_mentions_genya","subject":"c105","predicate":"mentions","object":"genya","layer":"canon","lines":[18,18]}
+{"type":"edge","id":"c106_summary","subject":"c106","predicate":"summary","value":"Muichiro comes looking for Kanamori. Tanjiro's view of helping others catches his attention. Hantengu intrudes.","layer":"canon","lines":[19,19]}
+{"type":"edge","id":"c106_mentions_muichiro","subject":"c106","predicate":"mentions","object":"muichiro","layer":"canon","lines":[19,19]}
+{"type":"edge","id":"c106_mentions_hantengu","subject":"c106","predicate":"mentions","object":"hantengu","layer":"canon","lines":[19,19]}
+{"type":"edge","id":"c106_mentions_tanjiro","subject":"c106","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[19,19]}
+{"type":"edge","id":"c107_summary","subject":"c107","predicate":"summary","value":"Hantengu divides. Muichiro is blown away and changes course for Kotetsu. Genya and the siblings face the proliferating threat.","layer":"canon","lines":[25,25]}
+{"type":"edge","id":"c107_mentions_muichiro","subject":"c107","predicate":"mentions","object":"muichiro","layer":"canon","lines":[25,25]}
+{"type":"edge","id":"c107_mentions_hantengu","subject":"c107","predicate":"mentions","object":"hantengu","layer":"canon","lines":[25,25]}
+{"type":"edge","id":"c107_mentions_kotetsu","subject":"c107","predicate":"mentions","object":"kotetsu","layer":"canon","lines":[25,25]}
+{"type":"edge","id":"c107_mentions_genya","subject":"c107","predicate":"mentions","object":"genya","layer":"canon","lines":[25,25]}
+{"type":"edge","id":"c108_summary","subject":"c108","predicate":"summary","value":"Kotetsu pleads for help for the smiths. Muichiro takes him along while the other group reckons with several distinct opponents.","layer":"canon","lines":[26,26]}
+{"type":"edge","id":"c108_mentions_muichiro","subject":"c108","predicate":"mentions","object":"muichiro","layer":"canon","lines":[26,26]}
+{"type":"edge","id":"c108_mentions_kotetsu","subject":"c108","predicate":"mentions","object":"kotetsu","layer":"canon","lines":[26,26]}
+{"type":"edge","id":"c109_summary","subject":"c109","predicate":"summary","value":"Genya keeps going after a seemingly fatal injury. Nezuko and Tanjiro cope with different manifestations.","layer":"canon","lines":[27,27]}
+{"type":"edge","id":"c109_mentions_tanjiro","subject":"c109","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[27,27]}
+{"type":"edge","id":"c109_mentions_nezuko","subject":"c109","predicate":"mentions","object":"nezuko","layer":"canon","lines":[27,27]}
+{"type":"edge","id":"c109_mentions_genya","subject":"c109","predicate":"mentions","object":"genya","layer":"canon","lines":[27,27]}
+{"type":"edge","id":"c110_summary","subject":"c110","predicate":"summary","value":"Tanjiro gets back to the building, but the siblings are overwhelmed. Muichiro approaches the workshop side of the crisis.","layer":"canon","lines":[28,28]}
+{"type":"edge","id":"c110_mentions_muichiro","subject":"c110","predicate":"mentions","object":"muichiro","layer":"canon","lines":[28,28]}
+{"type":"edge","id":"c110_mentions_tanjiro","subject":"c110","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[28,28]}
+{"type":"edge","id":"c111_summary","subject":"c111","predicate":"summary","value":"Gyokko shows his grotesque creation to the group near the hut. Muichiro shields others and is trapped in water.","layer":"canon","lines":[29,29]}
+{"type":"edge","id":"c111_mentions_muichiro","subject":"c111","predicate":"mentions","object":"muichiro","layer":"canon","lines":[29,29]}
+{"type":"edge","id":"c111_mentions_gyokko","subject":"c111","predicate":"mentions","object":"gyokko","layer":"canon","lines":[29,29]}
+{"type":"edge","id":"c112_summary","subject":"c112","predicate":"summary","value":"Mitsuri intervenes in the village and saves the chief. Nezuko's blood changes the situation on Tanjiro's front.","layer":"canon","lines":[30,30]}
+{"type":"edge","id":"c112_mentions_tanjiro","subject":"c112","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[30,30]}
+{"type":"edge","id":"c112_mentions_mitsuri","subject":"c112","predicate":"mentions","object":"mitsuri","layer":"canon","lines":[30,30]}
+{"type":"edge","id":"c112_mentions_nezuko","subject":"c112","predicate":"mentions","object":"nezuko","layer":"canon","lines":[30,30]}
+{"type":"edge","id":"c113_summary","subject":"c113","predicate":"summary","value":"The blood-assisted red effect unsettles the manifestations. Genya looks disturbingly different as they struggle to find the real enemy.","layer":"canon","lines":[31,31]}
+{"type":"edge","id":"c113_mentions_genya","subject":"c113","predicate":"mentions","object":"genya","layer":"canon","lines":[31,31]}
+{"type":"edge","id":"c114_summary","subject":"c114","predicate":"summary","value":"Tanjiro locates a small additional presence and directs Genya toward it despite Genya's insistence on earning credit.","layer":"canon","lines":[32,32]}
+{"type":"edge","id":"c114_mentions_tanjiro","subject":"c114","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[32,32]}
+{"type":"edge","id":"c114_mentions_genya","subject":"c114","predicate":"mentions","object":"genya","layer":"canon","lines":[32,32]}
+{"type":"edge","id":"c115_summary","subject":"c115","predicate":"summary","value":"Genya remembers his mother's death and the accusation he made against Sanemi. He turns to Tanjiro for help.","layer":"canon","lines":[33,33]}
+{"type":"edge","id":"c115_mentions_tanjiro","subject":"c115","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[33,33]}
+{"type":"edge","id":"c115_mentions_sanemi","subject":"c115","predicate":"mentions","object":"sanemi","layer":"canon","lines":[33,33]}
+{"type":"edge","id":"c115_mentions_genya","subject":"c115","predicate":"mentions","object":"genya","layer":"canon","lines":[33,33]}
+{"type":"edge","id":"c116_summary","subject":"c116","predicate":"summary","value":"The four manifestations give way to Zohakuten, defending the small body and calling its pursuers villains.","layer":"canon","lines":[34,34]}
+{"type":"edge","id":"c116_mentions_zohakuten","subject":"c116","predicate":"mentions","object":"zohakuten","layer":"canon","lines":[34,34]}
+{"type":"edge","id":"c117_summary","subject":"c117","predicate":"summary","value":"Gyokko fixates on interrupting Haganezuka's concentration. Kotetsu brings air to Muichiro, enabling escape from the water prison.","layer":"canon","lines":[35,35]}
+{"type":"edge","id":"c117_mentions_muichiro","subject":"c117","predicate":"mentions","object":"muichiro","layer":"canon","lines":[35,35]}
+{"type":"edge","id":"c117_mentions_kotetsu","subject":"c117","predicate":"mentions","object":"kotetsu","layer":"canon","lines":[35,35]}
+{"type":"edge","id":"c117_mentions_gyokko","subject":"c117","predicate":"mentions","object":"gyokko","layer":"canon","lines":[35,35]}
+{"type":"edge","id":"c118_summary","subject":"c118","predicate":"summary","value":"Muichiro recovers memories of his parents and twin Yuichiro. The meaning he gives his own name changes.","layer":"canon","lines":[36,36]}
+{"type":"edge","id":"c118_mentions_muichiro","subject":"c118","predicate":"mentions","object":"muichiro","layer":"canon","lines":[36,36]}
+{"type":"edge","id":"c118_mentions_yuichiro","subject":"c118","predicate":"mentions","object":"yuichiro","layer":"canon","lines":[36,36]}
+{"type":"edge","id":"c119_summary","subject":"c119","predicate":"summary","value":"A marked Muichiro re-enters the dispute at the hut. Kanamori's work and memories of Tetsuido matter to him.","layer":"canon","lines":[37,37]}
+{"type":"edge","id":"c119_mentions_muichiro","subject":"c119","predicate":"mentions","object":"muichiro","layer":"canon","lines":[37,37]}
+{"type":"edge","id":"c119_mentions_tetsuido","subject":"c119","predicate":"mentions","object":"tetsuido","layer":"canon","lines":[37,37]}
+{"type":"edge","id":"c120_summary","subject":"c120","predicate":"summary","value":"Muichiro provokes Gyokko over the shape of a pot. Gyokko sheds his former appearance and boasts about the new one.","layer":"canon","lines":[38,38]}
+{"type":"edge","id":"c120_mentions_muichiro","subject":"c120","predicate":"mentions","object":"muichiro","layer":"canon","lines":[38,38]}
+{"type":"edge","id":"c120_mentions_gyokko","subject":"c120","predicate":"mentions","object":"gyokko","layer":"canon","lines":[38,38]}
+{"type":"edge","id":"tecchin_received_tanjiro","subject":"tecchin","predicate":"received","object":"tanjiro","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[21,25]}
+{"type":"edge","id":"tecchin_chief_of_swordsmith_village","subject":"tecchin","predicate":"chief_of","object":"swordsmith_village","layer":"canon","path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[90,90]}
+{"type":"edge","id":"tecchin_smith_for_mitsuri","subject":"tecchin","predicate":"smith_for","object":"mitsuri","layer":"canon","path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[90,90]}
+{"type":"edge","id":"tecchin_smith_for_shinobu","subject":"tecchin","predicate":"smith_for","object":"shinobu","layer":"canon","path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[90,90]}
+{"type":"edge","id":"kotetsu_holds_key_to_type_zero","subject":"kotetsu","predicate":"holds_key_to","object":"type_zero","layer":"canon","path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[91,91]}
+{"type":"edge","id":"muichiro_damaged_type_zero","subject":"muichiro","predicate":"damaged","object":"type_zero","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[33,33]}
+{"type":"edge","id":"kotetsu_coached_tanjiro","subject":"kotetsu","predicate":"coached","object":"tanjiro","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[33,33]}
+{"type":"edge","id":"old_blade_found_in_type_zero","subject":"old_blade","predicate":"found_in","object":"type_zero","layer":"canon","lines":[18,18]}
+{"type":"edge","id":"haganezuka_undertook_restoration_of_old_blade","subject":"haganezuka","predicate":"undertook_restoration_of","object":"old_blade","layer":"canon","lines":[18,18]}
+{"type":"edge","id":"kanamori_smith_for_muichiro","subject":"kanamori","predicate":"smith_for","object":"muichiro","layer":"canon","path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[88,88]}
+{"type":"edge","id":"tetsuido_former_smith_for_muichiro","subject":"tetsuido","predicate":"former_smith_for","object":"muichiro","layer":"canon","path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[92,92]}
+{"type":"edge","id":"tetsuido_passed_knowledge_to_kanamori","subject":"tetsuido","predicate":"passed_knowledge_to","object":"kanamori","layer":"canon","path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[92,92]}
+{"type":"edge","id":"ginko_messenger_for_muichiro","subject":"ginko","predicate":"messenger_for","object":"muichiro","layer":"canon","path":"DemonSlayer/Canon/characters/roster_animals.md","lines":[22,22]}
+{"type":"edge","id":"urara_messenger_for_mitsuri","subject":"urara","predicate":"messenger_for","object":"mitsuri","layer":"canon","path":"DemonSlayer/Canon/characters/roster_animals.md","lines":[23,23]}
+{"type":"edge","id":"muichiro_rescued_kotetsu","subject":"muichiro","predicate":"rescued","object":"kotetsu","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[43,43]}
+{"type":"edge","id":"mitsuri_rescued_tecchin","subject":"mitsuri","predicate":"rescued","object":"tecchin","layer":"canon","lines":[30,30]}
+{"type":"edge","id":"workshop_part_of_swordsmith_village","subject":"workshop","predicate":"part_of","object":"swordsmith_village","layer":"canon","path":"DemonSlayer/Canon/locations/houses.md","lines":[49,59]}
+{"type":"edge","id":"gyokko_trapped_muichiro","subject":"gyokko","predicate":"trapped","object":"muichiro","layer":"canon","lines":[29,29]}
+{"type":"edge","id":"kotetsu_supplied_air_to_muichiro","subject":"kotetsu","predicate":"supplied_air_to","object":"muichiro","layer":"canon","lines":[35,35]}
+{"type":"edge","id":"gyokko_tried_to_distract_haganezuka","subject":"gyokko","predicate":"tried_to_distract","object":"haganezuka","layer":"canon","lines":[35,35]}
+{"type":"edge","id":"genya_sought_help_from_tanjiro","subject":"genya","predicate":"sought_help_from","object":"tanjiro","layer":"canon","lines":[33,33]}
+{"type":"edge","id":"genya_younger_sibling_of_sanemi","subject":"genya","predicate":"younger_sibling_of","object":"sanemi","layer":"canon","path":"DemonSlayer/Canon/relationships/index.md","lines":[18,18]}
+{"type":"edge","id":"muichiro_younger_twin_of_yuichiro","subject":"muichiro","predicate":"younger_twin_of","object":"yuichiro","layer":"canon","path":"DemonSlayer/Canon/relationships/index.md","lines":[19,19]}
+{"type":"edge","id":"waterpot_involves_gyokko","subject":"waterpot","predicate":"involves","object":"gyokko","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[53,53]}
+{"type":"edge","id":"waterpot_involves_muichiro","subject":"waterpot","predicate":"involves","object":"muichiro","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[53,53]}
+{"type":"edge","id":"waterpot_involves_kotetsu","subject":"waterpot","predicate":"involves","object":"kotetsu","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[53,53]}
+{"type":"edge","id":"waterpot_involves_haganezuka","subject":"waterpot","predicate":"involves","object":"haganezuka","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[53,53]}
+{"type":"edge","id":"hatred_involves_zohakuten","subject":"hatred","predicate":"involves","object":"zohakuten","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[63,63]}
+{"type":"edge","id":"hatred_involves_genya","subject":"hatred","predicate":"involves","object":"genya","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[63,63]}
+{"type":"edge","id":"hatred_involves_tanjiro","subject":"hatred","predicate":"involves","object":"tanjiro","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[63,63]}
+{"type":"edge","id":"molt_involves_muichiro","subject":"molt","predicate":"involves","object":"muichiro","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[73,75]}
+{"type":"edge","id":"molt_involves_gyokko","subject":"molt","predicate":"involves","object":"gyokko","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[73,75]}
+{"type":"edge","id":"molt_sightlines","subject":"molt","predicate":"sightlines","value":"Muichiro and Gyokko see each other. No precise synchronization or shared view with the other front is established.","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[75,75]}
+{"type":"edge","id":"molt_chapter_c120","subject":"molt","predicate":"chapter","object":"c120","layer":"canon","lines":[38,38]}
+{"type":"edge","id":"gyokko_displayed_new_form_to_muichiro","subject":"gyokko","predicate":"displayed_new_form_to","object":"muichiro","layer":"canon","lines":[38,38]}
+{"type":"edge","id":"molt_disclosure","subject":"molt","predicate":"disclosure","value":"Tanjiro has no report of the new form yet. Gyokko’s boast alone cannot establish its effects.","layer":"canon","lines":[38,38]}
+{"type":"edge","id":"muichiro_suffered_at_waterpot","subject":"muichiro","predicate":"suffered_at_waterpot","value":"Poisoning and confinement before his mark emerges.","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[53,53]}
+{"type":"edge","id":"waterpot_before_molt","subject":"waterpot","predicate":"before","object":"molt","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[53,73]}
+{"type":"edge","id":"gyokko_art","subject":"gyokko","predicate":"art","value":"A water prison blocks breathing. His earlier attacks include fish creations.","layer":"canon","path":"DemonSlayer/Canon/laws/supernatural.md","lines":[32,32]}
+{"type":"edge","id":"zohakuten_art","subject":"zohakuten","predicate":"art","value":"Combines several abilities and adds wood.","layer":"canon","path":"DemonSlayer/Canon/laws/supernatural.md","lines":[33,33]}
+{"type":"edge","id":"shizu_mother_of_sanemi","subject":"shizu","predicate":"mother_of","object":"sanemi","layer":"canon","path":"DemonSlayer/Canon/characters/roster_households.md","lines":[74,74]}
+{"type":"edge","id":"shizu_mother_of_genya","subject":"shizu","predicate":"mother_of","object":"genya","layer":"canon","path":"DemonSlayer/Canon/characters/roster_households.md","lines":[74,74]}
+{"type":"edge","id":"tokito_demon_mortally_injured_yuichiro","subject":"tokito_demon","predicate":"mortally_injured","object":"yuichiro","layer":"canon","path":"DemonSlayer/Canon/characters/roster_demons.md","lines":[69,69]}
+{"type":"edge","id":"amane_approached_muichiro","subject":"amane","predicate":"approached","object":"muichiro","layer":"canon","path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[39,39]}
+{"type":"edge","id":"amane_approached_yuichiro","subject":"amane","predicate":"approached","object":"yuichiro","layer":"canon","path":"DemonSlayer/Canon/characters/roster_corps.md","lines":[39,39]}
+{"type":"edge","id":"fish_creatures_created_by_gyokko","subject":"fish_creatures","predicate":"created_by","object":"gyokko","layer":"canon","path":"DemonSlayer/Canon/characters/roster_animals.md","lines":[47,47]}
+{"type":"edge","id":"sanemi_practices_wind_breathing","subject":"sanemi","predicate":"practices","object":"wind_breathing","layer":"canon","path":"DemonSlayer/Canon/laws/breathing.md","lines":[34,34]}
+{"type":"edge","id":"mist_breathing_derived_from_wind_breathing","subject":"mist_breathing","predicate":"derived_from","object":"wind_breathing","layer":"canon","path":"DemonSlayer/Canon/laws/breathing.md","lines":[34,34]}
+{"type":"edge","id":"muichiro_practices_mist_breathing","subject":"muichiro","predicate":"practices","object":"mist_breathing","layer":"canon","path":"DemonSlayer/Canon/laws/breathing.md","lines":[34,34]}
+{"type":"edge","id":"muichiro_manifested_mark","subject":"muichiro","predicate":"manifested","object":"mark","layer":"canon","path":"DemonSlayer/Canon/laws/states.md","lines":[33,33]}
+{"type":"edge","id":"gyokko_uses_blood_demon_art","subject":"gyokko","predicate":"uses","object":"blood_demon_art","layer":"canon","path":"DemonSlayer/Canon/laws/supernatural.md","lines":[32,32]}
+{"type":"edge","id":"hantengu_uses_blood_demon_art","subject":"hantengu","predicate":"uses","object":"blood_demon_art","layer":"canon","path":"DemonSlayer/Canon/laws/supernatural.md","lines":[33,33]}

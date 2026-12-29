@@ -2,6 +2,8 @@
 
 Use the active project’s date, location and continuity to choose a reference. The manga is the default. Check the relevant anime version when a project follows a screen adaptation.
 
+The [shared manga graph](Graph/manga/README.md) indexes the timeline and selected world rules and Marine records. Choose a checkpoint before querying or inheriting it in a story.
+
 ## Marines and World Government
 
 The [sourcebook](Canon/Marines/00_index.md) describes the months before Luffy first meets Zoro. Some dossiers cite later scenes as evidence. Use its opening snapshot only for a project set in that period.
@@ -22,5 +24,6 @@ The [sourcebook](Canon/Marines/00_index.md) describes the months before Luffy fi
 **The timeline and laws include manga spoilers through chapter 1201.** Check the date a fact became true and when the viewpoint character could have learned it.
 
 - [World timeline](Canon/op_base_timeline.md) and [chapter index](Canon/op_base_timeline.md#chapter-index) connect historical events to their later disclosures.
+- [During the two-year separation](Canon/op_during_timeskip_context.md) distinguishes established events from uncertain dates.
 - [Fundamental laws](Canon/op_fundamental_laws.md) covers world rules, powers, travel, technology and changes over time.
 - The early-period sourcebook separates [future canon](Canon/Marines/11_future_canon_reference.md), [restricted context](Canon/Marines/12_restricted_context.md) and [Government personnel](Canon/Marines/characters_03_government_personnel.md). Open these only when their disclosures are relevant.

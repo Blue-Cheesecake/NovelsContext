@@ -1,0 +1,66 @@
+{"type":"save","v":1,"project":"OnePiece","run":"manga","save":5,"path":"OnePiece/Canon/op_base_timeline.md","lines":[1355,1359]}
+{"type":"node","kind":"place","id":"birka_moon","name":"Birka on the Moon","lines":[65,69]}
+{"type":"node","kind":"character","id":"brook","name":"Brook","lines":[291,295]}
+{"type":"node","kind":"event","id":"e18","name":"Oars roams the world","lines":[131,135]}
+{"type":"node","kind":"event","id":"e206","name":"Enel reaches the Moon","lines":[1283,1287]}
+{"type":"node","kind":"event","id":"e215","name":"Water Seven moves on (cover updates)","lines":[1337,1341]}
+{"type":"node","kind":"event","id":"e218","name":"Brook and the stolen shadows","lines":[1355,1359]}
+{"type":"node","kind":"event","id":"e219","name":"Oars awakens","lines":[1361,1365]}
+{"type":"node","kind":"event","id":"e220","name":"Moria falls and Kuma intervenes","lines":[1367,1371]}
+{"type":"node","kind":"event","id":"e221","name":"Brook joins","lines":[1373,1377]}
+{"type":"node","kind":"event","id":"e44","name":"The Rumbar Pirates leave Laboon at Twin Cape","lines":[291,295]}
+{"type":"node","kind":"event","id":"e47","name":"The Rumbar Pirates die and Brook revives","lines":[309,313]}
+{"type":"node","kind":"event","id":"e7","name":"The migration from the Moon","lines":[65,69]}
+{"type":"node","kind":"place","id":"moon","name":"Moon","lines":[65,69]}
+{"type":"node","kind":"character","id":"moria","name":"Gecko Moria","aliases":["Moria"],"lines":[109,109],"path":"OnePiece/Canon/Marines/05_world_government.md"}
+{"type":"node","kind":"character","id":"oars","name":"Oars","lines":[131,135]}
+{"type":"node","kind":"character","id":"perona","name":"Perona","lines":[1365,1365]}
+{"type":"node","kind":"group","id":"rumbar","name":"Rumbar Pirates","lines":[291,295]}
+{"type":"node","kind":"place","id":"thriller_bark","name":"Thriller Bark","lines":[131,135]}
+{"type":"edge","layer":"canon","subject":"moria","predicate":"member_of","id":"moria.member_of.warlords","object":"warlords","lines":[103,109],"path":"OnePiece/Canon/Marines/05_world_government.md"}
+{"type":"edge","layer":"canon","subject":"e7","predicate":"recorded_in","id":"e7.recorded_in.5_67","value":"Ch. 470, 472","lines":[67,67]}
+{"type":"edge","layer":"canon","subject":"e7","predicate":"time_window","id":"e7.time_window.5_67","value":"Undated ancient past","lines":[67,67]}
+{"type":"edge","layer":"canon","subject":"e7","predicate":"concerns","id":"e7.concerns.moon","object":"moon","lines":[65,69]}
+{"type":"edge","layer":"canon","subject":"e7","predicate":"concerns","id":"e7.concerns.birka_moon","object":"birka_moon","lines":[65,69]}
+{"type":"edge","layer":"canon","subject":"e18","predicate":"recorded_in","id":"e18.recorded_in.5_133","value":"Ch. 456","lines":[133,133]}
+{"type":"edge","layer":"canon","subject":"e18","predicate":"time_window","id":"e18.time_window.5_133","value":"About 500 years ago","lines":[133,133]}
+{"type":"edge","layer":"canon","subject":"e18","predicate":"concerns","id":"e18.concerns.oars","object":"oars","lines":[131,135]}
+{"type":"edge","layer":"canon","subject":"e18","predicate":"concerns","id":"e18.concerns.thriller_bark","object":"thriller_bark","lines":[131,135]}
+{"type":"edge","layer":"canon","subject":"e44","predicate":"recorded_in","id":"e44.recorded_in.5_293","value":"Ch. 103–104, 486–489","lines":[293,293]}
+{"type":"edge","layer":"canon","subject":"e44","predicate":"time_window","id":"e44.time_window.5_293","value":"About 52 years ago","lines":[293,293]}
+{"type":"edge","layer":"canon","subject":"e44","predicate":"concerns","id":"e44.concerns.brook","object":"brook","lines":[291,295]}
+{"type":"edge","layer":"canon","subject":"e44","predicate":"concerns","id":"e44.concerns.rumbar","object":"rumbar","lines":[291,295]}
+{"type":"edge","layer":"canon","subject":"e44","predicate":"concerns","id":"e44.concerns.laboon","object":"laboon","lines":[291,295]}
+{"type":"edge","layer":"canon","subject":"e44","predicate":"concerns","id":"e44.concerns.crocus","object":"crocus","lines":[291,295]}
+{"type":"edge","layer":"canon","subject":"e47","predicate":"recorded_in","id":"e47.recorded_in.5_311","value":"Ch. 486–489","lines":[311,311]}
+{"type":"edge","layer":"canon","subject":"e47","predicate":"time_window","id":"e47.time_window.5_311","value":"About 52 years ago","lines":[311,311]}
+{"type":"edge","layer":"canon","subject":"e47","predicate":"concerns","id":"e47.concerns.brook","object":"brook","lines":[309,313]}
+{"type":"edge","layer":"canon","subject":"e47","predicate":"concerns","id":"e47.concerns.rumbar","object":"rumbar","lines":[309,313]}
+{"type":"edge","layer":"canon","subject":"e206","predicate":"recorded_in","id":"e206.recorded_in.5_1285","value":"Ch. 428–474","lines":[1285,1285]}
+{"type":"edge","layer":"canon","subject":"e206","predicate":"concerns","id":"e206.concerns.enel","object":"enel","lines":[1283,1287]}
+{"type":"edge","layer":"canon","subject":"e206","predicate":"concerns","id":"e206.concerns.moon","object":"moon","lines":[1283,1287]}
+{"type":"edge","layer":"canon","subject":"e215","predicate":"recorded_in","id":"e215.recorded_in.5_1339","value":"Ch. 486–488, 490","lines":[1339,1339]}
+{"type":"edge","layer":"canon","subject":"e215","predicate":"concerns","id":"e215.concerns.water_seven","object":"water_seven","lines":[1337,1341]}
+{"type":"edge","layer":"canon","subject":"e215","predicate":"concerns","id":"e215.concerns.iceburg","object":"iceburg","lines":[1337,1341]}
+{"type":"edge","layer":"canon","subject":"e218","predicate":"recorded_in","id":"e218.recorded_in.5_1357","value":"Ch. 442–455","lines":[1357,1357]}
+{"type":"edge","layer":"canon","subject":"e218","predicate":"concerns","id":"e218.concerns.brook","object":"brook","lines":[1355,1359]}
+{"type":"edge","layer":"canon","subject":"e218","predicate":"concerns","id":"e218.concerns.thriller_bark","object":"thriller_bark","lines":[1355,1359]}
+{"type":"edge","layer":"canon","subject":"e218","predicate":"concerns","id":"e218.concerns.moria","object":"moria","lines":[1355,1359]}
+{"type":"edge","layer":"canon","subject":"e219","predicate":"recorded_in","id":"e219.recorded_in.5_1363","value":"Ch. 456–476","lines":[1363,1363]}
+{"type":"edge","layer":"canon","subject":"e219","predicate":"concerns","id":"e219.concerns.oars","object":"oars","lines":[1361,1365]}
+{"type":"edge","layer":"canon","subject":"e219","predicate":"concerns","id":"e219.concerns.moria","object":"moria","lines":[1361,1365]}
+{"type":"edge","layer":"canon","subject":"e219","predicate":"concerns","id":"e219.concerns.zoro","object":"zoro","lines":[1361,1365]}
+{"type":"edge","layer":"canon","subject":"e220","predicate":"recorded_in","id":"e220.recorded_in.5_1369","value":"Ch. 477–485","lines":[1369,1369]}
+{"type":"edge","layer":"canon","subject":"e220","predicate":"concerns","id":"e220.concerns.moria","object":"moria","lines":[1367,1371]}
+{"type":"edge","layer":"canon","subject":"e220","predicate":"concerns","id":"e220.concerns.kuma","object":"kuma","lines":[1367,1371]}
+{"type":"edge","layer":"canon","subject":"e220","predicate":"concerns","id":"e220.concerns.zoro","object":"zoro","lines":[1367,1371]}
+{"type":"edge","layer":"canon","subject":"e221","predicate":"recorded_in","id":"e221.recorded_in.5_1375","value":"Ch. 486–490","lines":[1375,1375]}
+{"type":"edge","layer":"canon","subject":"e221","predicate":"concerns","id":"e221.concerns.brook","object":"brook","lines":[1373,1377]}
+{"type":"edge","layer":"canon","subject":"e221","predicate":"concerns","id":"e221.concerns.laboon","object":"laboon","lines":[1373,1377]}
+{"type":"edge","layer":"canon","subject":"e221","predicate":"concerns","id":"e221.concerns.straw_hats","object":"straw_hats","lines":[1373,1377]}
+{"type":"edge","layer":"canon","subject":"zoro","predicate":"won","id":"zoro.won.5_1365","value":"Shusui","lines":[1365,1365]}
+{"type":"edge","layer":"canon","subject":"zoro","predicate":"absorbed_pain_of","id":"zoro.absorbed_pain_of.luffy","object":"luffy","lines":[1371,1371]}
+{"type":"edge","layer":"canon","subject":"straw_hats","predicate":"defeated","id":"straw_hats.defeated.moria","object":"moria","lines":[1371,1371]}
+{"type":"edge","layer":"canon","subject":"brook","predicate":"promised_to_return_to","id":"brook.promised_to_return_to.laboon","object":"laboon","lines":[1377,1377]}
+{"type":"edge","layer":"canon","subject":"brook","predicate":"joined","id":"brook.joined.straw_hats","object":"straw_hats","lines":[1377,1377]}
+{"type":"edge","layer":"canon","subject":"e219","predicate":"concerns","id":"e219.concerns.perona","object":"perona","lines":[1361,1365]}

@@ -1,0 +1,21 @@
+{"type":"save","v":1,"project":"DemonSlayer","run":"manga","save":14,"path":"DemonSlayer/Canon/story/manga_180_205.md","lines":[47,47]}
+{"type":"node","id":"c204","kind":"chapter","name":"Chapter 204","aliases":["C204"],"lines":[47,47]}
+{"type":"end","target":"corps_headed_by_kiriya","reason":"resolved","path":"DemonSlayer/Canon/history/last.md","lines":[279,279]}
+{"type":"end","target":"kaburamaru_companion_of_obanai","reason":"changed","lines":[47,47]}
+{"type":"edge","id":"c204_summary","subject":"c204","predicate":"summary","value":"Three months later the Corps disbands. Sanemi apologizes to Nezuko. Kaburamaru passes to Kanao. The group visits graves. Tanjiro, Nezuko, Zenitsu and Inosuke return to the Kamado home.","layer":"canon","lines":[47,47]}
+{"type":"edge","id":"c204_mentions_kaburamaru","subject":"c204","predicate":"mentions","object":"kaburamaru","layer":"canon","lines":[47,47]}
+{"type":"edge","id":"c204_mentions_tanjiro","subject":"c204","predicate":"mentions","object":"tanjiro","layer":"canon","lines":[47,47]}
+{"type":"edge","id":"c204_mentions_zenitsu","subject":"c204","predicate":"mentions","object":"zenitsu","layer":"canon","lines":[47,47]}
+{"type":"edge","id":"c204_mentions_inosuke","subject":"c204","predicate":"mentions","object":"inosuke","layer":"canon","lines":[47,47]}
+{"type":"edge","id":"c204_mentions_nezuko","subject":"c204","predicate":"mentions","object":"nezuko","layer":"canon","lines":[47,47]}
+{"type":"edge","id":"c204_mentions_sanemi","subject":"c204","predicate":"mentions","object":"sanemi","layer":"canon","lines":[47,47]}
+{"type":"edge","id":"c204_mentions_kanao","subject":"c204","predicate":"mentions","object":"kanao","layer":"canon","lines":[47,47]}
+{"type":"edge","id":"tanjiro_lasting_impairment","subject":"tanjiro","predicate":"lasting_impairment","value":"Blind in the right eye and unable to grip with his restored left hand.","layer":"canon","lines":[47,47]}
+{"type":"edge","id":"kiriya_dissolved_corps","subject":"kiriya","predicate":"dissolved","object":"corps","layer":"canon","path":"DemonSlayer/Canon/history/last.md","lines":[279,279]}
+{"type":"edge","id":"corps_disposition","subject":"corps","predicate":"disposition","value":"Disbanded three months after the final battle.","layer":"canon","lines":[47,47]}
+{"type":"edge","id":"sanemi_apologized_to_nezuko","subject":"sanemi","predicate":"apologized_to","object":"nezuko","layer":"canon","lines":[47,47]}
+{"type":"edge","id":"kaburamaru_entrusted_to_kanao","subject":"kaburamaru","predicate":"entrusted_to","object":"kanao","layer":"canon","lines":[47,47]}
+{"type":"edge","id":"tanjiro_returned_to_home_kamado_home","subject":"tanjiro","predicate":"returned_to_home","object":"kamado_home","layer":"canon","lines":[47,47]}
+{"type":"edge","id":"nezuko_returned_to_home_kamado_home","subject":"nezuko","predicate":"returned_to_home","object":"kamado_home","layer":"canon","lines":[47,47]}
+{"type":"edge","id":"zenitsu_returned_to_home_kamado_home","subject":"zenitsu","predicate":"returned_to_home","object":"kamado_home","layer":"canon","lines":[47,47]}
+{"type":"edge","id":"inosuke_returned_to_home_kamado_home","subject":"inosuke","predicate":"returned_to_home","object":"kamado_home","layer":"canon","lines":[47,47]}

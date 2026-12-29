@@ -2,6 +2,8 @@
 
 For a scene, use the project’s selected edition and stopping point. The collected manga is the default reference. Anime episodes and films have their own cutoffs.
 
+The [shared manga graph](Graph/manga/README.md) covers chapters 1–205. Choose a checkpoint before querying or inheriting it in a story.
+
 ## Resume a scene
 
 If the project names a checkpoint, open that sheet directly. For example, [SV09](Canon/checkpoints/sv09.md) covers a specific pause in Swordsmith Village episode 9. The [scene directory](Canon/checkpoints/index.md) lists all 30 reference points. Later entries may reveal future events.

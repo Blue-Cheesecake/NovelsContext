@@ -1,0 +1,85 @@
+{"type":"save","v":1,"project":"OnePiece","run":"manga","save":8,"path":"OnePiece/Canon/op_base_timeline.md","lines":[1487,1497]}
+{"type":"node","kind":"character","id":"big_mom","name":"Big Mom","aliases":["Charlotte Linlin","Linlin"],"lines":[1531,1531]}
+{"type":"node","kind":"character","id":"bonney","name":"Bonney","lines":[68,68],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"node","kind":"character","id":"brannew","name":"Brannew","lines":[290,290],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"node","kind":"character","id":"brownbeard","name":"Brownbeard","lines":[390,390],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"node","kind":"character","id":"caesar","name":"Caesar","lines":[71,71],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"node","kind":"character","id":"dadan","name":"Dadan","lines":[811,811]}
+{"type":"node","kind":"character","id":"drake","name":"X Drake","aliases":["Drake"],"lines":[1607,1607]}
+{"type":"node","kind":"character","id":"duval","name":"Duval","lines":[101,101],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"node","kind":"event","id":"e129","name":"Luffy, Ace and Sabo become brothers","lines":[807,811]}
+{"type":"node","kind":"event","id":"e160","name":"Ace leaves home","lines":[997,1001]}
+{"type":"node","kind":"event","id":"e240","name":"The world reacts and Luffy wakes up","lines":[1487,1491]}
+{"type":"node","kind":"event","id":"e241","name":"The crew agrees to reunite in two years","lines":[1493,1497]}
+{"type":"node","kind":"place","id":"foodvalten","name":"Foodvalten","aliases":["Foodvalton"],"lines":[390,390],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"node","kind":"character","id":"kid","name":"Kid","lines":[130,130],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"node","kind":"character","id":"kong","name":"Kong","lines":[11,11],"path":"OnePiece/Canon/Marines/characters_03_government_personnel.md"}
+{"type":"node","kind":"place","id":"momoiro","name":"Momoiro","lines":[82,82],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"node","kind":"place","id":"rusukaina","name":"Rusukaina","lines":[1497,1497]}
+{"type":"node","kind":"character","id":"sabo","name":"Sabo","lines":[1491,1491]}
+{"type":"node","kind":"character","id":"shakky","name":"Shakky","aliases":["Shakuyaku"],"lines":[240,240],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"end","target":"moria.member_of.warlords","reason":"changed","lines":[441,441],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"observation","predicate":"also_called","id":"observation.also_called.8_271","value":"Mantra in Skypiea","lines":[271,271],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"koby","predicate":"experienced","id":"koby.experienced.8_273","value":"Overwhelming voices before receiving an explanation.","lines":[273,273],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"egghead","predicate":"researcher","id":"egghead.researcher.vegapunk","object":"vegapunk","lines":[506,506],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"egghead","predicate":"development","id":"egghead.development.8_506","value":"The research facility predates the two-year training interval.","lines":[506,506],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"sengoku","predicate":"recommended","id":"sengoku.recommended.kuzan","object":"kuzan","lines":[286,286],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"kong","predicate":"asked_to_train_recruits","id":"kong.asked_to_train_recruits.sengoku","object":"sengoku","lines":[286,286],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"kong","predicate":"asked_to_train_recruits","id":"kong.asked_to_train_recruits.garp","object":"garp","lines":[286,286],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"garp","predicate":"role","id":"garp.role.8_329","value":"Gave up regular front-line duty while retaining rank and mentoring recruits.","lines":[329,329],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"brannew","predicate":"reported","id":"brannew.reported.8_290","value":"More Level 6 escapees were missing than those who joined Teach.","lines":[290,290],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"world_government","predicate":"sought_to_suppress","id":"world_government.sought_to_suppress.8_290","value":"The scale of the Level 6 escape.","lines":[290,290],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"warlords","predicate":"vacancies_after_war","id":"warlords.vacancies_after_war.8_435","value":"Three","lines":[435,435],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"mihawk","predicate":"accepted_student","id":"mihawk.accepted_student.zoro","object":"zoro","lines":[442,442],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"hancock","predicate":"assisted","id":"hancock.assisted.luffy","object":"luffy","lines":[443,443],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"sakazuki","predicate":"pursued","id":"sakazuki.pursued.blackbeard","object":"blackbeard","lines":[68,68],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"whitebeard","predicate":"death_effect","id":"whitebeard.death_effect.8_67","value":"Ports formerly protected by his flag face new threats.","lines":[67,67],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"luffy","predicate":"training_interval_began_at","id":"luffy.training_interval_began_at.rusukaina","object":"rusukaina","lines":[78,78],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"zoro","predicate":"training_interval_began_at","id":"zoro.training_interval_began_at.kuraigana","object":"kuraigana","lines":[79,79],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"nami","predicate":"training_interval_began_at","id":"nami.training_interval_began_at.weatheria","object":"weatheria","lines":[80,80],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"usopp","predicate":"training_interval_began_at","id":"usopp.training_interval_began_at.boin","object":"boin","lines":[81,81],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"sanji","predicate":"training_interval_began_at","id":"sanji.training_interval_began_at.momoiro","object":"momoiro","lines":[82,82],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"chopper","predicate":"training_interval_began_at","id":"chopper.training_interval_began_at.torino","object":"torino","lines":[83,83],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"robin","predicate":"training_interval_began_at","id":"robin.training_interval_began_at.tequila_wolf","object":"tequila_wolf","lines":[84,84],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"franky","predicate":"training_interval_began_at","id":"franky.training_interval_began_at.karakuri","object":"karakuri","lines":[85,85],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"e129","predicate":"recorded_in","id":"e129.recorded_in.8_809","value":"Ch. 550–551, 558, 574–575, 582–590, 751, 794","lines":[809,809]}
+{"type":"edge","layer":"canon","subject":"e129","predicate":"time_window","id":"e129.time_window.8_809","value":"12 years ago, after Shanks leaves Foosha","lines":[809,809]}
+{"type":"edge","layer":"canon","subject":"e129","predicate":"concerns","id":"e129.concerns.luffy","object":"luffy","lines":[807,811]}
+{"type":"edge","layer":"canon","subject":"e129","predicate":"concerns","id":"e129.concerns.ace","object":"ace","lines":[807,811]}
+{"type":"edge","layer":"canon","subject":"e129","predicate":"concerns","id":"e129.concerns.sabo","object":"sabo","lines":[807,811]}
+{"type":"edge","layer":"canon","subject":"e160","predicate":"recorded_in","id":"e160.recorded_in.8_999","value":"Ch. 552, 589","lines":[999,999]}
+{"type":"edge","layer":"canon","subject":"e160","predicate":"time_window","id":"e160.time_window.8_999","value":"About 5 years ago","lines":[999,999]}
+{"type":"edge","layer":"canon","subject":"e160","predicate":"concerns","id":"e160.concerns.ace","object":"ace","lines":[997,1001]}
+{"type":"edge","layer":"canon","subject":"e160","predicate":"concerns","id":"e160.concerns.jinbe","object":"jinbe","lines":[997,1001]}
+{"type":"edge","layer":"canon","subject":"e160","predicate":"concerns","id":"e160.concerns.whitebeard","object":"whitebeard","lines":[997,1001]}
+{"type":"edge","layer":"canon","subject":"e240","predicate":"recorded_in","id":"e240.recorded_in.8_1489","value":"Ch. 581–589","lines":[1489,1489]}
+{"type":"edge","layer":"canon","subject":"e240","predicate":"concerns","id":"e240.concerns.luffy","object":"luffy","lines":[1487,1491]}
+{"type":"edge","layer":"canon","subject":"e240","predicate":"concerns","id":"e240.concerns.ace","object":"ace","lines":[1487,1491]}
+{"type":"edge","layer":"canon","subject":"e241","predicate":"recorded_in","id":"e241.recorded_in.8_1495","value":"Ch. 590–597","lines":[1495,1495]}
+{"type":"edge","layer":"canon","subject":"e241","predicate":"concerns","id":"e241.concerns.straw_hats","object":"straw_hats","lines":[1493,1497]}
+{"type":"edge","layer":"canon","subject":"e241","predicate":"concerns","id":"e241.concerns.rayleigh","object":"rayleigh","lines":[1493,1497]}
+{"type":"edge","layer":"canon","subject":"e241","predicate":"concerns","id":"e241.concerns.luffy","object":"luffy","lines":[1493,1497]}
+{"type":"edge","layer":"canon","subject":"koby","predicate":"awakened","id":"koby.awakened.observation","object":"observation","lines":[361,361],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"brownbeard","predicate":"claimed","id":"brownbeard.claimed.foodvalten","object":"foodvalten","lines":[390,390],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"smoker","predicate":"requested_transfer","id":"smoker.requested_transfer.g5","object":"g5","lines":[48,48],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"sengoku","predicate":"accepted_training_role_from","id":"sengoku.accepted_training_role_from.kong","object":"kong","lines":[286,286],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"kong","predicate":"role","id":"kong.role.8_286","value":"Commander-in-Chief","lines":[286,286],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"hatchan","predicate":"defended","id":"hatchan.defended.thousand_sunny","object":"thousand_sunny","lines":[241,241],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"shakky","predicate":"defended","id":"shakky.defended.thousand_sunny","object":"thousand_sunny","lines":[241,241],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"luffy","predicate":"sworn_brother_of","id":"luffy.sworn_brother_of.sabo","object":"sabo","lines":[811,811]}
+{"type":"edge","layer":"canon","subject":"luffy","predicate":"sworn_brother_of","id":"luffy.sworn_brother_of.ace","object":"ace","lines":[811,811]}
+{"type":"edge","layer":"canon","subject":"rayleigh","predicate":"taught","id":"rayleigh.taught.luffy","object":"luffy","lines":[1497,1497]}
+{"type":"edge","layer":"canon","subject":"straw_hats","predicate":"agreed_to_reunite_at","id":"straw_hats.agreed_to_reunite_at.sabaody","object":"sabaody","lines":[1497,1497]}
+{"type":"edge","layer":"canon","subject":"luffy","predicate":"signal","id":"luffy.signal.8_1497","value":"3D2Y changes the reunion from three days to two years.","lines":[1497,1497]}
+{"type":"edge","layer":"canon","subject":"luffy","predicate":"training_subject","id":"luffy.training_subject.observation","object":"observation","lines":[1497,1497]}
+{"type":"edge","layer":"canon","subject":"luffy","predicate":"training_subject","id":"luffy.training_subject.armament","object":"armament","lines":[1497,1497]}
+{"type":"edge","layer":"canon","subject":"luffy","predicate":"training_subject","id":"luffy.training_subject.conquerors","object":"conquerors","lines":[1497,1497]}
+{"type":"edge","layer":"canon","subject":"duval","predicate":"worked_with","id":"duval.worked_with.hatchan","object":"hatchan","lines":[241,241],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"koby","predicate":"awakening_during","id":"koby.awakening_during.8_361","value":"Marineford war","lines":[361,361],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"usopp","predicate":"trained_with","id":"usopp.trained_with.heracles","object":"heracles","lines":[81,81],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"duval","predicate":"defended","id":"duval.defended.thousand_sunny","object":"thousand_sunny","lines":[241,241],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"kuma","predicate":"appeared_at_ship","id":"kuma.appeared_at_ship.thousand_sunny","object":"thousand_sunny","lines":[241,241],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"sentomaru","predicate":"prewar_position","id":"sentomaru.prewar_position.8_541","value":"Science Unit leadership and bodyguard duties do not establish the Marine rank of captain.","lines":[541,541],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"sengoku","predicate":"succession_status","id":"sengoku.succession_status.8_286","value":"Outgoing command. The exact handover date is unresolved.","lines":[286,286],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"sakazuki","predicate":"confronted","id":"sakazuki.confronted.bonney","object":"bonney","lines":[330,330],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"e129","predicate":"concerns","id":"e129.concerns.dadan","object":"dadan","lines":[807,811]}

@@ -1,0 +1,146 @@
+{"lines":[9618,9620],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","project":"DMS - Arie","run":"main","save":23,"type":"save","v":1}
+{"id":"assessment","kind":"event","lines":[9632,9634],"name":"Garp’s assessment of Arie","type":"node"}
+{"aliases":["2.454"],"id":"e454","kind":"event","lines":[9676,9676],"name":"§2.454","type":"node"}
+{"id":"seq_454","layer":"story","lines":[9676,9757],"object":"e453","predicate":"follows","subject":"e454","type":"edge"}
+{"id":"title_454","layer":"narrator","lines":[9676,9676],"predicate":"section_title","subject":"e454","type":"edge","value":"Egghead, sixth night · What Tsuru said and who agreed to meet"}
+{"id":"index_454_tsuru","layer":"narrator","lines":[9676,9676],"object":"op:tsuru","predicate":"title_mentions","subject":"e454","type":"edge"}
+{"id":"index_454_egghead","layer":"narrator","lines":[9676,9676],"object":"op:egghead","predicate":"title_mentions","subject":"e454","type":"edge"}
+{"aliases":["2.455"],"id":"e455","kind":"event","lines":[9759,9759],"name":"§2.455","type":"node"}
+{"id":"seq_455","layer":"story","lines":[9759,9811],"object":"e454","predicate":"follows","subject":"e455","type":"edge"}
+{"id":"title_455","layer":"narrator","lines":[9759,9759],"predicate":"section_title","subject":"e455","type":"edge","value":"Two different answers about the hull and the first family outing"}
+{"aliases":["2.456"],"id":"e456","kind":"event","lines":[9813,9813],"name":"§2.456","type":"node"}
+{"id":"seq_456","layer":"story","lines":[9813,9819],"object":"e455","predicate":"follows","subject":"e456","type":"edge"}
+{"id":"title_456","layer":"narrator","lines":[9813,9813],"predicate":"section_title","subject":"e456","type":"edge","value":"Sixth night and seventh morning · Eight rice balls and two lights"}
+{"aliases":["2.457"],"id":"e457","kind":"event","lines":[9821,9821],"name":"§2.457","type":"node"}
+{"id":"seq_457","layer":"story","lines":[9821,9825],"object":"e456","predicate":"follows","subject":"e457","type":"edge"}
+{"id":"title_457","layer":"narrator","lines":[9821,9821],"predicate":"section_title","subject":"e457","type":"edge","value":"Day seven · A shelf and a line on the floor"}
+{"aliases":["2.458"],"id":"e458","kind":"event","lines":[9827,9827],"name":"§2.458","type":"node"}
+{"id":"seq_458","layer":"story","lines":[9827,9835],"object":"e457","predicate":"follows","subject":"e458","type":"edge"}
+{"id":"title_458","layer":"narrator","lines":[9827,9827],"predicate":"section_title","subject":"e458","type":"edge","value":"Second week · A stream, a skeleton and a walking stick"}
+{"aliases":["2.459"],"id":"e459","kind":"event","lines":[9837,9837],"name":"§2.459","type":"node"}
+{"id":"seq_459","layer":"story","lines":[9837,9841],"object":"e458","predicate":"follows","subject":"e459","type":"edge"}
+{"id":"title_459","layer":"narrator","lines":[9837,9837],"predicate":"section_title","subject":"e459","type":"edge","value":"Night seventeen · What the recorder caught in silence"}
+{"aliases":["2.460"],"id":"e460","kind":"event","lines":[9843,9843],"name":"§2.460","type":"node"}
+{"id":"seq_460","layer":"story","lines":[9843,9851],"object":"e459","predicate":"follows","subject":"e460","type":"edge"}
+{"id":"title_460","layer":"narrator","lines":[9843,9843],"predicate":"section_title","subject":"e460","type":"edge","value":"That evening through day twenty-nine · Keeping Love Breathing"}
+{"aliases":["2.461"],"id":"e461","kind":"event","lines":[9853,9853],"name":"§2.461","type":"node"}
+{"id":"seq_461","layer":"story","lines":[9853,9859],"object":"e460","predicate":"follows","subject":"e461","type":"edge"}
+{"id":"title_461","layer":"narrator","lines":[9853,9853],"predicate":"section_title","subject":"e461","type":"edge","value":"Into the second month · When Tanjiro said he was tired"}
+{"id":"index_461_tanjiro","layer":"narrator","lines":[9853,9853],"object":"ds:tanjiro","predicate":"title_mentions","subject":"e461","type":"edge"}
+{"aliases":["2.462"],"id":"e462","kind":"event","lines":[9861,9861],"name":"§2.462","type":"node"}
+{"id":"seq_462","layer":"story","lines":[9861,9871],"object":"e461","predicate":"follows","subject":"e462","type":"edge"}
+{"id":"title_462","layer":"narrator","lines":[9861,9861],"predicate":"section_title","subject":"e462","type":"edge","value":"Day thirty-eight · A smile, a cup and a letter"}
+{"aliases":["2.463"],"id":"e463","kind":"event","lines":[9873,9873],"name":"§2.463","type":"node"}
+{"id":"seq_463","layer":"story","lines":[9873,9877],"object":"e462","predicate":"follows","subject":"e463","type":"edge"}
+{"id":"title_463","layer":"narrator","lines":[9873,9873],"predicate":"section_title","subject":"e463","type":"edge","value":"The day after Kanao saw the smile · Permission to be disappointed"}
+{"id":"index_463_kanao","layer":"narrator","lines":[9873,9873],"object":"ds:kanao","predicate":"title_mentions","subject":"e463","type":"edge"}
+{"aliases":["2.464"],"id":"e464","kind":"event","lines":[9879,9879],"name":"§2.464","type":"node"}
+{"id":"seq_464","layer":"story","lines":[9879,9885],"object":"e463","predicate":"follows","subject":"e464","type":"edge"}
+{"id":"title_464","layer":"narrator","lines":[9879,9879],"predicate":"section_title","subject":"e464","type":"edge","value":"Week six and day forty-six · Faces by touch, a cup within reach"}
+{"aliases":["2.465"],"id":"e465","kind":"event","lines":[9887,9887],"name":"§2.465","type":"node"}
+{"id":"seq_465","layer":"story","lines":[9887,9895],"object":"e464","predicate":"follows","subject":"e465","type":"edge"}
+{"id":"title_465","layer":"narrator","lines":[9887,9887],"predicate":"section_title","subject":"e465","type":"edge","value":"Day forty-nine into week eight · The history the doctor didn't have"}
+{"aliases":["2.466"],"id":"e466","kind":"event","lines":[9897,9897],"name":"§2.466","type":"node"}
+{"id":"seq_466","layer":"story","lines":[9897,9905],"object":"e465","predicate":"follows","subject":"e466","type":"edge"}
+{"id":"title_466","layer":"narrator","lines":[9897,9897],"predicate":"section_title","subject":"e466","type":"edge","value":"Night fifty-six and day fifty-nine · Giving Tanjiro a simpler image"}
+{"id":"index_466_tanjiro","layer":"narrator","lines":[9897,9897],"object":"ds:tanjiro","predicate":"title_mentions","subject":"e466","type":"edge"}
+{"aliases":["2.467"],"id":"e467","kind":"event","lines":[9909,9909],"name":"§2.467","type":"node"}
+{"id":"seq_467","layer":"story","lines":[9909,9915],"object":"e466","predicate":"follows","subject":"e467","type":"edge"}
+{"id":"title_467","layer":"narrator","lines":[9909,9909],"predicate":"section_title","subject":"e467","type":"edge","value":"A box for Gyomei and the morning of day seventy-two"}
+{"id":"index_467_gyomei","layer":"narrator","lines":[9909,9909],"object":"ds:gyomei","predicate":"title_mentions","subject":"e467","type":"edge"}
+{"aliases":["2.468"],"id":"e468","kind":"event","lines":[9917,9917],"name":"§2.468","type":"node"}
+{"id":"seq_468","layer":"story","lines":[9917,9931],"object":"e467","predicate":"follows","subject":"e468","type":"edge"}
+{"id":"title_468","layer":"narrator","lines":[9917,9917],"predicate":"section_title","subject":"e468","type":"edge","value":"What the final examinations established and what they could hope for"}
+{"aliases":["2.469"],"id":"e469","kind":"event","lines":[9933,9933],"name":"§2.469","type":"node"}
+{"id":"seq_469","layer":"story","lines":[9933,9941],"object":"e468","predicate":"follows","subject":"e469","type":"edge"}
+{"id":"title_469","layer":"narrator","lines":[9933,9933],"predicate":"section_title","subject":"e469","type":"edge","value":"Day seventy-two, afternoon to sunset · What they could bring home"}
+{"aliases":["2.470"],"id":"e470","kind":"event","lines":[9945,9945],"name":"§2.470","type":"node"}
+{"id":"seq_470","layer":"story","lines":[9945,9953],"object":"e469","predicate":"follows","subject":"e470","type":"edge"}
+{"id":"title_470","layer":"narrator","lines":[9945,9945],"predicate":"section_title","subject":"e470","type":"edge","value":"Day 72, sunset · Room for a second trip"}
+{"aliases":["2.471"],"id":"e471","kind":"event","lines":[9955,9955],"name":"§2.471","type":"node"}
+{"id":"seq_471","layer":"story","lines":[9955,9961],"object":"e470","predicate":"follows","subject":"e471","type":"edge"}
+{"id":"title_471","layer":"narrator","lines":[9955,9955],"predicate":"section_title","subject":"e471","type":"edge","value":"Dinner with the staff"}
+{"aliases":["2.472"],"id":"e472","kind":"event","lines":[9963,9963],"name":"§2.472","type":"node"}
+{"id":"seq_472","layer":"story","lines":[9963,9967],"object":"e471","predicate":"follows","subject":"e472","type":"edge"}
+{"id":"title_472","layer":"narrator","lines":[9963,9963],"predicate":"section_title","subject":"e472","type":"edge","value":"Two pieces of paper"}
+{"aliases":["2.473"],"id":"e473","kind":"event","lines":[9971,9971],"name":"§2.473","type":"node"}
+{"id":"seq_473","layer":"story","lines":[9971,9987],"object":"e472","predicate":"follows","subject":"e473","type":"edge"}
+{"id":"title_473","layer":"narrator","lines":[9971,9971],"predicate":"section_title","subject":"e473","type":"edge","value":"Day 73, morning · Pangaea Castle and the Egghead line"}
+{"id":"index_473_egghead","layer":"narrator","lines":[9971,9971],"object":"op:egghead","predicate":"title_mentions","subject":"e473","type":"edge"}
+{"aliases":["2.474"],"id":"e474","kind":"event","lines":[9989,9989],"name":"§2.474","type":"node"}
+{"id":"seq_474","layer":"story","lines":[9989,9993],"object":"e473","predicate":"follows","subject":"e474","type":"edge"}
+{"id":"title_474","layer":"narrator","lines":[9989,9989],"predicate":"section_title","subject":"e474","type":"edge","value":"After the connection closed · Two different conversations"}
+{"aliases":["2.475"],"id":"e475","kind":"event","lines":[9995,9995],"name":"§2.475","type":"node"}
+{"id":"seq_475","layer":"story","lines":[9995,9999],"object":"e474","predicate":"follows","subject":"e475","type":"edge"}
+{"id":"title_475","layer":"narrator","lines":[9995,9995],"predicate":"section_title","subject":"e475","type":"edge","value":"Later that morning · A report to the guests"}
+{"aliases":["2.476"],"id":"e476","kind":"event","lines":[10003,10003],"name":"§2.476","type":"node"}
+{"id":"seq_476","layer":"story","lines":[10003,10021],"object":"e475","predicate":"follows","subject":"e476","type":"edge"}
+{"id":"title_476","layer":"narrator","lines":[10003,10003],"predicate":"section_title","subject":"e476","type":"edge","value":"Day 73, evening · Tsuru addresses Arisaka"}
+{"id":"index_476_tsuru","layer":"narrator","lines":[10003,10003],"object":"op:tsuru","predicate":"title_mentions","subject":"e476","type":"edge"}
+{"aliases":["2.477"],"id":"e477","kind":"event","lines":[10023,10023],"name":"§2.477","type":"node"}
+{"id":"seq_477","layer":"story","lines":[10023,10029],"object":"e476","predicate":"follows","subject":"e477","type":"edge"}
+{"id":"title_477","layer":"narrator","lines":[10023,10023],"predicate":"section_title","subject":"e477","type":"edge","value":"The night before the arrival"}
+{"aliases":["2.478"],"id":"e478","kind":"event","lines":[10033,10033],"name":"§2.478","type":"node"}
+{"id":"seq_478","layer":"story","lines":[10033,10039],"object":"e477","predicate":"follows","subject":"e478","type":"edge"}
+{"id":"title_478","layer":"narrator","lines":[10033,10033],"predicate":"section_title","subject":"e478","type":"edge","value":"Day 74, morning · A dog, a bird and a grandfather"}
+{"aliases":["2.479"],"id":"e479","kind":"event","lines":[10041,10041],"name":"§2.479","type":"node"}
+{"id":"seq_479","layer":"story","lines":[10041,10053],"object":"e478","predicate":"follows","subject":"e479","type":"edge"}
+{"id":"title_479","layer":"narrator","lines":[10041,10041],"predicate":"section_title","subject":"e479","type":"edge","value":"The clipping changes hands"}
+{"aliases":["2.480"],"id":"e480","kind":"event","lines":[10055,10055],"name":"§2.480","type":"node"}
+{"id":"seq_480","layer":"story","lines":[10055,10059],"object":"e479","predicate":"follows","subject":"e480","type":"edge"}
+{"id":"title_480","layer":"narrator","lines":[10055,10055],"predicate":"section_title","subject":"e480","type":"edge","value":"Genya asks about the first dent"}
+{"id":"index_480_genya","layer":"narrator","lines":[10055,10055],"object":"ds:genya","predicate":"title_mentions","subject":"e480","type":"edge"}
+{"aliases":["2.481"],"id":"e481","kind":"event","lines":[10061,10061],"name":"§2.481","type":"node"}
+{"id":"seq_481","layer":"story","lines":[10061,10065],"object":"e480","predicate":"follows","subject":"e481","type":"edge"}
+{"id":"title_481","layer":"narrator","lines":[10061,10061],"predicate":"section_title","subject":"e481","type":"edge","value":"Breakfast again and a private confidence"}
+{"aliases":["2.482"],"id":"e482","kind":"event","lines":[10067,10067],"name":"§2.482","type":"node"}
+{"id":"seq_482","layer":"story","lines":[10067,10077],"object":"e481","predicate":"follows","subject":"e482","type":"edge"}
+{"id":"title_482","layer":"narrator","lines":[10067,10067],"predicate":"section_title","subject":"e482","type":"edge","value":"Two rooms after breakfast"}
+{"aliases":["2.483"],"id":"e483","kind":"event","lines":[10081,10081],"name":"§2.483","type":"node"}
+{"id":"seq_483","layer":"story","lines":[10081,10091],"object":"e482","predicate":"follows","subject":"e483","type":"edge"}
+{"id":"title_483","layer":"narrator","lines":[10081,10081],"predicate":"section_title","subject":"e483","type":"edge","value":"The brown envelope and the white coat"}
+{"lines":[9620,9620],"reason":"changed","target":"s22_017","type":"end"}
+{"id":"s23_070","layer":"narrator","lines":[9620,9620],"predicate":"mode","subject":"scene","type":"edge","value":"Narrative"}
+{"lines":[9620,9620],"reason":"changed","target":"s22_018","type":"end"}
+{"id":"s23_071","layer":"narrator","lines":[9620,9620],"predicate":"setting","subject":"scene","type":"edge","value":"Paused · Narrative Mode · Egghead, Day 74, morning after breakfast · Arie’s turn"}
+{"lines":[9622,9624],"reason":"changed","target":"s22_019","type":"end"}
+{"extract":true,"id":"s23_072","layer":"narrator","lines":[9622,9624],"predicate":"handoff","subject":"scene","type":"edge"}
+{"lines":[9620,9624],"reason":"changed","target":"s22_020","type":"end"}
+{"id":"s23_073","layer":"narrator","lines":[9620,9624],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
+{"lines":[10081,10091],"reason":"changed","target":"s22_021","type":"end"}
+{"id":"s23_074","layer":"narrator","lines":[10081,10091],"object":"e483","predicate":"last_event","subject":"scene","type":"edge"}
+{"lines":[9620,9624],"reason":"changed","target":"s22_022","type":"end"}
+{"id":"s23_075","layer":"story","lines":[9620,9624],"object":"op:egghead","predicate":"at","subject":"arie","type":"edge"}
+{"lines":[9631,9631],"reason":"changed","target":"s21_048","type":"end"}
+{"id":"s23_076","layer":"story","lines":[9631,9631],"predicate":"medical_visit","subject":"travelers","type":"edge","value":"Present treatment finished on Day 72. Cleared for travel with follow-up."}
+{"lines":[9919,9925],"reason":"changed","target":"s22_027","type":"end"}
+{"id":"s23_077","layer":"story","lines":[9919,9925],"predicate":"assisted_vision","subject":"ds:kanao","type":"edge","value":"Partial right-side vision with the device. Blue case and spare glasses."}
+{"lines":[9919,9925],"reason":"changed","target":"s22_028","type":"end"}
+{"id":"s23_078","layer":"story","lines":[9919,9925],"predicate":"assisted_vision","subject":"ds:tanjiro","type":"edge","value":"Partial right-side vision with the device. Green case and spare glasses. Fine detail and depth unreliable."}
+{"id":"s23_079","layer":"story","lines":[9919,9919],"predicate":"thermal_pattern","subject":"ds:muichiro","type":"edge","value":"Absent on the Day 72 morning image."}
+{"id":"s23_080","layer":"story","lines":[9919,9919],"predicate":"thermal_pattern","subject":"ds:mitsuri","type":"edge","value":"Absent on the Day 72 morning image."}
+{"id":"s23_081","layer":"story","lines":[9919,9919],"predicate":"thermal_pattern","subject":"ds:giyu","type":"edge","value":"Absent on the Day 72 morning image."}
+{"id":"s23_082","layer":"story","lines":[9919,9919],"predicate":"thermal_pattern","subject":"ds:obanai","type":"edge","value":"Absent on the Day 72 morning image."}
+{"id":"s23_083","layer":"story","lines":[9919,9919],"predicate":"thermal_pattern","subject":"ds:tanjiro","type":"edge","value":"Absent on the Day 72 morning image."}
+{"id":"s23_084","layer":"story","lines":[9923,9923],"predicate":"took_aboard_for_monitoring","subject":"travelers","type":"edge","value":"Portable equipment, spares, wristbands, manual, tools and hand-rechargeable power."}
+{"id":"s23_085","layer":"story","lines":[9925,9925],"predicate":"lifespan_finding","subject":"study","type":"edge","value":"No evidence of inevitable early death in this group. Vegapunk could not predict lifespan."}
+{"id":"s23_086","layer":"story","lines":[9931,9931],"predicate":"follow_up_plan","subject":"ds:muichiro","type":"edge","value":"Keep the band, check occasionally, call if regular warnings return. Promised a call at twenty-five."}
+{"id":"s23_087","layer":"story","lines":[9630,9630],"predicate":"voyage_agreement_with_arie","subject":"ds:muichiro","type":"edge","value":"More than one trip around the world."}
+{"id":"s23_088","layer":"narrator","lines":[9633,9633],"predicate":"government_boundary","subject":"study","type":"edge","value":"Saturn heard a limited report. His subsequent instructions concerning Kong were outside the call."}
+{"lines":[9632,9632],"reason":"changed","target":"s22_024","type":"end"}
+{"id":"s23_089","layer":"story","lines":[9632,9632],"predicate":"terms","subject":"proposal","type":"edge","value":"Revised command arrangement. Vice Admiral depends on Garp’s opinion and approvals."}
+{"id":"s23_090","layer":"story","lines":[9634,9634],"object":"arie","predicate":"candidate","subject":"assessment","type":"edge"}
+{"id":"s23_091","layer":"story","lines":[10081,10091],"object":"op:garp","predicate":"interviewer","subject":"assessment","type":"edge"}
+{"basis":"He compared his sheets with Vegapunk after the first night without vibration.","holder":"ds:muichiro","id":"late_interruptions","layer":"pov","lines":[9839,9839],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"sleep_training","stance":"thought","subject":"ds:muichiro","type":"edge","value":"Six unaided interruptions felt inadequate after almost ninety minutes of continuous abnormal activity, despite waking refreshed."}
+{"basis":"Obanai recognized the habit in a single slow movement and pointed it out.","holder":"ds:obanai","id":"late_shoulder","layer":"pov","lines":[9847,9847],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"protective_movement","stance":"knows","subject":"ds:mitsuri","type":"edge","value":"Mitsuri braced her injured shoulder before she began to swing."}
+{"basis":"She checked her wrist after practice and showed Obanai.","holder":"ds:mitsuri","id":"late_love","layer":"pov","lines":[9849,9851],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"practice_result","stance":"knows","subject":"ds:mitsuri","type":"edge","value":"On day twenty-nine she could practice Love Breathing without shoulder pain and the meter stayed green until dinner."}
+{"basis":"After nineteen failed sets of parts, Sentomaru's question prompted a request for a navigation image processor.","holder":"op:vegapunk","id":"late_signal","layer":"pov","lines":[9897,9899],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"visual_pathway","stance":"believes","subject":"ds:tanjiro","type":"edge","value":"Enough of Tanjiro's visual pathway seemed responsive to justify trying a simpler signal."}
+{"basis":"Tanjiro invited Giyu to watch the day fifty-nine test. The sight recalled the boy pleading for Nezuko in the snow.","holder":"ds:giyu","id":"late_teacher","layer":"pov","lines":[9901,9903],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"trial_memory","stance":"thought","subject":"ds:tanjiro","type":"edge","value":"Giyu wished Urokodaki could have seen Tanjiro locate light on his right side."}
+{"basis":"He practiced with the device for nearly two weeks and dodged Nezuko's approaching finger.","holder":"ds:tanjiro","id":"late_edges","layer":"pov","lines":[9905,9905],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"assisted_vision","stance":"knows","subject":"ds:tanjiro","type":"edge","value":"The right-side aid showed nearby motion and outlines, with too little detail for reading or recognizing faces."}
+{"basis":"He felt the model's features and heard Muichiro's voice.","holder":"ds:gyomei","id":"late_portrait","layer":"pov","lines":[9911,9911],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"tactile_portrait","stance":"knows","subject":"ds:muichiro","type":"edge","value":"Gyomei recognized Muichiro's likeness and found his face rounder than expected."}
+{"basis":"Sentomaru checked these omissions with him after the connection closed.","holder":"op:sentomaru","id":"late_omissions","layer":"pov","lines":[9993,9993],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"withheld_details","stance":"knows","subject":"op:vegapunk","type":"edge","value":"Vegapunk omitted Arie's heartbeat, the mark photographs and the organ counts from the official call."}
+{"basis":"Vegapunk addressed Kanao directly in the report to the guests.","holder":"ds:kanao","id":"late_copies","layer":"pov","lines":[9997,9997],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"record_custody","stance":"knows","subject":"op:vegapunk","type":"edge","value":"The doctor said the records remained theirs and nobody had requested their transfer."}
+{"basis":"Obanai privately reconsidered his doubts during the doctor's report.","holder":"ds:obanai","id":"late_caution","layer":"pov","lines":[9999,9999],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"warning_reconsidered","stance":"thought","subject":"arie","type":"edge","value":"Arie's warning about official interest seemed justified after an Elder asked about teaching."}
+{"basis":"She tested the smaller frame and used multiple clues to identify people.","holder":"ds:kanao","id":"late_gray","layer":"pov","lines":[10174,10174],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"assisted_vision","stance":"knows","subject":"ds:kanao","type":"edge","value":"Her portable receptor produced incomplete gray images. Kanao could see Tanjiro smile but still struggled with fine detail, motion and distance."}
+{"basis":"Garp learned of the plan and Vegapunk deferred the explanation to Muichiro.","holder":"op:garp","id":"late_callback","layer":"pov","lines":[10261,10261],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"follow_up","stance":"knows","subject":"ds:muichiro","type":"edge","value":"Muichiro planned to call the doctor at twenty-five. The reason was left for the boy to disclose."}
+{"basis":"Koby compared the sight of Arie with the image and Muichiro's story.","holder":"op:koby","id":"late_identity","layer":"pov","lines":[10265,10265],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"first_impression","stance":"thought","subject":"arie","type":"edge","value":"The slight man before him was hard to reconcile with the old newspaper picture and the request for Admiral."}

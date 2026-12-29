@@ -1,0 +1,97 @@
+{"inherits":[{"as":"ds","at":11,"path":"DemonSlayer/Graph/manga/graph.jsonl","project":"DemonSlayer","run":"manga"}],"lines":[3461,3463],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_13_to_20.md","project":"DMS - Arie","run":"main","save":14,"type":"save","v":1}
+{"aliases":["odachi","new sword"],"id":"odachi","kind":"item","lines":[3475,3475],"name":"Tecchin’s Nichirin ōdachi","type":"node"}
+{"aliases":["2.288"],"id":"e288","kind":"event","lines":[3540,3540],"name":"§2.288","type":"node"}
+{"id":"seq_288","layer":"story","lines":[3540,3546],"object":"e287","predicate":"follows","subject":"e288","type":"edge"}
+{"id":"title_288","layer":"narrator","lines":[3540,3540],"predicate":"section_title","subject":"e288","type":"edge","value":"The patrol and the fork in the path"}
+{"aliases":["2.289"],"id":"e289","kind":"event","lines":[3550,3550],"name":"§2.289","type":"node"}
+{"id":"seq_289","layer":"story","lines":[3550,3556],"object":"e288","predicate":"follows","subject":"e289","type":"edge"}
+{"id":"title_289","layer":"narrator","lines":[3550,3550],"predicate":"section_title","subject":"e289","type":"edge","value":"The sword that stayed home"}
+{"aliases":["2.290"],"id":"e290","kind":"event","lines":[3560,3560],"name":"§2.290","type":"node"}
+{"id":"seq_290","layer":"story","lines":[3560,3568],"object":"e289","predicate":"follows","subject":"e290","type":"edge"}
+{"id":"title_290","layer":"narrator","lines":[3560,3560],"predicate":"section_title","subject":"e290","type":"edge","value":"Ginko interrupts and the brothers reach the ruins"}
+{"id":"index_290_ginko","layer":"narrator","lines":[3560,3560],"object":"ds:ginko","predicate":"title_mentions","subject":"e290","type":"edge"}
+{"aliases":["2.291"],"id":"e291","kind":"event","lines":[3572,3572],"name":"§2.291","type":"node"}
+{"id":"seq_291","layer":"story","lines":[3572,3578],"object":"e290","predicate":"follows","subject":"e291","type":"edge"}
+{"id":"title_291","layer":"narrator","lines":[3572,3572],"predicate":"section_title","subject":"e291","type":"edge","value":"A decision sensed before the doors appeared"}
+{"aliases":["2.292"],"id":"e292","kind":"event","lines":[3582,3582],"name":"§2.292","type":"node"}
+{"id":"seq_292","layer":"story","lines":[3582,3588],"object":"e291","predicate":"follows","subject":"e292","type":"edge"}
+{"id":"title_292","layer":"narrator","lines":[3582,3582],"predicate":"section_title","subject":"e292","type":"edge","value":"One landing, two hands released"}
+{"aliases":["2.293"],"id":"e293","kind":"event","lines":[3592,3592],"name":"§2.293","type":"node"}
+{"id":"seq_293","layer":"story","lines":[3592,3598],"object":"e292","predicate":"follows","subject":"e293","type":"edge"}
+{"id":"title_293","layer":"narrator","lines":[3592,3592],"predicate":"section_title","subject":"e293","type":"edge","value":"A crowded search and an enemy’s strength"}
+{"aliases":["2.294"],"id":"e294","kind":"event","lines":[3602,3602],"name":"§2.294","type":"node"}
+{"id":"seq_294","layer":"story","lines":[3602,3608],"object":"e293","predicate":"follows","subject":"e294","type":"edge"}
+{"id":"title_294","layer":"narrator","lines":[3602,3602],"predicate":"section_title","subject":"e294","type":"edge","value":"Three punches and a practical request"}
+{"aliases":["2.295"],"id":"e295","kind":"event","lines":[3612,3612],"name":"§2.295","type":"node"}
+{"id":"seq_295","layer":"story","lines":[3612,3624],"object":"e294","predicate":"follows","subject":"e295","type":"edge"}
+{"id":"title_295","layer":"narrator","lines":[3612,3612],"predicate":"section_title","subject":"e295","type":"edge","value":"The catches, the guide and the moving wall"}
+{"aliases":["2.296"],"id":"e296","kind":"event","lines":[3628,3628],"name":"§2.296","type":"node"}
+{"id":"seq_296","layer":"story","lines":[3628,3634],"object":"e295","predicate":"follows","subject":"e296","type":"edge"}
+{"id":"title_296","layer":"narrator","lines":[3628,3628],"predicate":"section_title","subject":"e296","type":"edge","value":"Chosen kin and two pairs of twins"}
+{"aliases":["2.297"],"id":"e297","kind":"event","lines":[3638,3638],"name":"§2.297","type":"node"}
+{"id":"seq_297","layer":"story","lines":[3638,3644],"object":"e296","predicate":"follows","subject":"e297","type":"edge"}
+{"id":"title_297","layer":"narrator","lines":[3638,3638],"predicate":"section_title","subject":"e297","type":"edge","value":"“School?” and an unusual physique"}
+{"aliases":["2.298"],"id":"e298","kind":"event","lines":[3648,3648],"name":"§2.298","type":"node"}
+{"id":"seq_298","layer":"story","lines":[3648,3654],"object":"e297","predicate":"follows","subject":"e298","type":"edge"}
+{"id":"title_298","layer":"narrator","lines":[3648,3648],"predicate":"section_title","subject":"e298","type":"edge","value":"Drawing the black sword"}
+{"aliases":["2.299"],"id":"e299","kind":"event","lines":[3658,3658],"name":"§2.299","type":"node"}
+{"id":"seq_299","layer":"story","lines":[3658,3668],"object":"e298","predicate":"follows","subject":"e299","type":"edge"}
+{"id":"title_299","layer":"narrator","lines":[3658,3658],"predicate":"section_title","subject":"e299","type":"edge","value":"An even duel, two brothers in motion and Gyomei’s return"}
+{"id":"index_299_gyomei","layer":"narrator","lines":[3658,3658],"object":"ds:gyomei","predicate":"title_mentions","subject":"e299","type":"edge"}
+{"aliases":["2.300"],"id":"e300","kind":"event","lines":[3672,3672],"name":"§2.300","type":"node"}
+{"id":"seq_300","layer":"story","lines":[3672,3680],"object":"e299","predicate":"follows","subject":"e300","type":"edge"}
+{"id":"title_300","layer":"narrator","lines":[3672,3672],"predicate":"section_title","subject":"e300","type":"edge","value":"What Arie could try and whom Sanemi saved"}
+{"id":"index_300_arie","layer":"narrator","lines":[3672,3672],"object":"arie","predicate":"title_mentions","subject":"e300","type":"edge"}
+{"id":"index_300_sanemi","layer":"narrator","lines":[3672,3672],"object":"ds:sanemi","predicate":"title_mentions","subject":"e300","type":"edge"}
+{"aliases":["2.301"],"id":"e301","kind":"event","lines":[3684,3684],"name":"§2.301","type":"node"}
+{"id":"seq_301","layer":"story","lines":[3684,3694],"object":"e300","predicate":"follows","subject":"e301","type":"edge"}
+{"id":"title_301","layer":"narrator","lines":[3684,3684],"predicate":"section_title","subject":"e301","type":"edge","value":"Three blows against the flat and a blade against a bare neck"}
+{"aliases":["2.302"],"id":"e302","kind":"event","lines":[3698,3698],"name":"§2.302","type":"node"}
+{"id":"seq_302","layer":"story","lines":[3698,3710],"object":"e301","predicate":"follows","subject":"e302","type":"edge"}
+{"id":"title_302","layer":"narrator","lines":[3698,3698],"predicate":"section_title","subject":"e302","type":"edge","value":"The retreat and the agreement to open a path"}
+{"aliases":["2.303"],"id":"e303","kind":"event","lines":[3714,3714],"name":"§2.303","type":"node"}
+{"id":"seq_303","layer":"story","lines":[3714,3730],"object":"e302","predicate":"follows","subject":"e303","type":"edge"}
+{"id":"title_303","layer":"narrator","lines":[3714,3714],"predicate":"section_title","subject":"e303","type":"edge","value":"Divine Departure, the price and the first beheading"}
+{"aliases":["2.304"],"id":"e304","kind":"event","lines":[3734,3734],"name":"§2.304","type":"node"}
+{"id":"seq_304","layer":"story","lines":[3734,3740],"object":"e303","predicate":"follows","subject":"e304","type":"edge"}
+{"id":"title_304","layer":"narrator","lines":[3734,3734],"predicate":"section_title","subject":"e304","type":"edge","value":"The condition was met"}
+{"aliases":["2.305"],"id":"e305","kind":"event","lines":[3744,3744],"name":"§2.305","type":"node"}
+{"id":"seq_305","layer":"story","lines":[3744,3750],"object":"e304","predicate":"follows","subject":"e305","type":"edge"}
+{"id":"title_305","layer":"narrator","lines":[3744,3744],"predicate":"section_title","subject":"e305","type":"edge","value":"The second full beheading, the flute and the hand in Muichiro’s"}
+{"id":"index_305_muichiro","layer":"narrator","lines":[3744,3744],"object":"ds:muichiro","predicate":"title_mentions","subject":"e305","type":"edge"}
+{"lines":[3463,3463],"reason":"changed","target":"s13_048","type":"end"}
+{"id":"s14_042","layer":"narrator","lines":[3463,3463],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
+{"lines":[3463,3463],"reason":"changed","target":"s13_049","type":"end"}
+{"id":"s14_043","layer":"narrator","lines":[3463,3463],"predicate":"setting","subject":"scene","type":"edge","value":"Interactive Mode · Paused · Infinity Castle · Upper One’s ruined hall · The night of the Ubuyashiki estate attack"}
+{"lines":[3465,3469],"reason":"changed","target":"s13_050","type":"end"}
+{"extract":true,"id":"s14_044","layer":"narrator","lines":[3465,3469],"predicate":"handoff","subject":"scene","type":"edge"}
+{"lines":[3463,3469],"reason":"changed","target":"s13_051","type":"end"}
+{"id":"s14_045","layer":"narrator","lines":[3463,3469],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
+{"lines":[3744,3750],"reason":"changed","target":"s13_052","type":"end"}
+{"id":"s14_046","layer":"narrator","lines":[3744,3750],"object":"e305","predicate":"last_event","subject":"scene","type":"edge"}
+{"lines":[3463,3469],"reason":"changed","target":"s13_053","type":"end"}
+{"id":"s14_047","layer":"story","lines":[3463,3469],"object":"ds:infinity_castle","predicate":"at","subject":"arie","type":"edge"}
+{"lines":[3475,3475],"reason":"resolved","target":"s08_055","type":"end"}
+{"id":"s14_048","layer":"story","lines":[3560,3568],"predicate":"brought_warning","subject":"ds:ginko","type":"edge","value":"Emergency summons after the attack on the Ubuyashiki estate."}
+{"id":"s14_049","layer":"story","lines":[3582,3588],"object":"ds:muichiro","predicate":"fell_into_castle_with","subject":"arie","type":"edge"}
+{"id":"s14_050","layer":"story","lines":[3475,3475],"object":"ds:tecchin","predicate":"forged_by","subject":"odachi","type":"edge"}
+{"id":"s14_051","layer":"story","lines":[3475,3475],"object":"mist_home","predicate":"left_at_during_patrol","subject":"odachi","type":"edge"}
+{"id":"s14_052","layer":"story","lines":[3475,3475],"predicate":"fate","subject":"black_copy","type":"edge","value":"Entire weapon including the hilt disintegrated after Divine Departure against Kokushibo."}
+{"lines":[3475,3475],"reason":"changed","target":"s01_041","type":"end"}
+{"id":"s14_053","layer":"story","lines":[3714,3730],"object":"ds:kokushibo","predicate":"used_against","subject":"arie","type":"edge"}
+{"id":"s14_054","layer":"story","lines":[6796,6798],"predicate":"opened_defense","subject":"arie","type":"edge","value":"A concentrated strike delayed local repair. A separate neck wound regenerated."}
+{"id":"s14_055","layer":"story","lines":[6803,6803],"object":"ds:kokushibo","predicate":"beheaded_twice_with_partner","subject":"ds:muichiro","type":"edge"}
+{"id":"s14_056","layer":"story","lines":[6803,6803],"object":"ds:kokushibo","predicate":"beheaded_twice_with_partner","subject":"ds:sanemi","type":"edge"}
+{"id":"s14_057","layer":"story","lines":[6803,6803],"object":"ds:kokushibo","predicate":"destroyed_regrown_head_of","subject":"ds:gyomei","type":"edge"}
+{"id":"s14_058","layer":"story","lines":[3474,3474],"overrides":"ds:muichiro_injury","predicate":"injury","subject":"ds:muichiro","type":"edge","value":"Survived the hall with both hands intact."}
+{"id":"s14_059","layer":"story","lines":[6796,6796],"overrides":"ds:genya_developed","predicate":"developed","subject":"ds:genya","type":"edge","value":"Collected hair. The altered shotgun and binding roots were not used here."}
+{"id":"s14_060","layer":"story","lines":[6799,6799],"overrides":"ds:muichiro_death","predicate":"fate","subject":"ds:muichiro","type":"edge","value":"Survived the battle with Kokushibo."}
+{"id":"s14_061","layer":"story","lines":[6799,6799],"overrides":"ds:genya_death","predicate":"fate","subject":"ds:genya","type":"edge","value":"Survived the battle with Kokushibo."}
+{"id":"s14_062","layer":"story","lines":[6795,6795],"overrides":"ds:gyomei_manifested_mark","predicate":"manifested","subject":"ds:gyomei","type":"edge","value":"No new mark confirmed in this battle."}
+{"id":"s14_063","layer":"story","lines":[6795,6795],"overrides":"ds:sanemi_manifested_mark","predicate":"manifested","subject":"ds:sanemi","type":"edge","value":"No new mark confirmed in this battle."}
+{"id":"s14_064","layer":"narrator","lines":[3476,3476],"predicate":"condition_boundary","subject":"arie","type":"edge","value":"No established diagnosis after the attack. His Hanfu was slashed."}
+{"id":"s14_065","layer":"story","lines":[6794,6794],"overrides":"ds:sanemi_blood","predicate":"blood","subject":"ds:sanemi","type":"edge","value":"No intoxication of Kokushibo established in this encounter."}
+{"id":"s14_066","layer":"story","lines":[6803,6803],"overrides":"ds:genya_fought_kokushibo","predicate":"fought","subject":"ds:genya","type":"edge","value":"Observed, sought a line of fire and collected hair. No shot confirmed."}
+{"id":"s14_067","layer":"story","lines":[6799,6799],"overrides":"ds:sanemi_heard_last_thanks_from_genya","predicate":"heard_last_thanks_from","subject":"ds:sanemi","type":"edge","value":"Genya survived and ran toward him. No deathbed exchange."}
+{"id":"s14_068","layer":"story","lines":[6795,6795],"overrides":"ds:kokushibo_prediction","predicate":"prediction","subject":"ds:kokushibo","type":"edge","value":"No lifespan exchange with the marked swordsmen in this battle."}
+{"id":"s14_069","layer":"story","lines":[3574,3574],"object":"op:observation","predicate":"demonstrated","subject":"arie","type":"edge"}

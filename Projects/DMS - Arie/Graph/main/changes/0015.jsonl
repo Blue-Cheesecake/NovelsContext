@@ -1,0 +1,89 @@
+{"inherits":[{"as":"ds","at":12,"path":"DemonSlayer/Graph/manga/graph.jsonl","project":"DemonSlayer","run":"manga"}],"lines":[7143,7145],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_13_to_20.md","project":"DMS - Arie","run":"main","save":15,"type":"save","v":1}
+{"aliases":["2.306"],"id":"e306","kind":"event","lines":[7202,7202],"name":"§2.306","type":"node"}
+{"id":"seq_306","layer":"story","lines":[7202,7212],"object":"e305","predicate":"follows","subject":"e306","type":"edge"}
+{"id":"title_306","layer":"narrator","lines":[7202,7202],"predicate":"section_title","subject":"e306","type":"edge","value":"The hand check, two brothers and a report"}
+{"aliases":["2.307"],"id":"e307","kind":"event","lines":[7216,7216],"name":"§2.307","type":"node"}
+{"id":"seq_307","layer":"story","lines":[7216,7222],"object":"e306","predicate":"follows","subject":"e307","type":"edge"}
+{"id":"title_307","layer":"narrator","lines":[7216,7216],"predicate":"section_title","subject":"e307","type":"edge","value":"The absent blade and the path on the right"}
+{"aliases":["2.308"],"id":"e308","kind":"event","lines":[7226,7226],"name":"§2.308","type":"node"}
+{"id":"seq_308","layer":"story","lines":[7226,7232],"object":"e307","predicate":"follows","subject":"e308","type":"edge"}
+{"id":"title_308","layer":"narrator","lines":[7226,7226],"predicate":"section_title","subject":"e308","type":"edge","value":"How much use counts as heavy?"}
+{"aliases":["2.309"],"id":"e309","kind":"event","lines":[7236,7236],"name":"§2.309","type":"node"}
+{"id":"seq_309","layer":"story","lines":[7236,7244],"object":"e308","predicate":"follows","subject":"e309","type":"edge"}
+{"id":"title_309","layer":"narrator","lines":[7236,7236],"predicate":"section_title","subject":"e309","type":"edge","value":"Several opponents like Upper One"}
+{"aliases":["2.310"],"id":"e310","kind":"event","lines":[7248,7248],"name":"§2.310","type":"node"}
+{"id":"seq_310","layer":"story","lines":[7248,7254],"object":"e309","predicate":"follows","subject":"e310","type":"edge"}
+{"id":"title_310","layer":"narrator","lines":[7248,7248],"predicate":"section_title","subject":"e310","type":"edge","value":"One wager, a change of subject and an offer"}
+{"aliases":["2.311"],"id":"e311","kind":"event","lines":[7258,7258],"name":"§2.311","type":"node"}
+{"id":"seq_311","layer":"story","lines":[7258,7268],"object":"e310","predicate":"follows","subject":"e311","type":"edge"}
+{"id":"title_311","layer":"narrator","lines":[7258,7258],"predicate":"section_title","subject":"e311","type":"edge","value":"A borrowed Nichirin, a false victory and a hand kept"}
+{"aliases":["2.312"],"id":"e312","kind":"event","lines":[7272,7272],"name":"§2.312","type":"node"}
+{"id":"seq_312","layer":"story","lines":[7272,7278],"object":"e311","predicate":"follows","subject":"e312","type":"edge"}
+{"id":"title_312","layer":"narrator","lines":[7272,7272],"predicate":"section_title","subject":"e312","type":"edge","value":"The octopus and the very small sword"}
+{"aliases":["2.313"],"id":"e313","kind":"event","lines":[7282,7282],"name":"§2.313","type":"node"}
+{"id":"seq_313","layer":"story","lines":[7282,7288],"object":"e312","predicate":"follows","subject":"e313","type":"edge"}
+{"id":"title_313","layer":"narrator","lines":[7282,7282],"predicate":"section_title","subject":"e313","type":"edge","value":"“We're both cheating now, so we're even! One–one!”"}
+{"aliases":["2.314"],"id":"e314","kind":"event","lines":[7292,7292],"name":"§2.314","type":"node"}
+{"id":"seq_314","layer":"story","lines":[7292,7298],"object":"e313","predicate":"follows","subject":"e314","type":"edge"}
+{"id":"title_314","layer":"narrator","lines":[7292,7292],"predicate":"section_title","subject":"e314","type":"edge","value":"Name, news and the price of keeping the defense up"}
+{"aliases":["2.315"],"id":"e315","kind":"event","lines":[7302,7302],"name":"§2.315","type":"node"}
+{"id":"seq_315","layer":"story","lines":[7302,7308],"object":"e314","predicate":"follows","subject":"e315","type":"edge"}
+{"id":"title_315","layer":"narrator","lines":[7302,7302],"predicate":"section_title","subject":"e315","type":"edge","value":"Reversing the sweep"}
+{"aliases":["2.316"],"id":"e316","kind":"event","lines":[7312,7312],"name":"§2.316","type":"node"}
+{"id":"seq_316","layer":"story","lines":[7312,7326],"object":"e315","predicate":"follows","subject":"e316","type":"edge"}
+{"id":"title_316","layer":"narrator","lines":[7312,7312],"predicate":"section_title","subject":"e316","type":"edge","value":"The long engagement, medicine and the arrival of three more swords"}
+{"aliases":["2.317"],"id":"e317","kind":"event","lines":[7330,7330],"name":"§2.317","type":"node"}
+{"id":"seq_317","layer":"story","lines":[7330,7338],"object":"e316","predicate":"follows","subject":"e317","type":"edge"}
+{"id":"title_317","layer":"narrator","lines":[7330,7330],"predicate":"section_title","subject":"e317","type":"edge","value":"Nine more lashes and Tanjiro’s return"}
+{"id":"index_317_tanjiro","layer":"narrator","lines":[7330,7330],"object":"ds:tanjiro","predicate":"title_mentions","subject":"e317","type":"edge"}
+{"aliases":["2.318"],"id":"e318","kind":"event","lines":[7342,7342],"name":"§2.318","type":"node"}
+{"id":"seq_318","layer":"story","lines":[7342,7348],"object":"e317","predicate":"follows","subject":"e318","type":"edge"}
+{"id":"title_318","layer":"narrator","lines":[7342,7342],"predicate":"section_title","subject":"e318","type":"edge","value":"A request for an opening and an answer about sweethearts"}
+{"aliases":["2.319"],"id":"e319","kind":"event","lines":[7352,7352],"name":"§2.319","type":"node"}
+{"id":"seq_319","layer":"story","lines":[7352,7360],"object":"e318","predicate":"follows","subject":"e319","type":"edge"}
+{"id":"title_319","layer":"narrator","lines":[7352,7352],"predicate":"section_title","subject":"e319","type":"edge","value":"A second palm blast, old scars and two failed escapes"}
+{"aliases":["2.320"],"id":"e320","kind":"event","lines":[7364,7364],"name":"§2.320","type":"node"}
+{"id":"seq_320","layer":"story","lines":[7364,7374],"object":"e319","predicate":"follows","subject":"e320","type":"edge"}
+{"id":"title_320","layer":"narrator","lines":[7364,7364],"predicate":"section_title","subject":"e320","type":"edge","value":"The defense starts to show a cost"}
+{"aliases":["2.321"],"id":"e321","kind":"event","lines":[7378,7378],"name":"§2.321","type":"node"}
+{"id":"seq_321","layer":"story","lines":[7378,7388],"object":"e320","predicate":"follows","subject":"e321","type":"edge"}
+{"id":"title_321","layer":"narrator","lines":[7378,7378],"predicate":"section_title","subject":"e321","type":"edge","value":"Tanjiro’s collar, the giant infant and a third Emission"}
+{"id":"index_321_tanjiro","layer":"narrator","lines":[7378,7378],"object":"ds:tanjiro","predicate":"title_mentions","subject":"e321","type":"edge"}
+{"aliases":["2.322"],"id":"e322","kind":"event","lines":[7392,7392],"name":"§2.322","type":"node"}
+{"id":"seq_322","layer":"story","lines":[7392,7398],"object":"e321","predicate":"follows","subject":"e322","type":"edge"}
+{"id":"title_322","layer":"narrator","lines":[7392,7392],"predicate":"section_title","subject":"e322","type":"edge","value":"Several nights, one ride home"}
+{"aliases":["2.323"],"id":"e323","kind":"event","lines":[7402,7402],"name":"§2.323","type":"node"}
+{"id":"seq_323","layer":"story","lines":[7402,7412],"object":"e322","predicate":"follows","subject":"e323","type":"edge"}
+{"id":"title_323","layer":"narrator","lines":[7402,7402],"predicate":"section_title","subject":"e323","type":"edge","value":"The last kick, the silence and the question of beer"}
+{"lines":[7145,7145],"reason":"changed","target":"s14_042","type":"end"}
+{"id":"s15_039","layer":"narrator","lines":[7145,7145],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
+{"lines":[7145,7145],"reason":"changed","target":"s14_043","type":"end"}
+{"id":"s15_040","layer":"narrator","lines":[7145,7145],"predicate":"setting","subject":"scene","type":"edge","value":"Paused in Interactive Mode · Sunrise · Shopping district, Japan · Immediately after Muzan’s death"}
+{"lines":[7147,7151],"reason":"changed","target":"s14_044","type":"end"}
+{"extract":true,"id":"s15_041","layer":"narrator","lines":[7147,7151],"predicate":"handoff","subject":"scene","type":"edge"}
+{"lines":[7145,7151],"reason":"changed","target":"s14_045","type":"end"}
+{"id":"s15_042","layer":"narrator","lines":[7145,7151],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
+{"lines":[7402,7412],"reason":"changed","target":"s14_046","type":"end"}
+{"id":"s15_043","layer":"narrator","lines":[7402,7412],"object":"e323","predicate":"last_event","subject":"scene","type":"edge"}
+{"lines":[7145,7151],"reason":"changed","target":"s14_047","type":"end"}
+{"id":"s15_044","layer":"story","lines":[7145,7151],"object":"ds:final_street","predicate":"at","subject":"arie","type":"edge"}
+{"id":"s15_045","layer":"story","lines":[10995,10995],"predicate":"fate_in_play","subject":"ds:shinobu","type":"edge","value":"Died against Doma. Her poison contributed to his defeat."}
+{"id":"s15_046","layer":"story","lines":[10999,10999],"object":"ds:muzan","predicate":"diverted_attack_of","subject":"arie","type":"edge"}
+{"id":"s15_047","layer":"story","lines":[10999,10999],"overrides":"ds:giyu_injury","predicate":"injury","subject":"ds:giyu","type":"edge","value":"Lost his right sleeve, retained his right arm."}
+{"id":"s15_048","layer":"story","lines":[10999,10999],"overrides":"ds:gyomei_injury","predicate":"injury","subject":"ds:gyomei","type":"edge","value":"Drew his left leg clear of the sweep."}
+{"id":"s15_049","layer":"story","lines":[11003,11003],"object":"ds:tanjiro","predicate":"pulled_free","subject":"arie","type":"edge"}
+{"id":"s15_050","layer":"story","lines":[11003,11003],"object":"ds:tanjiro","predicate":"caught","subject":"ds:giyu","type":"edge"}
+{"id":"s15_051","layer":"story","lines":[11004,11004],"predicate":"defeat","subject":"ds:muzan","type":"edge","value":"Sunlight destroyed him completely."}
+{"id":"s15_052","layer":"story","lines":[7155,7158],"overrides":"ds:gyomei_death","predicate":"fate","subject":"ds:gyomei","type":"edge","value":"Alive at sunrise after Muzan’s destruction."}
+{"id":"s15_053","layer":"story","lines":[7155,7158],"overrides":"ds:mitsuri_death","predicate":"fate","subject":"ds:mitsuri","type":"edge","value":"Alive at sunrise after Muzan’s destruction."}
+{"id":"s15_054","layer":"story","lines":[7155,7158],"overrides":"ds:obanai_death","predicate":"fate","subject":"ds:obanai","type":"edge","value":"Alive at sunrise after Muzan’s destruction."}
+{"id":"s15_055","layer":"story","lines":[11003,11004],"overrides":"ds:giyu_observed","predicate":"observed","subject":"ds:giyu","type":"edge","value":"Caught Tanjiro with both arms preserved. No death established."}
+{"id":"s15_056","layer":"story","lines":[11004,11004],"overrides":"ds:obanai_acknowledged_reciprocal_feelings_with_mitsuri","predicate":"acknowledged_reciprocal_feelings_with","subject":"ds:obanai","type":"edge","value":"Supported Mitsuri after sunrise. No dying confession was played."}
+{"id":"s15_057","layer":"narrator","lines":[11008,11010],"predicate":"transfer_question","subject":"ds:tanjiro","type":"edge","value":"No final transfer established at the instant of victory."}
+{"id":"s15_058","layer":"story","lines":[7157,7157],"predicate":"condition_record","subject":"arie","type":"edge","value":"Torn Hanfu, bruises and blood at the mouth."}
+{"lines":[7155,7155],"reason":"resolved","target":"s07_055","type":"end"}
+{"lines":[7157,7157],"reason":"resolved","target":"s14_064","type":"end"}
+{"id":"s15_059","layer":"story","lines":[11001,11001],"overrides":"ds:nezuko_human","predicate":"form","subject":"ds:nezuko","type":"edge","value":"Condition unresolved at sunrise."}
+{"id":"s15_060","layer":"story","lines":[11001,11001],"overrides":"ds:nezuko_reversal","predicate":"reversal","subject":"ds:nezuko","type":"edge","value":"Condition unresolved at sunrise."}
+{"id":"s15_061","layer":"story","lines":[10056,10056],"overrides":"ds:chachamaru_late_transformation","predicate":"late_transformation","subject":"ds:chachamaru","type":"edge","value":"Recovery and survival unresolved at sunrise."}
+{"id":"s15_062","layer":"story","lines":[11000,11000],"overrides":"ds:tanjiro_deduced","predicate":"deduced","subject":"ds:tanjiro","type":"edge","value":"Connected movements shown. Full numbered cycle unconfirmed."}

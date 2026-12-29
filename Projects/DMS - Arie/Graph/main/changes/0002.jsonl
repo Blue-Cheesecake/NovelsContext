@@ -1,0 +1,103 @@
+{"inherits":[{"as":"ds","at":7,"path":"DemonSlayer/Graph/manga/graph.jsonl","project":"DemonSlayer","run":"manga"}],"lines":[857,859],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_01_to_06.md","project":"DMS - Arie","run":"main","save":2,"type":"save","v":1}
+{"aliases":["2.12"],"id":"e012","kind":"event","lines":[1097,1097],"name":"§2.12","type":"node"}
+{"id":"seq_12","layer":"story","lines":[1097,1113],"object":"e011","predicate":"follows","subject":"e012","type":"edge"}
+{"id":"title_12","layer":"narrator","lines":[1097,1097],"predicate":"section_title","subject":"e012","type":"edge","value":"Confirmation, the trees and a wild boar"}
+{"aliases":["2.13"],"id":"e013","kind":"event","lines":[1115,1115],"name":"§2.13","type":"node"}
+{"id":"seq_13","layer":"story","lines":[1115,1125],"object":"e012","predicate":"follows","subject":"e013","type":"edge"}
+{"id":"title_13","layer":"narrator","lines":[1115,1115],"predicate":"section_title","subject":"e013","type":"edge","value":"Pirates and the other fight"}
+{"aliases":["2.14"],"id":"e014","kind":"event","lines":[1127,1127],"name":"§2.14","type":"node"}
+{"id":"seq_14","layer":"story","lines":[1127,1145],"object":"e013","predicate":"follows","subject":"e014","type":"edge"}
+{"id":"title_14","layer":"narrator","lines":[1127,1127],"predicate":"section_title","subject":"e014","type":"edge","value":"The cheek, “Big Brother” and Muichiro’s qualified answer"}
+{"id":"index_14_muichiro","layer":"narrator","lines":[1127,1127],"object":"ds:muichiro","predicate":"title_mentions","subject":"e014","type":"edge"}
+{"aliases":["2.15"],"id":"e015","kind":"event","lines":[1147,1147],"name":"§2.15","type":"node"}
+{"id":"seq_15","layer":"story","lines":[1147,1159],"object":"e014","predicate":"follows","subject":"e015","type":"edge"}
+{"id":"title_15","layer":"narrator","lines":[1147,1147],"predicate":"section_title","subject":"e015","type":"edge","value":"Twenty-four and the charge of free labor"}
+{"aliases":["2.16"],"id":"e016","kind":"event","lines":[1161,1161],"name":"§2.16","type":"node"}
+{"id":"seq_16","layer":"story","lines":[1161,1169],"object":"e015","predicate":"follows","subject":"e016","type":"edge"}
+{"id":"title_16","layer":"narrator","lines":[1161,1161],"predicate":"section_title","subject":"e016","type":"edge","value":"Following the noise after all"}
+{"aliases":["2.17"],"id":"e017","kind":"event","lines":[1173,1173],"name":"§2.17","type":"node"}
+{"id":"seq_17","layer":"story","lines":[1173,1181],"object":"e016","predicate":"follows","subject":"e017","type":"edge"}
+{"id":"title_17","layer":"narrator","lines":[1173,1173],"predicate":"section_title","subject":"e017","type":"edge","value":"The sound of drums and another “Miss”"}
+{"aliases":["2.18"],"id":"e018","kind":"event","lines":[1183,1183],"name":"§2.18","type":"node"}
+{"id":"seq_18","layer":"story","lines":[1183,1197],"object":"e017","predicate":"follows","subject":"e018","type":"edge"}
+{"id":"title_18","layer":"narrator","lines":[1183,1183],"predicate":"section_title","subject":"e018","type":"edge","value":"A backhand, a spinning leap and the landing"}
+{"aliases":["2.19"],"id":"e019","kind":"event","lines":[1199,1199],"name":"§2.19","type":"node"}
+{"id":"seq_19","layer":"story","lines":[1199,1219],"object":"e018","predicate":"follows","subject":"e019","type":"edge"}
+{"id":"title_19","layer":"narrator","lines":[1199,1199],"predicate":"section_title","subject":"e019","type":"edge","value":"No ending planned, and a second challenge"}
+{"aliases":["2.20"],"id":"e020","kind":"event","lines":[1221,1221],"name":"§2.20","type":"node"}
+{"id":"seq_20","layer":"story","lines":[1221,1241],"object":"e019","predicate":"follows","subject":"e020","type":"edge"}
+{"id":"title_20","layer":"narrator","lines":[1221,1221],"predicate":"section_title","subject":"e020","type":"edge","value":"The scream and two mothers"}
+{"aliases":["2.21"],"id":"e021","kind":"event","lines":[1243,1243],"name":"§2.21","type":"node"}
+{"id":"seq_21","layer":"story","lines":[1243,1261],"object":"e020","predicate":"follows","subject":"e021","type":"edge"}
+{"id":"title_21","layer":"narrator","lines":[1243,1243],"predicate":"section_title","subject":"e021","type":"edge","value":"Haki explained and demonstrated at a distance"}
+{"id":"index_21_haki","layer":"narrator","lines":[1243,1243],"object":"op:haki","predicate":"title_mentions","subject":"e021","type":"edge"}
+{"aliases":["2.22"],"id":"e022","kind":"event","lines":[1263,1263],"name":"§2.22","type":"node"}
+{"id":"seq_22","layer":"story","lines":[1263,1273],"object":"e021","predicate":"follows","subject":"e022","type":"edge"}
+{"id":"title_22","layer":"narrator","lines":[1263,1263],"predicate":"section_title","subject":"e022","type":"edge","value":"The question that revealed the clone"}
+{"aliases":["2.23"],"id":"e023","kind":"event","lines":[1277,1277],"name":"§2.23","type":"node"}
+{"id":"seq_23","layer":"story","lines":[1277,1297],"object":"e022","predicate":"follows","subject":"e023","type":"edge"}
+{"id":"title_23","layer":"narrator","lines":[1277,1277],"predicate":"section_title","subject":"e023","type":"edge","value":"Meanwhile, the wooden shell and Genya’s disclosure"}
+{"id":"index_23_genya","layer":"narrator","lines":[1277,1277],"object":"ds:genya","predicate":"title_mentions","subject":"e023","type":"edge"}
+{"aliases":["2.24"],"id":"e024","kind":"event","lines":[1299,1299],"name":"§2.24","type":"node"}
+{"id":"seq_24","layer":"story","lines":[1299,1309],"object":"e023","predicate":"follows","subject":"e024","type":"edge"}
+{"id":"title_24","layer":"narrator","lines":[1299,1299],"predicate":"section_title","subject":"e024","type":"edge","value":"The blast reaches the pursuit"}
+{"aliases":["2.25"],"id":"e025","kind":"event","lines":[1311,1311],"name":"§2.25","type":"node"}
+{"id":"seq_25","layer":"story","lines":[1311,1315],"object":"e024","predicate":"follows","subject":"e025","type":"edge"}
+{"id":"title_25","layer":"narrator","lines":[1311,1311],"predicate":"section_title","subject":"e025","type":"edge","value":"The fugitive, the light and a memory"}
+{"aliases":["2.26"],"id":"e026","kind":"event","lines":[1317,1317],"name":"§2.26","type":"node"}
+{"id":"seq_26","layer":"story","lines":[1317,1333],"object":"e025","predicate":"follows","subject":"e026","type":"edge"}
+{"id":"title_26","layer":"narrator","lines":[1317,1317],"predicate":"section_title","subject":"e026","type":"edge","value":"Mitsuri’s directions and the second walk"}
+{"id":"index_26_mitsuri","layer":"narrator","lines":[1317,1317],"object":"ds:mitsuri","predicate":"title_mentions","subject":"e026","type":"edge"}
+{"aliases":["2.27"],"id":"e027","kind":"event","lines":[1337,1337],"name":"§2.27","type":"node"}
+{"id":"seq_27","layer":"story","lines":[1337,1345],"object":"e026","predicate":"follows","subject":"e027","type":"edge"}
+{"id":"title_27","layer":"narrator","lines":[1337,1337],"predicate":"section_title","subject":"e027","type":"edge","value":"Several minutes of walking and a familiar voice"}
+{"aliases":["2.28"],"id":"e028","kind":"event","lines":[1347,1347],"name":"§2.28","type":"node"}
+{"id":"seq_28","layer":"story","lines":[1347,1361],"object":"e027","predicate":"follows","subject":"e028","type":"edge"}
+{"id":"title_28","layer":"narrator","lines":[1347,1347],"predicate":"section_title","subject":"e028","type":"edge","value":"Sunlight and a plea across the grass"}
+{"aliases":["2.29"],"id":"e029","kind":"event","lines":[1363,1363],"name":"§2.29","type":"node"}
+{"id":"seq_29","layer":"story","lines":[1363,1373],"object":"e028","predicate":"follows","subject":"e029","type":"edge"}
+{"id":"title_29","layer":"narrator","lines":[1363,1363],"predicate":"section_title","subject":"e029","type":"edge","value":"The kick, the approach and the moment the burning stopped"}
+{"aliases":["2.30"],"id":"e030","kind":"event","lines":[1377,1377],"name":"§2.30","type":"node"}
+{"id":"seq_30","layer":"story","lines":[1377,1393],"object":"e029","predicate":"follows","subject":"e030","type":"edge"}
+{"id":"title_30","layer":"narrator","lines":[1377,1377],"predicate":"section_title","subject":"e030","type":"edge","value":"The first intelligible words, with Arie as witness"}
+{"id":"index_30_arie","layer":"narrator","lines":[1377,1377],"object":"arie","predicate":"title_mentions","subject":"e030","type":"edge"}
+{"aliases":["2.31"],"id":"e031","kind":"event","lines":[1395,1395],"name":"§2.31","type":"node"}
+{"id":"seq_31","layer":"story","lines":[1395,1401],"object":"e030","predicate":"follows","subject":"e031","type":"edge"}
+{"id":"title_31","layer":"narrator","lines":[1395,1395],"predicate":"section_title","subject":"e031","type":"edge","value":"Tanjiro finds the real body"}
+{"id":"index_31_tanjiro","layer":"narrator","lines":[1395,1395],"object":"ds:tanjiro","predicate":"title_mentions","subject":"e031","type":"edge"}
+{"aliases":["2.32"],"id":"e032","kind":"event","lines":[1405,1405],"name":"§2.32","type":"node"}
+{"id":"seq_32","layer":"story","lines":[1405,1421],"object":"e031","predicate":"follows","subject":"e032","type":"edge"}
+{"id":"title_32","layer":"narrator","lines":[1405,1405],"predicate":"section_title","subject":"e032","type":"edge","value":"The voice Tanjiro heard for himself"}
+{"id":"index_32_tanjiro","layer":"narrator","lines":[1405,1405],"object":"ds:tanjiro","predicate":"title_mentions","subject":"e032","type":"edge"}
+{"aliases":["2.33"],"id":"e033","kind":"event","lines":[1423,1423],"name":"§2.33","type":"node"}
+{"id":"seq_33","layer":"story","lines":[1423,1439],"object":"e032","predicate":"follows","subject":"e033","type":"edge"}
+{"id":"title_33","layer":"narrator","lines":[1423,1423],"predicate":"section_title","subject":"e033","type":"edge","value":"Why this morning matters"}
+{"aliases":["2.34"],"id":"e034","kind":"event","lines":[1441,1441],"name":"§2.34","type":"node"}
+{"id":"seq_34","layer":"story","lines":[1441,1447],"object":"e033","predicate":"follows","subject":"e034","type":"edge"}
+{"id":"title_34","layer":"narrator","lines":[1441,1441],"predicate":"section_title","subject":"e034","type":"edge","value":"The introduction and the unanswered question"}
+{"lines":[859,859],"reason":"changed","target":"s01_027","type":"end"}
+{"id":"s02_054","layer":"narrator","lines":[859,859],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
+{"lines":[859,859],"reason":"changed","target":"s01_028","type":"end"}
+{"id":"s02_055","layer":"narrator","lines":[859,859],"predicate":"setting","subject":"scene","type":"edge","value":"Swordsmith Village · Sunrise after the raid · Interactive Mode · Play paused"}
+{"lines":[861,861],"reason":"changed","target":"s01_029","type":"end"}
+{"extract":true,"id":"s02_056","layer":"narrator","lines":[861,861],"predicate":"handoff","subject":"scene","type":"edge"}
+{"lines":[859,861],"reason":"changed","target":"s01_030","type":"end"}
+{"id":"s02_057","layer":"narrator","lines":[859,861],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
+{"lines":[1441,1447],"reason":"changed","target":"s01_031","type":"end"}
+{"id":"s02_058","layer":"narrator","lines":[1441,1447],"object":"e034","predicate":"last_event","subject":"scene","type":"edge"}
+{"lines":[859,861],"reason":"changed","target":"s01_032","type":"end"}
+{"id":"s02_059","layer":"story","lines":[859,861],"object":"ds:swordsmith_village","predicate":"at","subject":"arie","type":"edge"}
+{"basis":"Arie corrected him explicitly.","holder":"ds:kotetsu","id":"s02_060","layer":"pov","lines":[1127,1145],"predicate":"sex","stance":"knows","subject":"arie","type":"edge","value":"Male"}
+{"basis":"Heard Arie compare their ages.","holder":"ds:muichiro","id":"s02_061","layer":"pov","lines":[1147,1159],"predicate":"age_at_meeting","stance":"knows","subject":"arie","type":"edge","value":"24"}
+{"id":"s02_062","layer":"story","lines":[1183,1197],"object":"ds:zohakuten","predicate":"struck","subject":"arie","type":"edge"}
+{"id":"s02_063","layer":"story","lines":[1243,1261],"predicate":"demonstrated","subject":"arie","type":"edge","value":"A long-range punch against Zohakuten."}
+{"basis":"Watched the hand, the strike and its effect.","holder":"ds:mitsuri","id":"s02_064","layer":"pov","lines":[1243,1261],"predicate":"force_at_distance","stance":"knows","subject":"arie","type":"edge","value":"A punch reached the distant demon."}
+{"id":"s02_065","layer":"story","lines":[1363,1393],"predicate":"first_clear_words","subject":"ds:nezuko","type":"edge","value":"Big brother, referring to Tanjiro, before he returned."}
+{"id":"s02_066","layer":"story","lines":[1363,1393],"object":"e030","predicate":"witnessed","subject":"arie","type":"edge"}
+{"id":"s02_067","layer":"story","lines":[1395,1401],"object":"ds:hantengu","predicate":"defeated","subject":"ds:tanjiro","type":"edge"}
+{"basis":"Heard Nezuko repeat Arie’s name after he returned.","holder":"ds:tanjiro","id":"s02_068","layer":"pov","lines":[1441,1447],"predicate":"heard_name","stance":"knows","subject":"ds:nezuko","type":"edge","value":"Arie"}
+{"id":"s02_069","layer":"narrator","lines":[861,861],"predicate":"question_at_sunrise","subject":"ds:tanjiro","type":"edge","value":"What did Nezuko say first while he was away?"}
+{"id":"s02_070","layer":"story","lines":[1703,1703],"overrides":"ds:muzan_learned","predicate":"learned","subject":"ds:muzan","type":"edge","value":"At the village pause there is no confirmation of what Muzan learned from Hantengu."}
+{"id":"s02_071","layer":"story","lines":[1703,1703],"overrides":"ds:muzan_gained_information_through_hantengu","predicate":"gained_information_through","subject":"ds:muzan","type":"edge","value":"At the village pause there is no confirmation of what Muzan learned from Hantengu."}
+{"id":"s02_072","layer":"story","lines":[1482,1482],"object":"op:conquerors","predicate":"demonstrated","subject":"arie","type":"edge"}
+{"id":"s02_073","layer":"story","lines":[1482,1482],"predicate":"regeneration_effect","subject":"arie","type":"edge","value":"Temporary impairment. Extent and restrictions unresolved."}

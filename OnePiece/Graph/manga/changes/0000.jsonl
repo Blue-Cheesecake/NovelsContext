@@ -1,0 +1,200 @@
+{"type":"save","v":1,"project":"OnePiece","run":"manga","save":0,"path":"OnePiece/Canon/Marines/03_marines_structure.md","lines":[21,25]}
+{"type":"node","kind":"rank","id":"admiral","name":"Admiral","aliases":["Taishō"],"lines":[28,28]}
+{"type":"node","kind":"place","id":"arlong_park","name":"Arlong Park","lines":[67,67],"path":"OnePiece/Canon/Marines/locations_01_east_blue.md"}
+{"type":"node","kind":"ability","id":"armament","name":"Armament Haki","aliases":["Busoshoku"],"lines":[268,268],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"place","id":"baratie","name":"Baratie","lines":[104,104],"path":"OnePiece/Canon/Marines/locations_01_east_blue.md"}
+{"type":"node","kind":"currency","id":"berry","name":"Berry","aliases":["Berries"],"lines":[383,383],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"concept","id":"bounty","name":"Bounty","lines":[391,391],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"group","id":"branch_153","name":"153rd Branch","lines":[7,7],"path":"OnePiece/Canon/Marines/locations_01_east_blue.md"}
+{"type":"node","kind":"group","id":"branch_16","name":"16th Branch","lines":[79,79],"path":"OnePiece/Canon/Marines/locations_01_east_blue.md"}
+{"type":"node","kind":"group","id":"branch_77","name":"77th Branch","lines":[79,79],"path":"OnePiece/Canon/Marines/locations_01_east_blue.md"}
+{"type":"node","kind":"place","id":"calm_belts","name":"Calm Belts","lines":[146,146],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"rank","id":"captain","name":"Captain","aliases":["Taisa"],"lines":[32,32]}
+{"type":"node","kind":"group","id":"celestial_dragons","name":"Celestial Dragons","aliases":["World Nobles"],"lines":[553,553],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"rank","id":"chief_petty_officer","name":"Chief Petty Officer","aliases":["Gunsō"],"lines":[40,40]}
+{"type":"node","kind":"role","id":"chore_worker","name":"Chore worker / chore boy","aliases":["Zatsuyō"],"lines":[45,45]}
+{"type":"node","kind":"group","id":"cipher_pol","name":"Cipher Pol","lines":[363,363],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"place","id":"cocoyasi_village","name":"Cocoyasi Village","lines":[55,55],"path":"OnePiece/Canon/Marines/locations_01_east_blue.md"}
+{"type":"node","kind":"rank","id":"commander","name":"Commander","aliases":["Chūsa"],"lines":[33,33]}
+{"type":"node","kind":"rank","id":"commodore","name":"Commodore","aliases":["Junshō"],"lines":[31,31]}
+{"type":"node","kind":"ability","id":"conquerors","name":"Conqueror’s Haki","aliases":["Haoshoku","Supreme King Haki"],"lines":[269,269],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"group","id":"cp9","name":"CP9","lines":[363,363],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"place","id":"dawn_island","name":"Dawn Island","lines":[41,41],"path":"OnePiece/Canon/Marines/locations_01_east_blue.md"}
+{"type":"node","kind":"animal","id":"den_den_mushi","name":"Den Den Mushi","aliases":["Transponder Snail"],"lines":[417,417],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"ability","id":"devil_fruit","name":"Devil Fruit","lines":[216,216],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"place","id":"dressrosa","name":"Dressrosa","lines":[107,107],"path":"OnePiece/Canon/Marines/05_world_government.md"}
+{"type":"node","kind":"place","id":"east_blue","name":"East Blue","lines":[146,146],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"place","id":"egghead","name":"Egghead","aliases":["Marine Science Laboratory 8"],"lines":[506,506],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"node","kind":"group","id":"emperors","name":"Four Emperors","aliases":["Yonko"],"lines":[554,554],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"place","id":"enies_lobby","name":"Enies Lobby","lines":[43,43],"path":"OnePiece/Canon/Marines/locations_02_government_centers.md"}
+{"type":"node","kind":"rank","id":"ensign","name":"Ensign","aliases":["Shōi"],"lines":[37,37]}
+{"type":"node","kind":"item","id":"eternal_pose","name":"Eternal Pose","lines":[157,157],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"place","id":"fish_man_island","name":"Fish-Man Island","aliases":["Fishman Island"],"lines":[169,169],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"group","id":"five_elders","name":"Five Elders","aliases":["Gorosei"],"lines":[553,553],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"rank","id":"fleet_admiral","name":"Fleet Admiral","aliases":["Gensui"],"lines":[27,27]}
+{"type":"node","kind":"place","id":"foosha_village","name":"Foosha Village","lines":[41,41],"path":"OnePiece/Canon/Marines/locations_01_east_blue.md"}
+{"type":"node","kind":"group","id":"g1","name":"G-1","lines":[316,317],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"node","kind":"group","id":"g5","name":"G-5","lines":[335,335],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"node","kind":"structure","id":"gates_of_justice","name":"Gates of Justice","lines":[171,171],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"place","id":"goa","name":"Goa Kingdom","lines":[41,41],"path":"OnePiece/Canon/Marines/locations_01_east_blue.md"}
+{"type":"node","kind":"place","id":"grand_line","name":"Grand Line","lines":[146,146],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"ability","id":"haki","name":"Haki","lines":[261,261],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"place","id":"impel_down","name":"Impel Down","lines":[59,59],"path":"OnePiece/Canon/Marines/locations_02_government_centers.md"}
+{"type":"node","kind":"rank","id":"lieutenant","name":"Lieutenant","aliases":["Taii"],"lines":[35,35]}
+{"type":"node","kind":"rank","id":"lieutenant_commander","name":"Lieutenant Commander","aliases":["Shōsa"],"lines":[34,34]}
+{"type":"node","kind":"rank","id":"lieutenant_junior_grade","name":"Lieutenant Junior Grade","aliases":["Chūi"],"lines":[36,36]}
+{"type":"node","kind":"item","id":"log_pose","name":"Log Pose","lines":[156,156],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"ability","id":"logia","name":"Logia","lines":[234,234],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"place","id":"loguetown","name":"Loguetown","lines":[25,25],"path":"OnePiece/Canon/Marines/locations_01_east_blue.md"}
+{"type":"node","kind":"place","id":"marineford","name":"Marineford","lines":[7,7],"path":"OnePiece/Canon/Marines/locations_02_government_centers.md"}
+{"type":"node","kind":"group","id":"marines","name":"Marines","aliases":["Navy"],"lines":[552,552],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"place","id":"mary_geoise","name":"Mary Geoise","aliases":["Mariejois","Marijoa"],"lines":[553,553],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"rank","id":"master_chief_petty_officer","name":"Master Chief Petty Officer","aliases":["Sōchō"],"lines":[39,39]}
+{"type":"node","kind":"place","id":"new_marineford","name":"New Marineford","lines":[317,317],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"node","kind":"place","id":"new_world","name":"New World","lines":[146,146],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"group","id":"news_coo","name":"News Coo","lines":[418,418],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"place","id":"north_blue","name":"North Blue","lines":[146,146],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"ability","id":"observation","name":"Observation Haki","aliases":["Kenbunshoku"],"lines":[267,267],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"place","id":"onigashima","name":"Onigashima","lines":[907,907],"path":"OnePiece/Canon/op_base_timeline.md"}
+{"type":"node","kind":"place","id":"orange_town","name":"Orange Town","lines":[92,92],"path":"OnePiece/Canon/Marines/locations_01_east_blue.md"}
+{"type":"node","kind":"place","id":"paradise","name":"Paradise","lines":[146,146],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"ability","id":"paramecia","name":"Paramecia","lines":[232,232],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"rank","id":"petty_officer","name":"Petty Officer","aliases":["Gochō"],"lines":[41,41]}
+{"type":"node","kind":"rank","id":"rear_admiral","name":"Rear Admiral","aliases":["Shōshō"],"lines":[30,30]}
+{"type":"node","kind":"place","id":"red_line","name":"Red Line","lines":[146,146],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"event","id":"reverie","name":"Reverie","aliases":["Levely","World Conference"],"lines":[553,553],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"place","id":"reverse_mountain","name":"Reverse Mountain","lines":[166,166],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"group","id":"revolutionaries","name":"Revolutionary Army","lines":[374,374],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"place","id":"sabaody","name":"Sabaody Archipelago","aliases":["Sabaody"],"lines":[169,169],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"species","id":"sea_kings","name":"Sea Kings","lines":[167,167],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"rank","id":"seaman_apprentice","name":"Seaman Apprentice","aliases":["Nitōhei"],"lines":[43,43]}
+{"type":"node","kind":"rank","id":"seaman_first_class","name":"Seaman First Class","aliases":["Ittōhei"],"lines":[42,42]}
+{"type":"node","kind":"rank","id":"seaman_recruit","name":"Seaman Recruit","aliases":["Santōhei"],"lines":[44,44]}
+{"type":"node","kind":"material","id":"seastone","name":"Seastone","aliases":["Sea Prism Stone","Kairōseki"],"lines":[245,245],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"place","id":"shells_town","name":"Shells Town","lines":[7,7],"path":"OnePiece/Canon/Marines/locations_01_east_blue.md"}
+{"type":"node","kind":"place","id":"south_blue","name":"South Blue","lines":[146,146],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"place","id":"syrup_village","name":"Syrup Village","lines":[98,98],"path":"OnePiece/Canon/Marines/locations_01_east_blue.md"}
+{"type":"node","kind":"place","id":"tarai_current","name":"Tarai Current","lines":[171,171],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"place","id":"tequila_wolf","name":"Tequila Wolf","lines":[110,110],"path":"OnePiece/Canon/Marines/locations_01_east_blue.md"}
+{"type":"node","kind":"place","id":"twin_cape","name":"Twin Cape","lines":[166,166],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"rank","id":"vice_admiral","name":"Vice Admiral","aliases":["Chūjō"],"lines":[29,29]}
+{"type":"node","kind":"item","id":"vivre_card","name":"Vivre Card","aliases":["Life paper"],"lines":[159,159],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"place","id":"wano","name":"Wano","lines":[907,907],"path":"OnePiece/Canon/op_base_timeline.md"}
+{"type":"node","kind":"group","id":"warlords","name":"Seven Warlords of the Sea","aliases":["Shichibukai"],"lines":[554,554],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"rank","id":"warrant_officer","name":"Warrant Officer","aliases":["Jun'i"],"lines":[38,38]}
+{"type":"node","kind":"place","id":"west_blue","name":"West Blue","lines":[146,146],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"group","id":"world_government","name":"World Government","lines":[7,7]}
+{"type":"node","kind":"ability","id":"zoan","name":"Zoan","lines":[233,233],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"east_blue","predicate":"bounded_by","id":"east_blue.bounded_by.red_line","object":"red_line","lines":[146,146],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"east_blue","predicate":"bounded_by","id":"east_blue.bounded_by.grand_line","object":"grand_line","lines":[146,146],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"north_blue","predicate":"bounded_by","id":"north_blue.bounded_by.red_line","object":"red_line","lines":[146,146],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"north_blue","predicate":"bounded_by","id":"north_blue.bounded_by.grand_line","object":"grand_line","lines":[146,146],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"south_blue","predicate":"bounded_by","id":"south_blue.bounded_by.red_line","object":"red_line","lines":[146,146],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"south_blue","predicate":"bounded_by","id":"south_blue.bounded_by.grand_line","object":"grand_line","lines":[146,146],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"west_blue","predicate":"bounded_by","id":"west_blue.bounded_by.red_line","object":"red_line","lines":[146,146],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"west_blue","predicate":"bounded_by","id":"west_blue.bounded_by.grand_line","object":"grand_line","lines":[146,146],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"red_line","predicate":"intersects","id":"red_line.intersects.grand_line","object":"grand_line","lines":[146,146],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"grand_line","predicate":"first_half","id":"grand_line.first_half.paradise","object":"paradise","lines":[146,146],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"grand_line","predicate":"second_half","id":"grand_line.second_half.new_world","object":"new_world","lines":[146,146],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"grand_line","predicate":"flanked_by","id":"grand_line.flanked_by.calm_belts","object":"calm_belts","lines":[146,146],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"tarai_current","predicate":"links","id":"tarai_current.links.marineford","object":"marineford","lines":[171,171],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"tarai_current","predicate":"links","id":"tarai_current.links.enies_lobby","object":"enies_lobby","lines":[171,171],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"tarai_current","predicate":"links","id":"tarai_current.links.impel_down","object":"impel_down","lines":[171,171],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"grand_line","predicate":"navigation","id":"grand_line.navigation.0_148","value":"Ordinary compasses are unreliable because of island magnetism.","lines":[148,148],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"grand_line","predicate":"weather","id":"grand_line.weather.0_148","value":"Weather can shift abruptly at sea even between islands with stable local climates.","lines":[148,148],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"log_pose","predicate":"function","id":"log_pose.function.0_156","value":"Records local magnetism and then points toward the next island. Reset time varies.","lines":[156,156],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"eternal_pose","predicate":"function","id":"eternal_pose.function.0_157","value":"Maintains a bearing toward the designated island.","lines":[157,157],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"vivre_card","predicate":"function","id":"vivre_card.function.0_159","value":"Shows direction between separated pieces and reflects the source person’s vitality.","lines":[159,159],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"vivre_card","predicate":"limitation","id":"vivre_card.limitation.0_159","value":"Provides neither range nor a safe route.","lines":[159,159],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"reverse_mountain","predicate":"leads_to","id":"reverse_mountain.leads_to.twin_cape","object":"twin_cape","lines":[166,166],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"reverse_mountain","predicate":"route","id":"reverse_mountain.route.0_166","value":"Ascending currents from the Blues converge at the summit.","lines":[166,166],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"calm_belts","predicate":"hazard","id":"calm_belts.hazard.sea_kings","object":"sea_kings","lines":[167,167],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"calm_belts","predicate":"weather","id":"calm_belts.weather.0_167","value":"No reliable current or wind for ordinary sailing.","lines":[167,167],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"mary_geoise","predicate":"crosses","id":"mary_geoise.crosses.red_line","object":"red_line","lines":[168,168],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"mary_geoise","predicate":"route","id":"mary_geoise.route.0_168","value":"Authorized passengers need government permission and ships on opposite sides.","lines":[168,168],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"sabaody","predicate":"coated_route_to","id":"sabaody.coated_route_to.fish_man_island","object":"fish_man_island","lines":[169,169],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"fish_man_island","predicate":"depth","id":"fish_man_island.depth.0_169","value":"About 10,000 metres below the surface.","lines":[169,169],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"sabaody","predicate":"resource","id":"sabaody.resource.0_173","value":"Mangrove resin supports the bubble economy.","lines":[173,173],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"reverie","predicate":"frequency","id":"reverie.frequency.0_359","value":"Selected rulers convene every four years.","lines":[359,359],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"five_elders","predicate":"public_authority_over","id":"five_elders.public_authority_over.world_government","object":"world_government","lines":[361,361],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"cipher_pol","predicate":"intelligence_service_of","id":"cipher_pol.intelligence_service_of.world_government","object":"world_government","lines":[363,363],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"revolutionaries","predicate":"opposes","id":"revolutionaries.opposes.celestial_dragons","object":"celestial_dragons","lines":[374,374],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"emperors","predicate":"basis","id":"emperors.basis.0_371","value":"Independent pirate powers recognized for influence, territory, followers and reputation.","lines":[371,371],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"warlords","predicate":"recognized_by","id":"warlords.recognized_by.world_government","object":"world_government","lines":[372,372],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"berry","predicate":"circulates_in","id":"berry.circulates_in.0_383","value":"Blue Sea","lines":[383,383],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"bounty","predicate":"claim_conditions","id":"bounty.claim_conditions.0_391","value":"Issuer, target, terms and date determine eligibility.","lines":[391,391],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"den_den_mushi","predicate":"function","id":"den_den_mushi.function.0_417","value":"A living communications animal. Equipment determines the available signals.","lines":[417,417],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"den_den_mushi","predicate":"limitation","id":"den_den_mushi.limitation.0_417","value":"Portable Baby snails have limited range. Larger ones can connect islands.","lines":[417,417],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"news_coo","predicate":"distributes","id":"news_coo.distributes.0_418","value":"Newspapers and wanted posters.","lines":[418,418],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"marines","predicate":"report_limit","id":"marines.report_limit.0_419","value":"Institutional reports may be partial, inaccurate or withheld.","lines":[419,419],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"marines","predicate":"military_of","id":"marines.military_of.world_government","object":"world_government","lines":[7,7]}
+{"type":"edge","layer":"canon","subject":"marines","predicate":"mission","id":"marines.mission.0_7","value":"Maritime enforcement, suppression of piracy and protection of people.","lines":[7,7]}
+{"type":"edge","layer":"canon","subject":"marines","predicate":"branch_equivalence","id":"marines.branch_equivalence.0_51","value":"An ordinary branch captain is approximately equivalent to a Headquarters lieutenant. This comparison concerns rank, not fighting ability.","lines":[51,51]}
+{"type":"edge","layer":"canon","subject":"marines","predicate":"headquarters","id":"marines.headquarters.marineford","object":"marineford","lines":[316,316],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"marineford","predicate":"region","id":"marineford.region.paradise","object":"paradise","lines":[316,316],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"new_marineford","predicate":"region","id":"new_marineford.region.new_world","object":"new_world","lines":[317,317],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"g1","predicate":"at","id":"g1.at.new_marineford","object":"new_marineford","lines":[317,317],"path":"OnePiece/Canon/op_during_timeskip_context.md"}
+{"type":"edge","layer":"canon","subject":"fish_man_island","predicate":"under","id":"fish_man_island.under.red_line","object":"red_line","lines":[169,169],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"branch_153","predicate":"at","id":"branch_153.at.shells_town","object":"shells_town","lines":[7,7],"path":"OnePiece/Canon/Marines/locations_01_east_blue.md"}
+{"type":"edge","layer":"canon","subject":"foosha_village","predicate":"on","id":"foosha_village.on.dawn_island","object":"dawn_island","lines":[41,44],"path":"OnePiece/Canon/Marines/locations_01_east_blue.md"}
+{"type":"edge","layer":"canon","subject":"dawn_island","predicate":"part_of","id":"dawn_island.part_of.goa","object":"goa","lines":[41,44],"path":"OnePiece/Canon/Marines/locations_01_east_blue.md"}
+{"type":"edge","layer":"canon","subject":"mary_geoise","predicate":"associated_with","id":"mary_geoise.associated_with.five_elders","object":"five_elders","lines":[12,12],"path":"OnePiece/Canon/Marines/characters_03_government_personnel.md"}
+{"type":"edge","layer":"canon","subject":"marines","predicate":"has_rank","id":"marines.has_rank.fleet_admiral","object":"fleet_admiral","lines":[27,27]}
+{"type":"edge","layer":"canon","subject":"marines","predicate":"has_rank","id":"marines.has_rank.admiral","object":"admiral","lines":[28,28]}
+{"type":"edge","layer":"canon","subject":"fleet_admiral","predicate":"outranks","id":"fleet_admiral.outranks.admiral","object":"admiral","lines":[27,28]}
+{"type":"edge","layer":"canon","subject":"marines","predicate":"has_rank","id":"marines.has_rank.vice_admiral","object":"vice_admiral","lines":[29,29]}
+{"type":"edge","layer":"canon","subject":"admiral","predicate":"outranks","id":"admiral.outranks.vice_admiral","object":"vice_admiral","lines":[28,29]}
+{"type":"edge","layer":"canon","subject":"marines","predicate":"has_rank","id":"marines.has_rank.rear_admiral","object":"rear_admiral","lines":[30,30]}
+{"type":"edge","layer":"canon","subject":"vice_admiral","predicate":"outranks","id":"vice_admiral.outranks.rear_admiral","object":"rear_admiral","lines":[29,30]}
+{"type":"edge","layer":"canon","subject":"marines","predicate":"has_rank","id":"marines.has_rank.commodore","object":"commodore","lines":[31,31]}
+{"type":"edge","layer":"canon","subject":"rear_admiral","predicate":"outranks","id":"rear_admiral.outranks.commodore","object":"commodore","lines":[30,31]}
+{"type":"edge","layer":"canon","subject":"marines","predicate":"has_rank","id":"marines.has_rank.captain","object":"captain","lines":[32,32]}
+{"type":"edge","layer":"canon","subject":"commodore","predicate":"outranks","id":"commodore.outranks.captain","object":"captain","lines":[31,32]}
+{"type":"edge","layer":"canon","subject":"marines","predicate":"has_rank","id":"marines.has_rank.commander","object":"commander","lines":[33,33]}
+{"type":"edge","layer":"canon","subject":"captain","predicate":"outranks","id":"captain.outranks.commander","object":"commander","lines":[32,33]}
+{"type":"edge","layer":"canon","subject":"marines","predicate":"has_rank","id":"marines.has_rank.lieutenant_commander","object":"lieutenant_commander","lines":[34,34]}
+{"type":"edge","layer":"canon","subject":"commander","predicate":"outranks","id":"commander.outranks.lieutenant_commander","object":"lieutenant_commander","lines":[33,34]}
+{"type":"edge","layer":"canon","subject":"marines","predicate":"has_rank","id":"marines.has_rank.lieutenant","object":"lieutenant","lines":[35,35]}
+{"type":"edge","layer":"canon","subject":"lieutenant_commander","predicate":"outranks","id":"lieutenant_commander.outranks.lieutenant","object":"lieutenant","lines":[34,35]}
+{"type":"edge","layer":"canon","subject":"marines","predicate":"has_rank","id":"marines.has_rank.lieutenant_junior_grade","object":"lieutenant_junior_grade","lines":[36,36]}
+{"type":"edge","layer":"canon","subject":"lieutenant","predicate":"outranks","id":"lieutenant.outranks.lieutenant_junior_grade","object":"lieutenant_junior_grade","lines":[35,36]}
+{"type":"edge","layer":"canon","subject":"marines","predicate":"has_rank","id":"marines.has_rank.ensign","object":"ensign","lines":[37,37]}
+{"type":"edge","layer":"canon","subject":"lieutenant_junior_grade","predicate":"outranks","id":"lieutenant_junior_grade.outranks.ensign","object":"ensign","lines":[36,37]}
+{"type":"edge","layer":"canon","subject":"marines","predicate":"has_rank","id":"marines.has_rank.warrant_officer","object":"warrant_officer","lines":[38,38]}
+{"type":"edge","layer":"canon","subject":"ensign","predicate":"outranks","id":"ensign.outranks.warrant_officer","object":"warrant_officer","lines":[37,38]}
+{"type":"edge","layer":"canon","subject":"marines","predicate":"has_rank","id":"marines.has_rank.master_chief_petty_officer","object":"master_chief_petty_officer","lines":[39,39]}
+{"type":"edge","layer":"canon","subject":"warrant_officer","predicate":"outranks","id":"warrant_officer.outranks.master_chief_petty_officer","object":"master_chief_petty_officer","lines":[38,39]}
+{"type":"edge","layer":"canon","subject":"marines","predicate":"has_rank","id":"marines.has_rank.chief_petty_officer","object":"chief_petty_officer","lines":[40,40]}
+{"type":"edge","layer":"canon","subject":"master_chief_petty_officer","predicate":"outranks","id":"master_chief_petty_officer.outranks.chief_petty_officer","object":"chief_petty_officer","lines":[39,40]}
+{"type":"edge","layer":"canon","subject":"marines","predicate":"has_rank","id":"marines.has_rank.petty_officer","object":"petty_officer","lines":[41,41]}
+{"type":"edge","layer":"canon","subject":"chief_petty_officer","predicate":"outranks","id":"chief_petty_officer.outranks.petty_officer","object":"petty_officer","lines":[40,41]}
+{"type":"edge","layer":"canon","subject":"marines","predicate":"has_rank","id":"marines.has_rank.seaman_first_class","object":"seaman_first_class","lines":[42,42]}
+{"type":"edge","layer":"canon","subject":"petty_officer","predicate":"outranks","id":"petty_officer.outranks.seaman_first_class","object":"seaman_first_class","lines":[41,42]}
+{"type":"edge","layer":"canon","subject":"marines","predicate":"has_rank","id":"marines.has_rank.seaman_apprentice","object":"seaman_apprentice","lines":[43,43]}
+{"type":"edge","layer":"canon","subject":"seaman_first_class","predicate":"outranks","id":"seaman_first_class.outranks.seaman_apprentice","object":"seaman_apprentice","lines":[42,43]}
+{"type":"edge","layer":"canon","subject":"marines","predicate":"has_rank","id":"marines.has_rank.seaman_recruit","object":"seaman_recruit","lines":[44,44]}
+{"type":"edge","layer":"canon","subject":"seaman_apprentice","predicate":"outranks","id":"seaman_apprentice.outranks.seaman_recruit","object":"seaman_recruit","lines":[43,44]}
+{"type":"edge","layer":"canon","subject":"marines","predicate":"support_role","id":"marines.support_role.chore_worker","object":"chore_worker","lines":[45,45]}
+{"type":"edge","layer":"canon","subject":"haki","predicate":"branch","id":"haki.branch.observation","object":"observation","lines":[267,267],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"haki","predicate":"branch","id":"haki.branch.armament","object":"armament","lines":[268,268],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"haki","predicate":"branch","id":"haki.branch.conquerors","object":"conquerors","lines":[269,269],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"devil_fruit","predicate":"family","id":"devil_fruit.family.paramecia","object":"paramecia","lines":[232,232],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"devil_fruit","predicate":"family","id":"devil_fruit.family.zoan","object":"zoan","lines":[233,233],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"devil_fruit","predicate":"family","id":"devil_fruit.family.logia","object":"logia","lines":[234,234],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"devil_fruit","predicate":"acquisition","id":"devil_fruit.acquisition.0_220","value":"One effective bite can confer the ability. Sharing the rest does not divide it.","lines":[220,220],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"devil_fruit","predicate":"weakness","id":"devil_fruit.weakness.0_242","value":"Immersion weakens users and prevents swimming, including in fresh water.","lines":[242,242],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"seastone","predicate":"affects","id":"seastone.affects.devil_fruit","object":"devil_fruit","lines":[245,245],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"seastone","predicate":"mechanism","id":"seastone.mechanism.0_245","value":"Contact saps strength and interferes with use. Proximity alone has no established effect.","lines":[245,245],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"paramecia","predicate":"scope","id":"paramecia.scope.0_232","value":"Effects on the user, others, a material or an area vary by fruit.","lines":[232,232],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"zoan","predicate":"scope","id":"zoan.scope.0_233","value":"Model-specific transformations generally include animal and hybrid forms.","lines":[233,233],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"logia","predicate":"scope","id":"logia.scope.0_234","value":"A user can become, produce or control a natural substance or phenomenon.","lines":[234,234],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"observation","predicate":"scope","id":"observation.scope.0_267","value":"Perception of presences and intent does not guarantee a timely reaction.","lines":[267,267],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"armament","predicate":"scope","id":"armament.scope.0_268","value":"Reinforces the body and can extend protection.","lines":[268,268],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"conquerors","predicate":"scope","id":"conquerors.scope.0_269","value":"Rare ability to overwhelm other wills. Manifestation can be involuntary.","lines":[269,269],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"armament","predicate":"limitation","id":"armament.limitation.0_247","value":"Can reach a Logia user’s substantial body without erasing the fruit power.","lines":[247,247],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"fleet_admiral","predicate":"duty_summary","id":"fleet_admiral.duty_summary.0_270","value":"Direct Marine strategy and deployment in response to intelligence and government orders.","lines":[270,270],"path":"OnePiece/Canon/Marines/op_marines_roles_and_duties.md"}
+{"type":"edge","layer":"canon","subject":"admiral","predicate":"duty_summary","id":"admiral.duty_summary.0_352","value":"Lead major interventions requiring exceptional force or senior authority.","lines":[352,352],"path":"OnePiece/Canon/Marines/op_marines_roles_and_duties.md"}
+{"type":"edge","layer":"canon","subject":"vice_admiral","predicate":"duty_summary","id":"vice_admiral.duty_summary.0_435","value":"Command assigned forces or hold a senior staff or operational appointment.","lines":[435,435],"path":"OnePiece/Canon/Marines/op_marines_roles_and_duties.md"}
+{"type":"edge","layer":"canon","subject":"tarai_current","predicate":"route_via","id":"tarai_current.route_via.gates_of_justice","object":"gates_of_justice","lines":[171,171],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"branch_77","predicate":"region","id":"branch_77.region.east_blue","object":"east_blue","lines":[84,84],"path":"OnePiece/Canon/Marines/locations_01_east_blue.md"}
+{"type":"edge","layer":"canon","subject":"branch_16","predicate":"region","id":"branch_16.region.east_blue","object":"east_blue","lines":[83,83],"path":"OnePiece/Canon/Marines/locations_01_east_blue.md"}

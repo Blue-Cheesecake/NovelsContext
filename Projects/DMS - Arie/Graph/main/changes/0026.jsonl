@@ -1,0 +1,48 @@
+{"lines":[35249,35251],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","project":"DMS - Arie","run":"main","save":26,"type":"save","v":1}
+{"aliases":["2.517"],"id":"e517","kind":"event","lines":[35300,35300],"name":"§2.517","type":"node"}
+{"id":"seq_517","layer":"story","lines":[35300,35306],"object":"e516","predicate":"follows","subject":"e517","type":"edge"}
+{"id":"title_517","layer":"narrator","lines":[35300,35300],"predicate":"section_title","subject":"e517","type":"edge","value":"The hand Garp did not inspect"}
+{"id":"index_517_garp","layer":"narrator","lines":[35300,35300],"object":"op:garp","predicate":"title_mentions","subject":"e517","type":"edge"}
+{"aliases":["2.518"],"id":"e518","kind":"event","lines":[35310,35310],"name":"§2.518","type":"node"}
+{"id":"seq_518","layer":"story","lines":[35310,35314],"object":"e517","predicate":"follows","subject":"e518","type":"edge"}
+{"id":"title_518","layer":"narrator","lines":[35310,35310],"predicate":"section_title","subject":"e518","type":"edge","value":"Catching a punch did not keep Arie on the ground"}
+{"id":"index_518_arie","layer":"narrator","lines":[35310,35310],"object":"arie","predicate":"title_mentions","subject":"e518","type":"edge"}
+{"aliases":["2.519"],"id":"e519","kind":"event","lines":[35318,35318],"name":"§2.519","type":"node"}
+{"id":"seq_519","layer":"story","lines":[35318,35324],"object":"e518","predicate":"follows","subject":"e519","type":"edge"}
+{"id":"title_519","layer":"narrator","lines":[35318,35318],"predicate":"section_title","subject":"e519","type":"edge","value":"“Hold on tight.”"}
+{"aliases":["2.520"],"id":"e520","kind":"event","lines":[35328,35328],"name":"§2.520","type":"node"}
+{"id":"seq_520","layer":"story","lines":[35328,35332],"object":"e519","predicate":"follows","subject":"e520","type":"edge"}
+{"id":"title_520","layer":"narrator","lines":[35328,35328],"predicate":"section_title","subject":"e520","type":"edge","value":"“Good.”"}
+{"aliases":["2.521"],"id":"e521","kind":"event","lines":[35336,35336],"name":"§2.521","type":"node"}
+{"id":"seq_521","layer":"story","lines":[35336,35342],"object":"e520","predicate":"follows","subject":"e521","type":"edge"}
+{"id":"title_521","layer":"narrator","lines":[35336,35336],"predicate":"section_title","subject":"e521","type":"edge","value":"A second throw prevented"}
+{"aliases":["2.522"],"id":"e522","kind":"event","lines":[35346,35346],"name":"§2.522","type":"node"}
+{"id":"seq_522","layer":"story","lines":[35346,35352],"object":"e521","predicate":"follows","subject":"e522","type":"edge"}
+{"id":"title_522","layer":"narrator","lines":[35346,35346],"predicate":"section_title","subject":"e522","type":"edge","value":"The answer and the false lead"}
+{"aliases":["2.523"],"id":"e523","kind":"event","lines":[35356,35356],"name":"§2.523","type":"node"}
+{"id":"seq_523","layer":"story","lines":[35356,35362],"object":"e522","predicate":"follows","subject":"e523","type":"edge"}
+{"id":"title_523","layer":"narrator","lines":[35356,35356],"predicate":"section_title","subject":"e523","type":"edge","value":"Bringing the taller man down to eye level"}
+{"aliases":["2.524"],"id":"e524","kind":"event","lines":[35366,35366],"name":"§2.524","type":"node"}
+{"id":"seq_524","layer":"story","lines":[35366,35396],"object":"e523","predicate":"follows","subject":"e524","type":"edge"}
+{"id":"title_524","layer":"narrator","lines":[35366,35366],"predicate":"section_title","subject":"e524","type":"edge","value":"The trade, the inversion and the elbow"}
+{"lines":[35251,35251],"reason":"changed","target":"s25_040","type":"end"}
+{"id":"s26_019","layer":"narrator","lines":[35251,35251],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
+{"lines":[35251,35251],"reason":"changed","target":"s25_041","type":"end"}
+{"id":"s26_020","layer":"narrator","lines":[35251,35251],"predicate":"setting","subject":"scene","type":"edge","value":"Day 74 of the Egghead stay · Uninhabited survey island · Interactive Mode · Paused for Arie"}
+{"lines":[35253,35253],"reason":"changed","target":"s25_042","type":"end"}
+{"extract":true,"id":"s26_021","layer":"narrator","lines":[35253,35253],"predicate":"handoff","subject":"scene","type":"edge"}
+{"lines":[35251,35253],"reason":"changed","target":"s25_043","type":"end"}
+{"id":"s26_022","layer":"narrator","lines":[35251,35253],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
+{"lines":[35366,35396],"reason":"changed","target":"s25_044","type":"end"}
+{"id":"s26_023","layer":"narrator","lines":[35366,35396],"object":"e524","predicate":"last_event","subject":"scene","type":"edge"}
+{"lines":[35251,35253],"reason":"changed","target":"s25_045","type":"end"}
+{"id":"s26_024","layer":"story","lines":[35251,35253],"object":"survey","predicate":"at","subject":"arie","type":"edge"}
+{"lines":[35253,35253],"reason":"changed","target":"s25_053","type":"end"}
+{"id":"s26_025","layer":"story","lines":[35253,35253],"predicate":"stage","subject":"assessment","type":"edge","value":"Spar in progress. Garp attempting a leg hold. No successful contact established."}
+{"id":"s26_026","layer":"story","lines":[35257,35257],"predicate":"condition_record","subject":"arie","type":"edge","value":"Bruised back and solar plexus. Blood at the mouth. Holding the sheathed sword."}
+{"id":"s26_027","layer":"story","lines":[35258,35258],"predicate":"condition_record","subject":"op:garp","type":"edge","value":"Blood at nose and mouth. Facial swelling. Conscious and countering despite injuries."}
+{"basis":"Arie caught the punch one-handed during the assessment.","holder":"op:garp","id":"late_heel","layer":"pov","lines":[35547,35547],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"kick_angle","stance":"knows","subject":"arie","type":"edge","value":"Garp realized his own punch had improved the angle for Arie's kick."}
+{"basis":"He felt the release in his grip and checked his fingers.","holder":"op:garp","id":"late_ankle","layer":"pov","lines":[35549,35549],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"ankle_emission","stance":"knows","subject":"arie","type":"edge","value":"Garp recognized precise emission from Arie's ankle when his fingers were forced open."}
+{"basis":"Garp formed this interpretation as he chose to trade blows.","holder":"op:garp","id":"late_height","layer":"pov","lines":[35550,35550],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"tactical_reading","stance":"suspects","subject":"arie","type":"edge","value":"Arie might have targeted the fist to bring Garp's face down to his height."}
+{"basis":"Garp felt resistance against his right knuckles through clothing. He could not see the markings beneath it.","holder":"op:garp","id":"late_guard","layer":"pov","lines":[35551,35551],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"torso_defense","stance":"knows","subject":"arie","type":"edge","value":"Arie applied Armament in time to guard his torso."}
+{"basis":"He experienced the turn directly but could not explain its mechanism.","holder":"op:garp","id":"late_turn","layer":"pov","lines":[35552,35552],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_21_to_27.md","predicate":"perception_gap","stance":"knows","subject":"arie","type":"edge","value":"Garp found himself upside down without noticing the lift. Only afterward did he see the markings on Arie's free arm and feel the elbow."}

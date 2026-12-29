@@ -1,0 +1,119 @@
+{"type":"save","v":1,"project":"OnePiece","run":"manga","save":3,"path":"OnePiece/Canon/op_base_timeline.md","lines":[1235,1239]}
+{"type":"node","kind":"character","id":"bellamy","name":"Bellamy","lines":[1235,1239]}
+{"type":"node","kind":"character","id":"camie","name":"Camie","lines":[1157,1161]}
+{"type":"node","kind":"character","id":"cricket","name":"Cricket","lines":[1241,1245]}
+{"type":"node","kind":"item","id":"dial","name":"Dial","lines":[337,337],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"character","id":"doflamingo","name":"Donquixote Doflamingo","aliases":["Doflamingo"],"lines":[107,107],"path":"OnePiece/Canon/Marines/05_world_government.md"}
+{"type":"node","kind":"event","id":"e135","name":"Skypiea’s peace talks fail","lines":[843,847]}
+{"type":"node","kind":"event","id":"e148","name":"Enel overthrows Gan Fall","lines":[925,929]}
+{"type":"node","kind":"event","id":"e185","name":"Hatchan meets Camie","lines":[1157,1161]}
+{"type":"node","kind":"event","id":"e19","name":"Noland’s earlier voyages","lines":[137,141]}
+{"type":"node","kind":"event","id":"e191","name":"Wapol rebuilds his fortune","lines":[1193,1197]}
+{"type":"node","kind":"event","id":"e198","name":"The route to the sky","lines":[1235,1239]}
+{"type":"node","kind":"event","id":"e199","name":"Cricket and the Knock Up Stream","lines":[1241,1245]}
+{"type":"node","kind":"event","id":"e20","name":"Noland and Kalgara meet on Jaya","lines":[143,147]}
+{"type":"node","kind":"event","id":"e200","name":"A country above the clouds","lines":[1247,1251]}
+{"type":"node","kind":"event","id":"e201","name":"War for Upper Yard","lines":[1253,1257]}
+{"type":"node","kind":"event","id":"e203","name":"Enel's plan and the Ark Maxim","lines":[1265,1269]}
+{"type":"node","kind":"event","id":"e204","name":"The golden bell rings","lines":[1271,1275]}
+{"type":"node","kind":"event","id":"e22","name":"Shandora is launched into the sky","lines":[155,159]}
+{"type":"node","kind":"event","id":"e23","name":"Noland returns to a different Jaya","lines":[161,165]}
+{"type":"node","kind":"event","id":"e24","name":"Noland is executed","lines":[167,171]}
+{"type":"node","kind":"event","id":"e5","name":"Shandora flourishes","lines":[53,57]}
+{"type":"node","kind":"character","id":"enel","name":"Enel","lines":[925,929]}
+{"type":"node","kind":"character","id":"gan_fall","name":"Gan Fall","lines":[843,847]}
+{"type":"node","kind":"character","id":"hatchan","name":"Hatchan","lines":[1157,1161]}
+{"type":"node","kind":"place","id":"jaya","name":"Jaya","lines":[53,57]}
+{"type":"node","kind":"character","id":"kalgara","name":"Kalgara","lines":[143,147]}
+{"type":"node","kind":"phenomenon","id":"knock_up_stream","name":"Knock Up Stream","lines":[155,159]}
+{"type":"node","kind":"character","id":"kuma","name":"Bartholomew Kuma","aliases":["Kuma"],"lines":[108,108],"path":"OnePiece/Canon/Marines/05_world_government.md"}
+{"type":"node","kind":"character","id":"noland","name":"Noland","lines":[137,141]}
+{"type":"node","kind":"item","id":"poseidon","name":"Poseidon","lines":[1275,1275]}
+{"type":"node","kind":"character","id":"sengoku","name":"Sengoku","lines":[11,11],"path":"OnePiece/Canon/Marines/characters_01_senior_marines.md"}
+{"type":"node","kind":"people","id":"shandians","name":"Shandians","lines":[190,190],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"node","kind":"place","id":"shandora","name":"Shandora","lines":[53,57]}
+{"type":"node","kind":"place","id":"skypiea","name":"Skypiea","lines":[843,847]}
+{"type":"node","kind":"character","id":"tsuru","name":"Tsuru","lines":[13,13],"path":"OnePiece/Canon/Marines/characters_01_senior_marines.md"}
+{"type":"node","kind":"place","id":"upper_yard","name":"Upper Yard","lines":[1247,1251]}
+{"type":"node","kind":"character","id":"whitebeard","name":"Whitebeard","aliases":["Edward Newgate"],"lines":[1245,1245]}
+{"type":"end","target":"crocodile.member_of.warlords","reason":"changed","lines":[1245,1245]}
+{"type":"edge","layer":"canon","subject":"luffy","predicate":"resists","id":"luffy.resists.3_246","value":"Enel’s electrical discharge through rubber properties.","lines":[246,246],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"sengoku","predicate":"member_of","id":"sengoku.member_of.marines","object":"marines","lines":[11,11],"path":"OnePiece/Canon/Marines/characters_01_senior_marines.md"}
+{"type":"edge","layer":"canon","subject":"sengoku","predicate":"rank","id":"sengoku.rank.fleet_admiral","object":"fleet_admiral","lines":[11,11],"path":"OnePiece/Canon/Marines/characters_01_senior_marines.md"}
+{"type":"edge","layer":"canon","subject":"tsuru","predicate":"member_of","id":"tsuru.member_of.marines","object":"marines","lines":[13,13],"path":"OnePiece/Canon/Marines/characters_01_senior_marines.md"}
+{"type":"edge","layer":"canon","subject":"tsuru","predicate":"rank","id":"tsuru.rank.vice_admiral","object":"vice_admiral","lines":[13,13],"path":"OnePiece/Canon/Marines/characters_01_senior_marines.md"}
+{"type":"edge","layer":"canon","subject":"doflamingo","predicate":"member_of","id":"doflamingo.member_of.warlords","object":"warlords","lines":[103,107],"path":"OnePiece/Canon/Marines/05_world_government.md"}
+{"type":"edge","layer":"canon","subject":"kuma","predicate":"member_of","id":"kuma.member_of.warlords","object":"warlords","lines":[103,108],"path":"OnePiece/Canon/Marines/05_world_government.md"}
+{"type":"edge","layer":"canon","subject":"sengoku","predicate":"veteran_colleague","id":"sengoku.veteran_colleague.garp","object":"garp","lines":[38,38],"path":"OnePiece/Canon/Marines/characters_01_senior_marines.md"}
+{"type":"edge","layer":"canon","subject":"sengoku","predicate":"veteran_colleague","id":"sengoku.veteran_colleague.tsuru","object":"tsuru","lines":[38,38],"path":"OnePiece/Canon/Marines/characters_01_senior_marines.md"}
+{"type":"edge","layer":"canon","subject":"tsuru","predicate":"role","id":"tsuru.role.3_74","value":"Headquarters staff officer","lines":[74,74],"path":"OnePiece/Canon/Marines/characters_01_senior_marines.md"}
+{"type":"edge","layer":"canon","subject":"e5","predicate":"recorded_in","id":"e5.recorded_in.3_55","value":"Ch. 261","lines":[55,55]}
+{"type":"edge","layer":"canon","subject":"e5","predicate":"time_window","id":"e5.time_window.3_55","value":"About 1,100 years ago","lines":[55,55]}
+{"type":"edge","layer":"canon","subject":"e5","predicate":"concerns","id":"e5.concerns.jaya","object":"jaya","lines":[53,57]}
+{"type":"edge","layer":"canon","subject":"e5","predicate":"concerns","id":"e5.concerns.shandora","object":"shandora","lines":[53,57]}
+{"type":"edge","layer":"canon","subject":"e5","predicate":"concerns","id":"e5.concerns.robin","object":"robin","lines":[53,57]}
+{"type":"edge","layer":"canon","subject":"e19","predicate":"recorded_in","id":"e19.recorded_in.3_139","value":"Ch. 228, 287","lines":[139,139]}
+{"type":"edge","layer":"canon","subject":"e19","predicate":"time_window","id":"e19.time_window.3_139","value":"About 400 years ago, 1120 Age of Kaien","lines":[139,139]}
+{"type":"edge","layer":"canon","subject":"e19","predicate":"concerns","id":"e19.concerns.noland","object":"noland","lines":[137,141]}
+{"type":"edge","layer":"canon","subject":"e20","predicate":"recorded_in","id":"e20.recorded_in.3_145","value":"Ch. 286–291, 293","lines":[145,145]}
+{"type":"edge","layer":"canon","subject":"e20","predicate":"time_window","id":"e20.time_window.3_145","value":"About 400 years ago, 1122 Age of Kaien","lines":[145,145]}
+{"type":"edge","layer":"canon","subject":"e20","predicate":"concerns","id":"e20.concerns.noland","object":"noland","lines":[143,147]}
+{"type":"edge","layer":"canon","subject":"e20","predicate":"concerns","id":"e20.concerns.kalgara","object":"kalgara","lines":[143,147]}
+{"type":"edge","layer":"canon","subject":"e20","predicate":"concerns","id":"e20.concerns.jaya","object":"jaya","lines":[143,147]}
+{"type":"edge","layer":"canon","subject":"e22","predicate":"recorded_in","id":"e22.recorded_in.3_157","value":"Ch. 292–293","lines":[157,157]}
+{"type":"edge","layer":"canon","subject":"e22","predicate":"time_window","id":"e22.time_window.3_157","value":"About 400 years ago, 1126 Age of Kaien","lines":[157,157]}
+{"type":"edge","layer":"canon","subject":"e22","predicate":"concerns","id":"e22.concerns.shandora","object":"shandora","lines":[155,159]}
+{"type":"edge","layer":"canon","subject":"e22","predicate":"concerns","id":"e22.concerns.jaya","object":"jaya","lines":[155,159]}
+{"type":"edge","layer":"canon","subject":"e22","predicate":"concerns","id":"e22.concerns.knock_up_stream","object":"knock_up_stream","lines":[155,159]}
+{"type":"edge","layer":"canon","subject":"e23","predicate":"recorded_in","id":"e23.recorded_in.3_163","value":"Ch. 227–228, 292","lines":[163,163]}
+{"type":"edge","layer":"canon","subject":"e23","predicate":"time_window","id":"e23.time_window.3_163","value":"About 400 years ago, 1127 Age of Kaien","lines":[163,163]}
+{"type":"edge","layer":"canon","subject":"e23","predicate":"concerns","id":"e23.concerns.noland","object":"noland","lines":[161,165]}
+{"type":"edge","layer":"canon","subject":"e23","predicate":"concerns","id":"e23.concerns.jaya","object":"jaya","lines":[161,165]}
+{"type":"edge","layer":"canon","subject":"e24","predicate":"recorded_in","id":"e24.recorded_in.3_169","value":"Ch. 227–228, 292–293","lines":[169,169]}
+{"type":"edge","layer":"canon","subject":"e24","predicate":"time_window","id":"e24.time_window.3_169","value":"About 400 years ago, after Noland’s return","lines":[169,169]}
+{"type":"edge","layer":"canon","subject":"e24","predicate":"concerns","id":"e24.concerns.noland","object":"noland","lines":[167,171]}
+{"type":"edge","layer":"canon","subject":"e24","predicate":"concerns","id":"e24.concerns.kalgara","object":"kalgara","lines":[167,171]}
+{"type":"edge","layer":"canon","subject":"e135","predicate":"recorded_in","id":"e135.recorded_in.3_845","value":"Ch. 256","lines":[845,845]}
+{"type":"edge","layer":"canon","subject":"e135","predicate":"time_window","id":"e135.time_window.3_845","value":"About 11 years ago","lines":[845,845]}
+{"type":"edge","layer":"canon","subject":"e135","predicate":"concerns","id":"e135.concerns.skypiea","object":"skypiea","lines":[843,847]}
+{"type":"edge","layer":"canon","subject":"e135","predicate":"concerns","id":"e135.concerns.gan_fall","object":"gan_fall","lines":[843,847]}
+{"type":"edge","layer":"canon","subject":"e148","predicate":"recorded_in","id":"e148.recorded_in.3_927","value":"Ch. 279","lines":[927,927]}
+{"type":"edge","layer":"canon","subject":"e148","predicate":"time_window","id":"e148.time_window.3_927","value":"8 years ago","lines":[927,927]}
+{"type":"edge","layer":"canon","subject":"e148","predicate":"concerns","id":"e148.concerns.enel","object":"enel","lines":[925,929]}
+{"type":"edge","layer":"canon","subject":"e148","predicate":"concerns","id":"e148.concerns.gan_fall","object":"gan_fall","lines":[925,929]}
+{"type":"edge","layer":"canon","subject":"e185","predicate":"recorded_in","id":"e185.recorded_in.3_1159","value":"Ch. 182–228","lines":[1159,1159]}
+{"type":"edge","layer":"canon","subject":"e185","predicate":"concerns","id":"e185.concerns.hatchan","object":"hatchan","lines":[1157,1161]}
+{"type":"edge","layer":"canon","subject":"e185","predicate":"concerns","id":"e185.concerns.camie","object":"camie","lines":[1157,1161]}
+{"type":"edge","layer":"canon","subject":"e191","predicate":"recorded_in","id":"e191.recorded_in.3_1195","value":"Ch. 236–262","lines":[1195,1195]}
+{"type":"edge","layer":"canon","subject":"e191","predicate":"concerns","id":"e191.concerns.wapol","object":"wapol","lines":[1193,1197]}
+{"type":"edge","layer":"canon","subject":"e198","predicate":"recorded_in","id":"e198.recorded_in.3_1237","value":"Ch. 218–226","lines":[1237,1237]}
+{"type":"edge","layer":"canon","subject":"e198","predicate":"concerns","id":"e198.concerns.jaya","object":"jaya","lines":[1235,1239]}
+{"type":"edge","layer":"canon","subject":"e198","predicate":"concerns","id":"e198.concerns.blackbeard","object":"blackbeard","lines":[1235,1239]}
+{"type":"edge","layer":"canon","subject":"e198","predicate":"concerns","id":"e198.concerns.bellamy","object":"bellamy","lines":[1235,1239]}
+{"type":"edge","layer":"canon","subject":"e199","predicate":"recorded_in","id":"e199.recorded_in.3_1243","value":"Ch. 227–236","lines":[1243,1243]}
+{"type":"edge","layer":"canon","subject":"e199","predicate":"concerns","id":"e199.concerns.cricket","object":"cricket","lines":[1241,1245]}
+{"type":"edge","layer":"canon","subject":"e199","predicate":"concerns","id":"e199.concerns.luffy","object":"luffy","lines":[1241,1245]}
+{"type":"edge","layer":"canon","subject":"e199","predicate":"concerns","id":"e199.concerns.bellamy","object":"bellamy","lines":[1241,1245]}
+{"type":"edge","layer":"canon","subject":"e200","predicate":"recorded_in","id":"e200.recorded_in.3_1249","value":"Ch. 237–253","lines":[1249,1249]}
+{"type":"edge","layer":"canon","subject":"e200","predicate":"concerns","id":"e200.concerns.skypiea","object":"skypiea","lines":[1247,1251]}
+{"type":"edge","layer":"canon","subject":"e200","predicate":"concerns","id":"e200.concerns.enel","object":"enel","lines":[1247,1251]}
+{"type":"edge","layer":"canon","subject":"e200","predicate":"concerns","id":"e200.concerns.upper_yard","object":"upper_yard","lines":[1247,1251]}
+{"type":"edge","layer":"canon","subject":"e201","predicate":"recorded_in","id":"e201.recorded_in.3_1255","value":"Ch. 254–274","lines":[1255,1255]}
+{"type":"edge","layer":"canon","subject":"e201","predicate":"concerns","id":"e201.concerns.upper_yard","object":"upper_yard","lines":[1253,1257]}
+{"type":"edge","layer":"canon","subject":"e201","predicate":"concerns","id":"e201.concerns.enel","object":"enel","lines":[1253,1257]}
+{"type":"edge","layer":"canon","subject":"e201","predicate":"concerns","id":"e201.concerns.robin","object":"robin","lines":[1253,1257]}
+{"type":"edge","layer":"canon","subject":"e203","predicate":"recorded_in","id":"e203.recorded_in.3_1267","value":"Ch. 275–285","lines":[1267,1267]}
+{"type":"edge","layer":"canon","subject":"e203","predicate":"concerns","id":"e203.concerns.enel","object":"enel","lines":[1265,1269]}
+{"type":"edge","layer":"canon","subject":"e203","predicate":"concerns","id":"e203.concerns.luffy","object":"luffy","lines":[1265,1269]}
+{"type":"edge","layer":"canon","subject":"e203","predicate":"concerns","id":"e203.concerns.skypiea","object":"skypiea","lines":[1265,1269]}
+{"type":"edge","layer":"canon","subject":"e204","predicate":"recorded_in","id":"e204.recorded_in.3_1273","value":"Ch. 293–303","lines":[1273,1273]}
+{"type":"edge","layer":"canon","subject":"e204","predicate":"concerns","id":"e204.concerns.luffy","object":"luffy","lines":[1271,1275]}
+{"type":"edge","layer":"canon","subject":"e204","predicate":"concerns","id":"e204.concerns.enel","object":"enel","lines":[1271,1275]}
+{"type":"edge","layer":"canon","subject":"e204","predicate":"concerns","id":"e204.concerns.cricket","object":"cricket","lines":[1271,1275]}
+{"type":"edge","layer":"canon","subject":"e204","predicate":"concerns","id":"e204.concerns.robin","object":"robin","lines":[1271,1275]}
+{"type":"edge","layer":"canon","subject":"shandians","predicate":"ancestral_home","id":"shandians.ancestral_home.jaya","object":"jaya","lines":[190,190],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"dial","predicate":"function","id":"dial.function.3_337","value":"Shells store and release a particular phenomenon such as sound, light or wind.","lines":[337,337],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"berry","predicate":"sky_conversion","id":"berry.sky_conversion.3_383","value":"10,000 extols per berry in Skypiea’s entry-fee exchange.","lines":[383,383],"path":"OnePiece/Canon/op_fundamental_laws.md"}
+{"type":"edge","layer":"canon","subject":"luffy","predicate":"defeated","id":"luffy.defeated.bellamy","object":"bellamy","lines":[1245,1245]}
+{"type":"edge","layer":"canon","subject":"robin","predicate":"found","id":"robin.found.shandora","object":"shandora","lines":[1257,1257]}
+{"type":"edge","layer":"canon","subject":"luffy","predicate":"defeated","id":"luffy.defeated.enel","object":"enel","lines":[1275,1275]}
