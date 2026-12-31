@@ -2,13 +2,21 @@
 
 **01 World and laws** · [02 Story and timeline](TOG_02_Timeline_Story_and_Checkpoints.md) · [03 Characters](TOG_03_Characters_and_Relationships.md) · [04 Tests and scenes](TOG_04_Tests_and_Interactive_Scenes.md) · [05 Episodes, TV and Urek](TOG_05_Episode_Index_TV_and_Urek_Mazino.md)
 
+**Phase 3 · Irregular UCC** · [Spoiler-limited opening](TOG_04_Tests_and_Interactive_Scenes.md#src-outside-opening) · [Narrator guide](TOG_04_Tests_and_Interactive_Scenes.md#src-outside-index) · [Timeline](TOG_02_Timeline_Story_and_Checkpoints.md#src-outside-timeline) · [Witnesses](TOG_02_Timeline_Story_and_Checkpoints.md#src-outside-disclosures) · [Evidence](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-outside-sources)
+
 **Main webtoon through S3 E235.** Use the [Research map](#src-phase-2) to choose a topic. Start with the [world baseline](#src-01-world-baseline) for a new story or [the first scene](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s1-a) for a limited opening. The reference chapters contain later revelations.
 
-Keep all five Markdown volumes in the same folder for cross-volume links. This volume includes 25 of the 122 documents in the [source snapshot](https://github.com/Blue-Cheesecake/NovelsContext/tree/2e9f5b2a0cae2b4117cd20f5930ae387aa221d67/TowerOfGod). Graph data and query tools remain in the repository.
+Keep all five Markdown volumes in the same folder for cross-volume links. This volume includes 28 of the 137 documents in the [source snapshot](https://github.com/Blue-Cheesecake/NovelsContext/tree/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/TowerOfGod). Graph data and query tools remain in the repository.
 
 <a id="volume-contents"></a>
 
 ## Contents
+
+### Phase 3 in this volume
+
+- [Who entered, who chose and who can tell?](#src-outside-precedents)
+- [What an outsider can ask for and what can still bind them](#src-outside-contracts)
+- [What a new Irregular can actually do](#src-outside-abilities)
 
 ### Find a topic across volumes
 
@@ -65,6 +73,242 @@ Keep all five Markdown volumes in the same folder for cross-volume links. This v
 
 ---
 
+[Contents](#volume-contents) · `TowerOfGod/Canon/outside/precedents.md`
+
+<a id="src-outside-precedents"></a>
+
+<!-- BEGIN TowerOfGod/Canon/outside/precedents.md -->
+# Who entered, who chose and who can tell?
+
+[Phase 3](TOG_04_Tests_and_Interactive_Scenes.md#src-outside-index) · [First Floor](TOG_02_Timeline_Story_and_Checkpoints.md#src-outside-threshold) · [Contract cases](#src-outside-contracts) · [Old conflicts](TOG_02_Timeline_Story_and_Checkpoints.md#src-history-old-conflicts) · [Main cast](TOG_03_Characters_and_Relationships.md#src-characters-irregulars)
+
+**Author reference through S3 E235.** Use the webtoon’s separate narrators and witnesses. A single English noun can hide several questions asked at different points in the story.
+
+## A working vocabulary
+
+| Term | What it can mean in a scene | Mistake to catch |
+| --- | --- | --- |
+| Outside, beyond the Tower · 탑 밖 | The world beyond the structure. An entrant may know one small part of it. | Supplying every newcomer with the same geography, technology, stars, calendar, knowledge of Arlen or route home. |
+| Outer Tower · 외탑 | Inhabited districts within the Tower. A resident can be brought into the climb from a place that knows little of the empire. | Treating someone from a remote district as an Irregular because they have no Pocket or have never heard of Jahad. |
+| Inner Tower · 내탑 and Middle Area · 중간지역 | The climbing and connecting environments. Access, guides, residence and routes matter. | Taking a passage between districts as proof of crossing the outer boundary. |
+| Regular · 선별인원 | The selected climber in the ordinary system. In a roster or a rule, the word can also describe a participant’s current competitive status. | Assuming a floor grade or a seat on a Regular team settles a person’s origin. |
+| Irregular · 비선별인원 | Someone outside the usual selection. The story uses the door, the Tower’s choice and the political danger of an outsider to explain different aspects of this term. | Treating a political warning as a list of powers. The early rulers themselves complicate a simple outlaw definition. |
+| Administrator or Guardian · 관리자 | The floor authority relevant to Shinsu and direct tests. Test directors and proctors administer particular exercises. | Giving a proctor every power of the floor’s Administrator. The God of Guardians aboard the Train is a separate being. |
+| Ranker · 랭커 | A standing achieved through the recognized climb. High Ranker adds another distinction. | Promoting someone who wins a fight. A Ranker can also be an Irregular by origin. |
+
+Use Bam or Baam for 밤, Rachel or Lahel for 라헬, Jahad or Zahard for 자하드, Shinsu or Shinsoo for 신수. Keep a consistent edition in dialogue. Yoru in Japanese adaptation materials refers to Bam. Viole is a name with a history. Do not use it as a public search synonym before the relevant recognition. See [terms](#src-glossary), [local standing](#src-laws-standing), [the Korean directory][src-outside-precedents-ir] and [floor structure][src-outside-precedents-floors].
+
+## Four statements that can coexist
+
+1. **Headon selects residents.** [S1 E9–10](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-10/viewer?episode_no=11&title_no=95) gives Bam a vocabulary for ordinary selection and dangerous exceptions. The [examiner’s exchange][src-outside-precedents-lero] provides an understandable starting point for a student. It describes the current system.
+2. **Someone opens the door.** This is how climbers can describe exceptional agency. It does not identify every passenger, prove intent or explain the cause of the opening.
+3. **The Tower opens for someone.** In [S2 E114](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-114/viewer?episode_no=194&title_no=95) Alumik Edrok gives Evan a purposive account of the Tower admitting people who can supply something it needs. The [Korean entry, note on E114][src-outside-precedents-ir] attributes the explanation and discusses possible correspondences. Treat assignments of a particular mission to each entrant as interpretation. Alumik need never have seen the UCC.
+4. **Someone can enter without receiving the expected welcome.** In the [S1 retrospective](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-76/viewer?episode_no=77&title_no=95) Headon disputes Rachel’s entitlement. [S2 E110](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-110/viewer?episode_no=190&title_no=95) is a later basis for including her among Irregulars through Hwaryun’s assessment of Rachel’s capacity to change a path as Bam can. Treat this as an interpretation of her assessment. This does not resolve exactly how the opening was shared. It makes a poor test of the proposition that personal selection, entry, aptitude and favor always coincide.
+
+In a shared crossing, track the visible door event, the persons who crossed, anyone who claims to have caused it and anyone who asserts a purpose. A gate witness can be mistaken about the last two. The user has already established an Irregular in this scenario. A skeptical examiner can be wrong about that fact without overturning it.
+
+## Precedents and their limits
+
+### Before the current examination system
+
+The climbing company behind the royal history comprises Jahad, the ten later Family Heads, Arlen Grace and V. Their journey precedes the institutions they helped establish. The king and the Heads have titles, arrangements and resources that distinguish their current positions from that of a recent entrant. A child of a Great Family inherits political importance through other means. The original company cannot be reconstructed from a census of recognized Families.
+
+On the Train, instruction associated with the old travelers becomes available under particular conditions. On the Hidden Floor a recorded youth may have different loyalties, memories and capabilities from the living Head. Compare [training and data](TOG_02_Timeline_Story_and_Checkpoints.md#s2-m) with the [memory conflict](TOG_02_Timeline_Story_and_Checkpoints.md#s3-k). Asking a living Head to honor an interaction with a data copy requires a way to convey it and a reason to accept it.
+
+### Arlen, the child and the return
+
+[Garam’s account in S2 E240–241](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-240/viewer?episode_no=321&title_no=95) draws on records and describes a child born **inside**, a killing, preservation of the body, an escape and a hope involving an outside god. Distinguish the past she recounts, the hope or prophecy she transmits, her identification of the person before her and what she deliberately withholds. [Arlen’s record][src-outside-precedents-arl] and the [43F account](TOG_02_Timeline_Story_and_Checkpoints.md#s2-l) reconstruct the chain. Bam’s own memories of the cave give him an entirely different starting point.
+
+Later, [Rachel invokes Arlen](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-314/viewer?episode_no=395&title_no=95) during a break in the relationship. Her access to information is consequential even where her interpretation cannot be checked. At [S3 E230](https://www.webtoons.com/en/fantasy/tower-of-god/season-3-ep-230/viewer?episode_no=648&title_no=95) another will acts through the body known to observers as Bam’s. [V’s account][src-outside-precedents-v] and [the ending](TOG_02_Timeline_Story_and_Checkpoints.md#s3-m) complicate the identification again. A witness who can describe the attack is not thereby a witness to birth, resurrection, continuous consciousness or the intentions of the outside god.
+
+For an original entrant, decide if any knowledge of these people was supplied by the user. A shared direction of travel alone cannot place the newcomer in the cave, make them the prophesied child, give them a second consciousness or connect them to FUG.
+
+### Enryu and the apparent shortcut
+
+[The reconstruction of 43F](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-241/viewer?episode_no=322&title_no=95) concerns a desecrated place, a warning, enormous lethal force, an Administrator’s death and the legacy of the Thorn. The [Enryu account][src-outside-precedents-en] notes how the door imagery invites a direct-entry reading. The scene does not provide an uninterrupted itinerary from Outside. Keep **seen on 43F**, **appears to enter there** and **proved that all intermediate floors can be skipped** separate. Granting a UCC a direct landing is an explicit branch with local consequences. A person landing in one sector still needs access to others.
+
+### Phantaminum and Urek
+
+The early story of a palace intrusion gives Phantaminum a fearsome reputation. The [palace account][src-outside-precedents-ph] mixes main-story references and supplementary history. A report of deaths and an audience with the king supplies neither an arrival diagram nor a repeatable technique. Legacy Talse Uzer Story and Axis claims require independent grounding in the chosen continuity. They cannot resolve a UCC contest by default.
+
+Urek’s pursuit is explicit in the [separate prequel premise][src-outside-precedents-um]. His encounters on [21F](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-33/viewer?episode_no=113&title_no=95), [43F](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-253/viewer?episode_no=334&title_no=95) and during the [late conflict](https://www.webtoons.com/en/fantasy/tower-of-god/season-3-ep-229/viewer?episode_no=647&title_no=95) show why an exceptional fighter can still care about a friend, an exit or preventing an outcome. His approach to Hell Joe turns on a particular relationship. A new entrant offering news of Outside could interest him. First establish how the offer reaches him, whether he believes it and what he is currently trying to protect. Travel from the same side of a boundary gives two people no common childhood.
+
+### The difficult comparison with Ghost
+
+The encounter at the [Cage](TOG_02_Timeline_Story_and_Checkpoints.md#s3-b) gives Bam grounds to wonder about a technique associated with his own unusual training. [Some directories][src-outside-precedents-ir] classify Ghost more strongly. An observed use, a proposed explanation and a history of crossing are separate evidence. Keep the question open for an eyewitness who has no better basis. Apply the same standard to a UCC whose technique resembles a known one.
+
+## If the newcomer says they can leave
+
+Ask what the person has demonstrated so far. Arriving, knowing a lost address, having opened a passage in one direction, recalling instructions for a return, and returning with a witness support increasingly different claims. A map may be valuable even if its owner cannot operate a door. Arlen’s story gives a reason to investigate. Urek’s interest gives a reason for competition over the lead. Neither supplies an automatic route back or a common time scale. See [how an offer travels](TOG_03_Characters_and_Relationships.md#src-outside-factions).
+
+[src-outside-precedents-ir]: https://www.namu.moe/w/비선별인원
+[src-outside-precedents-floors]: https://www.namu.moe/w/신의%20탑/층
+[src-outside-precedents-lero]: https://www.aaronngo.com/blogthread/2020/10/10/tower-of-god-volume-1-lero-ros-test-episodes-9-and-10-webtoon-review
+[src-outside-precedents-arl]: https://namu.moe/w/아를렌%20그레이스
+[src-outside-precedents-v]: https://namu.moe/w/V%28신의%20탑%29
+[src-outside-precedents-en]: https://namu.moe/w/엔류
+[src-outside-precedents-ph]: https://namu.moe/w/펜타미넘
+[src-outside-precedents-um]: https://www.webtoons.com/en/fantasy/tower-of-god-urek-mazino/list?title_no=8136
+<!-- END TowerOfGod/Canon/outside/precedents.md -->
+
+---
+
+[Contents](#volume-contents) · `TowerOfGod/Canon/outside/contracts.md`
+
+<a id="src-outside-contracts"></a>
+
+<!-- BEGIN TowerOfGod/Canon/outside/contracts.md -->
+# What an outsider can ask for and what can still bind them
+
+[Outside entry](TOG_04_Tests_and_Interactive_Scenes.md#src-outside-index) · [Abilities in play](#src-outside-abilities) · [Contract and spell reference](#src-laws-contracts) · [Rank and jurisdiction](#src-laws-standing)
+
+**Main WEBTOON through S3 E235. Spoilers for the Sprout.** Use the earliest scene available to the people present. The last two sections are for the writer until those revelations reach the cast. A user-controlled character (UCC) can enter with a real exception to an existing rule and still have no idea that the rule exists.
+
+**How to read the evidence.** Season links locate the primary episodes. Scene details below draw on the linked secondary reconstructions where the publisher’s text listing supplies no dialogue. Testimony identifies the speaker whose interpretation matters. A suggested ruling is an inference for new play. Preserve uncertainty about wording when it determines an outcome. The [anime’s position assignment synopsis](https://tog-anime.com/1st/story/06.php) locates an adaptation scene only. The serial controls the contract discussion.
+
+## Establish the door before granting an exception
+
+In [S1 E75–78](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-77/viewer?episode_no=78&title_no=95) the second account of Headon’s floor changes the picture of Rachel’s arrival, the test and what she was offered. Her route into the climb depends on a separate negotiation. Hwaryun’s later treatment of Rachel in [S2 E110](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-110/viewer?episode_no=190&title_no=95) matters when discussing Irregulars. Collapsing the two arrivals into one standard procedure loses the central problem. Even an authority who knows something about the door may have a reason to manipulate the applicant. [Accounts of entry and classification](https://www.namu.moe/w/비선별인원) · [Sequence of events](https://togstuff.wordpress.com/tower-of-god-timeline-of-events/)
+
+| What the user has established | Working ruling | What someone inside can establish |
+| --- | --- | --- |
+| The UCC opened the door from Outside independently. | Apply the precedents for a self-opener where the specific rule concerns that class. Allow the possibility of direct contact with an Administrator and unaided shinsu control. | Headon can respond to the arrival. A clerk on 2F may have only a name, a list and a frightened applicant. |
+| The UCC came through another person’s opening. | Preserve their Outside origin. Leave rules tied to the act of opening unsettled until the distinction matters. Rachel supplies a reason to ask who the opening was for. | A witness to two arrivals can attest to order and proximity. They may misidentify the intended entrant. |
+| The UCC says they came from Outside, with no other information. | Keep claim, narrator fact and administrative classification separate. Clarify the entrance with the user only if resolving a consequential exception requires it. | A teammate can believe them, an examiner can ask for corroboration and a recruiter can act on suspicion. No global update follows. |
+
+A child of an Irregular, a servant carried through a later portal, a Tower resident wearing an outsider’s equipment and a teammate in an outsider’s test each need an independent basis for any exception. The Tower’s selection, Headon’s selection of Regulars and a person’s own decision to enter are different questions. A theory about what the Tower needed cannot supply the UCC’s motive.
+
+## On 2F, separate three conversations
+
+### A teacher asks for a contract
+
+In [S1 E28–30](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-29/viewer?episode_no=30&title_no=95) a Wave Controller lesson gives the class a way to contact the floor’s Administrator through a Pocket. The Administrator warns Bam that the very agreement his classmates need would restrict him. This is personal testimony during Bam’s contact. It need never reach a nearby student. Compare his earlier passage through Lero Ro’s barrier and the Crown Game emergency. Neither event establishes what a novice can deliberately reproduce in class. [Class reconstruction](https://www.aaronngo.com/blogthread/2020/10/10/tower-of-god-volume-1-position-test-episodes-28-through-30-webtoon-review) · [Shinsu background](https://m.namu.moe/w/신수%28신의%20탑%29)
+
+For an independent entrant, let the teacher give normal instructions unless they have evidence to do otherwise. If the user initiates contact, establish whether the Pocket connected, who can hear, the permission offered, any limit disclosed and the scope on this floor. **Pause before assent.** The warning to Bam supplies a reason for caution. Its exact phrasing, timing and recipient are specific to him. Avoid inventing a fixed percentage of lost power or a permanent chain across every floor.
+
+If the entrant declines, a teacher might request a demonstration or mark the exercise incomplete. If they accept, preserve the actual agreement when resolving later attempts. An Irregular’s freedom from a pre-existing restriction does not settle the effect of their own subsequent promise. On reaching another floor, reopen the question of local authority. Carry forward personal bargains only as far as their terms reach. Count a tool’s operation, natural resistance and deliberate manipulation as separate observations.
+
+### A petitioner requests a test
+
+[S1 E56–58](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-57/viewer?episode_no=58&title_no=95) gives the practical precedent. Rachel’s apparent condition puts ordinary advancement in doubt. Bam’s disclosure creates a route to seek an Administrator’s own test. His friends must decide whether to support him. The accepted test has roles for other participants, a target to protect and real opportunities for interference. [2F sequence](TOG_02_Timeline_Story_and_Checkpoints.md#src-story-floor-of-tests) · [Administrator and delegated examinations](https://namu.moe/w/관리자%28신의%20탑%29)
+
+1. **Before a request**, identify the existing obstacle. A failed requirement, an injured friend and a desire to bypass a queue are different cases. A proctor can describe the ordinary route without being able to grant the exception.
+2. **At disclosure**, stop if the next step would name the UCC as an Irregular, involve an unwitting friend or pledge participation. Give the user the audience and the stakes. A private approach is a possible attempt. Confidentiality depends on who receives or records it.
+3. **After a request**, distinguish permission to ask, an answer, an accepted roster and a completed test. Let the Administrator set the objective and consequences. This scene supplies no guaranteed choice of task, guaranteed pass or general right to ascend alone.
+4. **With two petitioners**, preserve the purpose of each request. If the UCC offers to intervene for Rachel before Bam speaks, the immediate change may be who risks exposure. Bam still has a reason to act for her. A new test covering her could remove the occasion for his public declaration. Keep his identity out of the class’s shared knowledge until a surviving source supplies it.
+
+If the UCC asks for a private test elsewhere, settle the ordinary party’s deadline and who can wait. Joining by permission gives a Regular a role in this event. At the next gate they cannot cite that role as authority to demand another test.
+
+### An officer threatens consequences
+
+An instructor can withhold certification. A ruler can deploy staff. A Ranker may hesitate to intrude on Regulars and still attempt it. The floor’s Administrator has a different reach. At the [Last Station, S2 E323–326](TOG_02_Timeline_Story_and_Checkpoints.md#s2-o), the 2F Administrator’s handling of Evankhell and Hansung affects where help can arrive. The precedent supports intervention in a specific crisis. It supplies no rescue timetable. In [S3 E57–61](https://www.webtoons.com/en/fantasy/tower-of-god/season-3-ep-61/viewer?episode_no=479&title_no=95), Lefav’s extraordinary shots come with their own severe limits. Her bargain illustrates why the terms of an exceptional grant matter even when the shooter outranks nearly everyone nearby. [Administrator examples](https://namu.moe/w/관리자%28신의%20탑%29)
+
+**Scene application.** If a proctor catches a contractless display, the first evidence might be a wave crossing the room and a missing entry on a class checklist. Check for a concealed item, an incomplete record and another controller. Only an observer with the means to exclude those explanations should report certainty. A threat to expose the entrant can be effective even when the report would be wrong.
+
+## The King, the old climbers and the target of an attack
+
+| Evidence and earliest useful window | What it supports | What remains open for a new entrant |
+| --- | --- | --- |
+| **Wangnan and Hwaryun, [S2 E27](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-27/viewer?episode_no=107&title_no=95)**. Wangnan ties a restriction on Tower inhabitants killing Zahard to the agreement making him King. Hwaryun explains why FUG waited for a person who opened the door. [Korean dialogue record](https://www.namu.moe/w/비선별인원) · [Conversation context](https://www.aaronngo.com/blogthread/2020/10/24/tower-of-god-volume-2-the-prince-of-zahard-fug-episodes-26-through-28-webtoon-review) | A credible strategic reason for FUG to pursue an independent outsider even while they are weak. The operative claim here concerns killing. | The exchange alone cannot settle every lesser injury, restraint, indirect act or political challenge. Check the relevant edition before resolving a disputed limit on harm. Hwaryun’s prediction does not establish who wins. |
+| **Rival FUG plans, [Workshop Battle](TOG_02_Timeline_Story_and_Checkpoints.md#src-story-workshop)**. A faction wants to incorporate Viole into a weapon and put its use in other hands. | People with resources believe the source of an exception might be exploitable. They may prefer a controllable weapon to an independent person. | This plan supplies no successful demonstration against the King. A Regular cannot establish a right to kill him simply by borrowing a blade, receiving instructions or acting for an outsider. |
+| **Garam, [S2 E239–241](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-240/viewer?episode_no=321&title_no=95)**. Her history describes the old party’s immortality agreement, Arlene’s inability to end her own life and V’s absence from that agreement. [Arlene account](https://namu.moe/w/아를렌%20그레이스) | People who entered together can have different contractual histories. The old agreement governing survival and Zahard’s protection as King need separate entries. | A new arrival gains neither immortality nor office by crossing the door. Garam has a partial record and withholds information. Keep the [Bloodmadder exception](TOG_03_Characters_and_Relationships.md#src-families-index) in supplemental background. |
+| **43F, [S2 E240–250](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-250/viewer?episode_no=331&title_no=95)**. Enryu’s act left an Administrator dead. Residents’ survival arrangements and Hell Joe’s control over the medium have separate causes. [Floor of Death](TOG_02_Timeline_Story_and_Checkpoints.md#src-story-hell-train) | The history of the place changes what is possible there. Check the actual local source of power, inhabitants’ souls, passage conditions and the visitor’s means of surviving. | No living local Administrator is available to repeat the 2F exercise. Entering this floor does not establish that every earlier obligation expired, that visitors share the residents’ fate or that another outsider can repeat Enryu’s feat. |
+
+When a user declares an attack, resolve **access to the real target → ability to reach and connect → physical effect → specific protection against death → aftermath**. Identify the attacker, controller, weapon and beneficiary separately. Interrupting a broadcast, striking a data copy, injuring a living body and ending the reign require different evidence. Preserve a retreat or rescue as a real achievement even if a killing blow remains impossible to adjudicate.
+
+## Two late cases that change the ruling
+
+**Enkidu.** [S3 E197–198](https://www.webtoons.com/en/fantasy/tower-of-god/season-3-ep-198/viewer?episode_no=616&title_no=95) makes a useful distinction painfully visible. Tiara can devastate the body. Enkidu returns and can kill her. The [account of the two blessings](https://namu.moe/w/엔키두%28신의%20탑%29) distinguishes protection against being killed by the selected from the ability to confer a fitting death, with special standing for the old pioneers. The exact criterion for a fitting death remains uncertain. A newly arrived outsider could fall outside a restriction on the selected without belonging to the ancient company protected from the other effect.
+
+The [Ameuz recollections and S3 E230–231 intervention](TOG_02_Timeline_Story_and_Checkpoints.md#src-story-sprout) add two questions. Who directed the body when Ameuz died? Who acts through Bam when Enkidu falls? A witness can recognize a face and still misidentify the agent. If a UCC lends power or shares a body, establish control and consent from their context before attributing the action. The visible wound alone cannot answer either question.
+
+**Traumerei.** Bellerir explains the enlarged stakes in [S3 E219](https://www.webtoons.com/en/fantasy/tower-of-god/season-3-ep-219/viewer?episode_no=637&title_no=95). Defeat can cost a Family Head his standing and associated protection. In E230–231, V strikes through Bam’s body and Gustang intervenes. In [E232–233](https://www.webtoons.com/en/fantasy/tower-of-god/season-3-ep-233/viewer?episode_no=651&title_no=95), the match resolves, protection is withdrawn and Traumerei takes his own life. [Terms of the match](https://www.namu.moe/w/대국장) · [Closing negotiation](https://webtoon-ranker.fr/review-tower-of-god-nouveau-scan-650/)
+
+If the UCC prevents delivery of a decisive piece, check whether the agreed result can still occur. If they interrupt the last act after adjudication, the loss of standing can survive even if the person lives. If they arrive afterward, ask which reports have reached them. A later obituary is poor evidence for the exact order of events. This sequence supplies no portable method for stripping another Head’s protection through an ordinary challenge.
+<!-- END TowerOfGod/Canon/outside/contracts.md -->
+
+---
+
+[Contents](#volume-contents) · `TowerOfGod/Canon/outside/abilities.md`
+
+<a id="src-outside-abilities"></a>
+
+<!-- BEGIN TowerOfGod/Canon/outside/abilities.md -->
+# What a new Irregular can actually do
+
+[Outside entry](TOG_04_Tests_and_Interactive_Scenes.md#src-outside-index) · [Contracts and tests](#src-outside-contracts) · [Technique reference](#src-techniques-index) · [Ignition weapons](#src-artifacts-ignition)
+
+**WEBTOON through S3 E235.** Season links locate primary comparison scenes. The accompanying indexes and reviews supply secondary reconstructions of action where the episode listings do not expose the panels. A comparison suggests what to investigate. Only the user’s character context and events in the current branch establish the new entrant’s history. Keep all later examples out of earlier characters’ knowledge.
+
+## Begin with the smallest feat that matters
+
+If the entire brief is “an Irregular from Outside,” their training, starting strength, motivation and knowledge remain open. Use [the door and agreement checks](#src-outside-contracts) for rights. For capability, ask what must happen in the next few seconds. An entrant can remain conscious under pressure, lack the vocabulary for shinsu and still have a practiced skill from home. Preserve any explicit mastery in the brief. Avoid manufacturing amnesia or mandatory weakness to keep an original encounter intact.
+
+| A witness sees | What to carry forward | What would distinguish competing explanations |
+| --- | --- | --- |
+| The entrant remains standing after the barrier at [S1 E9–10](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-10/viewer?episode_no=11&title_no=95). | Resistance at this density, in this condition, for the observed duration. | Did they brace, use equipment, move normally or protect anyone else? Check the next density and the physical burden of carrying someone. |
+| A surge interrupts a blow during a crisis like the [Crown Game](TOG_02_Timeline_Story_and_Checkpoints.md#src-story-floor-of-tests). | Direction, timing, nearby controllers, injuries and visible equipment. | A later deliberate attempt at a safe target could demonstrate repeatability. The surge leaves intent, precision and even its source open. |
+| A first exercise creates one stable baang. | What the entrant sustained, over what area, at what concentration and for how long. | Splitting attention, moving, strengthening the body simultaneously and facing an opponent impose different demands. Let an instructor test one variable at a time. |
+| The UCC reproduces a movement after watching a teacher. | The movement and its actual effect on this target. | A precise posture can conceal poor flow control. Surviving a second technique gives no general promise of learning it. Bam’s unusual acquisition history belongs to [his own training](https://namu.moe/w/스물다섯번째%20밤/능력). |
+
+**An Outside ability.** If the user supplies a power that generates heat from a carried source, keep the source, fuel, reach and limits they gave. A shinsu controller could move the surrounding medium or shield a target. Whether they can stop the heat generation depends on what powers it. If the UCC draws on ambient shinsu instead, suppression can cut off that supply. With the mechanism unknown, describe the flame, the moving air or the cooling surface the characters can observe. Ask a narrow clarification before deciding whether an irreversible failure follows. A foreign name alone establishes no equivalence to a spell, a contract or an ignition weapon.
+
+## The train teaches different things at different times
+
+**Revolution, [S2 E166–171](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-169/viewer?episode_no=250&title_no=95).** The God of Guardians is a Workshop trainer associated with the Hell Train. His name can mislead a newcomer into expecting a floor Administrator’s jurisdiction. His account connects the training to the earlier climbers and the rice pot to the search for one’s own nature. He recalls Urek as already stronger than himself when they met. Their encounter gives no standard starting level for another self-opener. [Train and training space](https://www.namu.moe/w/지옥열차) · [Urek and the trainer](https://namu.moe/w/우렉%20마지노)
+
+For a UCC, establish access to the train, the trainer’s availability, time apart from the group and a reason to be admitted. The trainer can put a question, arrange an exercise or recognize an unusual reaction. Leave the entrant’s private answer, acceptance of offered power and definition of self to the user. Bam’s interior figures, fears and inherited circumstances supply no default inhabitants for another person’s mind. A session can end with a useful question and no new combat feat. Update what happened to the group during the absence.
+
+**Shinwonryu (신원류), also Shinsu Black Hole Sphere, [S2 E231](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-231/viewer?episode_no=312&title_no=95).** The later lesson demonstrates a particular method of seizing local shinsu, gathering it to a point and releasing it. Treat the translated name as the name of a technique. There is no basis here for importing the physics of a stellar black hole. Separate eligibility for instruction, a first attempt, a stable release and use under fire. An unusual affinity or the orb form developed through [Hidden Floor training](TOG_02_Timeline_Story_and_Checkpoints.md#src-story-hidden-floor) is a different observation. [Technique account, §3.2.2](https://namu.moe/w/스물다섯번째%20밤/능력)
+
+Use three encounters to check a proposed application.
+
+- **Last Station, S2 E308–337.** A shinsu attack can be neutralized in an exchange with a Ranker. Draw the line of fire, decide what the technique intercepts and keep track of the fighter beyond it. A mounted weapon, an incoming physical body, a collapsing walkway and an ally held at knifepoint each create a separate problem.
+- **Ghost, [S3 E9–10](https://www.webtoons.com/en/fantasy/tower-of-god/season-3-ep-10/viewer?episode_no=428&title_no=95).** Bam recognizes the technique in someone whose history he cannot explain. He also sees a terrible wound fail to end the fight. [Ghost’s appearances](https://namu.moe/w/악령%28신의%20탑%29) give a reason for informed suspicion. The display cannot reconstruct the door event or establish that the same technique caused the recovery. An untrained eyewitness may report only the color, pressure and sudden change in the exchange.
+- **Traumerei, [late Nest, S3 E116–128](TOG_02_Timeline_Story_and_Checkpoints.md#src-story-nest).** The Head recognizes a distinctive disturbance and has Cobalt bring Bam to him. His own All Creatures shows how differently a master can employ Shinwonryu. [Traumerei’s account](https://namu.moe/w/로%20포%20비아%20트로이메라이) suggests three necessary links for a similar interception. Someone capable of recognition is close enough, has a reason to act and has a means of moving the target. A first attempt on 2F need never alert a Head.
+
+## Separate the user, the fragment and the battlefield
+
+The [Thorn fragment history](https://d.namu.moe/w/가시%28신의%20탑%29) is especially useful because its speculative sections go beyond the events. Keep recovery from an apparent fatal crisis distinct from an established power of resurrection. Keep theories of the Thorn’s manufacture out of the equipment record.
+
+| Serial comparison | Decisive difference | If the entrant substitutes for Bam |
+| --- | --- | --- |
+| [Workshop Battle](TOG_02_Timeline_Story_and_Checkpoints.md#src-story-workshop), especially the fight with Reflejo | FUG’s preparations, the receiving body, access to the real fragment and the strain of use all matter. The living ignition weapon project has a material history. | A compatible candidate still needs access. A stolen container, an implanted object and a fragment that answers its bearer offer three different opportunities. Preserve the original holder until custody changes. |
+| [43F, S2 E240–250](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-250/viewer?episode_no=331&title_no=95) | Hell Joe’s Red Thryssa can deprive even Urek of ordinary shinsu use. Urek retains extraordinary physical force. Garam attributes Bam’s unusual control there to the first Thorn. [Administrator background](https://namu.moe/w/관리자%28신의%20탑%29) | Check breathing and mobility first. Determine whether reinforcement was already needed to survive. A physically trained rescuer might move one person within reach. Sustaining an entire party or displacing Joe’s control needs another mechanism. |
+| [Hidden Floor, S2 E307](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-307/viewer?episode_no=388&title_no=95) | The second fragment manifests a spatial route out of a specific crisis. Changes in the data environment complicate the result. | A frightened ally cannot order a repeat. Track who can reach the opening before it closes and where those left behind remain. A portal here gives no established route to the Outside. |
+| [Nest, S3 E60–66](TOG_02_Timeline_Story_and_Checkpoints.md#src-story-nest) | Saving the Cage involves more than a portal. The incoming flagship, evacuation, a spatial technique, a bow, available souls and Bam’s decision about using them all matter. | Identify what the new entrant supplies. An earlier alarm may save passengers while the vessel remains doomed. Transporting the vessel needs a destination and a means adequate to its scale. The user controls any choice to spend lives or stored souls. |
+
+If two people seek the same fragment, record the last verified location, who knows it, the transfer and what the previous bearer loses. An alternate successful theft can change a much later rescue. Keep that consequence alive even when the theft itself seemed local.
+
+## Can contact undo it?
+
+[Hwaryun’s explanation on 43F](TOG_02_Timeline_Story_and_Checkpoints.md#src-story-hell-train) and the [spell account](https://namu.moe/w/주술%28신의%20탑%29) give a caster, a rule the caster must observe and a source of backing that matters when effects contend. Begin with the symptom and identify the target. A person who cannot speak might be choking under a condition, physically injured or unable to breathe in the local medium.
+
+| Comparison | What a rescuer should look for |
+| --- | --- |
+| Name Hunt, S2 E216–219 · Fenrir | Bam continues to bleed after the bite. The wound still needs attention while anyone debates the cause. Mere proximity to an outsider is poor treatment. |
+| Floor of Death, S2 E232–259 · Yuri | Interrupting possession during dual ignition can return immediate control to the Princess. Check her condition, the weapons still present and the risk of a fresh trigger. Erasure of the wider curse remains unproved. |
+| Last Station · Levy | Breaking the effect on one marked person can save a life while the caster’s separate attack on the ground remains dangerous. Track the mark and the ground independently. |
+| Cage, [S3 E27–32](https://www.webtoons.com/en/fantasy/tower-of-god/season-3-ep-29/viewer?episode_no=447&title_no=95) · Doom | Disruption of a spell on the heart removes an instrument of control. It leaves the heart’s prior custody, Deng Deng’s fate and Doom’s own aims consequential. |
+| Nest · first wall | A breach has width, duration and defenders. A person capable of opening one may still need others to hold the route. Those separated from the breach cannot simply cross. |
+
+These examples constrain even Bam’s [documented spell interactions](#src-laws-contracts). For an unknown entrant, establish a specific disruption ability before granting an intentional cure. If the user has already established one, apply its actual reach. Ending a caster’s hold does not restore spent resources, heal tissue, annul an Administrator’s bargain or establish consent to taking control of the victim.
+
+## What can still be predicted or proven?
+
+**Guides and foresight.** In the [Cage and Wall sequence, S3 E27–48](TOG_02_Timeline_Story_and_Checkpoints.md#s3-b), Khel Hellam’s confidence in a future collides with the intervention of an Irregular. His earlier experience with Zahard informs his response. [Khel Hellam](https://namu.moe/w/켈%20헬람) and [Hwaryun’s experience of Emily’s interference](https://namu.moe/w/화련) give different reasons for a predicted route to fail. Hockney’s limited view ahead through his eyes is a third mechanism. Identify whose perception is in use and what question it answered.
+
+For example, a Guide may have a reliable path to an exit and an unreliable expectation of who will use it. If the UCC blocks a bridge, keep the exit, guards and scheduled train in place. Reconsider the traveler’s arrival and anyone depending on it. A scout seeing footprints or an officer reading a passenger list can still track them. No one learns the entrant’s private decision just because a path changed. A failed prediction alone is weak evidence of an Irregular.
+
+**Rankers.** In [S3 E49–52](https://www.webtoons.com/en/fantasy/tower-of-god/season-3-ep-50/viewer?episode_no=468&title_no=95), Bam’s recorded defeat of test Ranker Pan has a recruitment value that private reports lacked. He is still climbing as a Regular. [Ranking office review](https://www.aaronngo.com/blogthread/2020/11/15/tower-of-god-volume-3-the-nest-episodes-49-through-52-webtoon-review) · [Nest action](TOG_02_Timeline_Story_and_Checkpoints.md#src-story-nest). If a UCC wins an unofficial encounter, carry forward the terms of victory, surviving witnesses and injuries. An ambush that buys ten seconds against a Ranker can save a teammate without establishing dominance in a rematch.
+
+**Dumas, [S3 E169–172 and E194–218](TOG_02_Timeline_Story_and_Checkpoints.md#src-story-sprout).** A powerful group can damage the visible armor and still lose the book. Inside the armor, reaching the real target, keeping Khun and Rak alive and getting Dumas to act in their interest become separate goals. Bam draws on Leviathan and Black March as the struggle continues. [Dumas and the separate heart](https://d.namu.moe/w/포%20비더%20뒤마) · [Book struggle](https://webtoon-ranker.fr/review-tower-of-god-nouveau-scan-589/). If a new entrant protects one friend, revise the leverage Dumas retains over the others. A wound to the armor cannot establish that its owner died.
+
+At the next scene, retain the strongest claim actually supported. “Held the passage for two breaths while the others crossed, seen by one Scout, then lost control” tells the next writer more than “Ranker level.” Update who can exploit that knowledge, which resource is gone and what the user still has to decide.
+<!-- END TowerOfGod/Canon/outside/abilities.md -->
+
+---
+
 [Contents](#volume-contents) · `TowerOfGod/INDEX.md`
 
 <a id="src-index"></a>
@@ -72,11 +316,13 @@ Keep all five Markdown volumes in the same folder for cross-volume links. This v
 <!-- BEGIN TowerOfGod/INDEX.md -->
 # Tower of God · 신의 탑
 
+**[Phase 3 · Entering from Outside as an Irregular](TOG_04_Tests_and_Interactive_Scenes.md#src-outside-index)** · [Blind opening for a UCC](TOG_04_Tests_and_Interactive_Scenes.md#src-outside-opening) · [Timeline through S3 E235](TOG_02_Timeline_Story_and_Checkpoints.md#src-outside-timeline) · [Who knows what](TOG_04_Tests_and_Interactive_Scenes.md#src-graph-outsider-readme)
+
 **[Phase 2 research map](#src-phase-2)** · [111 scene cutoffs](TOG_04_Tests_and_Interactive_Scenes.md#src-graph-scenes-readme) · [Subject lookup](TOG_04_Tests_and_Interactive_Scenes.md#src-graph-reference-readme) · [Independent story routes](TOG_04_Tests_and_Interactive_Scenes.md#src-play-independent)
 
 **Original webtoon by SIU** · English reference · Through Season 3 E235 · Checked 31 December 2026
 
-For a first scene, open [Bam and Headon](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s1-a) alone. For a later starting point, choose one of [38 scenes](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-index) by floor and action. The rest of this collection is for the author and discusses later revelations.
+For a first scene following Bam, open [Bam and Headon](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s1-a) alone. For a later starting point, choose one of [38 scenes](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-index) by floor and action. The rest of this collection is for the author and discusses later revelations.
 
 | I need to… | Open |
 | --- | --- |
@@ -92,7 +338,7 @@ For a first scene, open [Bam and Headon](TOG_04_Tests_and_Interactive_Scenes.md#
 | Compare another source | [Television episodes](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-screen-index) · [Urek Mazino prequel](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-urek-mazino) |
 | Check the evidence | [Sources](#src-sources) · [Coverage and limits](#src-coverage) · [Open questions](#src-open-questions) |
 
-**Evidence.** The English episode finder covers 652 catalogue positions. The story guides reconstruct events from linked secondary accounts, with publisher metadata and selected print descriptions for cross-checking. Confirm wording and staging in the original episode when they determine an outcome.
+**Evidence.** The English episode finder covers 652 catalogue positions. The story guides combine linked secondary accounts with publisher metadata, selected print descriptions and [selected original panel checks](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-outside-sources). Confirm wording and staging in the original episode when they determine an outcome.
 
 **Scope.** Keep played decisions, user-controlled characters and project-specific dates in the active project. The shared graph follows the main webtoon only.
 <!-- END TowerOfGod/INDEX.md -->
@@ -106,7 +352,7 @@ For a first scene, open [Bam and Headon](TOG_04_Tests_and_Interactive_Scenes.md#
 <!-- BEGIN TowerOfGod/Canon/00_start_here.md -->
 # Start a scene in the Tower
 
-[Research by topic](#src-phase-2) · [Fine scene cutoffs](TOG_04_Tests_and_Interactive_Scenes.md#src-graph-scenes-readme) · [Starting away from Bam](TOG_04_Tests_and_Interactive_Scenes.md#src-play-independent)
+[Outside entry and play](TOG_04_Tests_and_Interactive_Scenes.md#src-outside-index) · [Witness queries](TOG_04_Tests_and_Interactive_Scenes.md#src-graph-outsider-readme) · [Research by topic](#src-phase-2) · [Fine scene cutoffs](TOG_04_Tests_and_Interactive_Scenes.md#src-graph-scenes-readme) · [Starting away from Bam](TOG_04_Tests_and_Interactive_Scenes.md#src-play-independent)
 
 [Collection](#src-index) · [First scene](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s1-a) · [Choose another pause](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-index) · [How numbers work](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-evidence-webtoon)
 
@@ -142,7 +388,7 @@ In **S2 E141**, “S2” means the second season of the webtoon. The [English in
 | Narrative | A requested stretch of travel, training, debate or a parallel party's activity. Give each viewpoint its own information. Mark any change of place or time. | At the requested boundary or the first consequential choice the user retained. |
 | Hybrid | Compress routine work the user authorized. Return to the scene when a condition changes, an offer arrives or a concealed risk becomes visible. | At that decision with enough information to act. Do not spend an unchosen resource or reveal a secret during the transition. |
 
-Follow the project's language, voice, user-controlled character (UCC) profile and delegation rules. A missing UCC profile leaves an ordinary canon reference. It gives no basis to create an Irregular, invent a family tie or decide what the staff know. Ask for a specific clarification when it changes the result, such as whether a newcomer was selected inside the Tower or opened the door from outside.
+Follow the project's language, voice, user-controlled character (UCC) profile and delegation rules. If the premise already specifies an Irregular entering from Outside, use [the UCC opening](TOG_04_Tests_and_Interactive_Scenes.md#src-outside-opening) and leave the remaining profile open. Otherwise keep the ordinary canon reference until the user establishes a newcomer. Ask for clarification only if an unresolved fact changes the next action. Never infer a family tie, power or staff briefing from origin.
 
 ## Evidence and continuity
 
@@ -159,6 +405,8 @@ Follow the project's language, voice, user-controlled character (UCC) profile an
 
 <!-- BEGIN TowerOfGod/Canon/phase_2.md -->
 # Research map · Tower of God
+
+**For Phase 3** use [an Irregular entering from Outside](TOG_04_Tests_and_Interactive_Scenes.md#src-outside-index), [the two timelines](TOG_02_Timeline_Story_and_Checkpoints.md#src-outside-timeline) and [character-specific evidence](TOG_04_Tests_and_Interactive_Scenes.md#src-graph-outsider-readme).
 
 [Collection](#src-index) · [Reading method](#src-00-start-here) · [Extent and verification](#src-coverage) · [Outstanding questions](#src-open-questions)
 
@@ -1434,6 +1682,8 @@ The distinction between ordinary stone-like shinsu and the response of actual ma
 <!-- BEGIN TowerOfGod/Canon/sources.md -->
 # Sources and how to check a claim
 
+[Phase 3 evidence by episode](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-outside-sources) records selected English panel checks, attributed accounts, adaptation boundaries and outstanding access limits for an Irregular story.
+
 [Collection](#src-index) · [Episode finder](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-evidence-webtoon) · [Coverage](#src-coverage) · [Open questions](#src-open-questions)
 
 **Checked 31 December 2026.** Source links beside an event describe the evidence for that passage. Use the most specific source available. The original episode in the chosen continuity takes precedence when a summary or translation disagrees.
@@ -1486,6 +1736,8 @@ Use the [topic map](#src-phase-2) for article-level references. Follow the story
 <!-- BEGIN TowerOfGod/Canon/coverage.md -->
 # Coverage and limits
 
+[Phase 3](TOG_04_Tests_and_Interactive_Scenes.md#src-outside-index) adds an independent Irregular opening, a timeline aligned to all 111 scene stops and [39 disclosure cutoffs](TOG_04_Tests_and_Interactive_Scenes.md#src-graph-outsider-readme) with 66 dated POV records for 22 holders. See the [evidence register](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-outside-sources) for direct panel checks and limits. Alternate outcomes remain project choices.
+
 [Collection](#src-index) · [Evidence directory](#src-sources) · [Unsettled details](#src-open-questions)
 
 [Phase 2 map](#src-phase-2) · [Scene cutoffs](TOG_04_Tests_and_Interactive_Scenes.md#src-graph-scenes-readme) · [Subject lookup](TOG_04_Tests_and_Interactive_Scenes.md#src-graph-reference-readme)
@@ -1529,6 +1781,8 @@ Verify the panel directly when an outcome depends on a verbatim condition, a pro
 
 <!-- BEGIN TowerOfGod/Canon/open_questions.md -->
 # Details worth leaving open
+
+[Outside entry](#src-outside-precedents) leaves the exact selection mechanism, shared crossings, a replicable route home and the scope of individual exceptions open. See [how to decide a specific interaction](#src-outside-abilities) before making a general rule.
 
 [Sources](#src-sources) · [Coverage](#src-coverage) · [Historical accounts](TOG_02_Timeline_Story_and_Checkpoints.md#src-02-base-timeline)
 
