@@ -1,0 +1,12 @@
+{"type":"save","v":1,"project":"TowerOfGod","run":"webtoon","save":26,"path":"TowerOfGod/Canon/checkpoints/s3-b.md","lines":[1,3]}
+{"type":"node","id":"s3-b","kind":"event","name":"The heart and the population","lines":[1,3]}
+{"type":"node","id":"doom","kind":"character","name":"Doom","lines":[5,9]}
+{"type":"node","id":"khel","kind":"character","name":"Khel Hellam","lines":[5,9]}
+{"type":"edge","id":"s3-b_summary","subject":"s3-b","predicate":"summary","layer":"canon","lines":[5,5],"extract":true}
+{"type":"edge","id":"s3-b_witness","subject":"s3-b","predicate":"knowledge_boundary","layer":"canon","lines":[9,9],"extract":true}
+{"type":"edge","id":"s3-b_doom","subject":"s3-b","predicate":"mentions","layer":"canon","lines":[5,9],"object":"doom"}
+{"type":"edge","id":"s3-b_deng_deng","subject":"s3-b","predicate":"mentions","layer":"canon","lines":[5,9],"object":"deng_deng"}
+{"type":"edge","id":"s3-b_yama","subject":"s3-b","predicate":"mentions","layer":"canon","lines":[5,9],"object":"yama"}
+{"type":"edge","id":"s3-b_khel","subject":"s3-b","predicate":"mentions","layer":"canon","lines":[5,9],"object":"khel"}
+{"type":"edge","id":"s3-b_cage","subject":"s3-b","predicate":"mentions","layer":"canon","lines":[5,9],"object":"cage"}
+{"type":"edge","id":"s3-b_khel_sought","subject":"khel","predicate":"sought","layer":"canon","lines":[5,9],"value":"fighters for the Wall"}

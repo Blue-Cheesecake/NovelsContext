@@ -1,0 +1,17 @@
+{"type":"save","v":1,"project":"TowerOfGod","run":"webtoon","save":23,"path":"TowerOfGod/Canon/checkpoints/s2-n.md","lines":[1,3]}
+{"type":"node","id":"s2-n","kind":"event","name":"Orders and evidence","lines":[1,3]}
+{"type":"node","id":"beta","kind":"character","name":"Beta","lines":[5,9]}
+{"type":"node","id":"jahad","kind":"character","name":"Jahad","lines":[5,9],"aliases":["Zahard"]}
+{"type":"node","id":"po_bidau","kind":"organization","name":"Po Bidau","lines":[5,9]}
+{"type":"edge","id":"s2-n_summary","subject":"s2-n","predicate":"summary","layer":"canon","lines":[5,5],"extract":true}
+{"type":"edge","id":"s2-n_witness","subject":"s2-n","predicate":"knowledge_boundary","layer":"canon","lines":[9,9],"extract":true}
+{"type":"edge","id":"s2-n_khun","subject":"s2-n","predicate":"mentions","layer":"canon","lines":[5,9],"object":"khun"}
+{"type":"edge","id":"s2-n_beta","subject":"s2-n","predicate":"mentions","layer":"canon","lines":[5,9],"object":"beta"}
+{"type":"edge","id":"s2-n_bam","subject":"s2-n","predicate":"mentions","layer":"canon","lines":[5,9],"object":"bam"}
+{"type":"edge","id":"s2-n_rachel","subject":"s2-n","predicate":"mentions","layer":"canon","lines":[5,9],"object":"rachel"}
+{"type":"edge","id":"s2-n_jahad","subject":"s2-n","predicate":"mentions","layer":"canon","lines":[5,9],"object":"jahad"}
+{"type":"edge","id":"s2-n_fug","subject":"s2-n","predicate":"mentions","layer":"canon","lines":[5,9],"object":"fug"}
+{"type":"edge","id":"s2-n_po_bidau","subject":"s2-n","predicate":"mentions","layer":"canon","lines":[5,9],"object":"po_bidau"}
+{"type":"edge","id":"s2-n_arlen","subject":"s2-n","predicate":"mentions","layer":"canon","lines":[5,9],"object":"arlen"}
+{"type":"edge","id":"s2-n_jahad_targeted_fug","subject":"jahad","predicate":"targeted","layer":"canon","lines":[5,9],"object":"fug"}
+{"type":"edge","id":"s2-n_jahad_targeted_po_bidau","subject":"jahad","predicate":"targeted","layer":"canon","lines":[5,9],"object":"po_bidau"}

@@ -1,0 +1,12 @@
+{"type":"save","v":1,"project":"TowerOfGod","run":"webtoon","save":5,"path":"TowerOfGod/Canon/checkpoints/s1-e.md","lines":[1,3]}
+{"type":"node","id":"s1-e","kind":"event","name":"A warning in class","lines":[1,3]}
+{"type":"node","id":"hoh","kind":"character","name":"Hoh","lines":[5,9]}
+{"type":"node","id":"administrator","kind":"character","name":"2F Administrator","lines":[5,9]}
+{"type":"edge","id":"s1-e_summary","subject":"s1-e","predicate":"summary","layer":"canon","lines":[5,5],"extract":true}
+{"type":"edge","id":"s1-e_witness","subject":"s1-e","predicate":"knowledge_boundary","layer":"canon","lines":[9,9],"extract":true}
+{"type":"edge","id":"s1-e_bam","subject":"s1-e","predicate":"mentions","layer":"canon","lines":[5,9],"object":"bam"}
+{"type":"edge","id":"s1-e_crown","subject":"s1-e","predicate":"mentions","layer":"canon","lines":[5,9],"object":"crown"}
+{"type":"edge","id":"s1-e_hoh","subject":"s1-e","predicate":"mentions","layer":"canon","lines":[5,9],"object":"hoh"}
+{"type":"edge","id":"s1-e_shinsu","subject":"s1-e","predicate":"mentions","layer":"canon","lines":[5,9],"object":"shinsu"}
+{"type":"edge","id":"s1-e_administrator","subject":"s1-e","predicate":"mentions","layer":"canon","lines":[5,9],"object":"administrator"}
+{"type":"edge","id":"s1-e_bam_contracted_with_administrator","subject":"bam","predicate":"contracted_with","layer":"canon","lines":[5,9],"object":"administrator"}

@@ -1,0 +1,15 @@
+{"type":"save","v":1,"project":"TowerOfGod","run":"webtoon","save":15,"path":"TowerOfGod/Canon/checkpoints/s2-f.md","lines":[1,3]}
+{"type":"node","id":"s2-f","kind":"event","name":"The exit from the Workshop","lines":[1,3]}
+{"type":"node","id":"thorn","kind":"artifact","name":"Thorn","lines":[5,9]}
+{"type":"node","id":"cassano","kind":"character","name":"Cassano","lines":[5,9]}
+{"type":"node","id":"emile","kind":"artifact","name":"Emile","lines":[5,9],"aliases":["Emily"]}
+{"type":"edge","id":"s2-f_summary","subject":"s2-f","predicate":"summary","layer":"canon","lines":[5,5],"extract":true}
+{"type":"edge","id":"s2-f_witness","subject":"s2-f","predicate":"knowledge_boundary","layer":"canon","lines":[9,9],"extract":true}
+{"type":"edge","id":"s2-f_bam","subject":"s2-f","predicate":"mentions","layer":"canon","lines":[5,9],"object":"bam"}
+{"type":"edge","id":"s2-f_thorn","subject":"s2-f","predicate":"mentions","layer":"canon","lines":[5,9],"object":"thorn"}
+{"type":"edge","id":"s2-f_khun","subject":"s2-f","predicate":"mentions","layer":"canon","lines":[5,9],"object":"khun"}
+{"type":"edge","id":"s2-f_rak","subject":"s2-f","predicate":"mentions","layer":"canon","lines":[5,9],"object":"rak"}
+{"type":"edge","id":"s2-f_horyang","subject":"s2-f","predicate":"mentions","layer":"canon","lines":[5,9],"object":"horyang"}
+{"type":"edge","id":"s2-f_cassano","subject":"s2-f","predicate":"mentions","layer":"canon","lines":[5,9],"object":"cassano"}
+{"type":"edge","id":"s2-f_emile","subject":"s2-f","predicate":"mentions","layer":"canon","lines":[5,9],"object":"emile"}
+{"type":"edge","id":"s2-f_bam_activated_thorn","subject":"bam","predicate":"activated","layer":"canon","lines":[5,9],"object":"thorn"}

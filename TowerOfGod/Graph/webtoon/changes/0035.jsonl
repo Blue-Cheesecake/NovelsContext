@@ -1,0 +1,14 @@
+{"type":"save","v":1,"project":"TowerOfGod","run":"webtoon","save":35,"path":"TowerOfGod/Canon/checkpoints/s3-k.md","lines":[1,3]}
+{"type":"node","id":"s3-k","kind":"event","name":"A disputed account of a death","lines":[1,3]}
+{"type":"node","id":"ameuz","kind":"character","name":"Ameuz","lines":[5,9],"aliases":["Amuz","Amizu"]}
+{"type":"node","id":"enkidu","kind":"character","name":"Enkidu","lines":[5,9]}
+{"type":"edge","id":"s3-k_summary","subject":"s3-k","predicate":"summary","layer":"canon","lines":[5,5],"extract":true}
+{"type":"edge","id":"s3-k_witness","subject":"s3-k","predicate":"knowledge_boundary","layer":"canon","lines":[9,9],"extract":true}
+{"type":"edge","id":"s3-k_ameuz","subject":"s3-k","predicate":"mentions","layer":"canon","lines":[5,9],"object":"ameuz"}
+{"type":"edge","id":"s3-k_enkidu","subject":"s3-k","predicate":"mentions","layer":"canon","lines":[5,9],"object":"enkidu"}
+{"type":"edge","id":"s3-k_v","subject":"s3-k","predicate":"mentions","layer":"canon","lines":[5,9],"object":"v"}
+{"type":"edge","id":"s3-k_traumerei","subject":"s3-k","predicate":"mentions","layer":"canon","lines":[5,9],"object":"traumerei"}
+{"type":"edge","id":"s3-k_gustang","subject":"s3-k","predicate":"mentions","layer":"canon","lines":[5,9],"object":"gustang"}
+{"type":"edge","id":"s3-k_sprout","subject":"s3-k","predicate":"mentions","layer":"canon","lines":[5,9],"object":"sprout"}
+{"type":"edge","id":"s3-k_enkidu_publicly_accused_v","subject":"enkidu","predicate":"publicly_accused","layer":"canon","lines":[5,9],"object":"v"}
+{"type":"edge","id":"s3-k_enkidu_privately_implicated_traumerei","subject":"enkidu","predicate":"privately_implicated","layer":"canon","lines":[5,9],"object":"traumerei"}

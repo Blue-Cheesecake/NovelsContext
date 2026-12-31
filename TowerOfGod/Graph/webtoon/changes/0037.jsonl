@@ -1,0 +1,12 @@
+{"type":"save","v":1,"project":"TowerOfGod","run":"webtoon","save":37,"path":"TowerOfGod/Canon/checkpoints/s3-m.md","lines":[1,3]}
+{"type":"node","id":"s3-m","kind":"event","name":"The hand that struck","lines":[1,3]}
+{"type":"edge","id":"s3-m_summary","subject":"s3-m","predicate":"summary","layer":"canon","lines":[5,5],"extract":true}
+{"type":"edge","id":"s3-m_witness","subject":"s3-m","predicate":"knowledge_boundary","layer":"canon","lines":[9,9],"extract":true}
+{"type":"edge","id":"s3-m_v","subject":"s3-m","predicate":"mentions","layer":"canon","lines":[5,9],"object":"v"}
+{"type":"edge","id":"s3-m_bam","subject":"s3-m","predicate":"mentions","layer":"canon","lines":[5,9],"object":"bam"}
+{"type":"edge","id":"s3-m_traumerei","subject":"s3-m","predicate":"mentions","layer":"canon","lines":[5,9],"object":"traumerei"}
+{"type":"edge","id":"s3-m_gustang","subject":"s3-m","predicate":"mentions","layer":"canon","lines":[5,9],"object":"gustang"}
+{"type":"edge","id":"s3-m_urek","subject":"s3-m","predicate":"mentions","layer":"canon","lines":[5,9],"object":"urek"}
+{"type":"edge","id":"s3-m_luslec","subject":"s3-m","predicate":"mentions","layer":"canon","lines":[5,9],"object":"luslec"}
+{"type":"edge","id":"s3-m_v_acted_through_bam","subject":"v","predicate":"acted_through","layer":"canon","lines":[5,9],"object":"bam"}
+{"type":"edge","id":"s3-m_gustang_recognized_v","subject":"gustang","predicate":"recognized","layer":"canon","lines":[5,9],"object":"v"}

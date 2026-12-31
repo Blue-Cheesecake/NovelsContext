@@ -1,0 +1,13 @@
+{"type":"save","v":1,"project":"TowerOfGod","run":"webtoon","save":16,"path":"TowerOfGod/Canon/checkpoints/s2-g.md","lines":[1,3]}
+{"type":"node","id":"s2-g","kind":"event","name":"A missed departure","lines":[1,3]}
+{"type":"node","id":"hell_train","kind":"place","name":"Hell Train","lines":[5,9]}
+{"type":"edge","id":"s2-g_summary","subject":"s2-g","predicate":"summary","layer":"canon","lines":[5,5],"extract":true}
+{"type":"edge","id":"s2-g_witness","subject":"s2-g","predicate":"knowledge_boundary","layer":"canon","lines":[9,9],"extract":true}
+{"type":"edge","id":"s2-g_bam","subject":"s2-g","predicate":"mentions","layer":"canon","lines":[5,9],"object":"bam"}
+{"type":"edge","id":"s2-g_rachel","subject":"s2-g","predicate":"mentions","layer":"canon","lines":[5,9],"object":"rachel"}
+{"type":"edge","id":"s2-g_hell_train","subject":"s2-g","predicate":"mentions","layer":"canon","lines":[5,9],"object":"hell_train"}
+{"type":"edge","id":"s2-g_hwaryun","subject":"s2-g","predicate":"mentions","layer":"canon","lines":[5,9],"object":"hwaryun"}
+{"type":"edge","id":"s2-g_wangnan","subject":"s2-g","predicate":"mentions","layer":"canon","lines":[5,9],"object":"wangnan"}
+{"type":"edge","id":"s2-g_yihwa","subject":"s2-g","predicate":"mentions","layer":"canon","lines":[5,9],"object":"yihwa"}
+{"type":"edge","id":"s2-g_rachel_boarded_hell_train","subject":"rachel","predicate":"boarded","layer":"canon","lines":[5,9],"object":"hell_train"}
+{"type":"edge","id":"s2-g_wangnan_boarded_hell_train","subject":"wangnan","predicate":"boarded","layer":"canon","lines":[5,9],"object":"hell_train"}

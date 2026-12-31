@@ -1,0 +1,13 @@
+{"type":"save","v":1,"project":"TowerOfGod","run":"webtoon","save":29,"path":"TowerOfGod/Canon/checkpoints/s3-e.md","lines":[1,3]}
+{"type":"node","id":"s3-e","kind":"event","name":"A provocation during the rescue","lines":[1,3]}
+{"type":"node","id":"cat_tower","kind":"place","name":"Cat Tower","lines":[5,9]}
+{"type":"node","id":"aria","kind":"character","name":"Aria","lines":[5,9]}
+{"type":"edge","id":"s3-e_summary","subject":"s3-e","predicate":"summary","layer":"canon","lines":[5,5],"extract":true}
+{"type":"edge","id":"s3-e_witness","subject":"s3-e","predicate":"knowledge_boundary","layer":"canon","lines":[9,9],"extract":true}
+{"type":"edge","id":"s3-e_white","subject":"s3-e","predicate":"mentions","layer":"canon","lines":[5,9],"object":"white"}
+{"type":"edge","id":"s3-e_bam","subject":"s3-e","predicate":"mentions","layer":"canon","lines":[5,9],"object":"bam"}
+{"type":"edge","id":"s3-e_cat_tower","subject":"s3-e","predicate":"mentions","layer":"canon","lines":[5,9],"object":"cat_tower"}
+{"type":"edge","id":"s3-e_prince","subject":"s3-e","predicate":"mentions","layer":"canon","lines":[5,9],"object":"prince"}
+{"type":"edge","id":"s3-e_arkraptor","subject":"s3-e","predicate":"mentions","layer":"canon","lines":[5,9],"object":"arkraptor"}
+{"type":"edge","id":"s3-e_aria","subject":"s3-e","predicate":"mentions","layer":"canon","lines":[5,9],"object":"aria"}
+{"type":"edge","id":"s3-e_white_provoked_bam","subject":"white","predicate":"provoked","layer":"canon","lines":[5,9],"object":"bam"}

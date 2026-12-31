@@ -1,0 +1,16 @@
+{"type":"save","v":1,"project":"TowerOfGod","run":"webtoon","save":21,"path":"TowerOfGod/Canon/checkpoints/s2-l.md","lines":[1,3]}
+{"type":"node","id":"s2-l","kind":"event","name":"Garam’s account","lines":[1,3]}
+{"type":"node","id":"garam","kind":"character","name":"Garam","lines":[5,9]}
+{"type":"node","id":"arlen","kind":"character","name":"Arlene","lines":[5,9],"aliases":["Arlen"]}
+{"type":"node","id":"v","kind":"character","name":"V","lines":[5,9]}
+{"type":"node","id":"enryu","kind":"character","name":"Enryu","lines":[5,9]}
+{"type":"edge","id":"s2-l_summary","subject":"s2-l","predicate":"summary","layer":"canon","lines":[5,5],"extract":true}
+{"type":"edge","id":"s2-l_witness","subject":"s2-l","predicate":"knowledge_boundary","layer":"canon","lines":[9,9],"extract":true}
+{"type":"edge","id":"s2-l_garam","subject":"s2-l","predicate":"mentions","layer":"canon","lines":[5,9],"object":"garam"}
+{"type":"edge","id":"s2-l_arlen","subject":"s2-l","predicate":"mentions","layer":"canon","lines":[5,9],"object":"arlen"}
+{"type":"edge","id":"s2-l_v","subject":"s2-l","predicate":"mentions","layer":"canon","lines":[5,9],"object":"v"}
+{"type":"edge","id":"s2-l_bam","subject":"s2-l","predicate":"mentions","layer":"canon","lines":[5,9],"object":"bam"}
+{"type":"edge","id":"s2-l_enryu","subject":"s2-l","predicate":"mentions","layer":"canon","lines":[5,9],"object":"enryu"}
+{"type":"edge","id":"s2-l_thorn","subject":"s2-l","predicate":"mentions","layer":"canon","lines":[5,9],"object":"thorn"}
+{"type":"edge","id":"s2-l_garam_informed_bam","subject":"garam","predicate":"informed","layer":"canon","lines":[5,9],"object":"bam"}
+{"type":"edge","id":"s2-l_enryu_associated_with_thorn","subject":"enryu","predicate":"associated_with","layer":"canon","lines":[5,9],"object":"thorn"}

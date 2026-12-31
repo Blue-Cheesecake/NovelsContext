@@ -1,0 +1,15 @@
+{"type":"save","v":1,"project":"TowerOfGod","run":"webtoon","save":3,"path":"TowerOfGod/Canon/checkpoints/s1-c.md","lines":[1,3]}
+{"type":"node","id":"s1-c","kind":"event","name":"An unexpected result","lines":[1,3]}
+{"type":"node","id":"khun","kind":"character","name":"Khun Aguero Agnis","lines":[5,9],"aliases":["Khun","A.A.","Koon"]}
+{"type":"node","id":"rak","kind":"character","name":"Rak","lines":[5,9]}
+{"type":"node","id":"lero_ro","kind":"character","name":"Lero Ro","lines":[5,9]}
+{"type":"node","id":"shinsu","kind":"substance","name":"Shinsu","lines":[5,9]}
+{"type":"edge","id":"s1-c_summary","subject":"s1-c","predicate":"summary","layer":"canon","lines":[5,5],"extract":true}
+{"type":"edge","id":"s1-c_witness","subject":"s1-c","predicate":"knowledge_boundary","layer":"canon","lines":[9,9],"extract":true}
+{"type":"edge","id":"s1-c_bam","subject":"s1-c","predicate":"mentions","layer":"canon","lines":[5,9],"object":"bam"}
+{"type":"edge","id":"s1-c_khun","subject":"s1-c","predicate":"mentions","layer":"canon","lines":[5,9],"object":"khun"}
+{"type":"edge","id":"s1-c_rak","subject":"s1-c","predicate":"mentions","layer":"canon","lines":[5,9],"object":"rak"}
+{"type":"edge","id":"s1-c_lero_ro","subject":"s1-c","predicate":"mentions","layer":"canon","lines":[5,9],"object":"lero_ro"}
+{"type":"edge","id":"s1-c_shinsu","subject":"s1-c","predicate":"mentions","layer":"canon","lines":[5,9],"object":"shinsu"}
+{"type":"edge","id":"s1-c_bam_teamed_with_khun","subject":"bam","predicate":"teamed_with","layer":"canon","lines":[5,9],"object":"khun"}
+{"type":"edge","id":"s1-c_bam_teamed_with_rak","subject":"bam","predicate":"teamed_with","layer":"canon","lines":[5,9],"object":"rak"}

@@ -1,0 +1,12 @@
+{"type":"save","v":1,"project":"TowerOfGod","run":"webtoon","save":31,"path":"TowerOfGod/Canon/checkpoints/s3-g.md","lines":[1,3]}
+{"type":"node","id":"s3-g","kind":"event","name":"The proposed competition","lines":[1,3]}
+{"type":"node","id":"lo_po_bia","kind":"organization","name":"Lo Po Bia","lines":[5,9]}
+{"type":"node","id":"lilial","kind":"character","name":"Lilial","lines":[5,9]}
+{"type":"edge","id":"s3-g_summary","subject":"s3-g","predicate":"summary","layer":"canon","lines":[5,5],"extract":true}
+{"type":"edge","id":"s3-g_witness","subject":"s3-g","predicate":"knowledge_boundary","layer":"canon","lines":[9,9],"extract":true}
+{"type":"edge","id":"s3-g_traumerei","subject":"s3-g","predicate":"mentions","layer":"canon","lines":[5,9],"object":"traumerei"}
+{"type":"edge","id":"s3-g_bam","subject":"s3-g","predicate":"mentions","layer":"canon","lines":[5,9],"object":"bam"}
+{"type":"edge","id":"s3-g_lo_po_bia","subject":"s3-g","predicate":"mentions","layer":"canon","lines":[5,9],"object":"lo_po_bia"}
+{"type":"edge","id":"s3-g_lilial","subject":"s3-g","predicate":"mentions","layer":"canon","lines":[5,9],"object":"lilial"}
+{"type":"edge","id":"s3-g_jinsung","subject":"s3-g","predicate":"mentions","layer":"canon","lines":[5,9],"object":"jinsung"}
+{"type":"edge","id":"s3-g_traumerei_proposed_marriage_for_bam","subject":"traumerei","predicate":"proposed_marriage_for","layer":"canon","lines":[5,9],"object":"bam"}
