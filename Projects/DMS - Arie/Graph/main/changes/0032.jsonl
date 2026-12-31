@@ -1,0 +1,253 @@
+{"lines":[2,16],"path":"Projects/DMS - Arie/Saves/dms_arie_save_point_32.md","project":"DMS - Arie","run":"main","save":32,"type":"save","v":1}
+{"aliases":["2.613"],"id":"e613","kind":"event","lines":[21,21],"name":"§2.613","type":"node"}
+{"id":"seq_613","layer":"story","lines":[21,86],"object":"e612","predicate":"follows","subject":"e613","type":"edge"}
+{"id":"title_613","layer":"narrator","lines":[21,21],"predicate":"section_title","subject":"e613","type":"edge","value":"Devil Fruit users aboard Marine warships"}
+{"aliases":["2.614"],"id":"e614","kind":"event","lines":[89,89],"name":"§2.614","type":"node"}
+{"id":"seq_614","layer":"story","lines":[89,134],"object":"e613","predicate":"follows","subject":"e614","type":"edge"}
+{"id":"title_614","layer":"narrator","lines":[89,89],"predicate":"section_title","subject":"e614","type":"edge","value":"Helmeppo returns to the question of primary positions"}
+{"aliases":["2.615"],"id":"e615","kind":"event","lines":[137,137],"name":"§2.615","type":"node"}
+{"id":"seq_615","layer":"story","lines":[137,226],"object":"e614","predicate":"follows","subject":"e615","type":"edge"}
+{"id":"title_615","layer":"narrator","lines":[137,137],"predicate":"section_title","subject":"e615","type":"edge","value":"Helmeppo and Garp plan a hypothetical rescue"}
+{"aliases":["2.616"],"id":"e616","kind":"event","lines":[229,229],"name":"§2.616","type":"node"}
+{"id":"seq_616","layer":"story","lines":[229,335],"object":"e615","predicate":"follows","subject":"e616","type":"edge"}
+{"id":"title_616","layer":"narrator","lines":[229,229],"predicate":"section_title","subject":"e616","type":"edge","value":"Five functions and one rank"}
+{"aliases":["2.617"],"id":"e617","kind":"event","lines":[338,338],"name":"§2.617","type":"node"}
+{"id":"seq_617","layer":"story","lines":[338,450],"object":"e616","predicate":"follows","subject":"e617","type":"edge"}
+{"id":"title_617","layer":"narrator","lines":[338,338],"predicate":"section_title","subject":"e617","type":"edge","value":"Delegation and the move to New Marineford"}
+{"aliases":["2.618"],"id":"e618","kind":"event","lines":[453,453],"name":"§2.618","type":"node"}
+{"id":"seq_618","layer":"story","lines":[453,556],"object":"e617","predicate":"follows","subject":"e618","type":"edge"}
+{"id":"title_618","layer":"narrator","lines":[453,453],"predicate":"section_title","subject":"e618","type":"edge","value":"Justice and Helmeppo’s memory of Shells Town"}
+{"aliases":["2.619"],"id":"e619","kind":"event","lines":[559,559],"name":"§2.619","type":"node"}
+{"id":"seq_619","layer":"story","lines":[559,630],"object":"e618","predicate":"follows","subject":"e619","type":"edge"}
+{"id":"title_619","layer":"narrator","lines":[559,559],"predicate":"section_title","subject":"e619","type":"edge","value":"The duty to challenge a superior"}
+{"aliases":["2.620"],"id":"e620","kind":"event","lines":[633,633],"name":"§2.620","type":"node"}
+{"id":"seq_620","layer":"story","lines":[633,797],"object":"e619","predicate":"follows","subject":"e620","type":"edge"}
+{"id":"title_620","layer":"narrator","lines":[633,633],"predicate":"section_title","subject":"e620","type":"edge","value":"Go, nightly calls and arrival at New Marineford"}
+{"aliases":["2.621"],"id":"e621","kind":"event","lines":[800,800],"name":"§2.621","type":"node"}
+{"id":"seq_621","layer":"story","lines":[800,859],"object":"e620","predicate":"follows","subject":"e621","type":"edge"}
+{"id":"title_621","layer":"narrator","lines":[800,800],"predicate":"section_title","subject":"e621","type":"edge","value":"Arie qualifies his compliment to Garp"}
+{"aliases":["2.622"],"id":"e622","kind":"event","lines":[862,862],"name":"§2.622","type":"node"}
+{"id":"seq_622","layer":"story","lines":[862,1034],"object":"e621","predicate":"follows","subject":"e622","type":"edge"}
+{"id":"title_622","layer":"narrator","lines":[862,862],"predicate":"section_title","subject":"e622","type":"edge","value":"Guest quarters, recognition and a meeting at the door"}
+{"aliases":["2.623"],"id":"e623","kind":"event","lines":[1037,1037],"name":"§2.623","type":"node"}
+{"id":"seq_623","layer":"story","lines":[1037,1106],"object":"e622","predicate":"follows","subject":"e623","type":"edge"}
+{"id":"title_623","layer":"narrator","lines":[1037,1037],"predicate":"section_title","subject":"e623","type":"edge","value":"Word from Egghead and the transfer clause"}
+{"aliases":["2.624"],"id":"e624","kind":"event","lines":[1109,1109],"name":"§2.624","type":"node"}
+{"id":"seq_624","layer":"story","lines":[1109,1164],"object":"e623","predicate":"follows","subject":"e624","type":"edge"}
+{"id":"title_624","layer":"narrator","lines":[1109,1109],"predicate":"section_title","subject":"e624","type":"edge","value":"Arie requests explicit consent"}
+{"aliases":["2.625"],"id":"e625","kind":"event","lines":[1167,1167],"name":"§2.625","type":"node"}
+{"id":"seq_625","layer":"story","lines":[1167,1214],"object":"e624","predicate":"follows","subject":"e625","type":"edge"}
+{"id":"title_625","layer":"narrator","lines":[1167,1167],"predicate":"section_title","subject":"e625","type":"edge","value":"Transfers requested by the individual"}
+{"aliases":["2.626"],"id":"e626","kind":"event","lines":[1217,1217],"name":"§2.626","type":"node"}
+{"id":"seq_626","layer":"story","lines":[1217,1277],"object":"e625","predicate":"follows","subject":"e626","type":"edge"}
+{"id":"title_626","layer":"narrator","lines":[1217,1217],"predicate":"section_title","subject":"e626","type":"edge","value":"An offer made behind a commander’s back"}
+{"aliases":["2.627"],"id":"e627","kind":"event","lines":[1280,1280],"name":"§2.627","type":"node"}
+{"id":"seq_627","layer":"story","lines":[1280,1331],"object":"e626","predicate":"follows","subject":"e627","type":"edge"}
+{"id":"title_627","layer":"narrator","lines":[1280,1280],"predicate":"section_title","subject":"e627","type":"edge","value":"Whose transfers would the clause cover?"}
+{"aliases":["2.628"],"id":"e628","kind":"event","lines":[1334,1334],"name":"§2.628","type":"node"}
+{"id":"seq_628","layer":"story","lines":[1334,1389],"object":"e627","predicate":"follows","subject":"e628","type":"edge"}
+{"id":"title_628","layer":"narrator","lines":[1334,1334],"predicate":"section_title","subject":"e628","type":"edge","value":"The scope of the amendment and Garp’s pupils"}
+{"aliases":["2.629"],"id":"e629","kind":"event","lines":[1392,1392],"name":"§2.629","type":"node"}
+{"id":"seq_629","layer":"story","lines":[1392,1457],"object":"e628","predicate":"follows","subject":"e629","type":"edge"}
+{"id":"title_629","layer":"narrator","lines":[1392,1392],"predicate":"section_title","subject":"e629","type":"edge","value":"Where to look for a diamond"}
+{"id":"formation","kind":"concept","lines":[256,280],"name":"Arie’s five functional positions and command authority","type":"node"}
+{"id":"transfer_amendment","kind":"document","lines":[1346,1356],"name":"Proposed permanent reassignment amendment","type":"node"}
+{"lines":[12,12],"reason":"changed","target":"s31_mode","type":"end"}
+{"lines":[16,16],"reason":"changed","target":"s31_turn","type":"end"}
+{"lines":[12,14],"reason":"changed","target":"s31_setting","type":"end"}
+{"lines":[12,12],"reason":"changed","target":"s31_clock","type":"end"}
+{"lines":[14,14],"reason":"changed","target":"s31_view","type":"end"}
+{"lines":[7,7],"reason":"changed","target":"s31_last","type":"end"}
+{"lines":[26,29],"reason":"resolved","target":"s31_handoff","type":"end"}
+{"lines":[35,43],"reason":"resolved","target":"s31_line","type":"end"}
+{"id":"s32_mode","layer":"narrator","lines":[12,12],"predicate":"mode","subject":"scene","type":"edge","value":"Interactive"}
+{"id":"s32_setting","layer":"narrator","lines":[12,14],"predicate":"setting","subject":"scene","type":"edge","value":"Vice Admiral Tsuru’s office at New Marineford. Two thick files on the table. The window overlooks the training ground."}
+{"id":"s32_clock","layer":"narrator","lines":[12,12],"predicate":"clock","subject":"scene","type":"edge","value":"Several days after leaving Egghead on Day 75. Exact date and hour unspecified."}
+{"id":"s32_view","layer":"narrator","lines":[14,14],"predicate":"viewpoint","subject":"scene","type":"edge","value":"With Arie. He sits opposite Tsuru with his sheathed ōdachi beside him. They are alone."}
+{"id":"s32_last","layer":"narrator","lines":[7,7],"object":"e629","predicate":"last_event","subject":"scene","type":"edge"}
+{"id":"s32_turn","layer":"narrator","lines":[16,16],"object":"arie","predicate":"next_turn","subject":"scene","type":"edge"}
+{"extract":true,"id":"s32_handoff","layer":"narrator","lines":[16,16],"predicate":"handoff","subject":"scene","type":"edge"}
+{"extract":true,"id":"s32_line","layer":"narrator","lines":[1456,1456],"predicate":"pending_reply","subject":"scene","type":"edge"}
+{"lines":[256,260],"reason":"changed","target":"s31_deck_h_post","type":"end"}
+{"id":"s32_deck_pivot","layer":"story","lines":[35,43],"predicate":"crew_question_response","subject":"arie","type":"edge","value":"Arie resumed fishing and smoking and asked about Marine Devil Fruit users without saying how strong he had expected his crew to be."}
+{"basis":"Arie asked and heard Garp’s examples and Helmeppo’s identification of the Wash-Wash Fruit.","holder":"arie","id":"s32_deck_a_users","layer":"pov","lines":[41,75],"predicate":"devil_fruit_report","stance":"knows","subject":"op:garp","type":"edge","value":"Garp said users were more common at Headquarters but rare overall. He cited Smoker, Hina, Tsuru, Sengoku, Borsalino and Sakazuki."}
+{"basis":"Helmeppo mentioned it and Garp affirmed it.","holder":"arie","id":"s32_deck_a_garp","layer":"pov","lines":[77,83],"predicate":"devil_fruit_status","stance":"knows","subject":"op:garp","type":"edge","value":"Garp confirmed he has no Devil Fruit power."}
+{"id":"s32_deck_fit","layer":"story","lines":[101,101],"predicate":"assignment_principle","subject":"arie","type":"edge","value":"Arie would fit posts to individual abilities whether or not the person has a Devil Fruit."}
+{"id":"s32_deck_hostages","layer":"story","lines":[165,183],"predicate":"hypothetical_rescue","subject":"op:helmeppo","type":"edge","value":"Suggested a leader, reconnaissance, fighters, a medic and support for communications, transport and supplies. One person might fill several roles."}
+{"id":"s32_deck_deputy","layer":"story","lines":[193,213],"predicate":"hypothetical_rescue","subject":"op:garp","type":"edge","value":"Added a deputy who could act if the rear were cut off and finish the mission if the leader died."}
+{"id":"s32_deck_model","layer":"story","lines":[256,280],"object":"formation","predicate":"proposed_team_structure","subject":"arie","type":"edge"}
+{"id":"s32_deck_rank","layer":"story","lines":[256,280],"predicate":"authority","subject":"formation","type":"edge","value":"A person can serve in several functions with one rank. Leader and second-in-command are positions of authority."}
+{"id":"s32_deck_fisherman","layer":"story","lines":[262,266],"predicate":"fisherman","subject":"formation","type":"edge","value":"Fishermen draw enemies in and attack the heart of a force, usually with physical strikes."}
+{"id":"s32_deck_spear","layer":"story","lines":[270,270],"predicate":"spear_bearer","subject":"formation","type":"edge","value":"Spear Bearers handle precision attacks at range and can also fight up close."}
+{"id":"s32_deck_scout","layer":"story","lines":[272,272],"predicate":"scout","subject":"formation","type":"edge","value":"Scouts investigate ahead, relay intelligence to Light Bearers and assist Fishermen when needed."}
+{"id":"s32_deck_light","layer":"story","lines":[274,274],"predicate":"light_bearer","subject":"formation","type":"edge","value":"Light Bearers gather, store and share information and guide and coordinate teammates."}
+{"id":"s32_deck_wave","layer":"story","lines":[278,278],"predicate":"wave_controller","subject":"formation","type":"edge","value":"Wave Controllers shape the battle through healing, destruction or subtler shifts in its course."}
+{"basis":"Helmeppo heard the distinction and repeated the five functions.","holder":"op:helmeppo","id":"s32_deck_h_functions","layer":"pov","lines":[256,288],"predicate":"primary_positions","stance":"knows","subject":"arie","type":"edge","value":"Arie separates command rank from Fisherman, Spear Bearer, Scout, Light Bearer and Wave Controller duties."}
+{"basis":"Garp heard the explanation and proposed Kuzan as an example.","holder":"op:garp","id":"s32_deck_g_functions","layer":"pov","lines":[256,298],"predicate":"primary_positions","stance":"knows","subject":"arie","type":"edge","value":"Arie distinguishes rank from five functions that may overlap in a single person."}
+{"id":"s32_deck_examples","layer":"story","lines":[288,302],"predicate":"examples","subject":"formation","type":"edge","value":"Helmeppo suggested Garp as Fisherman and Spear Bearer. Garp suggested Kuzan as a Wave Controller. These were illustrations only."}
+{"basis":"Helmeppo privately considered Koby’s speed and Observation Haki.","holder":"op:helmeppo","id":"s32_deck_h_koby","layer":"pov","lines":[306,306],"predicate":"possible_functions","stance":"thought","subject":"op:koby","type":"edge","value":"Koby could become a Scout and has potential as a Fisherman."}
+{"basis":"He considered his own abilities in silence.","holder":"op:helmeppo","id":"s32_deck_h_self","layer":"pov","lines":[308,312],"predicate":"possible_functions","stance":"thought","subject":"op:helmeppo","type":"edge","value":"He wondered whether he would suit Fisherman or Scout."}
+{"id":"s32_deck_rear","layer":"story","lines":[320,334],"predicate":"delegation_example","subject":"op:garp","type":"edge","value":"Garp imagined Helmeppo as a Light Bearer spotting trouble at the rear before his commander and asked how far he could intervene."}
+{"id":"s32_deck_limits","layer":"story","lines":[356,359],"predicate":"light_bearer_authority","subject":"formation","type":"edge","value":"Arie favored conditional, limited discretion delegated in advance. An unreachable commander alone confers no authority or promotion."}
+{"basis":"Arie answered Garp, who applied the rule to the landing.","holder":"op:garp","id":"s32_deck_g_limits","layer":"pov","lines":[356,365],"predicate":"light_bearer_authority","stance":"knows","subject":"formation","type":"edge","value":"Limits must be agreed before the mission. Unavailability alone gives the Light Bearer no new power."}
+{"basis":"Helmeppo added the consultation point after hearing Arie and Garp.","holder":"op:helmeppo","id":"s32_deck_h_limits","layer":"pov","lines":[356,369],"predicate":"light_bearer_authority","stance":"knows","subject":"formation","type":"edge","value":"Prior delegation sets which decisions the Light Bearer may make and which require consultation."}
+{"id":"s32_deck_g1","layer":"story","lines":[373,375],"object":"op:marineford","predicate":"at","subject":"op:g1","type":"edge"}
+{"basis":"Garp answered Arie’s question about New Marineford.","holder":"arie","id":"s32_deck_a_move","layer":"pov","lines":[373,379],"predicate":"base_report","stance":"knows","subject":"op:g1","type":"edge","value":"Garp confirmed G-1 had exchanged bases with Headquarters and now uses old Marineford."}
+{"id":"s32_deck_move","layer":"story","lines":[375,385],"predicate":"headquarters_assessment","subject":"op:garp","type":"edge","value":"Garp supported the move for the sake of the troubled New World. He expected a cost to those stationed near Sabaody."}
+{"basis":"Garp described the work under Sakazuki to Arie.","holder":"arie","id":"s32_deck_a_pressure","layer":"pov","lines":[389,395],"predicate":"headquarters_workload","stance":"knows","subject":"op:garp","type":"edge","value":"Garp cited the move, two Admiral vacancies, the aftermath of Whitebeard’s death and the manhunt for Impel Down escapees."}
+{"id":"s32_deck_command","layer":"story","lines":[397,413],"predicate":"leadership_assessment","subject":"e617","type":"edge","value":"Helmeppo reported support from officers favoring stronger action against the Emperors. Garp valued Sakazuki’s resolve but wanted more deliberation."}
+{"basis":"He recalled Sakazuki’s response and doubted his own courage by comparison.","holder":"op:helmeppo","id":"s32_deck_h_worry","layer":"pov","lines":[589,603],"predicate":"speaking_up","stance":"believes","subject":"op:koby","type":"edge","value":"He thinks Koby would speak up even knowing the danger."}
+{"basis":"Garp answered Helmeppo directly.","holder":"op:garp","id":"s32_deck_g_worry","layer":"pov","lines":[421,439],"predicate":"speaking_up","stance":"believes","subject":"op:koby","type":"edge","value":"He shares Helmeppo’s worry that Koby would repeat his intervention at Marineford."}
+{"id":"s32_deck_gloss","layer":"narrator","lines":[459,461],"predicate":"justice_gloss","subject":"arie","type":"edge","value":"The player identifies Justice as the abstraction and a compatible order as an implementation. This clarification was private."}
+{"id":"s32_deck_justice","layer":"story","lines":[469,469],"predicate":"justice_principle","subject":"arie","type":"edge","value":"Arie contrasted serving Justice with indulging a person and argued that a principle allows several ways to act."}
+{"basis":"Helmeppo interpreted Arie’s words aloud.","holder":"op:helmeppo","id":"s32_deck_h_justice","layer":"pov","lines":[469,487],"predicate":"justice_principle","stance":"believes","subject":"arie","type":"edge","value":"Civilian protection could involve arrest, evacuation or negotiation while preserving the aim of an order."}
+{"basis":"He expressed approval and explained his concern directly to Arie.","holder":"op:garp","id":"s32_deck_g_justice","layer":"pov","lines":[535,545],"predicate":"justice_principle","stance":"knows","subject":"arie","type":"edge","value":"Garp understood Arie to allow multiple ways to carry out Justice. He warned that rank could silence dissent."}
+{"id":"s32_deck_past","layer":"story","lines":[505,521],"predicate":"shells_town_disclosure","subject":"op:helmeppo","type":"edge","value":"Helmeppo described exploiting his father’s rank before enlisting and having a girl thrown over a wall for bringing a prisoner rice balls."}
+{"basis":"Helmeppo told the story while fishing beside Arie.","holder":"arie","id":"s32_deck_a_past","layer":"pov","lines":[505,521],"predicate":"shells_town_disclosure","stance":"knows","subject":"op:helmeppo","type":"edge","value":"Helmeppo said he exploited his father’s rank and had a girl thrown over a wall."}
+{"basis":"Garp heard him and responded to his self-criticism.","holder":"op:garp","id":"s32_deck_g_past","layer":"pov","lines":[509,529],"predicate":"shells_town_disclosure","stance":"knows","subject":"op:helmeppo","type":"edge","value":"Helmeppo admitted abusing his father’s influence and mistreating a girl who brought a prisoner food."}
+{"id":"s32_deck_duty","layer":"story","lines":[551,573],"predicate":"challenge_duty","subject":"arie","type":"edge","value":"If Helmeppo believed an order violated Justice, Arie said he must challenge him regardless of Arie’s wishes."}
+{"basis":"Helmeppo asked Arie directly and heard the answer.","holder":"op:helmeppo","id":"s32_deck_h_duty","layer":"pov","lines":[551,575],"predicate":"challenge_duty","stance":"knows","subject":"arie","type":"edge","value":"Arie expects Helmeppo to challenge an order he thinks violates Justice even if Arie dislikes it."}
+{"basis":"Garp heard the exchange and responded to Helmeppo’s retort.","holder":"op:garp","id":"s32_deck_g_duty","layer":"pov","lines":[551,585],"predicate":"challenge_duty","stance":"knows","subject":"arie","type":"edge","value":"Arie called challenging him over an unjust order a duty."}
+{"id":"s32_deck_courage","layer":"story","lines":[589,609],"predicate":"courage_disclosure","subject":"op:helmeppo","type":"edge","value":"Helmeppo envied Koby’s courage and doubted his own. Garp reassured him that fear does not preclude doing right."}
+{"id":"s32_deck_transfer","layer":"story","lines":[613,629],"predicate":"transfer_interest","subject":"op:helmeppo","type":"edge","value":"Helmeppo considered asking for a transfer and liked Arie’s answer about dissent. He made no request here."}
+{"basis":"Helmeppo explained to Arie why he was testing a potential commander.","holder":"arie","id":"s32_deck_a_interest","layer":"pov","lines":[613,629],"predicate":"transfer_interest","stance":"knows","subject":"op:helmeppo","type":"edge","value":"Helmeppo might ask for a transfer and was pleased with Arie’s answer."}
+{"basis":"Garp raised an eyebrow when Helmeppo mentioned requesting a transfer.","holder":"op:garp","id":"s32_deck_g_interest","layer":"pov","lines":[615,625],"predicate":"transfer_interest","stance":"knows","subject":"op:helmeppo","type":"edge","value":"Helmeppo was considering asking to serve under Arie."}
+{"lines":[658,664],"reason":"resolved","target":"s31_deck_initial","type":"end"}
+{"lines":[658,664],"reason":"resolved","target":"s31_deck_joint","type":"end"}
+{"lines":[658,664],"reason":"resolved","target":"s31_deck_night","type":"end"}
+{"lines":[658,664],"reason":"resolved","target":"s31_deck_a_match","type":"end"}
+{"lines":[658,664],"reason":"resolved","target":"s31_deck_h_match","type":"end"}
+{"lines":[658,664],"reason":"resolved","target":"s31_deck_k_match","type":"end"}
+{"lines":[1469,1469],"reason":"changed","target":"s31_deck_bet","type":"end"}
+{"lines":[1469,1469],"reason":"changed","target":"s31_deck_cap","type":"end"}
+{"id":"s32_sore","layer":"story","lines":[47,51],"predicate":"rib_pain","subject":"op:garp","type":"edge","value":"Laughing still hurt his right ribs during the fishing conversation."}
+{"basis":"Garp raised the earlier conversation in Helmeppo’s presence.","holder":"op:helmeppo","id":"s32_order","layer":"pov","lines":[441,449],"predicate":"fleet_admiral_order","stance":"knows","subject":"arie","type":"edge","value":"Garp recalled Arie’s willingness to challenge even the Fleet Admiral’s order."}
+{"id":"s32_games","layer":"story","lines":[658,664],"predicate":"status","subject":"go_match","type":"edge","value":"Arie played Koby and Helmeppo after dinner on some nights aboard the warship. The two Marines consulted each other. Arie won every time."}
+{"id":"s32_winner","layer":"story","lines":[660,664],"object":"arie","predicate":"winner","subject":"go_match","type":"edge"}
+{"id":"s32_wager","layer":"story","lines":[1469,1469],"predicate":"wager","subject":"go_match","type":"edge","value":"The amount, payment and any time limit remain unconfirmed."}
+{"basis":"Played in the officers’ mess on the voyage.","holder":"arie","id":"s32_match_arie","layer":"pov","lines":[658,664],"predicate":"result","stance":"knows","subject":"go_match","type":"edge","value":"Arie won all the evening games against Koby and Helmeppo."}
+{"basis":"Played in the officers’ mess on the voyage.","holder":"op:helmeppo","id":"s32_match_helmeppo","layer":"pov","lines":[658,664],"predicate":"result","stance":"knows","subject":"go_match","type":"edge","value":"Arie won all the evening games against Koby and Helmeppo."}
+{"basis":"Played in the officers’ mess on the voyage.","holder":"op:koby","id":"s32_match_koby","layer":"pov","lines":[658,664],"predicate":"result","stance":"knows","subject":"go_match","type":"edge","value":"Arie won all the evening games against Koby and Helmeppo."}
+{"basis":"He asked Koby about their last game before arrival.","holder":"op:helmeppo","id":"s32_forty","layer":"pov","lines":[666,682],"predicate":"last_game","stance":"knows","subject":"op:koby","type":"edge","value":"Koby reckoned they had lost about forty moves earlier."}
+{"lines":[686,690],"reason":"changed","target":"s31_call","type":"end"}
+{"lines":[686,690],"reason":"changed","target":"s31_call_heard","type":"end"}
+{"lines":[686,690],"reason":"changed","target":"s31_early_call","type":"end"}
+{"lines":[686,690],"reason":"changed","target":"s31_crew_notes","type":"end"}
+{"lines":[686,690],"reason":"changed","target":"s31_crew_more_notes","type":"end"}
+{"lines":[1469,1469],"reason":"changed","target":"s31_crew_relay","type":"end"}
+{"id":"s32_relay","layer":"story","lines":[1469,1469],"predicate":"requested_number_relay","subject":"ds:zenitsu","type":"edge","value":"Passing a number to Koby remains unconfirmed, as does discussion of the other items on Muichiro’s list."}
+{"id":"s32_calls","layer":"story","lines":[686,690],"predicate":"nightly_calls","subject":"arie","type":"edge","value":"Called Muichiro each night of the passage by Den Den Mushi to tell him how he was doing."}
+{"id":"s32_spoke","layer":"story","lines":[686,690],"object":"arie","predicate":"nightly_contact","subject":"ds:muichiro","type":"edge"}
+{"basis":"Participant in the calls.","holder":"arie","id":"s32_contact_arie","layer":"pov","lines":[686,690],"predicate":"nightly_calls","stance":"knows","subject":"arie","type":"edge","value":"Arie phoned Muichiro every night on the trip."}
+{"basis":"Participant in the calls.","holder":"ds:muichiro","id":"s32_contact_muichiro","layer":"pov","lines":[686,690],"predicate":"nightly_calls","stance":"knows","subject":"arie","type":"edge","value":"Arie phoned Muichiro every night on the trip."}
+{"lines":[730,740],"reason":"resolved","target":"s31_destination","type":"end"}
+{"lines":[730,778],"reason":"changed","target":"s31_onboard_garp","type":"end"}
+{"lines":[730,778],"reason":"changed","target":"s31_onboard_helmeppo","type":"end"}
+{"lines":[730,778],"reason":"changed","target":"s31_onboard_koby","type":"end"}
+{"lines":[730,778],"reason":"changed","target":"s31_aboard","type":"end"}
+{"lines":[12,14],"reason":"changed","target":"s31_position","type":"end"}
+{"lines":[1049,1049],"reason":"changed","target":"s31_blade","type":"end"}
+{"lines":[1079,1091],"reason":"changed","target":"s31_ga_ar_rank","type":"end"}
+{"aliases":["Gion","Momousagi"],"id":"gion","kind":"character","lines":[967,977],"name":"Vice Admiral Gion","type":"node"}
+{"id":"intake_officer","kind":"character","lines":[905,923],"name":"Lieutenant commander who processed an Arisaka bounty claim","type":"node"}
+{"id":"lieutenant_commander_peer","kind":"character","lines":[905,925],"name":"Second lieutenant commander near the supply building","type":"node"}
+{"id":"rear_admiral_witness","kind":"character","lines":[949,955],"name":"Rear admiral who saw Arie at Marineford","type":"node"}
+{"id":"recruit_instructor","kind":"character","lines":[891,903],"name":"Noncommissioned officer inspecting the recruits","type":"node"}
+{"id":"tsuru_escort","kind":"character","lines":[873,873],"name":"Officer from Tsuru’s unit who escorted Arie","type":"node"}
+{"id":"lodging","kind":"place","lines":[937,943],"name":"Arie’s third-floor guest room at New Marineford","type":"node"}
+{"id":"tsuru_office","kind":"place","lines":[1007,1019],"name":"Tsuru’s office at New Marineford","type":"node"}
+{"id":"s32_hq_dock","layer":"story","lines":[694,736],"object":"op:new_marineford","predicate":"at","subject":"warship","type":"edge"}
+{"id":"s32_hq_build","layer":"story","lines":[700,708],"predicate":"construction","subject":"op:new_marineford","type":"edge","value":"The harbor was operating. Scaffolds and cranes remained over parts of the base."}
+{"basis":"Koby pointed this out as the ship approached the scaffolding.","holder":"arie","id":"s32_hq_build_ar","layer":"pov","lines":[708,714],"predicate":"construction","stance":"knows","subject":"op:new_marineford","type":"edge","value":"Work on the base was still in progress."}
+{"id":"s32_hq_pier","layer":"story","lines":[730,744],"predicate":"disembarkation","subject":"arie","type":"edge","value":"Reached the pier in white Hanfu with his belongings and the ōdachi in its blue-black scabbard."}
+{"id":"s32_hq_glances","layer":"story","lines":[744,754],"predicate":"pier_reception","subject":"arie","type":"edge","value":"Marines wondered who the visitor was and commented on the size of his sword."}
+{"id":"s32_hq_cheek","layer":"story","lines":[762,762],"predicate":"facial_bruise","subject":"op:garp","type":"edge","value":"A faint bruise remained visible on his face at the pier."}
+{"basis":"She noticed it as she approached him.","holder":"op:tsuru","id":"s32_hq_cheek_ts","layer":"pov","lines":[762,766],"predicate":"facial_bruise","stance":"knows","subject":"op:garp","type":"edge","value":"Garp still had a faint facial bruise."}
+{"id":"s32_hq_welcome","layer":"story","lines":[776,782],"predicate":"welcome","subject":"op:tsuru","type":"edge","value":"Welcomed Arie to New Marineford and confirmed she had received Garp’s recommendation. Discussions remained open."}
+{"basis":"She told Arie at the pier.","holder":"arie","id":"s32_hq_receipt_ar","layer":"pov","lines":[778,782],"predicate":"receipt","stance":"knows","subject":"proposal","type":"edge","value":"Tsuru had received Garp’s recommendation. Further discussion was needed."}
+{"id":"s32_hq_qualifier","layer":"story","lines":[796,820],"predicate":"praise_of_garp","subject":"arie","type":"edge","value":"Qualified his praise of Garp’s intelligence with “at least in combat.” Garp said the praise preceded their fight."}
+{"basis":"She asked Arie and heard both men reply.","holder":"op:tsuru","id":"s32_hq_qualifier_ts","layer":"pov","lines":[796,832],"predicate":"praise_of_garp","stance":"knows","subject":"arie","type":"edge","value":"Arie credited Garp with brains at least in combat. Garp said they were arguing before the fight."}
+{"basis":"Garp repeated the qualification in protest.","holder":"op:garp","id":"s32_hq_qualifier_ga","layer":"pov","lines":[812,820],"predicate":"praise_of_garp","stance":"knows","subject":"arie","type":"edge","value":"Arie qualified the compliment to cover at least combat."}
+{"basis":"Koby covered his mouth during the exchange.","holder":"op:koby","id":"s32_hq_qualifier_ko","layer":"pov","lines":[812,836],"predicate":"praise_of_garp","stance":"knows","subject":"arie","type":"edge","value":"Arie qualified his praise of Garp at the pier."}
+{"basis":"Helmeppo turned toward the sea during the exchange.","holder":"op:helmeppo","id":"s32_hq_qualifier_he","layer":"pov","lines":[812,836],"predicate":"praise_of_garp","stance":"knows","subject":"arie","type":"edge","value":"Arie qualified his praise of Garp at the pier."}
+{"id":"s32_hq_tell","layer":"story","lines":[848,850],"predicate":"stated_intention","subject":"op:tsuru","type":"edge","value":"Said she would tell Sengoku the full version of Arie’s praise. Garp protested. No relay was shown."}
+{"id":"s32_hq_room","layer":"story","lines":[937,943],"object":"lodging","predicate":"temporary_quarters","subject":"arie","type":"edge"}
+{"id":"s32_hq_room_at","layer":"story","lines":[1470,1470],"object":"op:new_marineford","predicate":"at","subject":"lodging","type":"edge"}
+{"id":"s32_hq_invitation","layer":"story","lines":[852,858],"predicate":"invitation","subject":"op:tsuru","type":"edge","value":"Invited Arie to her office for tea and offered him time to leave his belongings in his quarters."}
+{"id":"s32_hq_escort","layer":"story","lines":[873,873],"object":"tsuru_escort","predicate":"escorted_by","subject":"arie","type":"edge"}
+{"id":"s32_hq_party","layer":"story","lines":[873,873],"predicate":"parted_from","subject":"arie","type":"edge","value":"Left Garp, Koby and Helmeppo to follow an officer from Tsuru’s unit to the guest building."}
+{"id":"s32_hq_recruits","layer":"story","lines":[875,891],"predicate":"training_ground_reception","subject":"arie","type":"edge","value":"Three recruits mistook Arie for a girl, commenting on his appearance and the size of the sword."}
+{"id":"s32_hq_drill","layer":"story","lines":[891,899],"predicate":"order","subject":"recruit_instructor","type":"edge","value":"Ordered the three recruits to do five hundred push-ups. Completion was not shown."}
+{"basis":"He glanced over after correcting the recruits.","holder":"recruit_instructor","id":"s32_hq_drill_blade","layer":"pov","lines":[901,903],"predicate":"impression","stance":"thought","subject":"odachi","type":"edge","value":"He found the sword impressive."}
+{"id":"s32_hq_bounty","layer":"story","lines":[905,923],"predicate":"recognition","subject":"intake_officer","type":"edge","value":"Identified the White Reaper to a colleague and reported having processed one of Arie’s bounty claims years earlier."}
+{"basis":"He studied Arie’s hair and face and recalled a past bounty claim.","holder":"intake_officer","id":"s32_hq_bounty_id","layer":"pov","lines":[911,923],"predicate":"identity","stance":"knows","subject":"arie","type":"edge","value":"The visitor was Arisaka, the White Reaper."}
+{"basis":"They discussed the identification beside the supply building.","holder":"lieutenant_commander_peer","id":"s32_hq_peer_id","layer":"pov","lines":[905,927],"predicate":"identity_report","stance":"knows","subject":"arie","type":"edge","value":"His colleague identified the visitor as Arisaka and confirmed he had carried a black sword resembling Hawkeye’s."}
+{"basis":"He wondered aloud whom the visitor had brought in.","holder":"lieutenant_commander_peer","id":"s32_hq_peer_guess","layer":"pov","lines":[925,929],"predicate":"bounty_speculation","stance":"suspects","subject":"arie","type":"edge","value":"Arie might be turning in another prisoner."}
+{"basis":"He echoed his colleague’s question after looking at Arie’s luggage and escort.","holder":"intake_officer","id":"s32_hq_first_guess","layer":"pov","lines":[929,933],"predicate":"bounty_speculation","stance":"suspects","subject":"arie","type":"edge","value":"Arie might have brought someone in."}
+{"id":"s32_hq_room_details","layer":"story","lines":[937,941],"predicate":"amenities","subject":"lodging","type":"edge","value":"Private room with a bed, desk, wardrobe, bathroom and harbor view. Meals downstairs, laundry on the ground floor."}
+{"id":"s32_hq_belongings","layer":"story","lines":[937,943],"object":"lodging","predicate":"stored_belongings_at","subject":"arie","type":"edge"}
+{"id":"s32_hq_sword","layer":"story","lines":[943,943],"predicate":"carried_to_office","subject":"arie","type":"edge","value":"Kept the ōdachi in hand on his way from the guest quarters to Tsuru’s office."}
+{"basis":"He saw Arie passing and recalled seeing him at Marineford just after the war.","holder":"rear_admiral_witness","id":"s32_hq_rear_id","layer":"pov","lines":[949,957],"predicate":"recognition","stance":"knows","subject":"arie","type":"edge","value":"Recognized the White Reaper."}
+{"basis":"His subordinate attributed the information to the men at the harbor.","holder":"rear_admiral_witness","id":"s32_hq_rear_report","layer":"pov","lines":[959,963],"predicate":"arrival_report","stance":"knows","subject":"arie","type":"edge","value":"Harbor personnel said Arie came on Garp’s ship."}
+{"id":"s32_hq_gion_rank","layer":"story","lines":[969,977],"object":"op:vice_admiral","predicate":"rank","subject":"gion","type":"edge"}
+{"id":"s32_hq_gion_pass","layer":"story","lines":[967,1003],"predicate":"encounter","subject":"gion","type":"edge","value":"Met Arie at Tsuru’s doorway, looked at his sword and stepped aside before passing him."}
+{"basis":"She studied the hilt, guard and scabbard, then Arie’s wrist and fingers.","holder":"gion","id":"s32_hq_gion_look","layer":"pov","lines":[979,985],"predicate":"grip","stance":"thought","subject":"odachi","type":"edge","value":"The grip seemed unusually long."}
+{"basis":"She identified him aloud after looking him over outside Tsuru’s office.","holder":"gion","id":"s32_hq_gion_guest","layer":"pov","lines":[979,991],"predicate":"guest","stance":"knows","subject":"arie","type":"edge","value":"Recognized the visitor as Garp’s guest."}
+{"basis":"She addressed Gion by name and rank while saluting.","holder":"tsuru_escort","id":"s32_hq_gion_name","layer":"pov","lines":[967,973],"predicate":"identity","stance":"knows","subject":"gion","type":"edge","value":"The woman leaving Tsuru’s office was Vice Admiral Gion."}
+{"id":"s32_hq_office_at","layer":"story","lines":[1470,1470],"object":"op:new_marineford","predicate":"at","subject":"tsuru_office","type":"edge"}
+{"id":"s32_hq_closed","layer":"story","lines":[1011,1017],"predicate":"departure","subject":"tsuru_escort","type":"edge","value":"Left the office on Tsuru’s dismissal and closed the door."}
+{"basis":"Tsuru identified her after the escort left.","holder":"arie","id":"s32_hq_gion_ar","layer":"pov","lines":[1017,1025],"predicate":"identity","stance":"knows","subject":"gion","type":"edge","value":"The swordswoman was Vice Admiral Gion, whom Tsuru described as fond of swords."}
+{"basis":"Tsuru made the prediction to Arie after Gion’s interest in his sword.","holder":"op:tsuru","id":"s32_hq_gion_ts","layer":"pov","lines":[1023,1025],"predicate":"later_contact","stance":"suspects","subject":"gion","type":"edge","value":"Gion may seek another opportunity to speak to Arie."}
+{"id":"s32_seat","layer":"story","lines":[12,14],"object":"tsuru_office","predicate":"at","subject":"arie","type":"edge"}
+{"id":"s32_host","layer":"story","lines":[12,14],"object":"tsuru_office","predicate":"at","subject":"op:tsuru","type":"edge"}
+{"id":"s32_seated","layer":"story","lines":[12,16],"predicate":"activity","subject":"arie","type":"edge","value":"Seated opposite Tsuru for a private discussion of his prospective command."}
+{"id":"s32_blade","layer":"story","lines":[14,14],"predicate":"placement","subject":"odachi","type":"edge","value":"Sheathed beside Arie in Tsuru’s office."}
+{"id":"s32_health","layer":"story","lines":[1049,1055],"predicate":"treatment_report","subject":"arie","type":"edge","value":"Briefed Tsuru on Muichiro and the others. The strain of the marks has eased considerably. Vegapunk found no sign of inevitable death at twenty-five. Follow-up remains necessary."}
+{"basis":"Arie answered her question in private.","holder":"op:tsuru","id":"s32_treatment","layer":"pov","lines":[1033,1055],"predicate":"treatment_report","stance":"knows","subject":"study","type":"edge","value":"Muichiro is well. Treatment substantially eased the strain on the group. There is no indication of inevitable death at twenty-five. Follow-up is still needed."}
+{"id":"s32_sentomaru","layer":"story","lines":[1065,1065],"predicate":"earlier_inquiry","subject":"op:tsuru","type":"edge","value":"Told Arie that she had asked Sentomaru about his brother."}
+{"basis":"She reported her conversation with Sentomaru.","holder":"op:tsuru","id":"s32_run","layer":"pov","lines":[1065,1065],"predicate":"reported_exercise","stance":"knows","subject":"ds:muichiro","type":"edge","value":"Sentomaru said Muichiro had run the length of Vegapunk’s building three times that day."}
+{"basis":"She drew this conclusion from Sentomaru’s account.","holder":"op:tsuru","id":"s32_improved","layer":"pov","lines":[1065,1069],"predicate":"earlier_impression","stance":"believes","subject":"ds:muichiro","type":"edge","value":"He seemed to be feeling considerably better."}
+{"basis":"He heard Tsuru recount the exchange.","holder":"arie","id":"s32_run_arie","layer":"pov","lines":[1065,1065],"predicate":"reported_exercise","stance":"knows","subject":"ds:muichiro","type":"edge","value":"Tsuru relayed Sentomaru’s account of three runs the length of Vegapunk’s building."}
+{"basis":"Her private recollection during the visit.","holder":"op:tsuru","id":"s32_memory","layer":"pov","lines":[1071,1071],"predicate":"marineford_memory","stance":"thought","subject":"ds:muichiro","type":"edge","value":"Recalled the boy’s face when Vegapunk took the call in the temporary office at Marineford."}
+{"lines":[1079,1105],"reason":"resolved","target":"s31_ga_review","type":"end"}
+{"id":"s32_review","layer":"story","lines":[1079,1105],"predicate":"reassignment_review","subject":"op:tsuru","type":"edge","value":"Reviewed the second sheet with Arie. The earlier draft allowed Headquarters to authorize a transfer over his objection."}
+{"basis":"She repeated Garp’s report in private.","holder":"arie","id":"s32_recommendation","layer":"pov","lines":[1091,1091],"predicate":"recommendation","stance":"knows","subject":"proposal","type":"edge","value":"Garp told Tsuru that Arie was satisfied with the proposed rank and command arrangement."}
+{"basis":"Tsuru explained the second sheet.","holder":"arie","id":"s32_old_terms","layer":"pov","lines":[1085,1105],"predicate":"original_terms","stance":"knows","subject":"proposal","type":"edge","value":"The original draft required consultation and left Headquarters free to overrule his objection."}
+{"lines":[1091,1129],"reason":"changed","target":"s31_ga_terms","type":"end"}
+{"id":"s32_terms","layer":"story","lines":[1091,1129],"predicate":"terms","subject":"proposal","type":"edge","value":"Rank and command arrangement accepted in principle. Arie requested explicit consent for permanent reassignments."}
+{"id":"s32_request","layer":"story","lines":[1163,1179],"predicate":"transfer_request","subject":"arie","type":"edge","value":"Asked to retain the authority to refuse even a request from an individual, while saying he would respect their own decision."}
+{"basis":"She asked about this case directly.","holder":"op:tsuru","id":"s32_voluntary","layer":"pov","lines":[1163,1179],"predicate":"individual_requests","stance":"knows","subject":"arie","type":"edge","value":"He wants the right to refuse an individual request as a safeguard and says he would respect the individual’s own decision."}
+{"basis":"He heard her hypothetical example and her decision to include both cases.","holder":"arie","id":"s32_loophole","layer":"pov","lines":[1187,1205],"predicate":"transfer_concern","stance":"knows","subject":"op:tsuru","type":"edge","value":"Tsuru described how a private inducement or coercion could look like a voluntary request."}
+{"id":"s32_safeguard","layer":"story","lines":[1230,1232],"predicate":"reassignment_rationale","subject":"arie","type":"edge","value":"Used the example of a mother concerned about a private deal with another family. He wants to be able to refuse if the receiving commander seems untrustworthy."}
+{"basis":"Arie explained with an analogy about two mothers.","holder":"op:tsuru","id":"s32_motive","layer":"pov","lines":[1230,1238],"predicate":"reassignment_rationale","stance":"knows","subject":"arie","type":"edge","value":"He wants a safeguard against suspicious deals made behind his back."}
+{"basis":"Tsuru clarified the procedure and acknowledged the risk.","holder":"arie","id":"s32_officer_offer","layer":"pov","lines":[1242,1252],"predicate":"authorization","stance":"knows","subject":"proposal","type":"edge","value":"An offer alone cannot authorize a transfer. Headquarters must approve it. Influence there could still be abused."}
+{"id":"s32_justice","layer":"story","lines":[1294,1294],"predicate":"protective_discretion","subject":"arie","type":"edge","value":"Distinguished the authority granted from his discretion in using it. Justice guides his treatment of everyone."}
+{"basis":"She heard him and rephrased her question.","holder":"op:tsuru","id":"s32_discretion","layer":"pov","lines":[1294,1308],"predicate":"protective_discretion","stance":"knows","subject":"arie","type":"edge","value":"Arie distinguished exercising the authority from defining it and invoked Justice for everyone."}
+{"basis":"Her unspoken example as she discussed broader coverage.","holder":"op:tsuru","id":"s32_precedent","layer":"pov","lines":[1314,1324],"predicate":"precedent","stance":"thought","subject":"op:garp","type":"edge","value":"Garp would be delighted by a precedent allowing Vice Admirals to block transfers for all their personnel."}
+{"lines":[1346,1356],"reason":"changed","target":"s24_052","type":"end"}
+{"id":"s32_amendment","layer":"story","lines":[1346,1356],"object":"transfer_amendment","predicate":"proposed_change","subject":"proposal","type":"edge"}
+{"id":"s32_protection","layer":"story","lines":[1346,1356],"predicate":"permanent_transfer","subject":"proposal","type":"edge","value":"Pending amendment limited to companions who voluntarily enlist and are accepted into Arie’s unit. Permanent reassignment would require Arie’s prior explicit consent and Headquarters authorization in either case."}
+{"extract":true,"id":"s32_wording","layer":"story","lines":[1352,1352],"predicate":"wording","subject":"transfer_amendment","type":"edge"}
+{"id":"s32_scope","layer":"story","lines":[1308,1346],"predicate":"scope","subject":"transfer_amendment","type":"edge","value":"Arie kept coverage to his voluntarily enlisted companions accepted into his unit. Koby, Helmeppo and other regular assignees fall outside this scope."}
+{"id":"s32_approval","layer":"story","lines":[1350,1356],"predicate":"status","subject":"transfer_amendment","type":"edge","value":"Tsuru revised the draft and marked it pending approval. She promised to recommend the amendment personally to Sakazuki."}
+{"id":"s32_recommend","layer":"story","lines":[1352,1356],"object":"transfer_amendment","predicate":"will_recommend","subject":"op:tsuru","type":"edge"}
+{"basis":"He limited the clause and heard Tsuru’s undertaking.","holder":"arie","id":"s32_draft_arie","layer":"pov","lines":[1346,1356],"predicate":"status","stance":"knows","subject":"transfer_amendment","type":"edge","value":"Pending. For qualifying companions, Arie’s prior explicit consent and Headquarters approval would be required whether Headquarters or the individual initiates the transfer."}
+{"basis":"She accepted the narrower scope, revised the draft and promised to recommend it.","holder":"op:tsuru","id":"s32_draft_tsuru","layer":"pov","lines":[1346,1356],"predicate":"status","stance":"knows","subject":"transfer_amendment","type":"edge","value":"Pending. For qualifying companions, Arie’s prior explicit consent and Headquarters approval would be required whether Headquarters or the individual initiates the transfer."}
+{"basis":"Tsuru clarified who would be covered.","holder":"arie","id":"s32_excluded","layer":"pov","lines":[1308,1314],"predicate":"exclusions","stance":"knows","subject":"transfer_amendment","type":"edge","value":"Koby and Helmeppo would be ordinary assignees outside the proposed protection."}
+{"basis":"He heard her promise.","holder":"arie","id":"s32_sponsor","layer":"pov","lines":[1356,1356],"predicate":"amendment_promise","stance":"knows","subject":"op:tsuru","type":"edge","value":"Tsuru will personally recommend the amendment to Sakazuki."}
+{"lines":[1360,1388],"reason":"changed","target":"s31_assignment","type":"end"}
+{"id":"s32_files","layer":"story","lines":[1360,1388],"predicate":"personnel_review","subject":"op:tsuru","type":"edge","value":"Showed Arie the records of Master Chief Petty Officer Koby and Chief Petty Officer Helmeppo. She would hear from both before arranging a transfer."}
+{"basis":"Tsuru confirmed this to Arie.","holder":"arie","id":"s32_entrust","layer":"pov","lines":[1270,1270],"predicate":"garp_report","stance":"knows","subject":"op:tsuru","type":"edge","value":"Garp has already told Tsuru that he would entrust Koby and Helmeppo to Arie."}
+{"basis":"He heard this while she showed him their records.","holder":"arie","id":"s32_reply","layer":"pov","lines":[1368,1388],"predicate":"answer_to_sengoku","stance":"knows","subject":"op:garp","type":"edge","value":"Tsuru said Garp answered Sengoku almost immediately despite his usual possessiveness. She would hear from both Marines first."}
+{"id":"s32_preference","layer":"story","lines":[1406,1406],"predicate":"garp_pupils","subject":"arie","type":"edge","value":"Would welcome both Marines but wants them to stay with Garp for now."}
+{"id":"s32_training","layer":"story","lines":[1406,1406],"predicate":"recruitment_interest","subject":"arie","type":"edge","value":"Prefers finding unrecognized talent and might enjoy developing an ordinary recruit from the ground up even more."}
+{"basis":"She asked Arie and heard his answer.","holder":"op:tsuru","id":"s32_choice","layer":"pov","lines":[1388,1406],"predicate":"recruitment_interest","stance":"knows","subject":"arie","type":"edge","value":"Arie would welcome Garp’s pupils but prefers to let them stay with Garp and find or develop talent himself."}
+{"basis":"She showed him the old photograph and described their duties.","holder":"arie","id":"s32_chore","layer":"pov","lines":[1416,1426],"predicate":"early_service","stance":"knows","subject":"op:koby","type":"edge","value":"Tsuru said both Koby and Helmeppo had been chore boys at a small East Blue branch when Garp took them on."}
+{"basis":"Her private thought after mentioning the compliment.","holder":"op:tsuru","id":"s32_double","layer":"pov","lines":[1430,1432],"predicate":"training_speculation","stance":"thought","subject":"op:garp","type":"edge","value":"He would probably double their training the next morning."}
+{"id":"s32_roster","layer":"story","lines":[1476,1476],"predicate":"roster","subject":"proposal","type":"edge","value":"Tsuru agreed that Koby and Helmeppo will remain with Garp for now. No roster was selected."}
+{"id":"s32_remain_koby","layer":"story","lines":[1434,1436],"object":"op:garp","predicate":"remains_with","subject":"op:koby","type":"edge"}
+{"id":"s32_remain_helmeppo","layer":"story","lines":[1434,1436],"object":"op:garp","predicate":"remains_with","subject":"op:helmeppo","type":"edge"}
+{"basis":"Tsuru agreed in the private meeting.","holder":"arie","id":"s32_stay","layer":"pov","lines":[1436,1436],"predicate":"roster","stance":"knows","subject":"proposal","type":"edge","value":"Koby and Helmeppo will stay with Garp for the time being."}
+{"id":"s32_dossiers","layer":"story","lines":[1434,1448],"predicate":"selection_material","subject":"op:tsuru","type":"edge","value":"Closed the pupils’ file and put two thick files on the table. She described new recruits and long-serving Marines who have gone unnoticed."}
+{"id":"s32_offer","layer":"story","lines":[1450,1456],"predicate":"personal_selection","subject":"proposal","type":"edge","value":"If appointed, Arie could select some personnel himself. Experienced personnel would still be needed aboard ship. The hundred Marines are hypothetical."}
+{"basis":"He heard her describe the possible pool and the condition.","holder":"arie","id":"s32_candidates","layer":"pov","lines":[1444,1450],"predicate":"personal_selection","stance":"knows","subject":"proposal","type":"edge","value":"Tsuru could arrange some personal selection after approval. Experienced hands would still be needed."}
