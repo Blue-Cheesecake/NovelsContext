@@ -1,0 +1,16 @@
+{"lines":[42,42],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":58,"type":"save","v":1}
+{"id":"d058","kind":"event","lines":[42,42],"name":"S2 E242–259 · 43F cities and Soul Room","type":"node"}
+{"id":"d058_window","layer":"canon","lines":[42,42],"predicate":"window","subject":"d058","type":"edge","value":"S2 E242–259"}
+{"id":"d058_site","layer":"canon","lines":[42,42],"predicate":"site","subject":"d058","type":"edge","value":"43F cities and Soul Room"}
+{"id":"d058_summary","layer":"canon","lines":[42,42],"predicate":"summary","subject":"d058","type":"edge","value":"Yuri's double ignition led to possession. Garam intervened. Bam helped Urek reach Hell Joe. Gustang confronted White's theft of souls."}
+{"id":"d058_knowledge_boundary","layer":"canon","lines":[42,42],"predicate":"knowledge_boundary","subject":"d058","type":"edge","value":"Each crisis had its own witnesses. Someone who saw Yuri lose control still needs Garam's account to understand the earlier case."}
+{"id":"d058_decision","layer":"narrator","lines":[42,42],"predicate":"decision","subject":"d058","type":"edge","value":"Who can locate the separated survivors and secure treatment for the injured?"}
+{"id":"d058_mentions_bam","layer":"canon","lines":[42,42],"object":"bam","predicate":"mentions","subject":"d058","type":"edge"}
+{"id":"d058_mentions_yuri","layer":"canon","lines":[42,42],"object":"yuri","predicate":"mentions","subject":"d058","type":"edge"}
+{"id":"d058_mentions_white","layer":"canon","lines":[42,42],"object":"white","predicate":"mentions","subject":"d058","type":"edge"}
+{"id":"d058_mentions_garam","layer":"canon","lines":[42,42],"object":"garam","predicate":"mentions","subject":"d058","type":"edge"}
+{"id":"gustang","kind":"name","lines":[42,42],"name":"Gustang","type":"node"}
+{"id":"d058_mentions_gustang","layer":"canon","lines":[42,42],"object":"gustang","predicate":"mentions","subject":"d058","type":"edge"}
+{"id":"d058_mentions_urek","layer":"canon","lines":[42,42],"object":"urek","predicate":"mentions","subject":"d058","type":"edge"}
+{"id":"joe","kind":"name","lines":[42,42],"name":"Joe","type":"node"}
+{"id":"d058_mentions_joe","layer":"canon","lines":[42,42],"object":"joe","predicate":"mentions","subject":"d058","type":"edge"}

@@ -1,5 +1,7 @@
 # Season 1 · From the cave to the Floor of Tests
 
+[Expanded scene sequence](floor_of_tests.md) · [24 decision points](../checkpoints/detail_s1.md)
+
 [Collection](../../INDEX.md) · [Intervals](../history/intervals.md) · [Next season](season_2.md)
 
 **Author reference with full S1 spoilers.** Numbers refer to SIU’s English WEBTOON, [Ep. 0 through Ep. 78](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-78/viewer?episode_no=79&title_no=95). The publisher confirms episode labels. Scene work below is an indirect reconstruction using the linked webtoon reviews, [ToGstuff’s episode notes](https://togstuff.wordpress.com/tower-of-god-timeline-of-events/) and the two-part [Opal Kaharis recap](https://opalkaharis.com/2021/05/26/evankhells-hell-tower-of-god-recap/). Speech is paraphrased. The divisions below are editorial. Stop **inside** an entry when a project’s last action falls there.

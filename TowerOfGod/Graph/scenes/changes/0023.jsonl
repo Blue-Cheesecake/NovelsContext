@@ -1,0 +1,13 @@
+{"lines":[31,31],"path":"TowerOfGod/Canon/checkpoints/detail_s1.md","project":"TowerOfGod","run":"scenes","save":23,"type":"save","v":1}
+{"id":"d023","kind":"event","lines":[31,31],"name":"S1 E75–78 · Survivors on the Floor of Tests","type":"node"}
+{"id":"d023_window","layer":"canon","lines":[31,31],"predicate":"window","subject":"d023","type":"edge","value":"S1 E75–78"}
+{"id":"d023_site","layer":"canon","lines":[31,31],"predicate":"site","subject":"d023","type":"edge","value":"Survivors on the Floor of Tests"}
+{"id":"d023_summary","layer":"canon","lines":[31,31],"predicate":"summary","subject":"d023","type":"edge","value":"The climbers have received a report of Bam’s death. Rachel is with them. Shibisu has the wing-tree badge Yuri intended for Bam."}
+{"id":"d023_knowledge_boundary","layer":"canon","lines":[31,31],"predicate":"knowledge_boundary","subject":"d023","type":"edge","value":"The group has a report and a missing teammate. The reader has seen Rachel’s memories of Headon and the ball test. Her companions have heard no such account."}
+{"id":"d023_decision","layer":"narrator","lines":[31,31],"predicate":"decision","subject":"d023","type":"edge","value":"What commitment can Khun make to help Rachel, and who should keep the undelivered badge?"}
+{"id":"d023_mentions_bam","layer":"canon","lines":[31,31],"object":"bam","predicate":"mentions","subject":"d023","type":"edge"}
+{"id":"d023_mentions_rachel","layer":"canon","lines":[31,31],"object":"rachel","predicate":"mentions","subject":"d023","type":"edge"}
+{"id":"d023_mentions_headon","layer":"canon","lines":[31,31],"object":"headon","predicate":"mentions","subject":"d023","type":"edge"}
+{"id":"d023_mentions_yuri","layer":"canon","lines":[31,31],"object":"yuri","predicate":"mentions","subject":"d023","type":"edge"}
+{"id":"shibisu","kind":"name","lines":[31,31],"name":"Shibisu","type":"node"}
+{"id":"d023_mentions_shibisu","layer":"canon","lines":[31,31],"object":"shibisu","predicate":"mentions","subject":"d023","type":"edge"}

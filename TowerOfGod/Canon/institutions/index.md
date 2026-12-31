@@ -1,5 +1,7 @@
 # Who has authority, who can act, who benefits
 
+[Empire](../politics/empire.md) · [Army](../politics/army.md) · [Families](../families/index.md) · [FUG](../factions/fug.md) · [Other organizations](../factions/index.md)
+
 [Collection](../../INDEX.md) · [World baseline](../01_world_baseline.md) · [Episode finder](../evidence/webtoon.md) · [Glossary](../glossary.md)
 
 **WEBTOON · S1–S3 spoilers.** Read each row at the indicated point. A faction's long-term interest is a poor predictor of what a particular member knows or is willing to do. Community indexes mix periods and may include other releases. The episode numbers and limits below govern use here.

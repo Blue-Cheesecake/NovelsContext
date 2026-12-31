@@ -1,0 +1,13 @@
+{"lines":[31,31],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":47,"type":"save","v":1}
+{"id":"d047","kind":"event","lines":[31,31],"name":"S2 E131–152 · Hell Train platform","type":"node"}
+{"id":"d047_window","layer":"canon","lines":[31,31],"predicate":"window","subject":"d047","type":"edge","value":"S2 E131–152"}
+{"id":"d047_site","layer":"canon","lines":[31,31],"predicate":"site","subject":"d047","type":"edge","value":"Hell Train platform"}
+{"id":"d047_summary","layer":"canon","lines":[31,31],"predicate":"summary","subject":"d047","type":"edge","value":"Rachel pushed Bam away and boarded. Hwaryun is captive. Wangnan and Yihwa made it aboard separately. Bam has repeatedly lost consciousness."}
+{"id":"d047_knowledge_boundary","layer":"canon","lines":[31,31],"predicate":"knowledge_boundary","subject":"d047","type":"edge","value":"A person left on the platform can describe the departure. The captives' present location needs a report from inside."}
+{"id":"d047_decision","layer":"narrator","lines":[31,31],"predicate":"decision","subject":"d047","type":"edge","value":"Can the people left behind travel safely with Bam in this condition?"}
+{"id":"d047_mentions_bam","layer":"canon","lines":[31,31],"object":"bam","predicate":"mentions","subject":"d047","type":"edge"}
+{"id":"d047_mentions_rachel","layer":"canon","lines":[31,31],"object":"rachel","predicate":"mentions","subject":"d047","type":"edge"}
+{"id":"d047_mentions_hwaryun","layer":"canon","lines":[31,31],"object":"hwaryun","predicate":"mentions","subject":"d047","type":"edge"}
+{"id":"d047_mentions_wangnan","layer":"canon","lines":[31,31],"object":"wangnan","predicate":"mentions","subject":"d047","type":"edge"}
+{"id":"d047_mentions_yihwa","layer":"canon","lines":[31,31],"object":"yihwa","predicate":"mentions","subject":"d047","type":"edge"}
+{"id":"d047_push","layer":"canon","lines":[31,31],"object":"bam","predicate":"pushed_at_platform","subject":"rachel","type":"edge"}

@@ -1,0 +1,13 @@
+{"lines":[19,19],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":80,"type":"save","v":1}
+{"id":"d080","kind":"event","lines":[19,19],"name":"S3 E49–52 · Approach to the Nest","type":"node"}
+{"id":"d080_window","layer":"canon","lines":[19,19],"predicate":"window","subject":"d080","type":"edge","value":"S3 E49–52"}
+{"id":"d080_site","layer":"canon","lines":[19,19],"predicate":"site","subject":"d080","type":"edge","value":"Approach to the Nest"}
+{"id":"d080_summary","layer":"canon","lines":[19,19],"predicate":"summary","subject":"d080","type":"edge","value":"Bam has beaten Pan on record and reached the Nest with Hwaryun. Charlie has engaged him."}
+{"id":"d080_knowledge_boundary","layer":"canon","lines":[19,19],"predicate":"knowledge_boundary","subject":"d080","type":"edge","value":"Recruits can verify the public challenge. Only the briefing party has heard Hwaryun’s assessment of this approach."}
+{"id":"d080_decision","layer":"narrator","lines":[19,19],"predicate":"decision","subject":"d080","type":"edge","value":"Which approaching force should Charlie report first?"}
+{"id":"d080_mentions_bam","layer":"canon","lines":[19,19],"object":"bam","predicate":"mentions","subject":"d080","type":"edge"}
+{"id":"d080_mentions_hwaryun","layer":"canon","lines":[19,19],"object":"hwaryun","predicate":"mentions","subject":"d080","type":"edge"}
+{"id":"pan","kind":"name","lines":[19,19],"name":"Pan","type":"node"}
+{"id":"d080_mentions_pan","layer":"canon","lines":[19,19],"object":"pan","predicate":"mentions","subject":"d080","type":"edge"}
+{"id":"charlie","kind":"name","lines":[19,19],"name":"Charlie","type":"node"}
+{"id":"d080_mentions_charlie","layer":"canon","lines":[19,19],"object":"charlie","predicate":"mentions","subject":"d080","type":"edge"}

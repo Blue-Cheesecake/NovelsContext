@@ -1,0 +1,13 @@
+{"lines":[17,17],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":33,"type":"save","v":1}
+{"id":"d033","kind":"event","lines":[17,17],"name":"S2 E42–51 · Hand of Arlen and Khun's base","type":"node"}
+{"id":"d033_window","layer":"canon","lines":[17,17],"predicate":"window","subject":"d033","type":"edge","value":"S2 E42–51"}
+{"id":"d033_site","layer":"canon","lines":[17,17],"predicate":"site","subject":"d033","type":"edge","value":"Hand of Arlen and Khun's base"}
+{"id":"d033_summary","layer":"canon","lines":[17,17],"predicate":"summary","subject":"d033","type":"edge","value":"The search for Cassano has brought Viole and Khun into a trap. The base has suffered a separate betrayal. Rachel attacked Dan's legs."}
+{"id":"d033_knowledge_boundary","layer":"canon","lines":[17,17],"predicate":"knowledge_boundary","subject":"d033","type":"edge","value":"The blast and the assault have different survivors. Someone at the Hand needs a message to know what happened to Dan."}
+{"id":"d033_decision","layer":"narrator","lines":[17,17],"predicate":"decision","subject":"d033","type":"edge","value":"Which witness or injured companion can be reached first?"}
+{"id":"d033_mentions_rachel","layer":"canon","lines":[17,17],"object":"rachel","predicate":"mentions","subject":"d033","type":"edge"}
+{"id":"d033_mentions_khun","layer":"canon","lines":[17,17],"object":"khun","predicate":"mentions","subject":"d033","type":"edge"}
+{"id":"d033_mentions_dan","layer":"canon","lines":[17,17],"object":"dan","predicate":"mentions","subject":"d033","type":"edge"}
+{"id":"cassano","kind":"name","lines":[17,17],"name":"Cassano","type":"node"}
+{"id":"d033_mentions_cassano","layer":"canon","lines":[17,17],"object":"cassano","predicate":"mentions","subject":"d033","type":"edge"}
+{"id":"d033_mentions_viole","layer":"canon","lines":[17,17],"object":"viole","predicate":"mentions","subject":"d033","type":"edge"}

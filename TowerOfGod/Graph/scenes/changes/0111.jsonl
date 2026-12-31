@@ -1,0 +1,14 @@
+{"lines":[50,50],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":111,"type":"save","v":1}
+{"id":"d111","kind":"event","lines":[50,50],"name":"S3 E234–235 · FUG vessel, 52F test and Po Bidau mothership","type":"node"}
+{"id":"d111_window","layer":"canon","lines":[50,50],"predicate":"window","subject":"d111","type":"edge","value":"S3 E234–235"}
+{"id":"d111_site","layer":"canon","lines":[50,50],"predicate":"site","subject":"d111","type":"edge","value":"FUG vessel, 52F test and Po Bidau mothership"}
+{"id":"d111_summary","layer":"canon","lines":[50,50],"predicate":"summary","subject":"d111","type":"edge","value":"Bam has heard another presence. Maria has confronted Anaak’s group. Adori has struck the Po Bidau mothership."}
+{"id":"d111_knowledge_boundary","layer":"canon","lines":[50,50],"predicate":"knowledge_boundary","subject":"d111","type":"edge","value":"These are separate witnesses. Khun has no automatic report from the test. Destruction of a ship cannot confirm every casualty."}
+{"id":"d111_decision","layer":"narrator","lines":[50,50],"predicate":"decision","subject":"d111","type":"edge","value":"Whose location and condition can the selected observer verify first?"}
+{"id":"d111_mentions_bam","layer":"canon","lines":[50,50],"object":"bam","predicate":"mentions","subject":"d111","type":"edge"}
+{"id":"d111_mentions_khun","layer":"canon","lines":[50,50],"object":"khun","predicate":"mentions","subject":"d111","type":"edge"}
+{"id":"d111_mentions_anaak","layer":"canon","lines":[50,50],"object":"anaak","predicate":"mentions","subject":"d111","type":"edge"}
+{"id":"maria","kind":"name","lines":[50,50],"name":"Maria","type":"node"}
+{"id":"d111_mentions_maria","layer":"canon","lines":[50,50],"object":"maria","predicate":"mentions","subject":"d111","type":"edge"}
+{"id":"adori","kind":"name","lines":[50,50],"name":"Adori","type":"node"}
+{"id":"d111_mentions_adori","layer":"canon","lines":[50,50],"object":"adori","predicate":"mentions","subject":"d111","type":"edge"}

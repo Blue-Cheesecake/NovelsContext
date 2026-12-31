@@ -1,0 +1,12 @@
+{"lines":[27,27],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":88,"type":"save","v":1}
+{"id":"d088","kind":"event","lines":[27,27],"name":"S3 E99–107 · Suspendium and arriving fleet","type":"node"}
+{"id":"d088_window","layer":"canon","lines":[27,27],"predicate":"window","subject":"d088","type":"edge","value":"S3 E99–107"}
+{"id":"d088_site","layer":"canon","lines":[27,27],"predicate":"site","subject":"d088","type":"edge","value":"Suspendium and arriving fleet"}
+{"id":"d088_summary","layer":"canon","lines":[27,27],"predicate":"summary","subject":"d088","type":"edge","value":"Maschenny has offered a way to release Jinsung in exchange for an expedition. Traumerei has arrived at the Nest."}
+{"id":"d088_knowledge_boundary","layer":"canon","lines":[27,27],"predicate":"knowledge_boundary","subject":"d088","type":"edge","value":"The expedition heard the exchange. The arriving force has a report about Bam’s location which may already be stale."}
+{"id":"d088_decision","layer":"narrator","lines":[27,27],"predicate":"decision","subject":"d088","type":"edge","value":"Who can check the report without exposing the bargain?"}
+{"id":"d088_mentions_bam","layer":"canon","lines":[27,27],"object":"bam","predicate":"mentions","subject":"d088","type":"edge"}
+{"id":"d088_mentions_jinsung","layer":"canon","lines":[27,27],"object":"jinsung","predicate":"mentions","subject":"d088","type":"edge"}
+{"id":"d088_mentions_maschenny","layer":"canon","lines":[27,27],"object":"maschenny","predicate":"mentions","subject":"d088","type":"edge"}
+{"id":"traumerei","kind":"name","lines":[27,27],"name":"Traumerei","type":"node"}
+{"id":"d088_mentions_traumerei","layer":"canon","lines":[27,27],"object":"traumerei","predicate":"mentions","subject":"d088","type":"edge"}

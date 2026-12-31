@@ -1,0 +1,11 @@
+{"lines":[39,39],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":55,"type":"save","v":1}
+{"id":"d055","kind":"event","lines":[39,39],"name":"S2 E212–225 · Kaiser's station and auction","type":"node"}
+{"id":"d055_window","layer":"canon","lines":[39,39],"predicate":"window","subject":"d055","type":"edge","value":"S2 E212–225"}
+{"id":"d055_site","layer":"canon","lines":[39,39],"predicate":"site","subject":"d055","type":"edge","value":"Kaiser's station and auction"}
+{"id":"d055_summary","layer":"canon","lines":[39,39],"predicate":"summary","subject":"d055","type":"edge","value":"Bam has confronted Elaine's history and defeated her. Help at the auction has given her a way out of the arrangement."}
+{"id":"d055_knowledge_boundary","layer":"canon","lines":[39,39],"predicate":"knowledge_boundary","subject":"d055","type":"edge","value":"A bidder can report a price. Elaine and those she confided in know how she came to owe the family."}
+{"id":"d055_decision","layer":"narrator","lines":[39,39],"predicate":"decision","subject":"d055","type":"edge","value":"Which obligations can be settled now and where can the freed people go?"}
+{"id":"d055_mentions_bam","layer":"canon","lines":[39,39],"object":"bam","predicate":"mentions","subject":"d055","type":"edge"}
+{"id":"d055_mentions_kaiser","layer":"canon","lines":[39,39],"object":"kaiser","predicate":"mentions","subject":"d055","type":"edge"}
+{"id":"elaine","kind":"name","lines":[39,39],"name":"Elaine","type":"node"}
+{"id":"d055_mentions_elaine","layer":"canon","lines":[39,39],"object":"elaine","predicate":"mentions","subject":"d055","type":"edge"}

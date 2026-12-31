@@ -1,5 +1,7 @@
 # Tower of God · 신의 탑
 
+**[Phase 2 research map](Canon/phase_2.md)** · [111 scene cutoffs](Graph/scenes/README.md) · [Subject lookup](Graph/reference/README.md) · [Independent story routes](Canon/play/independent.md)
+
 **Original webtoon by SIU** · English reference · Through Season 3 E235 · Checked 31 December 2026
 
 For a first scene, open [Bam and Headon](Canon/checkpoints/s1-a.md) alone. For a later starting point, choose one of [38 scenes](Canon/checkpoints/index.md) by floor and action. The rest of this collection is for the author and discusses later revelations.

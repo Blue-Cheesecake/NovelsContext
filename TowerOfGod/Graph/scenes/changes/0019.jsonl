@@ -1,0 +1,9 @@
+{"lines":[27,27],"path":"TowerOfGod/Canon/checkpoints/detail_s1.md","project":"TowerOfGod","run":"scenes","save":19,"type":"save","v":1}
+{"id":"d019","kind":"event","lines":[27,27],"name":"S1 E57–74 · Submerged hunt, outer lanes","type":"node"}
+{"id":"d019_window","layer":"canon","lines":[27,27],"predicate":"window","subject":"d019","type":"edge","value":"S1 E57–74"}
+{"id":"d019_site","layer":"canon","lines":[27,27],"predicate":"site","subject":"d019","type":"edge","value":"Submerged hunt, outer lanes"}
+{"id":"d019_summary","layer":"canon","lines":[27,27],"predicate":"summary","subject":"d019","type":"edge","value":"The net dolphins have begun driving the catch with Bam and Rachel inside the bubble. Thieves and predators threaten different parts of the formation."}
+{"id":"d019_knowledge_boundary","layer":"canon","lines":[27,27],"predicate":"knowledge_boundary","subject":"d019","type":"edge","value":"A Scout can see a worm approaching the catch while a distant Spear Bearer sees only the dolphins change course. Neither can hear the pair inside."}
+{"id":"d019_decision","layer":"narrator","lines":[27,27],"predicate":"decision","subject":"d019","type":"edge","value":"Should the Scout mark the worm for a throw or lead the predators toward the thieves?"}
+{"id":"d019_mentions_bam","layer":"canon","lines":[27,27],"object":"bam","predicate":"mentions","subject":"d019","type":"edge"}
+{"id":"d019_mentions_rachel","layer":"canon","lines":[27,27],"object":"rachel","predicate":"mentions","subject":"d019","type":"edge"}

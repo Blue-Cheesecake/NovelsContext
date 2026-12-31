@@ -1,5 +1,7 @@
 # Season 3 · The rescue, the two Families and the Sprout
 
+[Cage through Nest](nest.md) · [Hotel through Sprout and aftermath](sprout.md) · [42 decision points](../checkpoints/detail_s3.md)
+
 [Collection](../../INDEX.md) · [Season 2](season_2.md) · [Intervals](../history/intervals.md)
 
 **Author reference with full S3 spoilers.** English WEBTOON [catalogue](https://www.webtoons.com/en/fantasy/tower-of-god/list?title_no=95) and [Ep. 235 finale](https://m.webtoons.com/en/fantasy/tower-of-god/season-3-ep-235-season-3-finale/viewer?episode_no=653&title_no=95) establish the edition and endpoint. The windows group parallel action by the point where it matters. Use the last observed action to cut a scene. This is an **indirect** reconstruction from linked webtoon reviews, Korean community records of the battles and individual participants, and an [arc index](https://fabledex.com/stories/tower-of-god). Conversations are paraphrased. Treat readings of motives as interpretations. A second account on the same wiki helps locate another viewpoint but shares the same editorial limitations.

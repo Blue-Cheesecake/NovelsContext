@@ -1,0 +1,10 @@
+{"lines":[11,11],"path":"TowerOfGod/Canon/checkpoints/detail_s1.md","project":"TowerOfGod","run":"scenes","save":3,"type":"save","v":1}
+{"id":"d003","kind":"event","lines":[11,11],"name":"S1 E5–6 · 2F, tall grass","type":"node"}
+{"id":"d003_window","layer":"canon","lines":[11,11],"predicate":"window","subject":"d003","type":"edge","value":"S1 E5–6"}
+{"id":"d003_site","layer":"canon","lines":[11,11],"predicate":"site","subject":"d003","type":"edge","value":"2F, tall grass"}
+{"id":"d003_summary","layer":"canon","lines":[11,11],"predicate":"summary","subject":"d003","type":"edge","value":"The field has orders to reduce four hundred participants to two hundred. An archer has struck down the swordsman threatening Bam. Khun has intervened."}
+{"id":"d003_knowledge_boundary","layer":"canon","lines":[11,11],"predicate":"knowledge_boundary","subject":"d003","type":"edge","value":"Bam has seen how quickly an apparent rescuer can become another target. Khun has had a chance to notice what Bam carries. Neither has heard the other’s whole story."}
+{"id":"d003_decision","layer":"narrator","lines":[11,11],"predicate":"decision","subject":"d003","type":"edge","value":"How much should Bam disclose about the needle before agreeing to move with Khun?"}
+{"id":"d003_mentions_bam","layer":"canon","lines":[11,11],"object":"bam","predicate":"mentions","subject":"d003","type":"edge"}
+{"id":"khun","kind":"name","lines":[11,11],"name":"Khun","type":"node"}
+{"id":"d003_mentions_khun","layer":"canon","lines":[11,11],"object":"khun","predicate":"mentions","subject":"d003","type":"edge"}

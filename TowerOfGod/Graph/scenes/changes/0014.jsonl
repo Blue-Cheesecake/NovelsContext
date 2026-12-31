@@ -1,0 +1,9 @@
+{"lines":[22,22],"path":"TowerOfGod/Canon/checkpoints/detail_s1.md","project":"TowerOfGod","run":"scenes","save":14,"type":"save","v":1}
+{"id":"d014","kind":"event","lines":[22,22],"name":"S1 E35–51 · Hide-and-Seek, Team A","type":"node"}
+{"id":"d014_window","layer":"canon","lines":[22,22],"predicate":"window","subject":"d014","type":"edge","value":"S1 E35–51"}
+{"id":"d014_site","layer":"canon","lines":[22,22],"predicate":"site","subject":"d014","type":"edge","value":"Hide-and-Seek, Team A"}
+{"id":"d014_summary","layer":"canon","lines":[22,22],"predicate":"summary","subject":"d014","type":"edge","value":"Quant is hunting the runner. Khun has placed teammates along a route and can direct them by Lighthouse. Passing places still depend on individual position scores."}
+{"id":"d014_knowledge_boundary","layer":"canon","lines":[22,22],"predicate":"knowledge_boundary","subject":"d014","type":"edge","value":"A teammate receiving a location can check it locally. Only Khun knows which friends on the other team he is weighing against the immediate objective."}
+{"id":"d014_decision","layer":"narrator","lines":[22,22],"predicate":"decision","subject":"d014","type":"edge","value":"Does Khun commit the remaining support to the runner or preserve an opening for Quant?"}
+{"id":"d014_mentions_khun","layer":"canon","lines":[22,22],"object":"khun","predicate":"mentions","subject":"d014","type":"edge"}
+{"id":"d014_mentions_quant","layer":"canon","lines":[22,22],"object":"quant","predicate":"mentions","subject":"d014","type":"edge"}

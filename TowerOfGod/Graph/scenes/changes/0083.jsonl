@@ -1,0 +1,13 @@
+{"lines":[22,22],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":83,"type":"save","v":1}
+{"id":"d083","kind":"event","lines":[22,22],"name":"S3 E60–61 · Second barrier approach","type":"node"}
+{"id":"d083_window","layer":"canon","lines":[22,22],"predicate":"window","subject":"d083","type":"edge","value":"S3 E60–61"}
+{"id":"d083_site","layer":"canon","lines":[22,22],"predicate":"site","subject":"d083","type":"edge","value":"Second barrier approach"}
+{"id":"d083_summary","layer":"canon","lines":[22,22],"predicate":"summary","subject":"d083","type":"edge","value":"Bam has wounded Kallavan. Dowon has intervened. Dokoko’s soul has helped White return to the fight."}
+{"id":"d083_knowledge_boundary","layer":"canon","lines":[22,22],"predicate":"knowledge_boundary","subject":"d083","type":"edge","value":"Bam can see White protecting him. Khun and his collaborators know what that help cost."}
+{"id":"d083_decision","layer":"narrator","lines":[22,22],"predicate":"decision","subject":"d083","type":"edge","value":"Who is willing to tell Bam how White recovered?"}
+{"id":"d083_mentions_bam","layer":"canon","lines":[22,22],"object":"bam","predicate":"mentions","subject":"d083","type":"edge"}
+{"id":"d083_mentions_khun","layer":"canon","lines":[22,22],"object":"khun","predicate":"mentions","subject":"d083","type":"edge"}
+{"id":"d083_mentions_white","layer":"canon","lines":[22,22],"object":"white","predicate":"mentions","subject":"d083","type":"edge"}
+{"id":"d083_mentions_kallavan","layer":"canon","lines":[22,22],"object":"kallavan","predicate":"mentions","subject":"d083","type":"edge"}
+{"id":"d083_mentions_dowon","layer":"canon","lines":[22,22],"object":"dowon","predicate":"mentions","subject":"d083","type":"edge"}
+{"id":"d083_mentions_dokoko","layer":"canon","lines":[22,22],"object":"dokoko","predicate":"mentions","subject":"d083","type":"edge"}

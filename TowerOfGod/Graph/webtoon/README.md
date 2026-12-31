@@ -1,5 +1,7 @@
 # Tower of God · webtoon graph
 
+[Finer scene cutoffs](../scenes/README.md) · [Full subject lookup](../reference/README.md)
+
 [Collection](../../INDEX.md) · [All 38 numbered pauses](../../Canon/checkpoints/index.md) · [Graph utility](../../../Utilities/KnowledgeGraph/README.md) · [Compiled graph](graph.jsonl)
 
 Use project `TowerOfGod`, run `webtoon`, layer `canon`. This graph is an author’s index of events. Each number includes the preceding pauses and the named action on its own sheet. A pause can be **inside** its reading range. Select the last pause already reached. Before the first encounter, omit the graph.

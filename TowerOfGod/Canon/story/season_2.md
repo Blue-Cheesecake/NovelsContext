@@ -1,5 +1,7 @@
 # Season 2 · Viole, the Workshop and the Hell Train
 
+[20F to Workshop](workshop.md) · [Hell Train](hell_train.md) · [Mirrors to Last Station](hidden_floor.md) · [45 decision points](../checkpoints/detail_s2.md)
+
 [Collection](../../INDEX.md) · [Season 1](season_1.md) · [Intervals](../history/intervals.md) · [Season 3](season_3.md)
 
 **Author reference with full S2 spoilers.** Use English WEBTOON episode labels, [0](https://m.webtoons.com/en/fantasy/tower-of-god/season-2-ep-0/viewer?episode_no=80&title_no=95) through [337](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-337/viewer?episode_no=418&title_no=95). Those pages establish the endpoints. The scene records combine [Aaron Ngo’s webtoon reviews](https://www.aaronngo.com/tog), linked by passage, with the Korean community accounts of [Bam][B], [Khun][K], [Hoaqin][H] and [Gustang][G]. These are **indirect** readings, grouped for navigation. Accounts of motives are interpretations unless a speaker supplies them. All dialogue meanings are paraphrased.

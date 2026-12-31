@@ -1,5 +1,7 @@
 # Travel, floors and contested spaces
 
+[Floor atlas](../floors/index.md) · [Rail journeys](../floors/rail.md) · [Hidden Floor](../tests/hidden.md)
+
 [Collection](../../INDEX.md) · [World baseline](../01_world_baseline.md) · [Episode finder](../evidence/webtoon.md) · [Glossary](../glossary.md)
 
 **Spoiler scope · main WEBTOON through S3 E235.** This is a route directory. A distant cutaway establishes a place in the world without placing the climbing party there. Numbered sites are cross-referenced to the [Korean floor directory](https://www.namu.moe/w/%EC%8B%A0%EC%9D%98%20%ED%83%91/%EC%B8%B5), a community compilation. Episode links give secondary scene accounts.

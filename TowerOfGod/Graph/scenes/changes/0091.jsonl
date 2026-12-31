@@ -1,0 +1,12 @@
+{"lines":[30,30],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":91,"type":"save","v":1}
+{"id":"d091","kind":"event","lines":[30,30],"name":"S3 E122–128 · Separated warp routes","type":"node"}
+{"id":"d091_window","layer":"canon","lines":[30,30],"predicate":"window","subject":"d091","type":"edge","value":"S3 E122–128"}
+{"id":"d091_site","layer":"canon","lines":[30,30],"predicate":"site","subject":"d091","type":"edge","value":"Separated warp routes"}
+{"id":"d091_summary","layer":"canon","lines":[30,30],"predicate":"summary","subject":"d091","type":"edge","value":"Traumerei has proposed marriage. Jinsung has objected. The escape has separated Bam’s party from Khun and Rak."}
+{"id":"d091_knowledge_boundary","layer":"canon","lines":[30,30],"predicate":"knowledge_boundary","subject":"d091","type":"edge","value":"A traveler on one craft can check its occupants. A broken gate gives no passenger list for the other craft."}
+{"id":"d091_decision","layer":"narrator","lines":[30,30],"predicate":"decision","subject":"d091","type":"edge","value":"How can each group establish who escaped and where to look for the others?"}
+{"id":"d091_mentions_bam","layer":"canon","lines":[30,30],"object":"bam","predicate":"mentions","subject":"d091","type":"edge"}
+{"id":"d091_mentions_khun","layer":"canon","lines":[30,30],"object":"khun","predicate":"mentions","subject":"d091","type":"edge"}
+{"id":"d091_mentions_rak","layer":"canon","lines":[30,30],"object":"rak","predicate":"mentions","subject":"d091","type":"edge"}
+{"id":"d091_mentions_jinsung","layer":"canon","lines":[30,30],"object":"jinsung","predicate":"mentions","subject":"d091","type":"edge"}
+{"id":"d091_mentions_traumerei","layer":"canon","lines":[30,30],"object":"traumerei","predicate":"mentions","subject":"d091","type":"edge"}

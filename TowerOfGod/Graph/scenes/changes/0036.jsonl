@@ -1,0 +1,10 @@
+{"lines":[20,20],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":36,"type":"save","v":1}
+{"id":"d036","kind":"event","lines":[20,20],"name":"S2 E58–65 · 30F admission game","type":"node"}
+{"id":"d036_window","layer":"canon","lines":[20,20],"predicate":"window","subject":"d036","type":"edge","value":"S2 E58–65"}
+{"id":"d036_site","layer":"canon","lines":[20,20],"predicate":"site","subject":"d036","type":"edge","value":"30F admission game"}
+{"id":"d036_summary","layer":"canon","lines":[20,20],"predicate":"summary","subject":"d036","type":"edge","value":"Gunfire has determined access to the ship. Traveler crossed paths with Viole. Verdi took Prince and Miseng."}
+{"id":"d036_knowledge_boundary","layer":"canon","lines":[20,20],"predicate":"knowledge_boundary","subject":"d036","type":"edge","value":"A shot establishes an admission result. Anyone searching for the missing pair still needs a witness to the abduction."}
+{"id":"d036_decision","layer":"narrator","lines":[20,20],"predicate":"decision","subject":"d036","type":"edge","value":"Which admitted competitor can trace the missing pair on the ship?"}
+{"id":"d036_mentions_prince","layer":"canon","lines":[20,20],"object":"prince","predicate":"mentions","subject":"d036","type":"edge"}
+{"id":"d036_mentions_miseng","layer":"canon","lines":[20,20],"object":"miseng","predicate":"mentions","subject":"d036","type":"edge"}
+{"id":"d036_mentions_viole","layer":"canon","lines":[20,20],"object":"viole","predicate":"mentions","subject":"d036","type":"edge"}

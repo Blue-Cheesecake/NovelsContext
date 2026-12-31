@@ -1,0 +1,10 @@
+{"lines":[35,35],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":96,"type":"save","v":1}
+{"id":"d096","kind":"event","lines":[35,35],"name":"S3 E153–156 · Gate and submarine approach","type":"node"}
+{"id":"d096_window","layer":"canon","lines":[35,35],"predicate":"window","subject":"d096","type":"edge","value":"S3 E153–156"}
+{"id":"d096_site","layer":"canon","lines":[35,35],"predicate":"site","subject":"d096","type":"edge","value":"Gate and submarine approach"}
+{"id":"d096_summary","layer":"canon","lines":[35,35],"predicate":"summary","subject":"d096","type":"edge","value":"Khun has lost a chess match while showing a delayed image. Bam’s party has passed the gate and encountered another interception."}
+{"id":"d096_knowledge_boundary","layer":"canon","lines":[35,35],"predicate":"knowledge_boundary","subject":"d096","type":"edge","value":"Traumerei saw an image two minutes behind events. The escorts beyond the gate must assess their present attackers themselves."}
+{"id":"d096_decision","layer":"narrator","lines":[35,35],"predicate":"decision","subject":"d096","type":"edge","value":"How can the separated escorts reach the submarine?"}
+{"id":"d096_mentions_bam","layer":"canon","lines":[35,35],"object":"bam","predicate":"mentions","subject":"d096","type":"edge"}
+{"id":"d096_mentions_khun","layer":"canon","lines":[35,35],"object":"khun","predicate":"mentions","subject":"d096","type":"edge"}
+{"id":"d096_mentions_traumerei","layer":"canon","lines":[35,35],"object":"traumerei","predicate":"mentions","subject":"d096","type":"edge"}

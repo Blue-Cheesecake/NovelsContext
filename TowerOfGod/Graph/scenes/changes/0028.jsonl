@@ -1,0 +1,13 @@
+{"lines":[12,12],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":28,"type":"save","v":1}
+{"id":"d028","kind":"event","lines":[12,12],"name":"S2 E19–22 · 20F result board","type":"node"}
+{"id":"d028_window","layer":"canon","lines":[12,12],"predicate":"window","subject":"d028","type":"edge","value":"S2 E19–22"}
+{"id":"d028_site","layer":"canon","lines":[12,12],"predicate":"site","subject":"d028","type":"edge","value":"20F result board"}
+{"id":"d028_summary","layer":"canon","lines":[12,12],"predicate":"summary","subject":"d028","type":"edge","value":"Nia is dead. Wangnan spared Lurker. The switched controls have put Wangnan and Viole in the same group of eight who passed."}
+{"id":"d028_knowledge_boundary","layer":"canon","lines":[12,12],"predicate":"knowledge_boundary","subject":"d028","type":"edge","value":"The board proves the result. Viole heard Wangnan explain his mercy. The other six need their own account."}
+{"id":"d028_decision","layer":"narrator","lines":[12,12],"predicate":"decision","subject":"d028","type":"edge","value":"What terms will the eight accept for sharing a home and a climb?"}
+{"id":"d028_mentions_wangnan","layer":"canon","lines":[12,12],"object":"wangnan","predicate":"mentions","subject":"d028","type":"edge"}
+{"id":"nia","kind":"name","lines":[12,12],"name":"Nia","type":"node"}
+{"id":"d028_mentions_nia","layer":"canon","lines":[12,12],"object":"nia","predicate":"mentions","subject":"d028","type":"edge"}
+{"id":"lurker","kind":"name","lines":[12,12],"name":"Lurker","type":"node"}
+{"id":"d028_mentions_lurker","layer":"canon","lines":[12,12],"object":"lurker","predicate":"mentions","subject":"d028","type":"edge"}
+{"id":"d028_mentions_viole","layer":"canon","lines":[12,12],"object":"viole","predicate":"mentions","subject":"d028","type":"edge"}

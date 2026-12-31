@@ -1,0 +1,11 @@
+{"lines":[26,26],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":42,"type":"save","v":1}
+{"id":"d042","kind":"event","lines":[26,26],"name":"S2 E91–94 · Summoning point","type":"node"}
+{"id":"d042_window","layer":"canon","lines":[26,26],"predicate":"window","subject":"d042","type":"edge","value":"S2 E91–94"}
+{"id":"d042_site","layer":"canon","lines":[26,26],"predicate":"site","subject":"d042","type":"edge","value":"Summoning point"}
+{"id":"d042_summary","layer":"canon","lines":[26,26],"predicate":"summary","subject":"d042","type":"edge","value":"The teams made contact through the well. Beta struck Wangnan from behind. Rak and the others intervened to keep the summon possible."}
+{"id":"d042_knowledge_boundary","layer":"canon","lines":[26,26],"predicate":"knowledge_boundary","subject":"d042","type":"edge","value":"Bam saw the attack through the link. The extent of Wangnan's injury still needs direct assessment."}
+{"id":"d042_decision","layer":"narrator","lines":[26,26],"predicate":"decision","subject":"d042","type":"edge","value":"Who can protect the point while someone attends to Wangnan?"}
+{"id":"d042_mentions_bam","layer":"canon","lines":[26,26],"object":"bam","predicate":"mentions","subject":"d042","type":"edge"}
+{"id":"d042_mentions_rak","layer":"canon","lines":[26,26],"object":"rak","predicate":"mentions","subject":"d042","type":"edge"}
+{"id":"d042_mentions_wangnan","layer":"canon","lines":[26,26],"object":"wangnan","predicate":"mentions","subject":"d042","type":"edge"}
+{"id":"d042_mentions_beta","layer":"canon","lines":[26,26],"object":"beta","predicate":"mentions","subject":"d042","type":"edge"}

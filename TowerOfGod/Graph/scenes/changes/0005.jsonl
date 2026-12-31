@@ -1,0 +1,8 @@
+{"lines":[13,13],"path":"TowerOfGod/Canon/checkpoints/detail_s1.md","project":"TowerOfGod","run":"scenes","save":5,"type":"save","v":1}
+{"id":"d005","kind":"event","lines":[13,13],"name":"S1 E9–10 · Shinsu barrier","type":"node"}
+{"id":"d005_window","layer":"canon","lines":[13,13],"predicate":"window","subject":"d005","type":"edge","value":"S1 E9–10"}
+{"id":"d005_site","layer":"canon","lines":[13,13],"predicate":"site","subject":"d005","type":"edge","value":"Shinsu barrier"}
+{"id":"d005_summary","layer":"canon","lines":[13,13],"predicate":"summary","subject":"d005","type":"edge","value":"Lero Ro has swept the teams back. Bam is still beside him on the qualifying side while his teammates face the barrier."}
+{"id":"d005_knowledge_boundary","layer":"canon","lines":[13,13],"predicate":"knowledge_boundary","subject":"d005","type":"edge","value":"Lero Ro can see that Bam stayed put. Bam cannot explain how he did it. A teammate across the barrier cannot rely on hearing their private exchange."}
+{"id":"d005_decision","layer":"narrator","lines":[13,13],"predicate":"decision","subject":"d005","type":"edge","value":"Should Bam ask why the wave missed him or use the time to ask how someone enters the Tower?"}
+{"id":"d005_mentions_bam","layer":"canon","lines":[13,13],"object":"bam","predicate":"mentions","subject":"d005","type":"edge"}

@@ -1,10 +1,10 @@
 # Tower of God · 03 · Characters and relationships
 
-[01 World and sources](TOG_01_World_Laws_and_Sources.md) · [02 Story and checkpoints](TOG_02_Timeline_Story_and_Checkpoints.md) · **03 Characters and relationships**
+[01 World and laws](TOG_01_World_Laws_and_Sources.md) · [02 Story and timeline](TOG_02_Timeline_Story_and_Checkpoints.md) · **03 Characters** · [04 Tests and scenes](TOG_04_Tests_and_Interactive_Scenes.md) · [05 Episodes, TV and Urek](TOG_05_Episode_Index_TV_and_Urek_Mazino.md)
 
-**Author notes through Season 3 E235.** Match the [name or alias](#src-characters-roster) to the selected scene. Read the latest applicable profile entry, then check [what reached the speaker](#src-relationships-knowledge) before writing an exchange. The [dialogue examples](#src-dialogue) are original exercises.
+**Author notes through S3 E235.** Match a [name or alias](#src-characters-roster) to the selected scene. Read the latest applicable profile, then check [what reached the speaker](#src-relationships-knowledge) before writing an exchange. The [dialogue examples](#src-dialogue) are original exercises.
 
-Keep the three Markdown volumes together for navigation. This [source snapshot](https://github.com/Blue-Cheesecake/NovelsContext/tree/b96cf414fed3572525046d76996954e9a0d6a766/TowerOfGod) includes all 75 Markdown documents. The graph data and query tools remain in the repository.
+Keep all five Markdown volumes in the same folder for cross-volume links. This volume includes 20 of the 122 documents in the [source snapshot](https://github.com/Blue-Cheesecake/NovelsContext/tree/2e9f5b2a0cae2b4117cd20f5930ae387aa221d67/TowerOfGod). Graph data and query tools remain in the repository.
 
 <a id="volume-contents"></a>
 
@@ -12,55 +12,45 @@ Keep the three Markdown volumes together for navigation. This [source snapshot](
 
 ### Find a topic across volumes
 
-| I need | Go to |
+| I need to | Go to |
 | --- | --- |
-| An encounter | [Where they can go](TOG_01_World_Laws_and_Sources.md#src-locations-index) · [Local test rules](TOG_01_World_Laws_and_Sources.md#src-laws-tests) · [Power limits](TOG_01_World_Laws_and_Sources.md#src-laws-index) |
-| A moment in time | [Story order](TOG_02_Timeline_Story_and_Checkpoints.md#src-03-story-progression) · [38 pauses](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-index) · [Changes after intervention](TOG_02_Timeline_Story_and_Checkpoints.md#src-branch-effects) |
-| A conversation | [Names](#src-characters-roster) · [Obligations](#src-relationships-index) · [Disclosures](#src-relationships-knowledge) |
-| A source check | [S1 E0–78](TOG_01_World_Laws_and_Sources.md#src-evidence-season-1) · [S2 E0–337](TOG_01_World_Laws_and_Sources.md#src-evidence-season-2) · [S3 E1–235](TOG_01_World_Laws_and_Sources.md#src-evidence-season-3) · [Disputed details](TOG_01_World_Laws_and_Sources.md#src-open-questions) |
+| Place a scene | [Atlas](TOG_01_World_Laws_and_Sources.md#src-floors-index) · [Train](TOG_01_World_Laws_and_Sources.md#src-floors-rail) · [Costs and residence](TOG_01_World_Laws_and_Sources.md#src-daily-life-residents) · [Tests](TOG_04_Tests_and_Interactive_Scenes.md#src-tests-index) |
+| Set the time | [Clocks](TOG_02_Timeline_Story_and_Checkpoints.md#src-history-scene-clocks) · [Story progression](TOG_02_Timeline_Story_and_Checkpoints.md#src-03-story-progression) · [38 scene sheets](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-index) · [111 pauses](TOG_04_Tests_and_Interactive_Scenes.md#src-graph-scenes-readme) |
+| Write an exchange | [Roster](#src-characters-roster) · [Knowledge](#src-relationships-knowledge) · [Families](#src-families-index) · [Dialogue](#src-relationships-voices) |
+| Resolve an action | [Contracts](TOG_01_World_Laws_and_Sources.md#src-laws-contracts) · [Techniques](TOG_01_World_Laws_and_Sources.md#src-techniques-index) · [Months](TOG_01_World_Laws_and_Sources.md#src-artifacts-months) · [Changed outcomes](TOG_04_Tests_and_Interactive_Scenes.md#src-play-branches) |
+| Check the evidence | [Sources](TOG_01_World_Laws_and_Sources.md#src-sources) · [Disputed claims](TOG_01_World_Laws_and_Sources.md#src-open-questions) · [Episode finder](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-evidence-webtoon) · [TV](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-screen-continuity) · [Prequel](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-episodes) |
 
-### Names, motives and loyalties
+### Climbers and the people they encounter
 
 - [Cast by name, role and meeting place](#src-characters-roster)
-  - [Name lookup](#name-lookup)
-  - [Who else might enter a scene](#who-else-might-enter-a-scene)
 - [Five climbers across three seasons](#src-characters-dossiers)
-  - [Twenty-Fifth Bam](#twenty-fifth-bam)
-  - [Rachel](#rachel)
-  - [Khun Aguero Agnis](#khun-aguero-agnis)
-  - [Rak Wraithraiser](#rak-wraithraiser)
-  - [Ja Wangnan](#ja-wangnan)
 - [Companions, guides and uneasy allies](#src-characters-allies)
-  - [The two Princesses on the test floor](#the-two-princesses-on-the-test-floor)
-  - [Shibisu’s group and the examiners](#shibisus-group-and-the-examiners)
-  - [Team Sweet and Sour](#team-sweet-and-sour)
-  - [Rankers with their own routes](#rankers-with-their-own-routes)
 - [Outside entrants and their reputations](#src-characters-irregulars)
-  - [What a 2F conversation can establish](#what-a-2f-conversation-can-establish)
-  - [The company before the king](#the-company-before-the-king)
-  - [Bam, Rachel and the question of choice](#bam-rachel-and-the-question-of-choice)
 - [Rivals, patrons and people with competing plans](#src-characters-rivals)
-  - [Selection, experiments and the Train](#selection-experiments-and-the-train)
-  - [White, Hoaqin and the surviving wills](#white-hoaqin-and-the-surviving-wills)
-  - [FUG and the army](#fug-and-the-army)
-  - [Royal power and the Family Heads](#royal-power-and-the-family-heads)
-  - [Inside the families](#inside-the-families)
+- [The climbing teams before and after the Workshop](#src-characters-teams)
+- [The Train's passengers and the people they need](#src-characters-train)
+- [Witnesses and combatants from the Cage to the Sprout](#src-characters-war)
 
-### Relationships, knowledge and dialogue
+### Families and branches
+
+- [Ten Great Families · what a family name can buy](#src-families-index)
+- [Lo Po Bia · branch register and divided commands](#src-families-lo-po-bia)
+- [Po Bidau · who holds the book?](#src-families-po-bidau)
+
+### Government and competing factions
+
+- [The Crown, the administration and the Princesses](#src-politics-empire)
+- [Royal army command from Last Station to the Nest](#src-politics-army)
+- [FUG and the competing uses of a Slayer](#src-factions-fug)
+- [Organizations, clients and overlapping loyalties](#src-factions-index)
+
+### Relationships, knowledge and speech
 
 - [Relationships under pressure](#src-relationships-index)
-  - [What each side can ask of the other](#what-each-side-can-ask-of-the-other)
-  - [Three ways to stage a new encounter](#three-ways-to-stage-a-new-encounter)
 - [Who knows what, and how](#src-relationships-knowledge)
-  - [Floor 2](#floor-2)
-  - [Finding Viole](#finding-viole)
-  - [The Train and its aftermath](#the-train-and-its-aftermath)
-  - [Families, memories and borrowed bodies](#families-memories-and-borrowed-bodies)
-  - [When a user character changes the flow of information](#when-a-user-character-changes-the-flow-of-information)
+- [When a favor changes a relationship](#src-relationships-turning-points)
 - [Dialogue under pressure](#src-dialogue)
-  - [The same question on different floors](#the-same-question-on-different-floors)
-  - [Write a conversation that leaves someone wrong](#write-a-conversation-that-leaves-someone-wrong)
-  - [Keep the person specific](#keep-the-person-specific)
+- [Dialogue when two people know different things](#src-relationships-voices)
 
 ---
 
@@ -70,6 +60,8 @@ Keep the three Markdown volumes together for navigation. This [source snapshot](
 
 <!-- BEGIN TowerOfGod/Canon/characters/roster.md -->
 # Cast by name, role and meeting place
+
+[Teams](#src-characters-teams) · [Train and Hockney](#src-characters-train) · [War](#src-characters-war) · [Ten Families](#src-families-index) · [Lo Po Bia](#src-families-lo-po-bia) · [Po Bidau](#src-families-po-bidau)
 
 **Main WEBTOON through S3 E235. Spoilers throughout.** Select a season and a location first. This is an author’s index of consequential people, including some who appear only in memories. A row does not establish that everyone in it knows each other.
 
@@ -301,7 +293,7 @@ Garam’s seclusion on 43F limits who can approach her. She has reason to test B
 | --- | --- | --- |
 | Phantaminum · 펜타미넘 | The [palace account](https://namu.moe/w/펜타미넘) describes an intruder who killed royal Rankers, reached the king and disappeared. Yuri is linked to the encounter. | The reason for leaving, the details of any private exchange and a complete account of the attack. The silhouette in the early serial supplies little basis for a physical description. |
 | Enryu · 엔류 | The [43F account](https://namu.moe/w/엔류) associates red Shinsu and the death of an Administrator with Enryu. [S2 E240–241](TOG_02_Timeline_Story_and_Checkpoints.md#s2-l) places the incident in a larger account involving Arlen and the Thorn. | Seeing the remains, hearing a prophecy and personally witnessing the battle provide very different grounds for a statement. Enryu's feat alone cannot tell someone how another outsider would fare. |
-| Urek Mazino · 우렉 마지노 | A celebrity with exceptional force, personal attachments and a goal beyond the Tower. [Zygaena](TOG_02_Timeline_Story_and_Checkpoints.md#s2-c) puts an interested outsider in a local test. [43F](TOG_02_Timeline_Story_and_Checkpoints.md#s2-l) shows him trying to reach Hell Joe under unusual environmental constraints. | People who know the legend may initially fail to identify him. His interest in getting outside does not make him a ready recruit for a war against the king. See [his profile](#src-characters-allies) and the [separate prequel](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-urek-mazino). |
+| Urek Mazino · 우렉 마지노 | A celebrity with exceptional force, personal attachments and a goal beyond the Tower. [Zygaena](TOG_02_Timeline_Story_and_Checkpoints.md#s2-c) puts an interested outsider in a local test. [43F](TOG_02_Timeline_Story_and_Checkpoints.md#s2-l) shows him trying to reach Hell Joe under unusual environmental constraints. | People who know the legend may initially fail to identify him. His interest in getting outside does not make him a ready recruit for a war against the king. See [his profile](#src-characters-allies) and the [separate prequel](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-urek-mazino). |
 
 **Ranking background.** The [Korean Irregular directory](https://www.namu.moe/w/비선별인원) gives the familiar order of Phantaminum, Enryu, Jahad and Urek in positions one through four. Treat the list as supplementary context. It records institutional standing, leaves unobserved matchups unresolved and does not determine a fight's objective. Claims about a wider cosmology need independent support in the selected continuity.
 
@@ -412,12 +404,677 @@ A masked Slayer who prefers layered defenses and intermediaries. A faction pursu
 
 ---
 
+[Contents](#volume-contents) · `TowerOfGod/Canon/characters/teams.md`
+
+<a id="src-characters-teams"></a>
+
+<!-- BEGIN TowerOfGod/Canon/characters/teams.md -->
+# The climbing teams before and after the Workshop
+
+[Character directory](#src-characters-roster) · [Main cast](#src-characters-dossiers) · [Train parties](#src-characters-train) · [Relationships](#src-relationships-turning-points)
+
+The three lists below are snapshots of **different parties in the same period**. [Korean cast register, §§4.2.1–5](https://www.namu.moe/w/신의%20탑/등장인물) separates the eight-person groups and their later recombination. Episode links locate the action in the main serial. Prompts about conduct and decisions extrapolate from that action. Preserve which room, test or ship a character actually occupied.
+
+## Sweet and Sour
+
+[20F entry and the room game, S2 E0–22](TOG_02_Timeline_Story_and_Checkpoints.md#s2-a) · [21F, E23–37](TOG_02_Timeline_Story_and_Checkpoints.md#s2-c) · [Hand of Arlen, E38–55](TOG_02_Timeline_Story_and_Checkpoints.md#s2-d)
+
+**Ja Wangnan.** A failing repeat candidate has particular expertise in where a new attempt costs money. Give him an embarrassing, concrete problem before his expansive promise to become king. Nia's kindness, Lurker's extortion and the death Wangnan cannot undo make a second chance a morally expensive thing for him to offer. An argument about forgiving a debtor can become personal long before anyone recognizes his ring. [Wangnan](https://namu.moe/w/자왕난)
+
+**Jue Viole Grace.** A powerful stranger initially stands to gain from clearing alone. Test the difference between being able to win a duel and being able to prevent others becoming targets. A meal, shared lodging and concern for Horyang gradually give these people claims on him of their own. Before the Workshop, recognizing the candidate's name and recognizing Bam are separate achievements. [Identity windows](#src-relationships-knowledge)
+
+**Yeon Yihwa / Ehwa.** Pride in a prestigious name clashes with the visible consequences of missing her target. Her suspicion of a FUG candidate has social and personal stakes. After the Zygaena, a story about family prosperity can prompt questions about who loses the harvest. A stranger offering fire training has to demonstrate that the people standing nearby are safe. [Yeon](#src-families-index)
+
+**Kang Horyang / Ilmar.** His large frame and the manifestation by his arm make a threat easy to misread. He notices another living weapon and follows a lead about Cassano even when he must leave safety to do it. Let him avoid discussing his body in public. His identification with another survivor can outweigh the group's very good reasons to avoid a rendezvous. [Workshop](#src-factions-index)
+
+**Yeo Goseng.** The older woman comes to the test ready to put the climb behind her. She defends Miseng against Wangnan, operates a Lighthouse and grows close to Horyang. Her decision to remain with the incapacitated Horyang makes the search party possible. In a sickroom she can ask for the name of a visitor, the treatment proposed and who will stay while everyone else travels. [Goseng](https://namu.moe/w/여%20고생)
+
+**Yeo Miseng.** Looking for her parents gives this younger climber a reason to persist independently of Goseng. At the Workshop, separate the violence under the influence of the Plug from her ordinary choices. In S2 E141 her Observer analysis helps the party advance. Later she joins a risky deception with Prince. Give her a chance to report what she saw even when others volunteer to protect her. [Miseng](https://namu.moe/w/여%20미생)
+
+**Hon Arkraptor.** A separated father recognizes the risk facing the child in front of him. Practical help, blunt corrections and taking a difficult watch are credible approaches to a stranger. His search for his daughter is intimate. An earring or resemblance can justify following a lead, with recognition requiring corroboration. His decision on the Train leaves other people to tell the story.
+
+**Prince.** His father's money and hired muscle buy confidence on 20F. Robdevil's betrayal tests that confidence. During the Workshop abduction he has to deal with Verdi and then the effects of the weapon on Miseng. A boast that once demanded the best room can become a way of volunteering to stand in danger first. Resolve his confrontation with Hoaqin separately from Arkraptor's encounter with Rachel. [S2 E57–78](TOG_02_Timeline_Story_and_Checkpoints.md#s2-e) · [E226–231](TOG_02_Timeline_Story_and_Checkpoints.md#s2-k)
+
+### People who can alter a 20F result
+
+| Person | Pressure and reach |
+|---|---|
+| Nia / Nya Nia and Kim Lurker | A service worker's access to a room and a collector's hold over a debtor make information dangerous. An earlier warning could change access to the room. It cannot cancel every other debt on the floor. |
+| Mule Love and Augusgus | Love makes the candidate's past a personal issue and stakes a result on a contest. The test director can enforce the outcome and has private interests. A successful appeal to one can leave a debt to the other. |
+| Rapdevil / Robdevil | Hiring muscle creates an opportunity to switch employers. Ask who still benefits when the client loses control of a room. |
+
+[20F supporting cast](https://www.namu.moe/w/신의%20탑/등장인물) · [Room game](TOG_02_Timeline_Story_and_Checkpoints.md#s2-b)
+
+## Khun's household and field party
+
+[Dan's recruitment](TOG_02_Timeline_Story_and_Checkpoints.md#s2-c) · [Ambush and betrayal](TOG_02_Timeline_Story_and_Checkpoints.md#s2-d)
+
+| Member | What they bring into the scene | Information limit |
+|---|---|---|
+| Khun Aguero Agnis | Organizes a comfortable public arrangement for Rachel and privately recruits allies against her. He can test loyalty by making a small detail expensive to lie about. | Knowing her earlier betrayal leaves him vulnerable to a second network. |
+| Rachel | Receives care, observes schedules and pursues a route away. An offer to push her chair gives someone access to her room. | That helper needs evidence to challenge the public account of her legs. |
+| Khun Ran | Impatient with distractions, drawn to a difficult match. His lightning pill changes the time available to end a fight. | The cost of recovery matters when a second opponent is waiting. Maschenny's practice lessons give him technique, with no privileged access to her court strategy. [Ran](https://namu.moe/w/쿤%20란) |
+| Novick | A close-range fighter able to make plans with Ran, argue about risk and negotiate with people the others still consider hostile. | Once the trap separates the group he has to bargain with the people actually present. |
+| Edin Dan | The runner has found a viable life on 20F. Khun maneuvers him into joining. Trust in Emile during a test illustrates how a fast scout can carry bad information faster. | He refuses Rachel's offer and survives severe injury to his legs. Ask what speed he can sustain now and what risk he chooses to take. [Dan](https://namu.moe/w/에딘%20단) |
+| Gyetang / Gye Tang | A recognizable avian teammate whose death during the betrayal removes a potential witness. | Later parties can reconstruct events through survivors and evidence. |
+| Apple and Michael | Insiders with trusted access. Their role in the collapse turns everyday knowledge of the base into a weapon. | A dropped message can expose one person's movements without proving who coordinated the whole operation. |
+
+After the Workshop, **Team Ran / the spare team** links Ran, Novick, Dan, Xia Xia and Beta in pursuit of Rachel and Cassano. The financier and transporter has her own terms. Beta has a personal stake in the experimenters' victims. Check the actual boarding list before bringing everyone aboard the Train. [Subsequent party register](https://www.namu.moe/w/신의%20탑/등장인물)
+
+## Shibisu's eight
+
+[First tests](TOG_02_Timeline_Story_and_Checkpoints.md#s1-e) · [Workshop](TOG_02_Timeline_Story_and_Checkpoints.md#s2-e) · [Name Hunt](TOG_02_Timeline_Story_and_Checkpoints.md#s2-j)
+
+- **Shibisu / Ship Leesoo** can turn a joke about his fighting ability into an opening to ask for information. He coordinates specialists, reads opponents and treats recovering a friend's name as a real obligation. At the Nest the ability to locate a sniper is more useful than trying to overpower her. [Shibisu](https://namu.moe/w/십이수)
+- **Hatz / Hatsu** treats a test of swordsmanship seriously and can challenge a friend's calculation directly. Track who must stand near Donghae when he risks ignition. The sword's later use at the Nest belongs to an older, more practiced Hatz. [Hatz](https://namu.moe/w/하츠%28신의%20탑%29)
+- **Anaak** carries both a grievance and an inherited name. Green April, her legal danger and who learns the truth about her mother need separate entries. She may pursue a duel with Ran when an ally would prefer a quiet qualification.
+- **Endorsi / Androssi** can use celebrity, physical force and, once acquired, Bong Bong to set terms. Losing her name changes who can compel her. She has reasons to press Bam for immediate help even when his party has a competing deadline.
+- **Phonsekal Laure / Lauroe** sleeps through business other people consider urgent. A reason to wake him changes the party's available Wave Control. His visible habits are a poor measure of what he can do once engaged.
+- **Vespa** supplies a small airborne threat. His stings make a crowded route dangerous to opponents and give the party a way to interrupt pursuit.
+- **Verdi** treats other people as objects for her collection. Her capture of Prince and Miseng creates a grievance that survives the teams' subsequent cooperation.
+- **Aleksai Amigochaz / Amigo** adds physical reach and flight. Use him to test who can follow a route, who has to stay behind and whether an aerial approach is visible. Private family history is thin.
+
+The team roster supports shared history. Ask which members attended the meeting before giving any of them the location of a hiding place. A UCC who frees the children early can change a Workshop match and the friends available to help. The experiment on Viole still has sponsors and facilities elsewhere.
+<!-- END TowerOfGod/Canon/characters/teams.md -->
+
+---
+
+[Contents](#volume-contents) · `TowerOfGod/Canon/characters/train.md`
+
+<a id="src-characters-train"></a>
+
+<!-- BEGIN TowerOfGod/Canon/characters/train.md -->
+# The Train's passengers and the people they need
+
+[Climbing teams](#src-characters-teams) · [White and FUG](#src-factions-fug) · [Last Station deployment](#src-politics-army) · [Who knows what](#src-relationships-knowledge)
+
+Use the group at the current stop. The ticket hunt, a shared compartment, a side in a game and a route off the Train can each produce a different party. These scene notes use the [passenger directory](https://www.namu.moe/w/신의%20탑/등장인물) and individual community biographies to locate events in the [serial sequence](TOG_02_Timeline_Story_and_Checkpoints.md#s2-g). Character responses below are writing guidance.
+
+## The previous expedition
+
+[Train City, S2 E111–152](TOG_02_Timeline_Story_and_Checkpoints.md#s2-g) · [Pursuit, E153–171](TOG_02_Timeline_Story_and_Checkpoints.md#s2-h) · [Dallar Show, E172–197](TOG_02_Timeline_Story_and_Checkpoints.md#s2-i)
+
+**Boro.** A veteran ticket hunter with a scar and a practiced eye for weapons. Start with how the opponent holds the weapon, what it can reach and where an ordinary counter should work. Hoaqin's sword is a frightening exception. A newcomer can earn Boro's attention by accurately describing a cut. It takes more to earn the story of the first expedition. Sachi and Boro have visited the Hidden Floor before. Prior entry alone does little to solve a puzzle when the memory of the place has gone. [Boro](https://namu.moe/w/보로%28신의%20탑%29)
+
+**Aka Williams.** Physically imposing, prepared to take the front and emotionally exposed by an old teammate's return. A demand for a straight answer from Daniel is personal. His party with Muntari and Boro's acquaintances Kang Hanul and Felix establish other people who can pay for a veteran's decision to pursue an old enemy. Keep the injured and the people who stay behind separate from the successful boarders.
+
+**Sachi Faker.** The thorn user's ability to constrain space makes him a useful partner in the narrow cars. He knows what Roen did and has contacts among the less aggressive passengers. He can bring up the consequences of undoing a seal while someone else argues over the strength of the sealed opponent. Later he can tell Boro where to find a Scout. These are different kinds of expertise. [Boro's party and Roen](https://namu.moe/w/보로%28신의%20탑%29) · [40F encounter](https://namu.moe/w/데이비드%20호크니%28신의%20탑%29)
+
+**Roen / Roen Yuia.** A remembered member of the expedition whose choice of a spell at the cost of her soul defeated Hoaqin's plan. She remains central to arguments between survivors even in her absence. A memorial scene can turn on whether the survivors credit her with a choice or speak only of what they lost.
+
+**Daniel Hatchid / Hatchid Daniel.** Grief makes the possibility of recovering Roen worth betraying old companions. His access to stolen power and his willingness to work with Hoaqin make him dangerous even when his account of the loss is sincere. Ask who has demonstrated that the promised person could return as herself. Boro and Aka cannot supply a complete explanation for Daniel's changed abilities at first contact. [Daniel](https://namu.moe/w/다니엘%20헤치드) · [Sachi](https://namu.moe/w/사치%20페이커) · [Veterans' history](https://namu.moe/w/보로%28신의%20탑%29)
+
+## A coalition on Rachel's side
+
+| Person | Bargain and visible behavior | What another passenger can establish |
+|---|---|---|
+| Ha Yura | Celebrity access, an audience and a Lighthouse in the form of luggage let her control both attention and transport. She has family business on the Hidden Floor. | Fans know the performer. A fellow traveler may see the contents of her case. Witnessing her family history takes a separate encounter. |
+| Traveler | Has an emotional commitment to Emile that survives learning how others use the service. | A message is evidence that a response circulated. Ask who supplied the input, selected the recipient and could have profited from it. |
+| Cassano / Beniamino Cassano | The former test subject seeks a way to change the world that produced him. His connection to Horyang gives him leverage over people otherwise hostile to his companions. | Wangnan needs a route to restore his friend. Cooperation on that issue can coexist with pursuit over everything else. |
+| Angel and Buelsar Elliot | Combatants who can exploit pursuit and isolation. Angel's grievance against privileged families comes into sharp focus against Yihwa. | A witness to that clash can report what was said and done. The witness still needs evidence before assigning the same grievance to the whole party. |
+| Apple and Michael | Surviving inside another team once made them valuable. | Someone who knew Gyetang or Dan has a very different reason to recognize them from a stranger responding to Emile. |
+| Wangnan | By S2 E229 the survivors' options are narrowing and Rachel offers terms. | Accepting terms under pressure changes immediate movement. It leaves earlier losses and the ring unresolved. |
+
+[Yura](https://namu.moe/w/하%20유라) · [Changing coalition](https://www.namu.moe/w/신의%20탑/등장인물) · [Rachel](https://namu.moe/w/라헬%28신의%20탑%29) · [After Name Hunt](TOG_02_Timeline_Story_and_Checkpoints.md#s2-k) · [Hidden Floor](TOG_02_Timeline_Story_and_Checkpoints.md#s2-m)
+
+**Other boarding parties.** Bero Bero and the companions grouped with her, including the winged Hongjo, make the journey larger than two rival camps. Track who helped with a ticket, who participated in a particular game and who survived it. A lost teammate can be a reason to sit out a negotiation even when both title parties call it a truce. [Boarding groups](https://www.namu.moe/w/신의%20탑/등장인물)
+
+## David Hockney and the chain of custody
+
+[Hockney biography, abilities and chronology](https://namu.moe/w/데이비드%20호크니%28신의%20탑%29) · [43F, S2 E232–263](TOG_02_Timeline_Story_and_Checkpoints.md#s2-l) · [Lefav](https://www.namu.moe/w/로%20포%20비아%20레파브브)
+
+| Window | What changes | Cost or remaining question |
+|---|---|---|
+| 40F and the Train | A settlement has depended on Hockney's eyes to anticipate intruders. He leaves to look for the last piece of his stolen painting, Red Light. Emile supplied a lead. | Departure costs the residents warning time. Hockney can show a picture and ask about a fragment without knowing who holds it. Yura has leverage through her luggage. |
+| S2 E239–243 | The connection to finding a Thorn fragment and the gap in his memory emerge. Mata has a history with him that he cannot simply narrate. | Even a truthful observer may know more about his past than he does. |
+| E244–246 and the ensuing confrontation | Grand De Jah recognizes him. The history with Hell Joe, the removal of Hockney's original eyes and the bargain to bring the Thorn's owner to the Soul Room explain the transplanted eyes. | Identify the speaker for each recollection. A rescued possession, restored vision and a restored memory are three different outcomes. |
+| After Hell Joe | He recovers his own eyes as objects. Replacing the gifted eyes remains a separate problem. | Preserve who carries the eyes and who has the painting fragment. Do not resolve one by returning the other. |
+| E315 through the end of the Train | Boro asks about the future. Hockney still has a reason to travel with Bam. Boro and Sachi depart after rescue. | The people who know this plan may have no way to contact one another later. |
+| S3 E1–9 and E49–66 | Hockney and Elaine assist Bam. In the Nest battle an early warning about Lefav's shot helps Evankhell survive. | Seeing a near future still requires a channel to the target and time for that target to react. Locating the sniper takes additional work. |
+
+**How to write the eyes.** Present and imminent images can overlap by seconds, sometimes despite Hockney trying to suppress the effect. He can issue a direction before he has an explanation. A shot about to cross his field of vision gives him very different evidence from the sniper's motive, the terms of her contract or tomorrow's route. Give a UCC offering help one concrete task, such as relaying a warning across a jammed channel or identifying the ownership mark on a fragment. Then update only the knowledge that task could change.
+<!-- END TowerOfGod/Canon/characters/train.md -->
+
+---
+
+[Contents](#volume-contents) · `TowerOfGod/Canon/characters/war.md`
+
+<a id="src-characters-war"></a>
+
+<!-- BEGIN TowerOfGod/Canon/characters/war.md -->
+# Witnesses and combatants from the Cage to the Sprout
+
+[Army](#src-politics-army) · [FUG](#src-factions-fug) · [Lo Po Bia](#src-families-lo-po-bia) · [Po Bidau](#src-families-po-bidau) · [Climbing teams](#src-characters-teams)
+
+The people below change sides, acquire new information or lose the institutions that once spoke for them. Choose the last encounter the character experienced. The biographies and the [Ranker spelling register](https://towerofgod.fandom.com/wiki/Category:Rankers) are secondary locators. The reactions and UCC consequences are interpretations for play.
+
+## The Cage belongs to different people for different reasons
+
+[S3 E1–9](TOG_02_Timeline_Story_and_Checkpoints.md#s3-a) · [E10–32](TOG_02_Timeline_Story_and_Checkpoints.md#s3-b) · [FUG personnel](https://namu.moe/w/FUG)
+
+**Baylord Yama.** A challenge against his authority can be entertaining when the challenger accepts the price. Let him make a petitioner say what they can stake. Protecting the population and maintaining a society that humiliates weakness can coexist. At the Wall, an enemy who can turn his followers against themselves threatens the meaning of his position as well as his forces. [Yama](https://namu.moe/w/베이로드%20야마)
+
+**Baylord Doom.** Eldest brother, source of the power that can make and dominate other Canines. A campaign to awaken him offers political control of a population. His early insistence that the three brothers can trust only one another gives a basis for cooperation after a bitter succession struggle. When the family confronts Yasratcha, establish which details come from Doom's own recollection. [Doom](https://namu.moe/w/베이로드%20둠)
+
+**Baylord Paul.** Youngest brother and a Wave Controller who can fight at range. Backing Doom against Yama leaves room for genuine care for the people Paul leads. A request to risk his entire party will land differently from a request to face a brother himself. [Paul](https://namu.moe/w/베이로드%20폴)
+
+### The heart and the public family
+
+[Gado, especially S3 E18–19](https://namu.moe/w/가도%28신의%20탑%29) · [Khel Hellam](https://namu.moe/w/켈%20헬람)
+
+| Person | Public situation | Information that changes the negotiation |
+|---|---|---|
+| Gado | Senior officer and apparent father of Deng Deng. Even his restraint about a reunion can sound like rigid respect for protocol. | Louie is his biological child. A bargain made when the infant was dying entangles Gado with Khel Hellam and the plan to restore Doom. |
+| Deng Deng | A talented runaway others would like returned to the Cage. Friendship with Louie makes freedom worth seeking for both. | He has already learned part of the truth about his parentage and the heart he carries. His plea to have his own heart back is serious. A rescue plan must account for where it is. |
+| Louie / Louis | The comparatively vulnerable friend of the public heir. | His life depends on the heart originally belonging to Deng Deng. A volunteer promising to restore everything to its rightful owner risks making a second victim. |
+| Canzon / Ken Zon | Another senior Canine with reason to scrutinize Gado's explanation. | Evidence concerning parentage can expose a deception. It gives no automatic insight into every part of the Elder's plan. |
+
+Gado removes Doom's heart from Deng Deng to restore its owner. Write down **body**, **heart**, **current viability** and **who saw the transfer** separately. A UCC who stops the handoff may keep the boy alive, delay Doom and deprive the Elder of his intended means of mobilization. That is a significant divergence. A UCC who only exposes the family secret may instead change who intervenes and who is believed.
+
+**A wider population.** Berdych, Culden, Ruel Mon and Jordan give the Cage more than a ruling family. Jordan's work as a shooter can matter to a plan involving another sniper. Baragav / Varagarv and Ron Mei connect the Mad Dog program back to the Workshop. Buelsar Elliot and Angel / Raguel connect it to the Train. Membership in one fighting pair does little to establish access to Gado's private bargain. [Slayer followers](https://namu.moe/w/FUG) · [Train parties](#src-characters-train)
+
+## Two sealed leaders and two different awakenings
+
+[Wall of Peaceful Coexistence, S3 E33–48](TOG_02_Timeline_Story_and_Checkpoints.md#s3-c) · [First wall, E49–66](TOG_02_Timeline_Story_and_Checkpoints.md#s3-d)
+
+| Question | [Dowon](https://namu.moe/w/도원%28신의%20탑%29) | [Cha](https://namu.moe/w/차%28신의%20탑%29) |
+|---|---|---|
+| What did they leave behind? | A leader of the Hidden Grove agrees to sealing in a settlement meant to spare others. | Her fellow leader responds to the loss with violence and ultimately accepts sealing himself. |
+| Who pays to release them? | Her sister Khane / Kane passes on memories of the intervening era. | The aged Taro York / Toro reaches his old comrade at the end of his life. |
+| What does the blond traveler mean to them? | His earlier message and the later words relayed from the Captain leave her weighing what the outsider may cause. | The possibility of meeting Dowon again has personal weight alongside older promises. |
+| How do they read Bam? | A potential source of renewed war. She initially works with Kallavan and scrutinizes the price of taking sides. | A person he has been waiting to serve. His formal pledge can disconcert Bam. |
+| What breaks the old account? | Luch's warning and the fate of the flagship force her to reconsider a supposed betrayal. | Discovering Dowon on the opposing side requires an immediate choice between reuniting, explaining himself and protecting Bam. |
+
+**Khun Hynd Luch.** A man remembered as a betrayer can have been negotiating for prisoners' lives. An accusation in front of his new superiors threatens people still held. During the explosion a warning sent to Dowon may be the only part of his story to arrive in time. [Luch](https://namu.moe/w/쿤%20하인드%20루치) · [Lyborick](#src-politics-army)
+
+**Khel Hellam and So-oh.** Separating Yama from his force, moving people toward the Wall and assessing the future have different requirements. A Guide who helped transport the fighter can have a technical explanation for his arrival even while doubting whether the campaign will succeed. [So-oh](https://namu.moe/w/소오%28신의%20탑%29)
+
+## People who keep the rescue alive
+
+- **Evankhell** loses the institutional position that once made 2F her domain. Later, training Bam and drawing fire at the Nest depend on direct action. Her destructive reach creates a reason to separate routes for combatants and evacuees. [Evankhell](https://namu.moe/w/에반켈)
+- **Lefav and the observers.** The sniper's ambition for her family and the limitation on her shots give opponents leverage. Hockney's warning, Shibisu's search, the apparent result of the shot and Khun's exploitation of a second target are separate pieces of intelligence. At the gate, her bargain with Hansung has a different audience. [Lefav](https://www.namu.moe/w/로%20포%20비아%20레파브브) · [Hockney](#src-characters-train)
+- **Namo and Sola.** Disciples associated with Sophia Tan. Separation in the Cat Tower makes a sister's whereabouts a real question. Namo's loss to White and Sola's encounter with Kendrick Diel give their allies different information. A rescue from one hunter leaves the other threat in play. [FUG directory](https://namu.moe/w/FUG) · [Kendrick](https://namu.moe/w/켄드릭%20디엘) · [E67–98](TOG_02_Timeline_Story_and_Checkpoints.md#s3-e)
+
+## Later reports that change an old scene
+
+**Wangwang, Nen Neya / Nennen and Yasratcha.** S3 E109–119 supplies a history the Canines lacked when the Fifth attacked. The father's response to domination, the mother's relationship with him and the feline's long association with both complicate the account of who killed Wangwang. His request about the three fangs comes very late in that recollection. Keep the order given by the Family Head, the physical act, the promise to the father and what each son later received separate. Yasratcha's later behavior can carry protective intent alongside cruelty without requiring Yama to pardon him. [Yasratcha](https://namu.moe/w/로%20포%20비아%20야스라챠) · [E99–128](TOG_02_Timeline_Story_and_Checkpoints.md#s3-f)
+
+**Dowon and Cha at the family battle.** The later intervention from the Red Trash Can strikes down Dowon. Her subsequent absorption by Traumerei is devastating evidence for Cha. A bystander who saw her fall has one report. A witness who saw what happened to her body has another. Neither supplies a mechanism for restoring her as a companion. [Dowon](https://namu.moe/w/도원%28신의%20탑%29) · [Cha](https://namu.moe/w/차%28신의%20탑%29) · [S3 E210–225](TOG_02_Timeline_Story_and_Checkpoints.md#s3-l)
+<!-- END TowerOfGod/Canon/characters/war.md -->
+
+---
+
+[Contents](#volume-contents) · `TowerOfGod/Canon/families/index.md`
+
+<a id="src-families-index"></a>
+
+<!-- BEGIN TowerOfGod/Canon/families/index.md -->
+# Ten Great Families · what a family name can buy
+
+[Authority in the Tower](TOG_01_World_Laws_and_Sources.md#src-institutions-index) · [Lo Po Bia register](#src-families-lo-po-bia) · [Po Bidau register](#src-families-po-bidau) · [Court](#src-politics-empire) · [Cast](#src-characters-roster)
+
+**Main webtoon through S3 E235.** Local episode references locate a retrospective or a current encounter. The linked biographies and [Korean family directory, §§3–4](https://namu.moe/w/위대한%20가문) are secondary records. Entries marked **supplement** come from older setting material or community compilations. Verify them against the selected edition before deciding a major outcome. The encounter advice is interpretation.
+
+## Before the introduction
+
+A name can identify ancestry, adoption, an office, service to a household or a royal title. Record separately who claims the name, which sponsor recognizes it, who is willing to bear the expense of intervention and which record the listener can inspect. A child who never encountered the Head may know the household doorkeeper much better than a renowned relative.
+
+Three early tests of this distinction are [Khun's account of Maria](TOG_02_Timeline_Story_and_Checkpoints.md#s1-c), [Anaak's identity](TOG_02_Timeline_Story_and_Checkpoints.md#s1-e) and [Yihwa's encounter with the cost of a family business](TOG_02_Timeline_Story_and_Checkpoints.md#s2-c). A household can confer training before selection, impose an expectation a candidate cannot meet and threaten the people the candidate depends on. A family surname does not grant a free pass on a floor.
+
+## Arie · sword instruction and the price of recognition
+
+**Arie Hon.** In Hoaqin's recollection the child approaches his father eager for acknowledgment. The father makes surpassing him within this household appear impossible and directs that ambition outward. Vicente remembers neglect. Let the two accounts coexist. The same moment that reads as a challenge to the aspiring swordsman can look like abandonment to a sibling. S2 E194, E257 and E319 give three different vantage points on the distance between Hon and the son trying to reach him. [Hon](https://namu.moe/w/아리에%20혼) · [White's constituent selves](#src-characters-rivals)
+
+**At the station.** Arie Inieta's fight with Ran supplies a local example of skill. An Arie name can lead someone to seek a worthy duel. A name lost under Kaiser's system still matters. Ask whether the opponent wants a victory, a name, a way off the station or all three. [S2 E198–225](TOG_02_Timeline_Story_and_Checkpoints.md#s2-j)
+
+**Supplement.** The accounts of Hon's special test on 100F, Urek's challenge and Hagipherione Jahad give a reason for a climber to seek him out. Treat the exact terms, eligible petitioner, prize and record of successes as matters to verify for that audience. A training offer on a lower floor is a different event. [Hon, §§2–3](https://namu.moe/w/아리에%20혼)
+
+## Khun · rival households and different versions of a father
+
+**Khun Eduan / Edahn.** The data self is accessible to visitors in the Hidden Floor. He can test an explanation of Bam's parentage, challenge his companion, notice latent talents and impose a training schedule. His youth and his continuing experience inside the data world are essential. A lesson given by that man cannot settle how the present Head would receive a visitor. [S2 E278–308](TOG_02_Timeline_Story_and_Checkpoints.md#s2-m) · [Eduan](https://namu.moe/w/쿤%20에드안)
+
+**Aguero, Maria, Ran and Maschenny.** A.A.'s help to Maria during Princess selection has a price for his own household. The later sighting of Maria on 52F changes the audience for that problem only once information travels. Ran can prefer a duel even when a leader values an exit. The adult Maschenny's interest in conflict and custody of Jinsung give her objectives of her own. The young Maschenny encountered as data has a different opponent and horizon. Distinguish the Princess from the mother who shares her name in family accounts. [A.A.](#src-characters-dossiers) · [Maria and Maschenny](#src-characters-rivals) · [Kinship caution](https://namu.moe/w/위대한%20가문)
+
+**Other branches.** Royal Elliott's position as ruler on 44F matters more to the Train incident than a shared surname with a passenger. Lyborick's service in the king's forces matters more than the names he carries when an officer asks whose command to obey. A newcomer who claims family assistance should be able to say which of those offices has an interest in the problem. [Last Station](TOG_02_Timeline_Story_and_Checkpoints.md#s2-o) · [Army](#src-politics-army)
+
+## Ha · martial reputation and a divided family
+
+**Ha Yurin.** The child Yuri's recollection in S2 E332 gives the elder a voice beyond a reputation for force. She asks the child what she wants when the promise of becoming a Princess could swallow her whole future. That exchange explains the pleasure Yuri can take in breaking things without requiring her to rebel against every order. Ha Cheonhee sees a relative who enjoys special indulgence. Jinsung, with his own losses and allegiance to FUG, has reasons to distrust the whole structure. [Yurin](https://namu.moe/w/하%20유린) · [Last Station](#src-politics-army) · [Jinsung](#src-characters-allies)
+
+**Supplement.** The lineage account traces the major branches through twin daughters of Yurin and the Ari Head. This is one reason the phrase *direct descendant* needs context. A literal child of a Head and a descendant holding the household's privileged status can belong to different generations. Avoid inventing a complete genealogy for Yuri, Yura or a new character. [Family directory §4.3](https://namu.moe/w/위대한%20가문)
+
+## Ari · a similar name and a different house
+
+Ari Bright Sharon encounters White in royal service at the Last Station. Their discussion of her family makes the usual association with peace striking in a division commander. Her needle work and ability to suppress her presence distinguish the example from an Arie sword demonstration. A pacifist reputation can motivate a request to mediate or a pointed accusation of hypocrisy. It cannot force her to release a prisoner. [Family directory, Ari section](https://namu.moe/w/위대한%20가문) · [Royal command](https://namu.moe/w/자하드%20왕가)
+
+**Name and timeline warning.** Older supplementary accounts use **Ari Han**. The current Korean directory gives **Ari Shin** (아리 신) and includes material from the [Urek prequel](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-urek-mazino), including UM59–60 and UM68. Keep those source labels visible. An early main-series character can say “the Head of the Ari family” if the edition in use has yet to establish a personal name. Do not introduce two Heads to solve a naming change.
+
+## Eurasia · talent, refusal and a sealed daughter
+
+**Eurasia Blossom.** A powerful Wave Controller whose difficult relationship with Gustang matters long after their common journey. Her opposition to Enne's selection is a concrete stake in the Princess system. The later recollection of a disaster, Gustang's response and the use of a remnant of flame belong to the Heads' conflict. Someone seeing a destructive flame in that battle still needs a source for its origin. [Blossom](https://namu.moe/w/유라시아%20블로섬) · [S3 E210–225](TOG_02_Timeline_Story_and_Checkpoints.md#s3-l)
+
+**Enne / Anne Jahad.** Daughter of Blossom and Gustang. Her fame makes the official account of her downfall credible to people who have only heard stories. Garam's conversation with her and discovery of a Pocket place different information within reach of an investigator. A parent seeking to prevent another candidate from being chosen need not reveal the underlying reason. [Enne, S2 E239 and S3 E223](https://namu.moe/w/유라시아%20엔%20자하드) · [Princesses](#src-politics-empire)
+
+**Phonsekal / Phonsecal Laure.** Supplementary records associate this line with Eurasia. For the sleeper on 2F, use what a teammate has seen of his Shinsu control and what it takes to engage his attention. Talent, a family association and a meeting with Blossom are three different claims. [House register](https://namu.moe/w/위대한%20가문) · [Team](#src-characters-teams)
+
+## Yeon · a merchant interest becomes personal
+
+**Yeon Yirang / Yi Rang.** Older profiles use Yeon Hana. In S3 E200–204 the woman at the gathering for Ameuz speaks with a friend who has chosen to leave. She is personally shaken by the death. Let that intimacy belong to witnesses of the old climb. An admirer of the Yeon flame in the present has no automatic knowledge of the private exchange. S3 E26 supplies a different route, through Evankhell's account of flames associated with destruction and renewal. [Yirang](https://namu.moe/w/연%20이랑) · [Old quarrel](TOG_02_Timeline_Story_and_Checkpoints.md#s3-k)
+
+**Yihwa / Ehwa.** In a room test an uncontrolled flame can cost admission. On 21F the question becomes whether an apparently valuable flower is scarce for the reasons the family benefits from telling people. These experiences give a younger member a reason to examine financial claims. The flame that reaches Khun via a Yeon-linked hammer is a separate chain. Establish what was given, who saw it used and what warning accompanied it. [Team Sweet and Sour](#src-characters-allies) · [Recovery](TOG_02_Timeline_Story_and_Checkpoints.md#s3-a)
+
+**Supplement.** The matriarch Ilarde / Illarde is credited with the family's line in older accounts. Record kinship under that convention only if the project accepts it. No character should identify parentage from a flame alone. [House register](https://namu.moe/w/위대한%20가문)
+
+## Tu Perie · information is still a service
+
+**Supplement.** Tu Perie Tperie is associated with the development of Light Bearing, information exchange and the Opera. The directory offers little ordinary household life to reproduce. Repellista's use of a powerful Lighthouse is a better scene reference than an assumed network of all-seeing relatives. Yuri must seek an audience, and the source of information wants something. [Tperie](https://namu.moe/w/투%20페리%20트페리) · [S2 opening](TOG_02_Timeline_Story_and_Checkpoints.md#s2-a)
+
+For a new member establish which Lighthouse they own or can borrow, the source of each feed, the authority to see it and the price of involving a patron. Leave a family-wide intercept capability unestablished. A sibling could recognize an instrument without being able to operate it.
+
+## Hendo Lok · adoption and the cost of an old story
+
+**Supplement.** Bloodmadder / Bloodmader is associated with defense and an exceptional arrangement tying his longevity to a short life for blood descendants. The same background describes reliance on adopted heirs. Treat the contract's exact beneficiaries and lifespan as unresolved in an individual case. Even in a project using this tradition, a family name need not reveal whether the holder is biologically related. [Family directory, Hendo Lok section](https://namu.moe/w/위대한%20가문)
+
+**Main-series leads.** S2 E219 offers the name of Gladmerry Jahad. Later pressure on Yu Hansung gives another lead on the Head's interest. Neither supplies a complete succession chart. In a conversation about adoption ask what the child believes, what a patron claims and what anyone has actually seen of a contract. [Name Hunt](TOG_02_Timeline_Story_and_Checkpoints.md#s2-j) · [Family directory](https://namu.moe/w/위대한%20가문)
+
+## Lo Po Bia and Po Bidau · when the Head moves
+
+The [Lo Po Bia register](#src-families-lo-po-bia) follows branch authority, Hatchlings, two deputies, officers and the twins. The [Po Bidau register](#src-families-po-bidau) follows the Reading, different kinds of librarians, the disputed book, and command inside and outside the Ark. Read the records in parallel from S3 E125. A messenger who knows the family has gone to war can still be wrong about which branch has defected, where the Head has gone or who holds the bargaining piece.
+
+## Starting a family story
+
+**Original applications.** Place these decisions in the project. Starting membership establishes no private relationship with a named character unless the user supplied it.
+
+| Situation | First person with a reason to act | What would justify wider interest |
+| --- | --- | --- |
+| A newly selected child asks to use family equipment | Its owner or the person responsible for returning it | Loss of an heirloom, forgery of authority, or a sponsor choosing to intervene |
+| A branch recognizes a talented stranger | A trainer, creditor or officer with a vacancy | A demonstrated skill and a patron willing to bear a political cost |
+| Two households claim the same recruit | The parties who made the promises | Proof of the competing obligation and an official with power over the contested resource |
+| An officer gives a wartime order under an old seal | The crew who can execute it | Independent news of command changes, an authenticated counterorder or a messenger with standing |
+
+Before giving the user character a choice, make the price visible in ordinary terms. A family berth can mean a place to sleep, an older relative who expects reports and another student excluded from the team. Let the user decide whether to accept it.
+<!-- END TowerOfGod/Canon/families/index.md -->
+
+---
+
+[Contents](#volume-contents) · `TowerOfGod/Canon/families/lo_po_bia.md`
+
+<a id="src-families-lo-po-bia"></a>
+
+<!-- BEGIN TowerOfGod/Canon/families/lo_po_bia.md -->
+# Lo Po Bia · branch register and divided commands
+
+[Ten houses](#src-families-index) · [Po Bidau register](#src-families-po-bidau) · [Royal squadrons](#src-politics-army) · [War witnesses](#src-characters-war) · [Season 3](TOG_02_Timeline_Story_and_Checkpoints.md#src-story-season-3)
+
+**Author reference through S3 E235.** This register follows the 38 entries beginning with Lo Po Bia in the English [Rankers category](https://towerofgod.fandom.com/wiki/Category:Rankers) used for the coverage audit. It adds prominent family members outside that sample. That category supplies search names. The [Korean family directory, especially §§3 and 5](https://namu.moe/w/로%20포%20비아%20가문) gives branch and duty assignments unless a more specific account is linked. All are secondary. Check the relevant [serial entry](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-evidence-season-3) before making a succession, exact rank, death or family relationship decisive. Suggested reactions and limits on disclosure are writing inferences.
+
+## Three people can issue incompatible orders
+
+**Traumerei.** In the past, an apparently intimate relationship with a person or creature can coexist with a demand for obedience. At the Nest his arrival displaces the objectives of officers already fighting. An Irregular's availability, a private danger involving Leviathan and a royal request become entangled. By S3 E129–134 he can present a marriage as an arrangement already within his gift. The candidate's freedom, the Princess's assent and the fate of everyone who helped them are separable bargaining points. A stranger offering military service is unlikely to get a personal audience on the strength of a good test result. [Arrival](TOG_02_Timeline_Story_and_Checkpoints.md#s3-f) · [Terms](TOG_02_Timeline_Story_and_Checkpoints.md#s3-g) · [Traumerei and Enkidu](https://namu.moe/w/엔키두%28신의%20탑%29)
+
+**Kirin.** Senior trainer and deputy with control of internal affairs. In Yasratcha's recollections, the intervention of this official can stop a dispute among dangerous siblings. He has unusually direct access to the Head. At the frontier, distinguish his ability to address Gustang by name from his visible alarm at having to do it. He later exhorts branch leaders to advance while pursuing Bam for his own purposes. His order at the station singles out Bam, Laura and the Princesses for different treatment from the others. In a briefing his public praise of the Head can be sincere enough to persuade a frightened subordinate. Reserve his contempt for the conversation in which he elects to reveal it. [Kirin, S3 E109, E125–126 and pursuit](https://namu.moe/w/로%20포%20비아%20기린) · [E160–176](TOG_02_Timeline_Story_and_Checkpoints.md#s3-i)
+
+**Lobadon / Robadon.** Deputy commanding the field army. In S3 E136 he refuses to disclose the purpose of his movement even to his grandson. His suspicion after Faitz's death puts an entire shipment of beastkin at risk. Later, his objection to fighting as the king's proxy and his willingness to negotiate over Gustang's book give Yama and Yasratcha a way in. He fights Hugo, hears that Bam carries the information, confronts Kirin, then has to rescue the people his brother abandoned. At the end he retrieves the Head's body. In conversation he can insist on security and care deeply about the family at the same time. A promise that reduces family casualties gives him a reason to listen. The same promise may leave prisoners in danger. [Lobadon §§3–4](https://www.namu.moe/w/로%20포%20비아%20로바돈) · [Terms of the war](https://namu.moe/w/로%20포%20비아%20가문)
+
+## Branches
+
+The animal identifies a branch or association in the directory. It cannot establish that every descendant controls a particular beast. Office, actual command of a creature, and the right to inherit should each have a source.
+
+| Person | Office or association | What changes a scene |
+| --- | --- | --- |
+| Pudidy / Purdidy | Owl branch leader | An experienced field fighter and an old acquaintance of Jinsung. At the Nest Holan assists him. His most useful owl is not always available. Check which creature is present before resolving the encounter. Captivity and the Reading end the expectation of another routine deployment. [Pudidy](https://www.namu.moe/w/로%20포%20비아%20퍼디디) · [Reading](TOG_02_Timeline_Story_and_Checkpoints.md#s3-g) |
+| Perseus | Horse branch leader | One of the senior arrivals. His capture places a branch leader within Gustang's power. His death alongside Pudidy makes the messenger who returns especially important. [Prisoners](https://namu.moe/w/포%20비더%20가문) |
+| Whitegarment Widow | Spider branch leader | The higher authority behind the spider presence at the Nest. Separate her movements from Sicarius's. A witness who saw webbing may have identified the branch at best. [Nest account](https://namu.moe/w/둥지%20전투) |
+| Yorari | Snake branch leader | Father of Orari. Trace the pursuit inside the Suspendium separately from other encounters with serpents at the hotel. |
+| Dokoko | Windbird branch leader | A lethal opponent to the Baylord brothers. A Shinsu round from his own side enters the chain of events that leaves him dead and strengthens White. A report of the weapon's origin alone misrepresents the attack. [First wall](TOG_02_Timeline_Story_and_Checkpoints.md#s3-d) |
+| Goruro | Lizard branch leader and mothership defense official | Lost family to the Heads and has dealings with FUG. His office gives him access that survives in other people's assumptions. Once Enkidu is involved, check who is speaking before accepting a report. [Enkidu](https://namu.moe/w/엔키두%28신의%20탑%29) |
+| Elbaba | Gray wolf branch leader | Elaine's father. After abandoning her interests, he invokes her friendship with Bam when it gives him access. An introduction through his daughter should raise the question of who benefits. [Kaiser](#src-characters-rivals) |
+| Umtiti | Ash-gray badger branch leader | Useful for locating the authority behind the branch. Treat alleged succession or battlefield status as a separate claim. |
+| Pokoko | Turtle branch leader | Track the group protecting family forces outside the game separately from the entrants. News from that front reaches the board by a different route. [Outside intervention](TOG_02_Timeline_Story_and_Checkpoints.md#s3-l) |
+| Tump / Dump | Green elephant branch leader | Defects during the board conflict and falls to Dumas in the secondary family account. Establish a witness before asking his people to believe either event. |
+| Wuiwui / Wiwi | Frost-wind bear branch leader | Defeated by Bam during the contest. An inability to block the route gives no automatic confirmation of death. |
+| Ju | Golden carp branch leader | The directory associates his reversal of allegiance and death with Dumas during the game. Do not treat Ju and the person controlling the board as the same office. |
+| Rashut | Chimera branch leader | Her encounter with Rak exposes an ability unseen by many of the climbers. Witnesses may disagree about whether the Rak they knew could have done this. [S3 E189–191](#src-characters-dossiers) |
+| Perper | Former branch leader and Goruro's elder sister | Opposition to the Hatchlings cost her office. Service with Kirin puts a veteran fighter in a subordinate's uniform. Addressing her as a current branch leader can sound like a political commitment. |
+| Lefav / Lefavve | Deputy or acting branch authority, sniper | Wants elevation and a safer life for her children. She risks two contract-enhanced shots a day. A confident kill report, a missing body and a terrified bargain happen at different times. Her later work with Hansung on the gate has its own stakes. [S3 E56–61, E102, E121–128](https://www.namu.moe/w/로%20포%20비아%20레파브브) |
+
+## Hatchlings, internal staff and the field army
+
+| Person | Place in the conflict | Practical check |
+| --- | --- | --- |
+| Holan / Hollan | Hatchling leader, assists Pudidy, survives to carry Gustang's message | Keep what he saw in captivity distinct from what he is required to repeat. [S3 E125–138](TOG_02_Timeline_Story_and_Checkpoints.md#s3-g) |
+| Orari | Snake branch candidate, son of Yorari | His pursuit of Bam's party in the Suspendium is interrupted fatally by the Captain in disguise. Separate the disguise from the identity available to a bystander. [Family directory §5](https://namu.moe/w/로%20포%20비아%20가문) |
+| Sicarius | Spider-associated Hatchling | Establish the position of the spider branch leader separately. A protected child has a personal reason to call for help without authority to move the entire force. [Nest account](https://namu.moe/w/둥지%20전투) |
+| Katan | Deputy field commander, elder brother of Kadede | Has a place in the operational chain. A family tie alone cannot put a classified objective in his brother's hands. |
+| Kadede | Commander in the field army's first corps, third unit, Lobadon's grandson | Challenges the appearance of disobedience in S3 E136. He can repeat a direction before learning its purpose. [Lobadon](https://www.namu.moe/w/로%20포%20비아%20로바돈) |
+| Faitz | Senior trainer associated with transport of beastkin | The news of his death triggers the search for infiltrators. Fix the report's arrival before the response. [S3 E136](https://www.namu.moe/w/로%20포%20비아%20로바돈) |
+| Didiano | Advanced Ranker descended from a displaced branch | In S3 E54 he confronts Evankhell and taunts her over lost standing. His family's own fall gives talk about rank a particular edge. [Branch history](https://namu.moe/w/로%20포%20비아%20가문) |
+| Zamzam | Advanced Ranker, hotel manager on the mothership | Knows the accommodations and introduced candidates. A courteous welcome does not guarantee the guests' safety or demonstrate access to private terms with the Head. [Hotel](TOG_02_Timeline_Story_and_Checkpoints.md#s3-h) |
+| Kukuda | Passed over for branch succession, subsequently a fighter under Kirin | A renewed vacancy fuels resentment. He attacks Laura and her daughter and runs into Cha. His job in the unit and his claim on a future office are different issues. |
+| Porp | Ranker who makes a bid at Name Hunt Station | Invokes Elaine's family debt and offers sixty million for her. Jinsung outbids him. A bidder representing a family still needs funds. [S2 E221](https://towerofgod.fandom.com/wiki/Lo_Po_Bia_Porp) |
+| Kukoko and Ledodo | Two powerful relatives in the territorial dispute recalled in S3 E109 | Following Yasratcha's suggestion, Traumerei has Kirin execute them both. The [Kukoko](https://towerofgod.fandom.com/wiki/Lo_Po_Bia_Kukoko) and [Ledodo](https://towerofgod.fandom.com/wiki/Lo_Po_Bia_Ledodo) entries conflict on the initial aggressor. Leave that detail open. |
+
+## Service elsewhere
+
+These people complete the audit sample. A royal order and a message from a relative have different effects. See the [royal household and command chart](https://namu.moe/w/자하드%20왕가) and [army guide](#src-politics-army).
+
+| Person | Service | Recognition or authority |
+| --- | --- | --- |
+| Ren | Royal enforcement, active on 2F as Yuga | The students encounter an instructor before they know the target of a royal operation. His later hotel intervention has a personal history with Bam. [Ren](https://namu.moe/w/로%20포%20비아%20렌) |
+| Yasratcha | Fifth Squadron commander | His treatment of the canine people is bound up with his history with Wangwang and Traumerei. Even an officer obeying his orders may have heard none of that history. [Conflict](#src-characters-rivals) |
+| Ha Satcha / Ha Sacha | Fifth, first division | Distinguish Ha Cheonhee in the Fourth from Yasratcha's officer. Satcha's observation about lax oversight is specific to her experience. |
+| Fucile / Fusile | Fifth, second division | The mechanical force and its commander can occupy different positions. Require identification before attributing a casualty to the commander. |
+| Haratcha / Haracha | Fifth, third division | The history behind his service becomes relevant in the game. Discussing service to Yasratcha in front of the soldiers costs more than a private admission. |
+| Yorayo | Replacement Fourth, division command | The family register attaches him to the new formation. Distinguish a confrontation at the gate from Yama's battles against the Fifth. |
+| Meyer | Replacement Fourth, prospective branch leader | Recognizes the significance of a fellow Lo Po Bia carrying a particular weapon. [S3 E102](https://www.namu.moe/w/로%20포%20비아%20레파브브) |
+| Candidi | Replacement Fourth, prospective branch leader | Acts with Meyer over Lefav. A family matter can obstruct a squadron objective. Their arrival also exposes how expendable the initial replacements were. [Reorganization](https://namu.moe/w/자하드%20왕가) |
+
+## Relatives outside the sample
+
+**Elaine / Kaiser.** On 39F her official function, the name her friends use and the financial pressure on her branch produce incompatible accounts of her loyalty. Even a grateful beneficiary of her release may be unable to vouch for her father. [Station](TOG_02_Timeline_Story_and_Checkpoints.md#s2-j)
+
+**Lilial and Shilial Jahad.** At Name Hunt both have reasons to probe Endorsi's connection with the Slayer candidate. Lilial is the blond twin, more openly combative. Shilial, the red-haired twin, gives greater weight to appearances and consequences for the family. Either can be formally polite while threatening someone. In S3 E127–131 Lilial has been pulled away from her team and an approaching test, resists the marriage and attacks Bam. At the hotel Shilial's presence surprises her. The elder sister's anger concerns what the younger one's pride could cost them all. By this point an opening to escape the arrangement can matter as much as victory over the other Princesses. [Twins, especially S2 E212–214 and S3 E127 onward](https://namu.moe/w/로%20포%20비아%20리랼%20자하드)
+
+**Laura and the Sea Snake.** Keep three records. Laura's place in Lobadon's family is socially consequential. The being pursuing the candidates makes a claim about the twins. What each daughter has learned of the bargain and what she believes about parentage vary during the hotel crisis. A rescuer who identifies Laura can acquire a passage to another party without solving that history. [Hotel](TOG_02_Timeline_Story_and_Checkpoints.md#s3-h) · [Family directory and note on kinship](https://namu.moe/w/로%20포%20비아%20가문)
+
+## A branch petition in play
+
+**Invented application.** A minor officer presents testimony that a relative died in the attack on the branch leaders. First date the audience. Before the trap, troops still expect an offensive. After the trap, a survivor may suspect Kirin long before the rest of the house hears the news. A petition to Lobadon is also a request to divert rescue assets. A petition to an ambitious displaced candidate can supply a pretext for a succession claim. After S3 E233–235 ask who controls the ship, whose authority the crew recognizes and whether they have independent news of the Head's death. The outcome of a game between Heads cannot itself carry an order to a stranded crew.
+<!-- END TowerOfGod/Canon/families/lo_po_bia.md -->
+
+---
+
+[Contents](#volume-contents) · `TowerOfGod/Canon/families/po_bidau.md`
+
+<a id="src-families-po-bidau"></a>
+
+<!-- BEGIN TowerOfGod/Canon/families/po_bidau.md -->
+# Po Bidau · who holds the book?
+
+[Ten houses](#src-families-index) · [Lo Po Bia](#src-families-lo-po-bia) · [The royal orders](#src-politics-empire) · [War witnesses](#src-characters-war)
+
+**Author reference through S3 E235.** Episode labels locate events in the webtoon. The [Korean house register](https://namu.moe/w/포%20비더%20가문), biographies below and season guides represent indirect evidence. Names such as *Ark of Knowledge* and *Reading* vary by translation. Confirm which ship, audience and book a character means before moving a clue from one scene to another.
+
+## Gustang and the price of asking a question
+
+**The researcher.** By the end of the Workshop Battle, a reader has grounds to suspect access to the Workshop at a level far above an ordinary contestant's. On 43F Gustang can treat an injury, belittle the ambitions of a Slayer and approach Bam on terms he would never offer to most people. The change in register is itself information. Urek can disagree with him about the value of the companions surrounding them. A Regular hearing a dismissal has little access to the larger agreement about the Hidden Floor. [S2 E107](TOG_02_Timeline_Story_and_Checkpoints.md#s2-f) · [Floor of Death](TOG_02_Timeline_Story_and_Checkpoints.md#s2-l) · [Gustang](https://namu.moe/w/포%20비더%20구스트앙)
+
+**The collector.** A stingray accompanying Rachel gives the Head a way to obtain objects without entrusting the carrier with the whole operation. After the intervention in the data world, the bracelet becomes part of a conflict large enough to reach the king. At the Last Station Rachel is offered three wishes. Record the offer. Do not grant an unshown wish merely to explain her access to the Ark later. [S2 E306–315](TOG_02_Timeline_Story_and_Checkpoints.md#s2-n) · [E337](TOG_02_Timeline_Story_and_Checkpoints.md#s2-o)
+
+**The judge.** Back in the old company, V entrusts Gustang with judgment. The account of Ameuz's death later puts the value of an accurate record in conflict with the future he can preserve through silence. A family member taught that their Head prizes truth can therefore be completely sincere while defending a compromised history. Gustang's demand for answers also exposes him to judgment. Keep the part of himself he committed to a book distinct from the memories available to him before he learns where its contents went. [S3 E199–209](TOG_02_Timeline_Story_and_Checkpoints.md#s3-k) · [Judgment](TOG_02_Timeline_Story_and_Checkpoints.md#s3-l)
+
+## Offices aboard the Ark and in the field
+
+The [house register §§2 and 5](https://namu.moe/w/포%20비더%20가문) places the revelation about the great librarians around S3 E194. Gustang's writing gives rise to people associated with aspects of his character. That account explains particular figures. It cannot determine how every serving officer came into the family. Earlier guests can be entirely ignorant of it.
+
+| Person | Authority and demonstrated conduct | Boundary for a scene |
+| --- | --- | --- |
+| Proust | Senior great librarian, second in the military order reported by the register. Identifies Dumas as an especially dependable choice to secure the book. | An order concerning a courier need not include a full explanation of its contents. [S3 E166](https://www.namu.moe/w/포%20비더%20뒤마) |
+| Dumas | Great librarian associated with strictness, third in the reported military order. A Spear Bearer whose armor can continue functioning after catastrophic damage. | Keep the order to bring someone back alive distinct from his means of overcoming resistance. He accepts blame when Gustang challenges the result. [Dumas](https://www.namu.moe/w/포%20비더%20뒤마) |
+| Richemont / Richmond | Great librarian associated with carrying the book. Asks for support after the interception. | A witness can identify the courier and completely miss a change in the volume's contents. [S3 E166–176](https://www.namu.moe/w/포%20비더%20뒤마) |
+| Michel / Mikel | A great librarian associated with the revolutionary faction. | Verify the particular engagement. Open service to the family does not tell a teammate which outsiders this officer has contacted. [House list](https://namu.moe/w/포%20비더%20가문) |
+| Tiara | Creative power, the pen and written conditions. Refused the path to Princess status. She can compete with Yuri, cooperate with her and demand an explanation from Bellerir. | Her attitude to the royal system does not automatically make her an enemy of a particular Princess. Check the text she has actually written before using its effect. [Tiara](https://namu.moe/w/포%20비더%20티아라) · [Enkidu](https://namu.moe/w/엔키두%28신의%20탑%29) |
+| Bellerir / Bellerire | Deputy aboard the mothership. Cultivates Rachel, arranges a compromising incident for Khun and later has access to a game capable of destroying the very houses that empowered him. | He needs partners. Some can act beyond his knowledge. An offer made in his name may be authentic and still be impossible for him to honor. [Bellerir](https://namu.moe/w/포%20비더%20벨레리르) |
+| Hugo | Commands the forward vessel Victor. Her confrontation with the field army escalates when other forces join it. | Her target choice forces Lobadon to respond in person. A truce negotiated with a ship's captain does not bind another fleet. [Field commander](https://www.namu.moe/w/로%20포%20비아%20로바돈) |
+| Giskar / Guiscard | First-class librarian and High Ranker associated with the struggle involving Yasratcha. | Keep the engagement around the defended site distinct from Dumas's arrival for the book. [S3 E168](https://www.namu.moe/w/포%20비더%20뒤마) |
+| Matte Ha and the security officers | The register identifies an Ark security deputy. The people who enforce the rule on forbidden readings can receive a misleading account from senior staff. | A prisoner can demand an interview without securing an audience with the Head. [Arrest](https://namu.moe/w/포%20비더%20벨레리르) |
+
+**Other routes to the family.** Enne Jahad is the daughter of Blossom and Gustang. Her confinement and her message about the red disposal ground are separated by both subject and time of disclosure. Lyborick Po Bidau Khun serves in the royal forces. His names do not settle whose orders he follows at the Nest. [Enne](https://namu.moe/w/유라시아%20엔%20자하드) · [Chain of command](#src-politics-army)
+
+## Keep these three records apart
+
+1. **The prohibited reading, S3 before E135.** A private gathering supplies a stage for the accusation against Khun. His rejection of the text and his physical presence are compatible. Security can arrest him for participation. At the next interrogation Bellerir presents his apparent support for leniency as evidence against the prisoner. A report limited to the arrest might make Rachel disappear from the story completely. [Arrest and questioning](https://namu.moe/w/포%20비더%20벨레리르)
+2. **The formal Reading, E135.** The expectation that the Head will stay for the event influences enemy planning. That expectation proves unreliable. A declaration about the history of the Tower, the war and the treatment of Lo Po Bia prisoners now have a large audience. Holan's trip back makes him a separate source on the other side. [The Reading](TOG_02_Timeline_Story_and_Checkpoints.md#s3-g) · [House chronology](https://namu.moe/w/포%20비더%20가문)
+3. **The concealed record, E160–178.** Lobadon needs leverage. Yasratcha and Yama negotiate for the beastkin. The book's protectors, Dumas and the rescuers are contesting the same physical object for different reasons. Once its contents pass to Bam, recovering the binding becomes a misleading success. Maintain separate entries for the volume, the information, proof of transfer and the Head's discovery of the loss. [Book recovery](TOG_02_Timeline_Story_and_Checkpoints.md#s3-i) · [Dumas](https://www.namu.moe/w/포%20비더%20뒤마)
+
+## From controller to participant
+
+At S3 E177 Bellerir has reason to preserve useful branch leaders as pieces. By E197 Tiara has grounds to challenge the identity of his partners. The end of the contest brings together an officer's campaign against the Families, a being's desire for revenge, Gustang's demand for judgment and an intervention through Bam. Each can remain a surprise to someone who understood the opening rules perfectly. [Bellerir](https://namu.moe/w/포%20비더%20벨레리르) · [The Sprout](TOG_02_Timeline_Story_and_Checkpoints.md#s3-j)
+
+**The last available report.** After the match, Adori attacks the mothership. Record the last definite sighting of each passenger. Distinguish evacuation, survival of the initial strike, continued ability to communicate and authority to command surviving forces. An official report about the target supplies none of those four facts for an individual by itself. [S3 E235](TOG_02_Timeline_Story_and_Checkpoints.md#s3-n)
+
+**Original scene application.** A newcomer offers the ship a copy of a banned page. Ask who saw it copied, whether the copy survived the transfer of the original and who can authenticate it. A security officer has a witness to question. A librarian has an object to examine. Bellerir has an opportunity to arrange a public incident. Gustang has reason to enter personally only if the evidence concerns something he cannot recover through an ordinary subordinate.
+<!-- END TowerOfGod/Canon/families/po_bidau.md -->
+
+---
+
+[Contents](#volume-contents) · `TowerOfGod/Canon/politics/empire.md`
+
+<a id="src-politics-empire"></a>
+
+<!-- BEGIN TowerOfGod/Canon/politics/empire.md -->
+# The Crown, the administration and the Princesses
+
+[Army commands](#src-politics-army) · [Ten Great Families](#src-families-index) · [Institutions](TOG_01_World_Laws_and_Sources.md#src-institutions-index) · [Laws](TOG_01_World_Laws_and_Sources.md#src-laws-index) · [Faction contacts](#src-factions-index)
+
+Read the orders in S2 E308–316 alongside the [Korean directory of royal offices](https://namu.moe/w/자하드%20왕가), [Adori biography](https://namu.moe/w/아도리%20자하드) and [English name index](https://towerofgod.fandom.com/wiki/Category:Rankers). The directory mixes serial material, profiles and editorial judgments. Treat the chain below as a reconstruction of the incidents shown. It gives no general warrant for a team of Regulars to visit the palace.
+
+## Follow an order from the palace to the dock
+
+| Stage | Actor and decision | Which evidence survives |
+|---|---|---|
+| [End of Hidden Floor](TOG_02_Timeline_Story_and_Checkpoints.md#s2-m) | Zahard sends three alternatives through the Altar. Destroy FUG, the people aboard the Hell Train, or the Po Bidau Family. Fulfilling one would discharge the remaining alternatives under the practice explained there. | A witness to the transmission can distinguish the targets and the choice. An unrelated Regular may hear only a charge against passengers. |
+| [S2 E309–315](TOG_02_Timeline_Story_and_Checkpoints.md#s2-n) | The Altar transmits. The civil administration and military decide how to respond. Administrative chair Abin Lu / Avin Lu recognizes the risk of war. Commander-in-chief Adori wants all three pursued. | A recommendation, an accepted plan and a completed order are three different reports. Treat the account of what happened to Altar staff with care. People publicly disposed of can reappear under new assignments. |
+| [S2 E316 onward](TOG_02_Timeline_Story_and_Checkpoints.md#s2-o) | Priest Stuah Arthur approaches the authority of Mega Dome City at the Last Station with an accusation that Regulars colluded with FUG to seize the Train. The deputy and newly employed Ranker Charlie have already seen the inside of the Altar. | The station can take measures based on an allegation. A clerk who copies that record has no proof of the intent of every passenger. Stuah's reservations about interfering with Regulars make pressure visible even among agents of the order. |
+| [Last Station](#src-politics-army) | The Fourth Squadron must catch passengers across a boundary where Rankers face restrictions. Family, royal and floor interests collide. | A boarding record can incriminate a fugitive or help locate a hostage. Record who has the manifest, who saw the arrest and who escaped. |
+| [S3 E129–138](TOG_02_Timeline_Story_and_Checkpoints.md#s3-g) | Lo Po Bia involvement in the conflict with Po Bidau gives the Crown distance from a war between Great Families. The Irregular's custody and a potential marriage have political value. | A family agent can pursue a local assignment while remaining ignorant of the bargain between principals. |
+| [S3 E235](TOG_02_Timeline_Story_and_Checkpoints.md#s3-n) | Arie Adori Zahard attacks the Po Bidau mothership and makes a report. Her family name enters the reader's evidence here. | A wreck, a commander's report and a census of surviving relatives are different evidence. Keep the fate of absent people open. Check which instruction a speaker means before closing the earlier three alternatives. |
+
+### Jurisdiction in a disputed arrest
+
+A **Floor Administrator** can regulate shinsu and contracts. A **floor ruler** exercises authority within a floor. A **test director** runs an examination and assigns staff. **Station management** controls local access. The **royal army** has orders and military force. These offices can overlap in a crisis without merging. On 44F Khun Royale Elliott's intervention has a local basis even when a clash involves soldiers and an ex-ruler. On 2F the Administrator can disrupt a director's careful arrangements. [First tests](TOG_02_Timeline_Story_and_Checkpoints.md#s1-h) · [Last Station](TOG_02_Timeline_Story_and_Checkpoints.md#s2-o)
+
+For a UCC courier delayed at a checkpoint, establish which officer demanded a name and whether the courier has crossed the protected boundary. Let a station employee issue a new local pass if that lies within their reach. Keep the army's independent watch list active until there is a reason to amend it.
+
+## Royal enforcement and dangerous identities
+
+**Lo Po Bia Ren / Yuga.** An operative of the Royal Enforcement Division can be close enough to teach the person he is assessing. At the Floor of Tests, the sheep-like instructor, his hidden role, the hunt for Anaak and the recovery of a royal weapon have separate witnesses. Later, a defeated body proves a limited fact about this particular opponent. Review his return during the marriage contest before closing his record. [Ren](https://namu.moe/w/로%20포%20비아%20렌) · [S1 E57–74](TOG_02_Timeline_Story_and_Checkpoints.md#s1-h) · [S3 E139–159](TOG_02_Timeline_Story_and_Checkpoints.md#s3-h)
+
+**Levy / Levi.** The Crown can use a Regular to hunt inside a station where a Ranker would face restrictions. S2 E316 introduces an attacker whose question-mark curse punishes hesitation by a single target. Faced with an ordinary-looking question, a witness may see the victim stall before understanding the threat. A UCC can intervene by distracting the questioner or moving a companion, depending on what is already in effect. [Levy](https://namu.moe/w/레비%28신의%20탑%29) · [Last Station](TOG_02_Timeline_Story_and_Checkpoints.md#s2-o)
+
+**The two Anaaks.** A selected Princess and the daughter she has in violation of the rules have distinct histories under one name. The daughter inherits danger, grievance and a weapon. Recognition can begin with an item, a face or a story about her mother. The people who knew the mother have reason to hide their help. A UCC trading a tip about Green April can expose a child without having identified her correctly. [Garam's connections](https://namu.moe/w/가람%20자하드)
+
+## The political work done by a title
+
+A selected girl receives power through Zahard's blood and joins the royal family. The arrangement puts limits on intimacy and childbearing. Great Families have a stake in selection and rival candidates. Possession of a Month brings additional prestige and danger. Track **candidate**, **selected Princess**, **Regular or Ranker**, **current holder of an item** and **military appointee** separately. At Name Hunt an enemy can attack a Princess's name while she still has her physical strength. [Lo Po Bia candidates](#src-families-lo-po-bia) · [Name Hunt](TOG_02_Timeline_Story_and_Checkpoints.md#s2-j)
+
+| People | Stakes in the institution | Treatment of sensitive knowledge |
+|---|---|---|
+| Ha Yuri and Evan Edrok | Lending Black March, searching for Bam and later interfering in public incur distinct costs. The Guide often has to name the practical consequence while following her. | A witness on 1F can report the loan. Later concern from the Ha Family requires a route back to the house. [Yuri](https://namu.moe/w/하%20유리%20자하드) |
+| Endorsi and Anaak | Rivalry becomes a test of what Endorsi will do for someone the institution marks for death. | A public defense carries a different risk from sharing a hiding place after a test. |
+| Yuram and Garam | Garam killed her twin after a double ignition led to possession and killings. The public story about Garam's sanity conceals the mechanism. | S2 E242 and E247–248 connect the remembered incident to Yuri's crisis. Distinguish the possessing ghost from the personalities of individual weapons. [Garam](https://namu.moe/w/가람%20자하드) |
+| Eurasia Enne and Garam | Enne's parentage joins two houses. Her confinement, Garam's investigation and Arlen's Pocket give a fugitive Princess access to dangerous history. | In S2 E238–241 Garam chooses what to convey. The reader can recognize omissions without granting Bam their contents. [Enne](https://namu.moe/w/유라시아%20엔%20자하드) · [43F](TOG_02_Timeline_Story_and_Checkpoints.md#s2-l) |
+| Jaina Repellista and Yuri | Repellista trades information from an unusually powerful observation position. A personal favor gives her leverage over a visitor. | Access to a particular sighting requires an observable route, a reason to search and a reason to disclose it. |
+| Khun Maschenny, Lilial and Shilial | Deals between Princesses let senior actors influence Regular contests. Maschenny later exerts pressure through the disposition of Jinsung. | Record what the twins agreed to at each encounter. A younger data copy's enthusiasm for combat cannot authenticate the adult's current plan. [Twins](#src-families-lo-po-bia) |
+| Adori | Her command of the military and leadership of the Royal Guard make an operational order credible. Other Princesses can exercise immense influence through status and bargains. | An order issued in Adori's name invites questions about the messenger, unit, target and time. Older profile coloring and claims about rankings should yield to the serial where it speaks. [Adori](https://namu.moe/w/아도리%20자하드) |
+<!-- END TowerOfGod/Canon/politics/empire.md -->
+
+---
+
+[Contents](#volume-contents) · `TowerOfGod/Canon/politics/army.md`
+
+<a id="src-politics-army"></a>
+
+<!-- BEGIN TowerOfGod/Canon/politics/army.md -->
+# Royal army command from Last Station to the Nest
+
+[Crown and Altar](#src-politics-empire) · [War participants](#src-characters-war) · [Lo Po Bia](#src-families-lo-po-bia) · [Wall and Nest](TOG_02_Timeline_Story_and_Checkpoints.md#s3-c)
+
+The English **Squadron** corresponds to the large formation called a corps in some translations. The numbers in the table are divisions **inside** that formation. The Korean [royal offices and orders of battle](https://namu.moe/w/자하드%20왕가) and English [Ranker name register](https://towerofgod.fandom.com/wiki/Category:Rankers) are secondary aids. Use the encounter links for timing. A full-strength roster describes an earlier deployment even if the same insignia survives.
+
+## How command reaches the field
+
+Adori heads the military and the Royal Guard. Headquarters can deploy a Squadron, discipline a commander and replace the staff. A commander sets objectives and commits the flagship. A deputy can coordinate Lighthouses and subordinate divisions. Officers closer to a fight decide what can still be held. Some soldiers have little more than a uniform and instructions. Assign rank, position in combat and personal power separately. [Adori](https://namu.moe/w/아도리%20자하드) · [S2 E309–337](TOG_02_Timeline_Story_and_Checkpoints.md#s2-n)
+
+| Formation at the relevant deployment | Commander and deputy | 1st division | 2nd division | 3rd division | 4th division |
+|---|---|---|---|---|---|
+| Original Fourth at Last Station | Kallavan and Elpathion | Ari Bright Sharon | Ha Cheonhee | Nyono Wan | Yolker |
+| Fifth at the Wall and Nest | Lo Po Bia Yasratcha and McCage | Lo Po Bia Ha Satcha | Lo Po Bia Fucile | Lo Po Bia Haratcha | Kendrick Diel |
+
+## The original Fourth
+
+**Kallavan.** The custodian who took the Essence of Bravery into himself has an intimate reason to imagine a world where fighting ends. He can explain sacrificing a trainload of people to avoid a wider war with unsettling sincerity. Jinsung once saw a different use for him. S2 E329 onward makes that disagreement physical. Damage carried from their duel matters on arrival at the station. His soldiers' devotion becomes a vulnerability when the next commander wants a force loyal to headquarters. [Kallavan](https://namu.moe/w/칼라반)
+
+**Elpathion.** The deputy's Light Bearing and decisions under fire keep dispersed troops functional. At the first wall, have a subordinate ask whether an evacuation order covers the people still holding a line. An order to disengage can be transmitted long before the last Lighthouse can withdraw. The deputy's willingness to remain with the soldiers helps explain why survivors take the fate of the flagship personally. [S3 E49–66](TOG_02_Timeline_Story_and_Checkpoints.md#s3-d)
+
+**First and Second.** Sharon has deputy Khul Nissam Kay, who has personal retainers among the troops. Shakhul is a Spear Bearer. Cheonhee has Dorian Frog as deputy and Phonsekal Drak among her officers. On the station approach Cheonhee's history with Yuri changes how she hears condescension from a Princess. Her family name can make obedience harder. The Fifth later offers her a chance to protect her own future by leaving Kallavan behind. [Fourth register](https://namu.moe/w/자하드%20왕가) · [Satcha](https://namu.moe/w/로%20포%20비아%20하%20샤챠)
+
+**Third and Fourth.** Nyono Wan helps close distance against an escape attempt near the first wall. Yolker and Tinker Yolche are separate officers. Yolker's reduced standing after the station is a warning against introducing the whole formation at its earlier grades. For a subordinate trying to find a missing superior, start with the last order they actually received.
+
+## Succession and the replacement Fourth
+
+1. **S3 E33–37.** Kallavan appears with his left arm bound. Failure has cost him command and reduced him to the ranks. The discipline leaves him a route back into service. At the Nest he has a company command under Po Bidau Lyborick Khun. His former soldiers can call him commander without reversing the appointment. [Discipline](https://namu.moe/w/칼라반)
+2. **E49–66, especially E62.** Lyborick holds himself back while the old formation spends itself. The plan to eliminate the old staff and the explosion involving the flagship make the difference between personal loyalty and an official command lethal. The destruction of the unit gives Kallavan a reason to cooperate with enemies against his replacement. His position on Zahard's rule need never have changed. [Lyborick](https://namu.moe/w/포%20비더%20라이볼릭%20쿤)
+3. **Khun Hynd Luch.** His reputation as a traitor to the Hidden Grove and his arrival as a conspicuously casual new division commander obscure the hostages behind his service. Lyborick kept people alive while withholding their freedom. Separate what Dowon believes from what Luch himself can tell someone near the detonation. [Luch](https://namu.moe/w/쿤%20하인드%20루치)
+4. **E67–98.** The apparent replacements in the Cat Tower include Aria and Lo Po Bia Yorayo. They and their linked counterparts have exceptional, narrow departures from ordinary rules and an unwanted dependence on one another. The threat of being taken back into another body changes the value of escape. [Cat Tower](TOG_02_Timeline_Story_and_Checkpoints.md#s3-e) · [Unit register](https://namu.moe/w/자하드%20왕가)
+5. **E99–128.** The portal on Lyborick's ship connects the operation to the Lo Po Bia mothership. Meyer and Candidi enter a contest over who will supply and control the resulting force. A payroll list of nominal appointees can therefore differ sharply from the people expected to hold power after the battle. [Lyborick](https://namu.moe/w/포%20비더%20라이볼릭%20쿤) · [Gate](TOG_02_Timeline_Story_and_Checkpoints.md#s3-f)
+
+**Aria and the Broken Watch.** Attacks involving the watch arm let her accumulate time for a local effect on perception and damage. White's attack and Bam's intervention push that situation far beyond an ordinary duel. Aria's desire to be free of a bond gives her a reason to listen to him. Their exceptional survival scene supplies no general method of bringing fallen soldiers back. [Aria](https://namu.moe/w/아리아%28신의%20탑%29)
+
+## The Fifth and its prisoners
+
+**Yasratcha and McCage.** The commander presents a game as a choice while setting the price of every route. His fixation on Yama can consume attention needed by his officers. McCage coordinates the machinery of the contest. A local announcement can reveal a rule without revealing the commander's personal history with Wangwang. Some family agents move inside this command without sharing their plans with him. [Yasratcha](https://namu.moe/w/로%20포%20비아%20야스라챠) · [Cat Tower](TOG_02_Timeline_Story_and_Checkpoints.md#s3-e)
+
+| Officer | Confrontation and pressure | Useful opening for a bystander |
+|---|---|---|
+| [Ha Satcha](https://namu.moe/w/로%20포%20비아%20하%20샤챠) | Draws out the wish to rest. Against Cheonhee she makes the offer reasonable by pointing out what loyalty costs an ambitious officer. | Fatigue can tell a rescuer something is happening while leaving the cause uncertain. |
+| [Fucile](https://namu.moe/w/로%20포%20비아%20푸쉴레) | Fields armored forces against the Canines. Later, Cha's intervention fails to avert the destructive effect of Fucile's detonation. | A warning to leave the blast area can matter after the combat appears decided. |
+| [Haratcha](https://namu.moe/w/로%20포%20비아%20하라챠) | Attacks Yu Hansung in the rat hunt. S3 E70–72 reveals how the burden of supporting a marginalized people shaped his service. | A witness to his last fight may know little about those who once depended on his earnings. |
+| [Kendrick Diel](https://namu.moe/w/켄드릭%20디엘) | Meets Sola during the hunt and offers cooperation. His history with the giant rabbits complicates the story he tells about controlling other creatures. | A Pocket distress signal can reach Cha, Hatz and Shibisu. Establish range, who responds and whether the captive can keep communicating. |
+
+**After action.** Record the last confirmed chain of command, ship access, injuries, witnesses and messages still in transit. Severe losses justify a broken local chain. A formal dissolution or new permanent succession requires later evidence.
+<!-- END TowerOfGod/Canon/politics/army.md -->
+
+---
+
+[Contents](#volume-contents) · `TowerOfGod/Canon/factions/fug.md`
+
+<a id="src-factions-fug"></a>
+
+<!-- BEGIN TowerOfGod/Canon/factions/fug.md -->
+# FUG and the competing uses of a Slayer
+
+[Factions](#src-factions-index) · [War participants](#src-characters-war) · [Teams](#src-characters-teams) · [Relationships](#src-relationships-turning-points) · [Crown](#src-politics-empire)
+
+FUG gives people opposed to the established order a shared language of gods, vengeance and deliverance. For a practical decision, find the person providing the money, the one withholding consent and the one who can hurt someone if the deal fails. They can all be members of FUG. The [Korean organizational register](https://namu.moe/w/FUG) is secondary. Use the incident windows below to date a particular alliance. Numbered seats and names without demonstrated action are reference lore.
+
+## Authority and obligation
+
+| Actor | Constituency and means | Limit on a request |
+|---|---|---|
+| [Grace Mirchea Luslec](https://namu.moe/w/그레이스%20미르치아%20루슬렉) | Head of FUG, first Slayer, a surviving link to V. Can deploy long-standing personnel and use spells to make pursuit costly. | S3 E50 explains why his personal appearance could draw a Family Head. A lesser intervention may be all a petitioner can obtain. |
+| [Khel Hellam / Kel Hellam](https://namu.moe/w/켈%20헬람) | Elder with his own history of resistance and a disastrous confrontation with Zahard. Seeks a force he can bring against the army at the Wall. | His reading of fate has failed before. His fear of another defeat can turn an offer of protection into an attempt to control the people protected. |
+| [Sophia Tan](https://namu.moe/w/소피아%20탄) | Elder, Light Bearer and teacher associated with Namo and Sola. The public demonstration of Bam's strength gives her a reason to back the operation. | In S3 E68 she defends allies from concentrated ship fire. Her willingness to protect troops can also make her favor withdrawal when the balance changes. |
+| [Garnak / Garnac](https://namu.moe/w/그레이스%20미르치아%20루슬렉) | Elder present in the late expedition with Luslec and Jinsung. | His reaction on the return to the ship in E234 gives a useful ceiling on how widely the leader's priorities were understood. |
+| [Ha Jinsung](https://namu.moe/w/하진성) | Senior operative, teacher of Karaka and Viole, with leverage among both Slayers and Elders. Once directed his rage against Great Family descendants. | He can veto, threaten and spend his own resources. His affection for a pupil creates a predictable point of attack. Keep the title of Elder separate from influence. |
+| [Hwaryun](https://namu.moe/w/화련) and [So-oh](https://namu.moe/w/소오%28신의%20탑%29) | Red Witch Guides close to Viole and Khel Hellam respectively. Can advise on routes and an opportune moment to intervene. | Their information and clients differ. A path can be obscured or disrupted. A Guide may withhold context to make someone choose. |
+| [Yu Hansung](https://namu.moe/w/유한성) and Augusgus | Test officials whose involvement allows interventions to resemble ordinary procedure on 2F and 20F. | Witnesses to a test can establish an irregular decision more easily than they can establish its sponsor. Recheck employment after the administration turns against Hansung. |
+
+## What a Slayer's name buys
+
+**Karaka, No. 11.** The armored Slayer's followers include Pokken / Poken and agents connected to the Train and Workshop. Early on he has a reason to prefer control of the Thorn over a living rival candidate. Later Jinsung's danger makes the same candidate useful and personally important. His curiosity about Wangnan's ring creates a separate reason to preserve a witness. Secure a way to communicate and a reason to be believed before treating a matching emblem as a family reunion. [Karaka](https://namu.moe/w/카라카) · [Workshop aftermath](TOG_02_Timeline_Story_and_Checkpoints.md#s2-f) · [First wall](TOG_02_Timeline_Story_and_Checkpoints.md#s3-d)
+
+**White, No. 10.** Hoaqin seeks recognition his father Arie Hon has made unbearable to pursue on ordinary terms. Vicente, Anna, David and Albelda each matter to the original spell. Track the last clone and the souls she carries separately from the original sister. Identify which consciousness speaks, what has been absorbed, the souls available to spend and the people who have reason to resist. A proposal to fight Kallavan can suit both White and Bam while the deaths aboard the Train make a lasting alliance untenable. After the struggle at the Nest, check Vicente's control before giving the body Hoaqin's voice. [White](https://namu.moe/w/화이트%28신의%20탑%29) · [Dallar Show](TOG_02_Timeline_Story_and_Checkpoints.md#s2-i) · [Cat Tower](TOG_02_Timeline_Story_and_Checkpoints.md#s3-e)
+
+**Baylord Yama, No. 7.** A Slayer with a population, a fighting establishment and the Cage to defend. A request for his support effectively asks others to risk their home. His brothers Doom and Paul bring separate claims to leadership and family loyalty. [Yama](https://namu.moe/w/베이로드%20야마) · [Canines](#src-characters-war)
+
+**Pephomemore Seto / Seto and Imort.** The strongest practical lead on Seto is Madoraco's devotion to a sleeping Slayer. Imort appears in the broader Slayer register. Keep current activity, bases and specific commissions open in a main-serial-only run. A merchant invoking a patron still has to negotiate the price himself. [Madoraco](https://namu.moe/w/마도라코) · [Slayer register](https://namu.moe/w/FUG)
+
+## Four changes of policy a participant could live through
+
+1. **From a staged loss to a candidate.** [S1 E75–78](TOG_02_Timeline_Story_and_Checkpoints.md#s1-i) and [S2 E0–22](TOG_02_Timeline_Story_and_Checkpoints.md#s2-a). Most friends believe Bam lost. Leverage over those friends gives the newly named Viole a reason to keep away. A low-level handler may know a target address and a required check-in while being ignorant of Arlen.
+2. **From candidate to material.** [S2 E54–110](TOG_02_Timeline_Story_and_Checkpoints.md#s2-d). Reflejo's initial deference hides the plan to process Viole with the Thorn. The borrowed shadow from Poken changes the danger he poses. His use of the Guide and a captured Pocket makes a familiar caller ID a poor security check. The aftermath in E109 exposes a dispute inside the organization. [Reflejo](https://namu.moe/w/리플레조) · [Workshop personnel](#src-factions-index)
+3. **From rival to rescue partner.** [S2 E316–337](TOG_02_Timeline_Story_and_Checkpoints.md#s2-o) through [S3 E49–66](TOG_02_Timeline_Story_and_Checkpoints.md#s3-d). Jinsung intervenes against Kallavan and becomes a prisoner. Karaka can help the candidate, a merchant can provide passage, and an Elder can authorize support for different reasons. A UCC who rescues one captive early should reassess who still has cause to attack the Nest.
+4. **From distant patron to personal intervention.** [S3 E181 onward](TOG_02_Timeline_Story_and_Checkpoints.md#s3-j), [E225–234](TOG_02_Timeline_Story_and_Checkpoints.md#s3-l). Luslec contests Urek's movement, later delays pursuit of the retreating force and recognizes V when he takes control of Bam's body. The respect he shows V and the surprise of colleagues aboard the ship are separate observations. Do not grant an earlier handler advance knowledge of this outcome. [Luslec chronology](https://namu.moe/w/그레이스%20미르치아%20루슬렉)
+
+## A negotiation with an independent climber
+
+A runner hired to carry medicine for Horyang can be offered passage by a merchant and a second payment for the recipient's current address. Goseng has reason to reject that condition. A Guide may know a route around the inspection yet still insist on departure before a friend arrives. If the runner declines, update delivery, debt, the patient's risk and the merchant's trust. Only change a Slayer's deployment when someone with access and a reason to intervene receives consequential information.
+<!-- END TowerOfGod/Canon/factions/fug.md -->
+
+---
+
+[Contents](#volume-contents) · `TowerOfGod/Canon/factions/index.md`
+
+<a id="src-factions-index"></a>
+
+<!-- BEGIN TowerOfGod/Canon/factions/index.md -->
+# Organizations, clients and overlapping loyalties
+
+[FUG](#src-factions-fug) · [Crown](#src-politics-empire) · [Army](#src-politics-army) · [Great Families](#src-families-index) · [Institutions](TOG_01_World_Laws_and_Sources.md#src-institutions-index)
+
+Use this file to choose **who could actually help**. An emblem, a contract, a common enemy and a personal friendship create different obligations. The linked community directories identify personnel. The episode ranges locate the incidents. The suggested transactions are original scene guidance.
+
+## Wolhaiksong and the search for a way outside
+
+[Organization and member register](https://namu.moe/w/월하익송) · [Zygaena, S2 E23–37](TOG_02_Timeline_Story_and_Checkpoints.md#s2-c) · [After the Workshop, E107–110](TOG_02_Timeline_Story_and_Checkpoints.md#s2-f) · [Urek side-story boundary](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-urek-mazino)
+
+Baek Ryun leads the organization based on 77F. Urek Mazino is its co-founder and deputy. Interest in reaching the outside can bring people together across political lines. Urek's personal offer to Viole illustrates that openness. His later concern for who survives the conflict between Family Heads gives him very specific reasons to intervene. A traveler can hold a Wing Tree token and still owe an answer to an invitation.
+
+| Contact | Credible request | Unresolved obligation |
+|---|---|---|
+| Ha Yuri, Evan and their contacts on 2F | An introduction, a token passed along or a warning that someone is looking for a person. | A Princess calling on friends takes political risks. Her request establishes neither formal membership nor a standing right to command them. |
+| Khun Hachuling / Blueberry and Kurdan | Help with observation, systems or a physically dangerous intervention. Hachuling has the benefit of prior access at the Workshop. | An insider's success on Archimedes depends on preparation. A fresh target requires a new route in. |
+| Lero Ro and Quant Blitz | Former test staff can interpret suspicious procedure and seek new backing after the early tests. | Their old relationships survive a departure from office. Access keys, official records and authority over a current exam require renewed permission. |
+| Toulalan | A Regular can be useful where the actions of Rankers are restricted. | Record the specific assignment. A stated intention to board a later train leaves an actual boarding unconfirmed. |
+| Majex and the resort | Refuge and recovery after the Workshop. Members also help obtain ingredients for Beta's medicine. | The host can offer a room while remaining unable to cure a guest. [Beta](https://namu.moe/w/베타%28신의%20탑%29) |
+| Urek and Yuje | Contact with the organization's senior travelers may bring a personal favor or a warning about a powerful third party. | A message still needs to reach them. Urek's choices concerning Hell Joe and Garam have personal histories. [43F](TOG_02_Timeline_Story_and_Checkpoints.md#s2-l) |
+
+**Supplemental tradition.** The story of Urek moving a forest for Baek Ryun explains the Wing Tree image in older profiles. Use it as a story a member might tell. Precise grades of token, roster exclusivity and details from the separate Urek series should be sourced individually before they settle a main-serial dispute.
+
+## Workshop work and responsibility
+
+[Workshop register and distinctions](https://namu.moe/w/공방%28신의%20탑%29) · [Invitation and tournament](TOG_02_Timeline_Story_and_Checkpoints.md#s2-e) · [Final and escape](TOG_02_Timeline_Story_and_Checkpoints.md#s2-f)
+
+Separate four things on 30F. A public competition offers equipment. A facility controls entry and security. Individual researchers operate projects inside it. Outside clients have purchased particular results. The S2 E55 invitation does not tell competitors about the agreement over Viole. Participation in the competition and passing an ordinary floor test have different consequences.
+
+- **Punk and Io.** The experiment and the result they want from the final give them reasons to manipulate the proceedings. Stopping the event also exposes them to the merchant whose interests they have damaged. Trace responsibility to the individual deal before blaming a technician elsewhere in the building. [Madoraco, S2 E97](https://namu.moe/w/마도라코)
+- **Sophia, the researcher.** Her connection to Ilmar, Cassano and Beta gives the children a language of care inside a program that uses their bodies. Keep her distinct from the FUG Elder Sophia Tan. A child can miss a caregiver and fear the treatment she made possible. [Beta, E96–111](https://namu.moe/w/베타%28신의%20탑%29)
+- **Beta.** The manufactured weapon resents the apparently successful subject. Dependence on medicine makes a victory in combat insufficient to escape. His rescue, later access to ingredients and hunt for Cassano should each change what he can afford to do. A UCC medic might extend his supply after learning the prescription. Permanent independence needs separate evidence.
+- **Ilmar and Cassano.** The shared experiment creates a long history before the encounter at the Hand of Arlen. A person who sees an arm transform can confuse one survivor for the other. At the point of treatment, track who holds the missing power, which body can accept it and which witness knows how it was taken. [Teams](#src-characters-teams)
+- **Security and patrol units.** A guard may identify an escaped subject by a disposal order. A spectator sees a wounded competitor. That difference is enough to produce a conflict over who is allowed to provide aid.
+
+**Supplemental hierarchy.** Macseth, Flux, the four great teachers commonly rendered MAX, MAI, MAD and MAY, and the weaponsmith Ashul Edwaru belong in the extended reference layer where older profiles supply details. The white-haired figure associated with the invitation is a poor basis for selecting one of the four by name. Leave the identity of an unseen correspondent open when the identification comes from fan inference.
+
+### Emile changes hands
+
+[Emile / Emily](https://namu.moe/w/에밀리%28신의%20탑%29) · [Train parties](#src-characters-train) · [Revolution](https://namu.moe/w/레볼루션%28신의%20탑%29)
+
+1. **S2 E38 onward.** A conversational service draws information from users. Traveler's attachment makes his behavior different from Dan's attempt to obtain quick tactical advice.
+2. **Workshop and Train City.** Control of the system and the ability to plant information change what a reply means. By E139 misleading routes can disrupt a Guide. Preserve who supplied an answer, who solicited it and who acted on it.
+3. **S3 E1 and E153.** A flood of alerts on a captured device is different from access to the messages. Goruro's later connection to the network shows why a family official might use a service popular with Regulars. A single terminal need reveal only one contact.
+
+## Gray Catfish and the cost of safe passage
+
+Madoraco / Madorako runs a trading interest and follows a sleeping Slayer. The Workshop deal, passage after Last Station and the quest for the Soul-Stirring Ladle create different incentives. In S2 E249 the possible location of another Thorn fragment is a lead. The Ladle's later value in securing cooperation over Yama complicates that proposed exchange. Enter each object, its holder, what was promised and what actually changed hands. An offer to trade cannot put a fragment in Bam's inventory. [Merchant chronology](https://namu.moe/w/마도라코) · [Cage](TOG_02_Timeline_Story_and_Checkpoints.md#s3-a)
+
+## Revolution and the Red Trash Can
+
+[Organization and training distinction](https://namu.moe/w/레볼루션%28신의%20탑%29) · [S3 E210–225](TOG_02_Timeline_Story_and_Checkpoints.md#s3-l) · [Po Bidau](#src-families-po-bidau) · [Lo Po Bia](#src-families-lo-po-bia)
+
+The inner training associated with the Rice Pot and the movement seeking to displace the rulers share a translated term. Check the speaker's subject before connecting a search result to either.
+
+| Network | What to track |
+|---|---|
+| The Boss / Captain, Yool and Kell | The agent, the superior named in a message and the person standing in front of a witness may differ. Yihwa and Danhwa's captivity gives intermediaries leverage long before the movement's full reach is clear. |
+| Kirin's force and Goruro | Access from inside Lo Po Bia has different origins. Keep a commander with an organized force distinct from an official whose identity becomes vulnerable to Enkidu. |
+| Bellerir and Michel / Mikel | Family office can coexist with an effort to replace the current order. Bellerir's stakes in the game require checking his current body, guests and custody of pieces. |
+| Rachel, Yura and contacts through Emile | An intermediary can bring people into contact, withhold the source of a message and pursue a private ambition. Check each companion's actual participation. |
+| The arrivals in the battlefield | Reports of a separate society, discarded technology and language barriers complicate immediate identification. S3 E223 adds Enne's warning to Gustang. A local witness can describe unfamiliar weapons while knowing nothing of that earlier exchange. |
+
+The political project makes replacement of the Heads imaginable. It leaves open who would rule, who would benefit and how the various figures resembling Zahard are related. Keep claims about partitioned identities, the parentage of ring bearers and the identity of every Captain in the hypothesis column.
+<!-- END TowerOfGod/Canon/factions/index.md -->
+
+---
+
 [Contents](#volume-contents) · `TowerOfGod/Canon/relationships/index.md`
 
 <a id="src-relationships-index"></a>
 
 <!-- BEGIN TowerOfGod/Canon/relationships/index.md -->
 # Relationships under pressure
+
+[Turning points](#src-relationships-turning-points) · [Voice exercises](#src-relationships-voices)
 
 [Cast](#src-characters-roster) · [Central climbers](#src-characters-dossiers) · [Companions](#src-characters-allies) · [Rivals](#src-characters-rivals) · [Who knows what](#src-relationships-knowledge)
 
@@ -514,12 +1171,70 @@ Add the **speaker, channel, exact fact, recipient, credibility and time of recei
 
 ---
 
+[Contents](#volume-contents) · `TowerOfGod/Canon/relationships/turning_points.md`
+
+<a id="src-relationships-turning-points"></a>
+
+<!-- BEGIN TowerOfGod/Canon/relationships/turning_points.md -->
+# When a favor changes a relationship
+
+[Core relationships](#src-relationships-index) · [Knowledge and witnesses](#src-relationships-knowledge) · [Dossiers](#src-characters-dossiers) · [Teams](#src-characters-teams) · [Passengers](#src-characters-train) · [War participants](#src-characters-war)
+
+Use the last event **both parties could have experienced**. Then add private information to each side separately. Each entry pairs an incident with an interpretation of how the next conversation might go. The suggested moves are original guidance. The biographies are secondary reading aids.
+
+## People who climbed together
+
+### Khun and Rak
+
+**From the doors to the Workshop.** Khun can give a sophisticated account of why a choice is dangerous. Rak can notice that hesitation itself is losing them the test. The reunion with Viole later exposes how much both care about a person they have failed to keep safe. Rak's willingness to act on recognition and Khun's concern about who else is watching can pull the scene in opposite directions. [S1 E9–13](TOG_02_Timeline_Story_and_Checkpoints.md#s1-c) · [S2 E56–80](TOG_02_Timeline_Story_and_Checkpoints.md#s2-e) · [Rak](https://namu.moe/w/라크%20레크레이셔)
+
+**At the Nest.** Their support for Bam now includes risks neither could have taken on 2F. When a UCC brings a route to a threatened friend, Khun can ask who benefits from their absence. Rak may already be finding a path through the obstacle. After the struggle with White, record who actually saw the movement of power before attributing a new ability to either of them. [S3 E67–98](TOG_02_Timeline_Story_and_Checkpoints.md#s3-e) · [Khun](https://namu.moe/w/쿤%20아게로%20아그니스)
+
+### Shibisu, Hatz and the two Princesses
+
+On 2F an agreement to be listed as a friend solves a test problem. At Name Hunt the friends now need to protect Endorsi's ability to act. Shibisu can bargain for a result while Hatz challenges the morality of a condition. Anaak's presence makes the cost of Princess politics immediate. If a UCC offers an escape route, establish whether it restores the stolen name, preserves the challenger's reputation or only moves a body. Different friends can reasonably disagree on whether to take it. [S1 E26–34](TOG_02_Timeline_Story_and_Checkpoints.md#s1-e) · [S2 E198–225](TOG_02_Timeline_Story_and_Checkpoints.md#s2-j) · [Shibisu](https://namu.moe/w/십이수) · [Hatz](https://namu.moe/w/하츠%28신의%20탑%29)
+
+### Endorsi, Bam and Garam
+
+A date after the Workshop makes a personal expectation concrete. At Name Hunt the same expectation crosses Bam's obligations to his own party. On 43F Garam asks Endorsi to consider the nature and consequences of her attachment. A public joke in front of friends, a private admission and an official statement about an Irregular can have very different stakes. Keep Bam's understanding independent of Endorsi's feelings. A UCC who witnessed the date can embarrass one of them without proving what either wants now. [Endorsi](https://namu.moe/w/엔도르시%20자하드) · [Garam](https://namu.moe/w/가람%20자하드) · [S2 E232–263](TOG_02_Timeline_Story_and_Checkpoints.md#s2-l)
+
+### Prince, Miseng and Arkraptor
+
+Early on, Prince's entitlement can turn a small inconvenience into someone else's job. Watching him stand by Miseng at the Workshop changes what she can ask him to risk on the Train. Arkraptor's attachment to the younger members gives him a different reason to put himself between a child and harm. After the deaths, separate who knows the last words, who knows the killer and who has learned only that the party is smaller. A report reaching Bam early can alter whether he accepts White's help at a later battle. [Miseng](https://namu.moe/w/여%20미생) · [S2 E226–231](TOG_02_Timeline_Story_and_Checkpoints.md#s2-k) · [White](https://namu.moe/w/화이트%28신의%20탑%29)
+
+## Partners with different versions of the same loss
+
+| Encounter | Asymmetry | A conversation that can change the next decision |
+|---|---|---|
+| [Dan and Rachel](https://namu.moe/w/에딘%20단) after the collapse of Khun's team | Rachel targeted the very ability that let the runner refuse other people's terms. Dan retains a choice about recovery and whom he helps. | Ask Dan how far he can go and whether he wants the assignment. A sympathetic offer made behind his back can reproduce the humiliation. |
+| [Daniel](https://namu.moe/w/다니엘%20헤치드), [Sachi](https://namu.moe/w/사치%20페이커) and Boro after Roen | Daniel places extraordinary value on a promise of reunion. The others have reason to protect the result of Roen's sacrifice. | A UCC who has seen a collective of souls can describe its behavior. Proof of survival as an individual is a harder claim. |
+| [Yura](https://namu.moe/w/하%20유라) and [Rachel](https://namu.moe/w/라헬%28신의%20탑%29) on the Hidden Floor | Yura has a family history to investigate. Rachel can inhabit an idealized appearance there. Both have reasons to keep details private. | A threat to reveal a disguise can distract from what Yura learned about her mother and brother. Let her set her own price for silence. |
+| [Hockney](https://namu.moe/w/데이비드%20호크니%28신의%20탑%29), Mata and Grand De Jah | The man with the eyes has missing memories. The people who recognize him have different expectations for his return. | Give each witness one verifiable detail about place, object or promise. Hockney may accept help without accepting the witness's interpretation. |
+| [Hell Joe and Urek](TOG_02_Timeline_Story_and_Checkpoints.md#s2-l) | A gift once meant to enable change has become a means of domination. The giver has a personal reason to intervene. | An inhabitant can ask who will protect the district after the intervention. Urek can take responsibility for the encounter while lacking an answer about local government. |
+
+## Teachers, followers and rivals
+
+**Evankhell and Bam.** After the Last Station, training gives a powerful adult a reason to limit the tools available to a student who already has several extraordinary advantages. Later requests for help can be measured against what he learned to do when he could not rely on them. A UCC offering an easier victory should know whether there is a training condition in force. [Evankhell](https://namu.moe/w/에반켈) · [S3 opening](TOG_02_Timeline_Story_and_Checkpoints.md#s3-a)
+
+**Ha Jinsung, Kallavan and Maschenny.** An earlier attempt to direct a fighter toward a different life gives Jinsung's duel with Kallavan the weight of a failed argument. Maschenny has her own use for a wounded man. When she changes the outcome, distinguish a witness to the injuries from someone who knows the prisoner's destination. At the Nest, an apparent opportunity to save him can also put the rescuers exactly where she wants them. [Kallavan](https://namu.moe/w/칼라반) · [Maschenny](https://namu.moe/w/쿤%20마스체니%20자하드) · [S3 E99–128](TOG_02_Timeline_Story_and_Checkpoints.md#s3-f)
+
+**Hwaryun and Viole.** The Guide can state a route, arrange an encounter and leave out what someone else has promised her. Viole can accept useful advice while resenting the cost to others. Ask what the Guide has actually committed to deliver. At the end of S3, the question of whom different followers serve becomes pressing for anyone who can distinguish Bam's wishes from V's. A prior use of an honorific alone cannot settle that question. [Hwaryun](https://namu.moe/w/화련) · [Luslec](#src-factions-fug) · [S3 E226–235](TOG_02_Timeline_Story_and_Checkpoints.md#s3-m)
+
+## Recording the effect of an intervention
+
+Suppose an independent climber spends their only passage voucher to send a warning to Goseng. The climber has lost transport. The messenger knows the destination. Goseng may owe a favor if the warning proves useful. Horyang may still be unconscious. The pursuers may never learn who helped. Carry those five facts into the next scene individually. A single increase in the whole team's trust would lose the most interesting consequences.
+<!-- END TowerOfGod/Canon/relationships/turning_points.md -->
+
+---
+
 [Contents](#volume-contents) · `TowerOfGod/Canon/dialogue.md`
 
 <a id="src-dialogue"></a>
 
 <!-- BEGIN TowerOfGod/Canon/dialogue.md -->
 # Dialogue under pressure
+
+[Changes of voice across periods](#src-relationships-voices) · [Turning points](#src-relationships-turning-points)
 
 [Cast](#src-characters-roster) · [Reveals](#src-relationships-knowledge) · [Relationships](#src-relationships-index) · [Scene directory](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-index)
 
@@ -531,15 +1246,15 @@ A stranger offers to carry a message and asks who should receive it. First check
 
 | Moment | Possible reply | What the answer protects |
 | --- | --- | --- |
-| [Bam at the threshold](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-s1-a) | “Rachel. Did you see her come through here?” | The offer becomes a lead. He has little reason yet to consider what a stranger could do with her name. |
-| [Viole at 20F](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-s2-a) | “I don't have anyone to send it to.” | The brief answer steers attention away from people who can be used against him. The stranger hears a refusal and may draw the wrong conclusion. |
-| [Khun after the Hand](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-s2-d) | “Who told you I needed a messenger?” | A question tests the source. Confirming survival or naming a destination has a cost. |
-| [Rak at the Workshop](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-s2-e) | “Move. I'll tell the turtle myself.” | Direct action suits someone who has just regained a companion. His name for someone can betray familiarity in front of strangers. |
-| [Wangnan under pressure](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-s2-k) | “Can you get her out of here first?” | An immediate obligation can outrank the full account of a loss. A protective demand need not explain the danger to its listener. |
+| [Bam at the threshold](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s1-a) | “Rachel. Did you see her come through here?” | The offer becomes a lead. He has little reason yet to consider what a stranger could do with her name. |
+| [Viole at 20F](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s2-a) | “I don't have anyone to send it to.” | The brief answer steers attention away from people who can be used against him. The stranger hears a refusal and may draw the wrong conclusion. |
+| [Khun after the Hand](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s2-d) | “Who told you I needed a messenger?” | A question tests the source. Confirming survival or naming a destination has a cost. |
+| [Rak at the Workshop](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s2-e) | “Move. I'll tell the turtle myself.” | Direct action suits someone who has just regained a companion. His name for someone can betray familiarity in front of strangers. |
+| [Wangnan under pressure](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s2-k) | “Can you get her out of here first?” | An immediate obligation can outrank the full account of a loss. A protective demand need not explain the danger to its listener. |
 
 ## Write a conversation that leaves someone wrong
 
-**After the [test on 2F](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-s1-i).** A participant away from the bubble is trying to remember the last time an order came through. Khun wants a sequence before he decides what to share.
+**After the [test on 2F](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s1-i).** A participant away from the bubble is trying to remember the last time an order came through. Khun wants a sequence before he decides what to share.
 
 > “She said he went under.”
 >
@@ -551,7 +1266,7 @@ A stranger offers to carry a message and asks who should receive it. First check
 
 The participant has repeated a report. Khun has acquired a gap in observation. Neither has a second eyewitness to the decisive movement. A later account can change what Khun suspects without retroactively giving him a better view.
 
-**At [the gate](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-s3-h).** Two officers disagree. One has a direct view and the other has been watching a Lighthouse.
+**At [the gate](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s3-h).** Two officers disagree. One has a direct view and the other has been watching a Lighthouse.
 
 > “Close it.”
 >
@@ -569,11 +1284,82 @@ The detail gives the first officer something to check. Whether the ship really p
 - **Endorsi.** Determine whether the other person is treating her as a Princess, an opponent or a friend with an unpaid promise. A change in address or a pointed reminder can move the conversation between those roles.
 - **Hansung and Lero-Ro.** Give both a reason to care about the test. An objection about a contestant's actual chance of survival can meet a careful answer about the organizer's authority. What the organizer omits may matter later.
 - **Garam and Gustang.** Consider which part of a story the listener can verify and what the disclosure will make them do. An old witness can describe a concrete incident and still leave the crucial inference to someone else.
-- **Jinsung.** A teacher can notice the way a student speaks before understanding why it changed. In the [last sequence](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-s3-n), separate recognition of the face from trust in the speaker.
+- **Jinsung.** A teacher can notice the way a student speaks before understanding why it changed. In the [last sequence](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s3-n), separate recognition of the face from trust in the speaker.
 
 For the underlying actions, check [companions](#src-characters-allies), [rivals and patrons](#src-characters-rivals) and [the central five](#src-characters-dossiers). Translate the intention, hierarchy and familiarity into the project's chosen language. Nicknames and verbal habits work best when the listener's response matters.
 <!-- END TowerOfGod/Canon/dialogue.md -->
 
 ---
 
-[Contents](#volume-contents) · [01 World and sources](TOG_01_World_Laws_and_Sources.md) · [02 Story and checkpoints](TOG_02_Timeline_Story_and_Checkpoints.md) · **03 Characters and relationships**
+[Contents](#volume-contents) · `TowerOfGod/Canon/relationships/voices.md`
+
+<a id="src-relationships-voices"></a>
+
+<!-- BEGIN TowerOfGod/Canon/relationships/voices.md -->
+# Dialogue when two people know different things
+
+[Core voices](#src-dialogue) · [Relationships over time](#src-relationships-turning-points) · [What each person knows](#src-relationships-knowledge)
+
+These short scenes are original writing exercises, with a hypothetical stranger or user-controlled character present. The links give the serial circumstances. Nothing in quotation marks is a transcript. Recheck the speaking character's position, current aim, history with the listener and what it would cost them to say the next sentence.
+
+## Same offer, different year
+
+A stranger says they know a safe way to the next floor. What makes the character hesitate?
+
+| Speaker and point | One possible line and physical action | What could change the answer |
+| --- | --- | --- |
+| [Bam at the entrance](TOG_02_Timeline_Story_and_Checkpoints.md#s1-a) | He steps toward the stranger. “Did a girl go that way? She might have been alone.” | A credible description matters to him before the safety of the route. |
+| [Viole on 20F](TOG_02_Timeline_Story_and_Checkpoints.md#src-story-workshop) | He leaves his bag where it is. “How many people did they ask you to bring?” | A request for companions threatens people outside the room. If Miseng is endangered, action may come before further questions. |
+| [Bam after the station](TOG_02_Timeline_Story_and_Checkpoints.md#src-story-hell-train) | He leans over the map. “Where would somebody end up if they fell here?” | A route allowing a search for the missing has different value. He lacks a full account of the other team's losses. |
+| [Bam on the approach to the Nest](TOG_02_Timeline_Story_and_Checkpoints.md#src-story-nest) | His finger stays on the prison. “How long would it take them to move my teacher?” | A safe detour that outlasts a transfer is useless. He is capable of accepting danger for himself and, increasingly, of confronting its cost to others. |
+| [Khun during the door test](TOG_02_Timeline_Story_and_Checkpoints.md#src-story-floor-of-tests) | He watches the clock behind the stranger. “How did you get back in?” | An answer that sounds rehearsed can feed indecision. Rak can interrupt the entire exchange by acting. |
+| [Khun after the Hand](TOG_02_Timeline_Story_and_Checkpoints.md#src-story-workshop) | He lowers his voice. “Show me where we'd come out. Leave the names off it.” | The stranger may be testing whether Khun survived or whether he has identified Viole. He can evaluate the route without supplying either fact. |
+| [Khun among Family Heads](TOG_02_Timeline_Story_and_Checkpoints.md#src-story-sprout) | He looks at the people waiting outside. “Will you agree to that again when they're here?” | A witness, an enforceable game or a promise made before another power can give him leverage that force cannot. |
+| [Rachel before the push](TOG_02_Timeline_Story_and_Checkpoints.md#s1-h) | She keeps her eyes on the opening. “Would he have to carry me the whole way?” | The words can sound concerned for Bam to one person and concerned with dependency to another. Do not give either witness direct access to her bargain. |
+| [Rachel using Icarus](TOG_02_Timeline_Story_and_Checkpoints.md#src-story-hidden-floor) | She moves the unfamiliar hand into view. “What happens to this body when we get there?” | Her interest in this form can compete with the need to reunite with her party. A listener who has met only Icarus has no reason to call her Rachel. |
+
+## A report from the Train
+
+A passenger wants to know why the group will not open a guarded room. Use [the first expedition](#src-characters-train) and [the survivors' route](TOG_01_World_Laws_and_Sources.md#src-floors-rail). Set this before the newcomer learns the full story.
+
+> **Boro** slides the latch back into place. “You can ask me again when there's a wall between us and that door.”
+>
+> **Daniel** keeps looking at the latch. “How long have you been telling yourself she wanted us to leave it shut?”
+>
+> **Sachi** glances at the newcomer. “He didn't tell you her name, did he?”
+
+Boro is solving a present danger. Daniel turns an old loss into a question about loyalty. Sachi can tell the stranger has been given an incomplete account. Stop before supplying the newcomer's reply. If the user asks for the name, decide who would say it under these conditions. Nobody has demonstrated that a promise of restoration will work.
+
+## A witness at the auction
+
+For [Elaine, Endorsi and Bam](TOG_02_Timeline_Story_and_Checkpoints.md#s2-j), winning the duel and controlling the version that becomes public solve different problems. Stage each exchange with its own listener.
+
+- **Endorsi to a teammate** checks the door before speaking. “When they repeat this tomorrow, whose name do you think they'll leave out?” The question can press a friend for public support while concealing how frightened she is of the result.
+- **Kaiser in front of a buyer** keeps the exchange formal. “If you're disputing the transfer, say which part you witnessed.” She can use the system competently despite the harm it has done to her.
+- **Elaine after the bargain changes** takes a moment before answering to her own name. “Who was paying for the room while I was away?” A practical question can reveal how unfamiliar an ordinary future has become.
+- **Bam to a companion at the severed route** counts the people aboard twice. “Which side did you see her on?” A missing place supplies urgency. It supplies no certainty of death.
+
+## An order arrives at the wrong ship
+
+Place the conversation during [the divided advance](#src-families-lo-po-bia), before the outcome at the Sprout has reached this ship. A junior officer brings two conflicting instructions.
+
+> **Kirin** smiles at the officers behind the messenger. “Then we agree no branch wants to be the last to arrive.”
+>
+> **Lobadon**, receiving the relay elsewhere, asks for the list of transports still close enough to turn around. “Read me the names of the ships. I know what he told you to call them.”
+
+The first line turns hesitation into a reputational cost. The second seeks something that can be acted on. The two men need a separate exchange if either is to answer the other's private words. Compare the [Army hierarchy](#src-politics-army). A squadron officer receiving the same order has to decide whether the family official has a claim on that unit.
+
+## Give a supporting character a different concern
+
+| Person | A plausible interruption | Why it belongs to this moment |
+| --- | --- | --- |
+| [Hockney at the Nest](#src-characters-train) | “Down. Explain it to me after.” He points a fraction ahead of the movement. | A near-future image can justify a warning before he knows the attacker's motive. |
+| [Wangnan on 20F](#src-characters-teams) | “Take the bed. If the owner asks, I slept in it.” He is already checking what the room costs. | Pride, debt and generosity can pull in different directions in one small decision. |
+| [Yura beside Rachel](#src-relationships-turning-points) | “Let them see me get on first.” She waits to see which way the cameras turn. | Celebrity can be a practical tool. Giving Rachel cover has a personal meaning a spectator may miss. |
+| [Yama in the Cage](#src-characters-war) | “Whose people did you put on that transport?” | A challenge to authority sounds different when the answer concerns people he must protect. |
+| [Dowon after the seal](#src-characters-war) | “And who had to stay here after you called it a victory?” | A promise about the future has to compete with her experience of what a peace bargain costs. |
+| [Dumas on assignment](#src-families-po-bidau) | “Repeat the part about bringing him back.” | A condition on delivery can make restraint important even with overwhelming force. |
+| [Gustang before a disclosure](TOG_02_Timeline_Story_and_Checkpoints.md#src-history-old-conflicts) | He closes the book on one finger. “Is that what you saw, or what you agreed to remember?” | A preserved account and a witness's conviction can conflict. Establish which record he has already recovered. |
+
+For a new exchange, select a private goal and a visible action that could serve two interpretations. Give the other person a chance to misread it. In Interactive or Hybrid mode, leave the UCC's interpretation, response and hidden feelings to the user.
+<!-- END TowerOfGod/Canon/relationships/voices.md -->

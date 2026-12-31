@@ -1,0 +1,9 @@
+{"lines":[11,11],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":27,"type":"save","v":1}
+{"id":"d027","kind":"event","lines":[11,11],"name":"S2 E11–18 · 20F room test","type":"node"}
+{"id":"d027_window","layer":"canon","lines":[11,11],"predicate":"window","subject":"d027","type":"edge","value":"S2 E11–18"}
+{"id":"d027_site","layer":"canon","lines":[11,11],"predicate":"site","subject":"d027","type":"edge","value":"20F room test"}
+{"id":"d027_summary","layer":"canon","lines":[11,11],"predicate":"summary","subject":"d027","type":"edge","value":"The test began in the lodging. Viole has taken up Love's challenge for the connector while the others contest rooms."}
+{"id":"d027_knowledge_boundary","layer":"canon","lines":[11,11],"predicate":"knowledge_boundary","subject":"d027","type":"edge","value":"A team can verify its own occupied rooms. The contestants fighting elsewhere cannot see each exchange with Love."}
+{"id":"d027_decision","layer":"narrator","lines":[11,11],"predicate":"decision","subject":"d027","type":"edge","value":"Who can leave a room to protect an ally without losing access?"}
+{"id":"d027_mentions_love","layer":"canon","lines":[11,11],"object":"love","predicate":"mentions","subject":"d027","type":"edge"}
+{"id":"d027_mentions_viole","layer":"canon","lines":[11,11],"object":"viole","predicate":"mentions","subject":"d027","type":"edge"}

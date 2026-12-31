@@ -1,0 +1,10 @@
+{"lines":[16,16],"path":"TowerOfGod/Canon/checkpoints/detail_s1.md","project":"TowerOfGod","run":"scenes","save":8,"type":"save","v":1}
+{"id":"d008","kind":"event","lines":[16,16],"name":"S1 E16–19 · Entrance to Bam’s waiting room","type":"node"}
+{"id":"d008_window","layer":"canon","lines":[16,16],"predicate":"window","subject":"d008","type":"edge","value":"S1 E16–19"}
+{"id":"d008_site","layer":"canon","lines":[16,16],"predicate":"site","subject":"d008","type":"edge","value":"Entrance to Bam’s waiting room"}
+{"id":"d008_summary","layer":"canon","lines":[16,16],"predicate":"summary","subject":"d008","type":"edge","value":"Green April has extended across the fight. Black March has reacted. Anaak has broken into the room and proposed staking the two weapons on the game."}
+{"id":"d008_knowledge_boundary","layer":"canon","lines":[16,16],"predicate":"knowledge_boundary","subject":"d008","type":"edge","value":"Anaak recognizes the other Month. Recognition gives her no first-hand account of Yuri’s loan. Bam knows he is bargaining with someone else’s property."}
+{"id":"d008_decision","layer":"narrator","lines":[16,16],"predicate":"decision","subject":"d008","type":"edge","value":"Can Bam refuse without inviting pursuit outside the game, and what protection can Khun actually offer?"}
+{"id":"d008_mentions_bam","layer":"canon","lines":[16,16],"object":"bam","predicate":"mentions","subject":"d008","type":"edge"}
+{"id":"d008_mentions_yuri","layer":"canon","lines":[16,16],"object":"yuri","predicate":"mentions","subject":"d008","type":"edge"}
+{"id":"d008_mentions_anaak","layer":"canon","lines":[16,16],"object":"anaak","predicate":"mentions","subject":"d008","type":"edge"}

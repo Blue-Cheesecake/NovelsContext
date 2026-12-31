@@ -1,0 +1,10 @@
+{"lines":[43,43],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":59,"type":"save","v":1}
+{"id":"d059","kind":"event","lines":[43,43],"name":"S2 E260–263 · Departure from 43F","type":"node"}
+{"id":"d059_window","layer":"canon","lines":[43,43],"predicate":"window","subject":"d059","type":"edge","value":"S2 E260–263"}
+{"id":"d059_site","layer":"canon","lines":[43,43],"predicate":"site","subject":"d059","type":"edge","value":"Departure from 43F"}
+{"id":"d059_summary","layer":"canon","lines":[43,43],"predicate":"summary","subject":"d059","type":"edge","value":"Gustang has made a retrieval bargain with Bam. The second Thorn fragment is in Bam's possession. Bam has proposed a contest to Rachel."}
+{"id":"d059_knowledge_boundary","layer":"canon","lines":[43,43],"predicate":"knowledge_boundary","subject":"d059","type":"edge","value":"Holding the fragment gives Bam no assurance that he can call on its power when he chooses."}
+{"id":"d059_decision","layer":"narrator","lines":[43,43],"predicate":"decision","subject":"d059","type":"edge","value":"What terms will the rivals observe when they search?"}
+{"id":"d059_mentions_bam","layer":"canon","lines":[43,43],"object":"bam","predicate":"mentions","subject":"d059","type":"edge"}
+{"id":"d059_mentions_rachel","layer":"canon","lines":[43,43],"object":"rachel","predicate":"mentions","subject":"d059","type":"edge"}
+{"id":"d059_mentions_gustang","layer":"canon","lines":[43,43],"object":"gustang","predicate":"mentions","subject":"d059","type":"edge"}

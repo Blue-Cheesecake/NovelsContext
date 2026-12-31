@@ -1,0 +1,11 @@
+{"lines":[16,16],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":77,"type":"save","v":1}
+{"id":"d077","kind":"event","lines":[16,16],"name":"S3 E33–37 · Wall facing the canine force","type":"node"}
+{"id":"d077_window","layer":"canon","lines":[16,16],"predicate":"window","subject":"d077","type":"edge","value":"S3 E33–37"}
+{"id":"d077_site","layer":"canon","lines":[16,16],"predicate":"site","subject":"d077","type":"edge","value":"Wall facing the canine force"}
+{"id":"d077_summary","layer":"canon","lines":[16,16],"predicate":"summary","subject":"d077","type":"edge","value":"Yasratcha has made Yama turn on himself and used canine officers as shields."}
+{"id":"d077_knowledge_boundary","layer":"canon","lines":[16,16],"predicate":"knowledge_boundary","subject":"d077","type":"edge","value":"Evankhell can see the danger of striking. She has no account of how these fighters became vulnerable to control."}
+{"id":"d077_decision","layer":"narrator","lines":[16,16],"predicate":"decision","subject":"d077","type":"edge","value":"How can the defenders separate the officers from the commander directing them?"}
+{"id":"d077_mentions_evankhell","layer":"canon","lines":[16,16],"object":"evankhell","predicate":"mentions","subject":"d077","type":"edge"}
+{"id":"d077_mentions_yama","layer":"canon","lines":[16,16],"object":"yama","predicate":"mentions","subject":"d077","type":"edge"}
+{"id":"yasratcha","kind":"name","lines":[16,16],"name":"Yasratcha","type":"node"}
+{"id":"d077_mentions_yasratcha","layer":"canon","lines":[16,16],"object":"yasratcha","predicate":"mentions","subject":"d077","type":"edge"}

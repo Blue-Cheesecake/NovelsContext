@@ -1,0 +1,13 @@
+{"lines":[12,12],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":73,"type":"save","v":1}
+{"id":"d073","kind":"event","lines":[12,12],"name":"S3 E10–16 · Cage during the festival","type":"node"}
+{"id":"d073_window","layer":"canon","lines":[12,12],"predicate":"window","subject":"d073","type":"edge","value":"S3 E10–16"}
+{"id":"d073_site","layer":"canon","lines":[12,12],"predicate":"site","subject":"d073","type":"edge","value":"Cage during the festival"}
+{"id":"d073_summary","layer":"canon","lines":[12,12],"predicate":"summary","subject":"d073","type":"edge","value":"Paul’s attack has interrupted the fang contest. Bam and Jordan need to reach Yama."}
+{"id":"d073_knowledge_boundary","layer":"canon","lines":[12,12],"predicate":"knowledge_boundary","subject":"d073","type":"edge","value":"Bam has seen Ghost use a startling technique. Jordan’s loyalty to Yama supplies no explanation for it."}
+{"id":"d073_decision","layer":"narrator","lines":[12,12],"predicate":"decision","subject":"d073","type":"edge","value":"Which threat warrants abandoning the original contest?"}
+{"id":"d073_mentions_bam","layer":"canon","lines":[12,12],"object":"bam","predicate":"mentions","subject":"d073","type":"edge"}
+{"id":"d073_mentions_yama","layer":"canon","lines":[12,12],"object":"yama","predicate":"mentions","subject":"d073","type":"edge"}
+{"id":"jordan","kind":"name","lines":[12,12],"name":"Jordan","type":"node"}
+{"id":"d073_mentions_jordan","layer":"canon","lines":[12,12],"object":"jordan","predicate":"mentions","subject":"d073","type":"edge"}
+{"id":"paul","kind":"name","lines":[12,12],"name":"Paul","type":"node"}
+{"id":"d073_mentions_paul","layer":"canon","lines":[12,12],"object":"paul","predicate":"mentions","subject":"d073","type":"edge"}

@@ -1,0 +1,11 @@
+{"lines":[28,28],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":89,"type":"save","v":1}
+{"id":"d089","kind":"event","lines":[28,28],"name":"S3 E108–115 · Interior of the Nest","type":"node"}
+{"id":"d089_window","layer":"canon","lines":[28,28],"predicate":"window","subject":"d089","type":"edge","value":"S3 E108–115"}
+{"id":"d089_site","layer":"canon","lines":[28,28],"predicate":"site","subject":"d089","type":"edge","value":"Interior of the Nest"}
+{"id":"d089_summary","layer":"canon","lines":[28,28],"predicate":"summary","subject":"d089","type":"edge","value":"Bam has encountered the voice inside the seal. On another front Yasratcha has tried to confine Yama and Doom."}
+{"id":"d089_knowledge_boundary","layer":"canon","lines":[28,28],"predicate":"knowledge_boundary","subject":"d089","type":"edge","value":"Hearing the voice gives Bam access to an appeal for revenge. The brothers know only what they have experienced or inherited."}
+{"id":"d089_decision","layer":"narrator","lines":[28,28],"predicate":"decision","subject":"d089","type":"edge","value":"What should the expedition report about what was inside?"}
+{"id":"d089_mentions_bam","layer":"canon","lines":[28,28],"object":"bam","predicate":"mentions","subject":"d089","type":"edge"}
+{"id":"d089_mentions_yama","layer":"canon","lines":[28,28],"object":"yama","predicate":"mentions","subject":"d089","type":"edge"}
+{"id":"d089_mentions_doom","layer":"canon","lines":[28,28],"object":"doom","predicate":"mentions","subject":"d089","type":"edge"}
+{"id":"d089_mentions_yasratcha","layer":"canon","lines":[28,28],"object":"yasratcha","predicate":"mentions","subject":"d089","type":"edge"}

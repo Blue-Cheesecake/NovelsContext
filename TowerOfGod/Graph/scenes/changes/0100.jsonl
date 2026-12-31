@@ -1,0 +1,13 @@
+{"lines":[39,39],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":100,"type":"save","v":1}
+{"id":"d100","kind":"event","lines":[39,39],"name":"S3 E173–176 · Divided Lo Po Bia fleet","type":"node"}
+{"id":"d100_window","layer":"canon","lines":[39,39],"predicate":"window","subject":"d100","type":"edge","value":"S3 E173–176"}
+{"id":"d100_site","layer":"canon","lines":[39,39],"predicate":"site","subject":"d100","type":"edge","value":"Divided Lo Po Bia fleet"}
+{"id":"d100_summary","layer":"canon","lines":[39,39],"predicate":"summary","subject":"d100","type":"edge","value":"Yama has lost Yasratcha. Kirin’s assault has put Laura and the twins at risk. Lobadon has confronted Kirin."}
+{"id":"d100_knowledge_boundary","layer":"canon","lines":[39,39],"predicate":"knowledge_boundary","subject":"d100","type":"edge","value":"The survivors of the attack can describe who aided them. They lack a complete list of compromised officers."}
+{"id":"d100_decision","layer":"narrator","lines":[39,39],"predicate":"decision","subject":"d100","type":"edge","value":"Which orders should the survivors trust when choosing a ship?"}
+{"id":"d100_mentions_yama","layer":"canon","lines":[39,39],"object":"yama","predicate":"mentions","subject":"d100","type":"edge"}
+{"id":"d100_mentions_yasratcha","layer":"canon","lines":[39,39],"object":"yasratcha","predicate":"mentions","subject":"d100","type":"edge"}
+{"id":"d100_mentions_lobadon","layer":"canon","lines":[39,39],"object":"lobadon","predicate":"mentions","subject":"d100","type":"edge"}
+{"id":"kirin","kind":"name","lines":[39,39],"name":"Kirin","type":"node"}
+{"id":"d100_mentions_kirin","layer":"canon","lines":[39,39],"object":"kirin","predicate":"mentions","subject":"d100","type":"edge"}
+{"id":"d100_mentions_laura","layer":"canon","lines":[39,39],"object":"laura","predicate":"mentions","subject":"d100","type":"edge"}

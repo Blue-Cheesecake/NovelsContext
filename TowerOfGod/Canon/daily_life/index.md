@@ -1,5 +1,7 @@
 # Between tests
 
+[Housing, money and language](residents.md) · [Independent characters](../play/independent.md)
+
 [Collection](../../INDEX.md) · [World baseline](../01_world_baseline.md) · [Episode finder](../evidence/webtoon.md) · [Glossary](../glossary.md)
 
 **Main WEBTOON · selected everyday details and scene applications.** The references are secondary. An observation on one floor is a starting point for that district. Preserve local differences in money, work, food, technology and law.

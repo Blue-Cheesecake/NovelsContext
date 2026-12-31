@@ -23,7 +23,7 @@ To add a research collection, link its index in the project’s research table a
 | --- | --- |
 | [Demon Slayer](DemonSlayer/INDEX.md) | Scene checkpoints, chapter and episode guides, character knowledge, world rules and daily life |
 | [One Piece](OnePiece/INDEX.md) | Manga history, 199 scene checkpoints, cast and affiliations, government, island routes, daily life, trade, abilities and Marine duties |
-| [Tower of God](TowerOfGod/INDEX.md) | Main webtoon through Season 3, episode finder, scene checkpoints, Tower laws, factions, character knowledge and a separate TV guide |
+| [Tower of God](TowerOfGod/INDEX.md) | [Research map](TowerOfGod/Canon/phase_2.md) · Main webtoon through S3, 111 scene cutoffs, world and cast guides, Urek prequel and TV continuity |
 | [Weak Hero](WeakHero/INDEX.md) | Webtoon chronology, characters, scene checkpoints, Korean school life and a separate screen guide |
 
 Edit research under each collection’s `Canon/` directory. Record what happened during play in the active project. Canon checkpoints and blank forms are reference material.
@@ -45,7 +45,6 @@ Keep each collection’s Markdown files together for the links between volumes. 
 | Collection | Volume 1 | Volume 2 | Volume 3 |
 | --- | --- | --- | --- |
 | Demon Slayer | [World, laws and sources](Exports/DemonSlayer/DS_01_World_Laws_and_Sources.md) | [Timeline, adaptations and checkpoints](Exports/DemonSlayer/DS_02_Timeline_Adaptations_and_Checkpoints.md) | [Characters and relationships](Exports/DemonSlayer/DS_03_Characters_and_Relationships.md) |
-| Tower of God | [World, laws and sources](Exports/TowerOfGod/TOG_01_World_Laws_and_Sources.md) | [Timeline, story and checkpoints](Exports/TowerOfGod/TOG_02_Timeline_Story_and_Checkpoints.md) | [Characters and relationships](Exports/TowerOfGod/TOG_03_Characters_and_Relationships.md) |
 
 ### One Piece
 
@@ -54,3 +53,11 @@ Keep each collection’s Markdown files together for the links between volumes. 
 3. [Characters and relationships](Exports/OnePiece/OP_03_Characters_and_Relationships.md)
 4. [Organizations, politics and economy](Exports/OnePiece/OP_04_Organizations_Politics_and_Economy.md)
 5. [Abilities, weapons and technology](Exports/OnePiece/OP_05_Abilities_Weapons_and_Technology.md)
+
+### Tower of God
+
+1. [World, laws and sources](Exports/TowerOfGod/TOG_01_World_Laws_and_Sources.md)
+2. [Timeline, story and checkpoints](Exports/TowerOfGod/TOG_02_Timeline_Story_and_Checkpoints.md)
+3. [Characters and relationships](Exports/TowerOfGod/TOG_03_Characters_and_Relationships.md)
+4. [Tests and interactive scenes](Exports/TowerOfGod/TOG_04_Tests_and_Interactive_Scenes.md)
+5. [Episode index, TV and Urek Mazino](Exports/TowerOfGod/TOG_05_Episode_Index_TV_and_Urek_Mazino.md)

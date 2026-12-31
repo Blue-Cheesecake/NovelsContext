@@ -1,0 +1,10 @@
+{"lines":[21,21],"path":"TowerOfGod/Canon/checkpoints/detail_s1.md","project":"TowerOfGod","run":"scenes","save":13,"type":"save","v":1}
+{"id":"d013","kind":"event","lines":[21,21],"name":"S1 E31–34 · Fisherman training grounds","type":"node"}
+{"id":"d013_window","layer":"canon","lines":[21,21],"predicate":"window","subject":"d013","type":"edge","value":"S1 E31–34"}
+{"id":"d013_site","layer":"canon","lines":[21,21],"predicate":"site","subject":"d013","type":"edge","value":"Fisherman training grounds"}
+{"id":"d013_summary","layer":"canon","lines":[21,21],"predicate":"summary","subject":"d013","type":"edge","value":"Khun has found a record of a dead Princess. Endorsi has challenged the girl carrying Green April. The living Anaak has identified her mother."}
+{"id":"d013_knowledge_boundary","layer":"canon","lines":[21,21],"predicate":"knowledge_boundary","subject":"d013","type":"edge","value":"The record establishes a death. Only the people within earshot have Anaak’s account of her family. A spectator arriving during the fight may know only the accusation."}
+{"id":"d013_decision","layer":"narrator","lines":[21,21],"predicate":"decision","subject":"d013","type":"edge","value":"Who can interrupt the fight without repeating the circumstances of Anaak’s birth to the entire class?"}
+{"id":"d013_mentions_khun","layer":"canon","lines":[21,21],"object":"khun","predicate":"mentions","subject":"d013","type":"edge"}
+{"id":"d013_mentions_anaak","layer":"canon","lines":[21,21],"object":"anaak","predicate":"mentions","subject":"d013","type":"edge"}
+{"id":"d013_mentions_endorsi","layer":"canon","lines":[21,21],"object":"endorsi","predicate":"mentions","subject":"d013","type":"edge"}

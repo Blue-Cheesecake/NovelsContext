@@ -1,0 +1,13 @@
+{"lines":[25,25],"path":"TowerOfGod/Canon/checkpoints/detail_s1.md","project":"TowerOfGod","run":"scenes","save":17,"type":"save","v":1}
+{"id":"d017","kind":"event","lines":[25,25],"name":"S1 E52–56 · Infirmary after the game","type":"node"}
+{"id":"d017_window","layer":"canon","lines":[25,25],"predicate":"window","subject":"d017","type":"edge","value":"S1 E52–56"}
+{"id":"d017_site","layer":"canon","lines":[25,25],"predicate":"site","subject":"d017","type":"edge","value":"Infirmary after the game"}
+{"id":"d017_summary","layer":"canon","lines":[25,25],"predicate":"summary","subject":"d017","type":"edge","value":"Endorsi has secured Quant’s badge. Hoh is dead. Rachel has suffered a stab wound and the group has been told she cannot walk. Bam has offered to help her climb."}
+{"id":"d017_knowledge_boundary","layer":"canon","lines":[25,25],"predicate":"knowledge_boundary","subject":"d017","type":"edge","value":"The injury was witnessed. The prognosis comes through a report. Khun’s discussion with Lero Ro about the failed intervention is separate from what Bam heard at the bedside."}
+{"id":"d017_decision","layer":"narrator","lines":[25,25],"predicate":"decision","subject":"d017","type":"edge","value":"Who will help Bam find a way to keep Rachel eligible, and who wants to establish what happened to Hoh first?"}
+{"id":"d017_mentions_bam","layer":"canon","lines":[25,25],"object":"bam","predicate":"mentions","subject":"d017","type":"edge"}
+{"id":"d017_mentions_rachel","layer":"canon","lines":[25,25],"object":"rachel","predicate":"mentions","subject":"d017","type":"edge"}
+{"id":"d017_mentions_khun","layer":"canon","lines":[25,25],"object":"khun","predicate":"mentions","subject":"d017","type":"edge"}
+{"id":"d017_mentions_hoh","layer":"canon","lines":[25,25],"object":"hoh","predicate":"mentions","subject":"d017","type":"edge"}
+{"id":"d017_mentions_quant","layer":"canon","lines":[25,25],"object":"quant","predicate":"mentions","subject":"d017","type":"edge"}
+{"id":"d017_mentions_endorsi","layer":"canon","lines":[25,25],"object":"endorsi","predicate":"mentions","subject":"d017","type":"edge"}

@@ -1,0 +1,12 @@
+{"lines":[9,9],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":70,"type":"save","v":1}
+{"id":"d070","kind":"event","lines":[9,9],"name":"S3 E1–3 · 52F shelter","type":"node"}
+{"id":"d070_window","layer":"canon","lines":[9,9],"predicate":"window","subject":"d070","type":"edge","value":"S3 E1–3"}
+{"id":"d070_site","layer":"canon","lines":[9,9],"predicate":"site","subject":"d070","type":"edge","value":"52F shelter"}
+{"id":"d070_summary","layer":"canon","lines":[9,9],"predicate":"summary","subject":"d070","type":"edge","value":"Bam has helped Louie evade pursuit and asked him about Deng Deng."}
+{"id":"d070_knowledge_boundary","layer":"canon","lines":[9,9],"predicate":"knowledge_boundary","subject":"d070","type":"edge","value":"Louie knows his friend’s circumstances. The handler has seen a runaway and an intruder."}
+{"id":"d070_decision","layer":"narrator","lines":[9,9],"predicate":"decision","subject":"d070","type":"edge","value":"Who can lead Bam to the fighting pit without handing Louie back?"}
+{"id":"d070_mentions_bam","layer":"canon","lines":[9,9],"object":"bam","predicate":"mentions","subject":"d070","type":"edge"}
+{"id":"louie","kind":"name","lines":[9,9],"name":"Louie","type":"node"}
+{"id":"d070_mentions_louie","layer":"canon","lines":[9,9],"object":"louie","predicate":"mentions","subject":"d070","type":"edge"}
+{"id":"deng_deng","kind":"name","lines":[9,9],"name":"Deng Deng","type":"node"}
+{"id":"d070_mentions_deng_deng","layer":"canon","lines":[9,9],"object":"deng_deng","predicate":"mentions","subject":"d070","type":"edge"}

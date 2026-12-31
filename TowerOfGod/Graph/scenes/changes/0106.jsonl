@@ -1,0 +1,10 @@
+{"lines":[45,45],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":106,"type":"save","v":1}
+{"id":"d106","kind":"event","lines":[45,45],"name":"S3 E210–218 · Duel and release from the armor","type":"node"}
+{"id":"d106_window","layer":"canon","lines":[45,45],"predicate":"window","subject":"d106","type":"edge","value":"S3 E210–218"}
+{"id":"d106_site","layer":"canon","lines":[45,45],"predicate":"site","subject":"d106","type":"edge","value":"Duel and release from the armor"}
+{"id":"d106_summary","layer":"canon","lines":[45,45],"predicate":"summary","subject":"d106","type":"edge","value":"Gustang has returned in the role of judge after decapitation. Bam has obtained passage past Dumas."}
+{"id":"d106_knowledge_boundary","layer":"canon","lines":[45,45],"predicate":"knowledge_boundary","subject":"d106","type":"edge","value":"A witness who left at the apparent death could send a mistaken report. Bam has no direct view of the judgment."}
+{"id":"d106_decision","layer":"narrator","lines":[45,45],"predicate":"decision","subject":"d106","type":"edge","value":"Where should Bam look for the people holding the pieces?"}
+{"id":"d106_mentions_bam","layer":"canon","lines":[45,45],"object":"bam","predicate":"mentions","subject":"d106","type":"edge"}
+{"id":"d106_mentions_gustang","layer":"canon","lines":[45,45],"object":"gustang","predicate":"mentions","subject":"d106","type":"edge"}
+{"id":"d106_mentions_dumas","layer":"canon","lines":[45,45],"object":"dumas","predicate":"mentions","subject":"d106","type":"edge"}

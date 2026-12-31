@@ -1,0 +1,13 @@
+{"lines":[43,43],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":104,"type":"save","v":1}
+{"id":"d104","kind":"event","lines":[43,43],"name":"S3 E199–205 · Recollection of Ameuz’s departure","type":"node"}
+{"id":"d104_window","layer":"canon","lines":[43,43],"predicate":"window","subject":"d104","type":"edge","value":"S3 E199–205"}
+{"id":"d104_site","layer":"canon","lines":[43,43],"predicate":"site","subject":"d104","type":"edge","value":"Recollection of Ameuz’s departure"}
+{"id":"d104_summary","layer":"canon","lines":[43,43],"predicate":"summary","subject":"d104","type":"edge","value":"Enkidu has used Luslec’s likeness, killed Ameuz and accused V. Gustang has heard evidence that challenges the accusation."}
+{"id":"d104_knowledge_boundary","layer":"canon","lines":[43,43],"predicate":"knowledge_boundary","subject":"d104","type":"edge","value":"The investigator’s later information was unavailable to people who heard only the first confession."}
+{"id":"d104_decision","layer":"narrator","lines":[43,43],"predicate":"decision","subject":"d104","type":"edge","value":"What account can the historian defend to the people who trusted him?"}
+{"id":"d104_mentions_v","layer":"canon","lines":[43,43],"object":"v","predicate":"mentions","subject":"d104","type":"edge"}
+{"id":"d104_mentions_gustang","layer":"canon","lines":[43,43],"object":"gustang","predicate":"mentions","subject":"d104","type":"edge"}
+{"id":"d104_mentions_luslec","layer":"canon","lines":[43,43],"object":"luslec","predicate":"mentions","subject":"d104","type":"edge"}
+{"id":"d104_mentions_enkidu","layer":"canon","lines":[43,43],"object":"enkidu","predicate":"mentions","subject":"d104","type":"edge"}
+{"id":"ameuz","kind":"name","lines":[43,43],"name":"Ameuz","type":"node"}
+{"id":"d104_mentions_ameuz","layer":"canon","lines":[43,43],"object":"ameuz","predicate":"mentions","subject":"d104","type":"edge"}

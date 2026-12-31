@@ -1,0 +1,12 @@
+{"lines":[23,23],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":39,"type":"save","v":1}
+{"id":"d039","kind":"event","lines":[23,23],"name":"S2 E77–80 · Archimedes party and corridors","type":"node"}
+{"id":"d039_window","layer":"canon","lines":[23,23],"predicate":"window","subject":"d039","type":"edge","value":"S2 E77–80"}
+{"id":"d039_site","layer":"canon","lines":[23,23],"predicate":"site","subject":"d039","type":"edge","value":"Archimedes party and corridors"}
+{"id":"d039_summary","layer":"canon","lines":[23,23],"predicate":"summary","subject":"d039","type":"edge","value":"Rak reached Bam and embraced him. Endorsi raised the promised date. Bam has also obtained a lead from Beta about the Thorn."}
+{"id":"d039_knowledge_boundary","layer":"canon","lines":[23,23],"predicate":"knowledge_boundary","subject":"d039","type":"edge","value":"The friends have personal recognition. They still need to discover what the people managing the tournament intend."}
+{"id":"d039_decision","layer":"narrator","lines":[23,23],"predicate":"decision","subject":"d039","type":"edge","value":"Can the friends stay in contact without identifying more of Bam's allies?"}
+{"id":"d039_mentions_bam","layer":"canon","lines":[23,23],"object":"bam","predicate":"mentions","subject":"d039","type":"edge"}
+{"id":"d039_mentions_rak","layer":"canon","lines":[23,23],"object":"rak","predicate":"mentions","subject":"d039","type":"edge"}
+{"id":"d039_mentions_endorsi","layer":"canon","lines":[23,23],"object":"endorsi","predicate":"mentions","subject":"d039","type":"edge"}
+{"id":"beta","kind":"name","lines":[23,23],"name":"Beta","type":"node"}
+{"id":"d039_mentions_beta","layer":"canon","lines":[23,23],"object":"beta","predicate":"mentions","subject":"d039","type":"edge"}

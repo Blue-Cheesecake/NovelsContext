@@ -1,0 +1,11 @@
+{"lines":[32,32],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":93,"type":"save","v":1}
+{"id":"d093","kind":"event","lines":[32,32],"name":"S3 E134–138 · Po Bidau prison after the Reading","type":"node"}
+{"id":"d093_window","layer":"canon","lines":[32,32],"predicate":"window","subject":"d093","type":"edge","value":"S3 E134–138"}
+{"id":"d093_site","layer":"canon","lines":[32,32],"predicate":"site","subject":"d093","type":"edge","value":"Po Bidau prison after the Reading"}
+{"id":"d093_summary","layer":"canon","lines":[32,32],"predicate":"summary","subject":"d093","type":"edge","value":"Gustang has condemned the rival Family’s history in public and offered Khun a way out through Tiara’s mission."}
+{"id":"d093_knowledge_boundary","layer":"canon","lines":[32,32],"predicate":"knowledge_boundary","subject":"d093","type":"edge","value":"Khun has heard his part of the bargain. Tiara answers to Gustang independently."}
+{"id":"d093_decision","layer":"narrator","lines":[32,32],"predicate":"decision","subject":"d093","type":"edge","value":"What should Khun disclose to his companions before leaving custody?"}
+{"id":"d093_mentions_khun","layer":"canon","lines":[32,32],"object":"khun","predicate":"mentions","subject":"d093","type":"edge"}
+{"id":"d093_mentions_gustang","layer":"canon","lines":[32,32],"object":"gustang","predicate":"mentions","subject":"d093","type":"edge"}
+{"id":"tiara","kind":"name","lines":[32,32],"name":"Tiara","type":"node"}
+{"id":"d093_mentions_tiara","layer":"canon","lines":[32,32],"object":"tiara","predicate":"mentions","subject":"d093","type":"edge"}

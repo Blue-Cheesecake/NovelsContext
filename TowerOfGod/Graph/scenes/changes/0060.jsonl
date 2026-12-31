@@ -1,0 +1,10 @@
+{"lines":[44,44],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":60,"type":"save","v":1}
+{"id":"d060","kind":"event","lines":[44,44],"name":"S2 E264–277 · Hidden Floor entry stages","type":"node"}
+{"id":"d060_window","layer":"canon","lines":[44,44],"predicate":"window","subject":"d060","type":"edge","value":"S2 E264–277"}
+{"id":"d060_site","layer":"canon","lines":[44,44],"predicate":"site","subject":"d060","type":"edge","value":"Hidden Floor entry stages"}
+{"id":"d060_summary","layer":"canon","lines":[44,44],"predicate":"summary","subject":"d060","type":"edge","value":"The arrivals have been separated. Big Breeders have issued quests. Rachel has appeared in the data world under the appearance of Icarus."}
+{"id":"d060_knowledge_boundary","layer":"canon","lines":[44,44],"predicate":"knowledge_boundary","subject":"d060","type":"edge","value":"A resident who meets Icarus sees the avatar. Rachel's identity requires another source."}
+{"id":"d060_decision","layer":"narrator","lines":[44,44],"predicate":"decision","subject":"d060","type":"edge","value":"Which instructions can be checked against a resident's experience?"}
+{"id":"d060_mentions_rachel","layer":"canon","lines":[44,44],"object":"rachel","predicate":"mentions","subject":"d060","type":"edge"}
+{"id":"icarus","kind":"name","lines":[44,44],"name":"Icarus","type":"node"}
+{"id":"d060_mentions_icarus","layer":"canon","lines":[44,44],"object":"icarus","predicate":"mentions","subject":"d060","type":"edge"}

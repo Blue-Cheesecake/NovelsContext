@@ -1,0 +1,11 @@
+{"lines":[24,24],"path":"TowerOfGod/Canon/checkpoints/detail_s1.md","project":"TowerOfGod","run":"scenes","save":16,"type":"save","v":1}
+{"id":"d016","kind":"event","lines":[24,24],"name":"S1 E35–51 · Hide-and-Seek, hostage position","type":"node"}
+{"id":"d016_window","layer":"canon","lines":[24,24],"predicate":"window","subject":"d016","type":"edge","value":"S1 E35–51"}
+{"id":"d016_site","layer":"canon","lines":[24,24],"predicate":"site","subject":"d016","type":"edge","value":"Hide-and-Seek, hostage position"}
+{"id":"d016_summary","layer":"canon","lines":[24,24],"predicate":"summary","subject":"d016","type":"edge","value":"Hoh has taken Rachel hostage. Quant has shown Bam how Shinsu can arrest movement. Bam is close enough to try what he just experienced."}
+{"id":"d016_knowledge_boundary","layer":"canon","lines":[24,24],"predicate":"knowledge_boundary","subject":"d016","type":"edge","value":"Bam can see the weapon against Rachel. He has never established how long he can stop Hoh. Seeing Hoh threaten her reveals little about who directed him here."}
+{"id":"d016_decision","layer":"narrator","lines":[24,24],"predicate":"decision","subject":"d016","type":"edge","value":"Will Bam risk a brief stop immediately or signal for someone to catch Rachel first?"}
+{"id":"d016_mentions_bam","layer":"canon","lines":[24,24],"object":"bam","predicate":"mentions","subject":"d016","type":"edge"}
+{"id":"d016_mentions_rachel","layer":"canon","lines":[24,24],"object":"rachel","predicate":"mentions","subject":"d016","type":"edge"}
+{"id":"d016_mentions_hoh","layer":"canon","lines":[24,24],"object":"hoh","predicate":"mentions","subject":"d016","type":"edge"}
+{"id":"d016_mentions_quant","layer":"canon","lines":[24,24],"object":"quant","predicate":"mentions","subject":"d016","type":"edge"}

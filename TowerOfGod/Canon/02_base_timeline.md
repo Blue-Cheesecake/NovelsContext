@@ -1,5 +1,7 @@
 # The climb before Bam and the history he inherits
 
+[Earlier conflicts](history/old_conflicts.md) · [Scene clocks](history/scene_clocks.md)
+
 [Collection](../INDEX.md) · [Route in reading order](03_story_progression.md) · [Elapsed time](history/intervals.md) · [Witness knowledge](relationships/knowledge.md)
 
 **Author file. Spoilers through S3 E235.** There are two different questions here. When did something change the Tower? When did a particular person have reason to act on it? At the start of the serial the Floor of Death already exists. A boy who has just learned what a Pocket does cannot explain how that floor came to be.

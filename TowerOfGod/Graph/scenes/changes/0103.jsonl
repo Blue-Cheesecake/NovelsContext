@@ -1,0 +1,14 @@
+{"lines":[42,42],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":103,"type":"save","v":1}
+{"id":"d103","kind":"event","lines":[42,42],"name":"S3 E192–198 · Inside Dumas’s armor and on the field","type":"node"}
+{"id":"d103_window","layer":"canon","lines":[42,42],"predicate":"window","subject":"d103","type":"edge","value":"S3 E192–198"}
+{"id":"d103_site","layer":"canon","lines":[42,42],"predicate":"site","subject":"d103","type":"edge","value":"Inside Dumas’s armor and on the field"}
+{"id":"d103_summary","layer":"canon","lines":[42,42],"predicate":"summary","subject":"d103","type":"edge","value":"Khun and Rak have been wounded inside the armor. Tiara has confronted Bellerir and fallen to Enkidu."}
+{"id":"d103_knowledge_boundary","layer":"canon","lines":[42,42],"predicate":"knowledge_boundary","subject":"d103","type":"edge","value":"An observer outside the armor cannot see the injuries. Recognizing a host’s face gives no certainty about who is speaking."}
+{"id":"d103_decision","layer":"narrator","lines":[42,42],"predicate":"decision","subject":"d103","type":"edge","value":"Who has a reliable way to locate the missing players?"}
+{"id":"d103_mentions_khun","layer":"canon","lines":[42,42],"object":"khun","predicate":"mentions","subject":"d103","type":"edge"}
+{"id":"d103_mentions_rak","layer":"canon","lines":[42,42],"object":"rak","predicate":"mentions","subject":"d103","type":"edge"}
+{"id":"d103_mentions_dumas","layer":"canon","lines":[42,42],"object":"dumas","predicate":"mentions","subject":"d103","type":"edge"}
+{"id":"enkidu","kind":"name","lines":[42,42],"name":"Enkidu","type":"node"}
+{"id":"d103_mentions_enkidu","layer":"canon","lines":[42,42],"object":"enkidu","predicate":"mentions","subject":"d103","type":"edge"}
+{"id":"d103_mentions_tiara","layer":"canon","lines":[42,42],"object":"tiara","predicate":"mentions","subject":"d103","type":"edge"}
+{"id":"d103_mentions_bellerir","layer":"canon","lines":[42,42],"object":"bellerir","predicate":"mentions","subject":"d103","type":"edge"}

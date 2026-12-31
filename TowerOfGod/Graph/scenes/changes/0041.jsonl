@@ -1,0 +1,9 @@
+{"lines":[25,25],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":41,"type":"save","v":1}
+{"id":"d041","kind":"event","lines":[25,25],"name":"S2 E85–90 · Chamber and tournament floor","type":"node"}
+{"id":"d041_window","layer":"canon","lines":[25,25],"predicate":"window","subject":"d041","type":"edge","value":"S2 E85–90"}
+{"id":"d041_site","layer":"canon","lines":[25,25],"predicate":"site","subject":"d041","type":"edge","value":"Chamber and tournament floor"}
+{"id":"d041_summary","layer":"canon","lines":[25,25],"predicate":"summary","subject":"d041","type":"edge","value":"Khun has kept his group in the game for access to the summoning system. Bam has broken his restraint through the Thorn connection."}
+{"id":"d041_knowledge_boundary","layer":"canon","lines":[25,25],"predicate":"knowledge_boundary","subject":"d041","type":"edge","value":"The rescue group has its plan. It cannot assume that Bam knows where to meet it or that the passages are clear."}
+{"id":"d041_decision","layer":"narrator","lines":[25,25],"predicate":"decision","subject":"d041","type":"edge","value":"Which route can bring the two efforts together?"}
+{"id":"d041_mentions_bam","layer":"canon","lines":[25,25],"object":"bam","predicate":"mentions","subject":"d041","type":"edge"}
+{"id":"d041_mentions_khun","layer":"canon","lines":[25,25],"object":"khun","predicate":"mentions","subject":"d041","type":"edge"}

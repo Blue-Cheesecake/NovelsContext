@@ -1,6 +1,6 @@
 # Tower of God · Urek Mazino
 
-[Main collection](../../INDEX.md) · [Main-series Urek](../characters/allies.md) · [Publication notes](../sources.md)
+[Story and witnesses](climb.md) · [All 70 entries](episodes.md) · [Main collection](../../INDEX.md) · [Main-series Urek](../characters/allies.md) · [Publication notes](../sources.md)
 
 **Separate prequel reference.** [English WEBTOON](https://www.webtoons.com/en/fantasy/tower-of-god-urek-mazino/list?title_no=8136) gives the premise of Urek following Phantaminum into the Tower. His early climb supplies a different cohort on familiar terrain. Keep it separate from the story after S3 E235. Use **UM** plus episode for notes to avoid confusion with Bam’s climb.
 

@@ -1,0 +1,11 @@
+{"lines":[28,28],"path":"TowerOfGod/Canon/checkpoints/detail_s1.md","project":"TowerOfGod","run":"scenes","save":20,"type":"save","v":1}
+{"id":"d020","kind":"event","lines":[28,28],"name":"S1 E57–74 · Hunt, isolated Princesses","type":"node"}
+{"id":"d020_window","layer":"canon","lines":[28,28],"predicate":"window","subject":"d020","type":"edge","value":"S1 E57–74"}
+{"id":"d020_site","layer":"canon","lines":[28,28],"predicate":"site","subject":"d020","type":"edge","value":"Hunt, isolated Princesses"}
+{"id":"d020_summary","layer":"canon","lines":[28,28],"predicate":"summary","subject":"d020","type":"edge","value":"Ren has confronted Anaak and used the history of her mother against her. Endorsi is close enough to intervene while the rest of the team is occupied."}
+{"id":"d020_knowledge_boundary","layer":"canon","lines":[28,28],"predicate":"knowledge_boundary","subject":"d020","type":"edge","value":"Endorsi can hear what Ren wants. The hunters have no reason to interpret a missed signal as a royal operation. Ren’s account comes from an interested party."}
+{"id":"d020_decision","layer":"narrator","lines":[28,28],"predicate":"decision","subject":"d020","type":"edge","value":"Does Endorsi protect Anaak openly, stall for help or let Ren believe she will cooperate?"}
+{"id":"d020_mentions_anaak","layer":"canon","lines":[28,28],"object":"anaak","predicate":"mentions","subject":"d020","type":"edge"}
+{"id":"d020_mentions_endorsi","layer":"canon","lines":[28,28],"object":"endorsi","predicate":"mentions","subject":"d020","type":"edge"}
+{"id":"ren","kind":"name","lines":[28,28],"name":"Ren","type":"node"}
+{"id":"d020_mentions_ren","layer":"canon","lines":[28,28],"object":"ren","predicate":"mentions","subject":"d020","type":"edge"}

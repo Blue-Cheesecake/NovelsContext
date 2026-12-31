@@ -1,0 +1,10 @@
+{"lines":[17,17],"path":"TowerOfGod/Canon/checkpoints/detail_s1.md","project":"TowerOfGod","run":"scenes","save":9,"type":"save","v":1}
+{"id":"d009","kind":"event","lines":[17,17],"name":"S1 E20–23 · Crown Game throne","type":"node"}
+{"id":"d009_window","layer":"canon","lines":[17,17],"predicate":"window","subject":"d009","type":"edge","value":"S1 E20–23"}
+{"id":"d009_site","layer":"canon","lines":[17,17],"predicate":"site","subject":"d009","type":"edge","value":"Crown Game throne"}
+{"id":"d009_summary","layer":"canon","lines":[17,17],"predicate":"summary","subject":"d009","type":"edge","value":"Khun has put decoys into play. Bam is seated with the crown. Extra allies have appeared and Khun has explained their presence to Rak."}
+{"id":"d009_knowledge_boundary","layer":"canon","lines":[17,17],"predicate":"knowledge_boundary","subject":"d009","type":"edge","value":"A rival chasing a duplicate can see the bag at work without knowing whom Khun brought through the field. Rak has heard Khun’s reason for wanting this team to stay together."}
+{"id":"d009_decision","layer":"narrator","lines":[17,17],"predicate":"decision","subject":"d009","type":"edge","value":"Which approach should Rak guard while Khun watches the teams still holding back?"}
+{"id":"d009_mentions_bam","layer":"canon","lines":[17,17],"object":"bam","predicate":"mentions","subject":"d009","type":"edge"}
+{"id":"d009_mentions_khun","layer":"canon","lines":[17,17],"object":"khun","predicate":"mentions","subject":"d009","type":"edge"}
+{"id":"d009_mentions_rak","layer":"canon","lines":[17,17],"object":"rak","predicate":"mentions","subject":"d009","type":"edge"}

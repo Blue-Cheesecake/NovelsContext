@@ -1,0 +1,10 @@
+{"lines":[48,48],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":64,"type":"save","v":1}
+{"id":"d064","kind":"event","lines":[48,48],"name":"S2 E306–308 · Hidden Floor collapse","type":"node"}
+{"id":"d064_window","layer":"canon","lines":[48,48],"predicate":"window","subject":"d064","type":"edge","value":"S2 E306–308"}
+{"id":"d064_site","layer":"canon","lines":[48,48],"predicate":"site","subject":"d064","type":"edge","value":"Hidden Floor collapse"}
+{"id":"d064_summary","layer":"canon","lines":[48,48],"predicate":"summary","subject":"d064","type":"edge","value":"The reigning Jahad intervened. The second Thorn fragment responded under extreme pressure. Rachel lost Icarus. Wangnan encountered a speaking weapon."}
+{"id":"d064_knowledge_boundary","layer":"canon","lines":[48,48],"predicate":"knowledge_boundary","subject":"d064","type":"edge","value":"The duel, the loss of the avatar and the weapon's offer have separate witnesses. The weapon's intended target remains unclear."}
+{"id":"d064_decision","layer":"narrator","lines":[48,48],"predicate":"decision","subject":"d064","type":"edge","value":"Who can account for the missing companions as the exits fail?"}
+{"id":"d064_mentions_rachel","layer":"canon","lines":[48,48],"object":"rachel","predicate":"mentions","subject":"d064","type":"edge"}
+{"id":"d064_mentions_wangnan","layer":"canon","lines":[48,48],"object":"wangnan","predicate":"mentions","subject":"d064","type":"edge"}
+{"id":"d064_mentions_icarus","layer":"canon","lines":[48,48],"object":"icarus","predicate":"mentions","subject":"d064","type":"edge"}

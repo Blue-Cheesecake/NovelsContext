@@ -1,0 +1,11 @@
+{"lines":[23,23],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":84,"type":"save","v":1}
+{"id":"d084","kind":"event","lines":[23,23],"name":"S3 E62–66 · Wreckage of the first engagement","type":"node"}
+{"id":"d084_window","layer":"canon","lines":[23,23],"predicate":"window","subject":"d084","type":"edge","value":"S3 E62–66"}
+{"id":"d084_site","layer":"canon","lines":[23,23],"predicate":"site","subject":"d084","type":"edge","value":"Wreckage of the first engagement"}
+{"id":"d084_summary","layer":"canon","lines":[23,23],"predicate":"summary","subject":"d084","type":"edge","value":"The flagship has exploded. Bam has moved people out of danger. Kallavan has cause to turn against Lyborick."}
+{"id":"d084_knowledge_boundary","layer":"canon","lines":[23,23],"predicate":"knowledge_boundary","subject":"d084","type":"edge","value":"Survivors can name missing comrades. Their accounts cannot establish who devised the sacrifice."}
+{"id":"d084_decision","layer":"narrator","lines":[23,23],"predicate":"decision","subject":"d084","type":"edge","value":"What terms will the two sides accept for crossing the breach together?"}
+{"id":"d084_mentions_bam","layer":"canon","lines":[23,23],"object":"bam","predicate":"mentions","subject":"d084","type":"edge"}
+{"id":"d084_mentions_kallavan","layer":"canon","lines":[23,23],"object":"kallavan","predicate":"mentions","subject":"d084","type":"edge"}
+{"id":"lyborick","kind":"name","lines":[23,23],"name":"Lyborick","type":"node"}
+{"id":"d084_mentions_lyborick","layer":"canon","lines":[23,23],"object":"lyborick","predicate":"mentions","subject":"d084","type":"edge"}

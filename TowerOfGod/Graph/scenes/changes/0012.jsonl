@@ -1,0 +1,10 @@
+{"lines":[20,20],"path":"TowerOfGod/Canon/checkpoints/detail_s1.md","project":"TowerOfGod","run":"scenes","save":12,"type":"save","v":1}
+{"id":"d012","kind":"event","lines":[20,20],"name":"S1 E28–30 · Wave Controller class","type":"node"}
+{"id":"d012_window","layer":"canon","lines":[20,20],"predicate":"window","subject":"d012","type":"edge","value":"S1 E28–30"}
+{"id":"d012_site","layer":"canon","lines":[20,20],"predicate":"site","subject":"d012","type":"edge","value":"Wave Controller class"}
+{"id":"d012_summary","layer":"canon","lines":[20,20],"predicate":"summary","subject":"d012","type":"edge","value":"The students have been assigned positions. Bam has contacted the Administrator through his Pocket and received a warning about what a contract means for him."}
+{"id":"d012_knowledge_boundary","layer":"canon","lines":[20,20],"predicate":"knowledge_boundary","subject":"d012","type":"edge","value":"The class shares an exercise. The Administrator addressed Bam individually. Hoh can compare progress without knowing what Bam was told."}
+{"id":"d012_decision","layer":"narrator","lines":[20,20],"predicate":"decision","subject":"d012","type":"edge","value":"Does Bam bring the warning to his instructor or try the exercise under the same conditions as everyone else?"}
+{"id":"d012_mentions_bam","layer":"canon","lines":[20,20],"object":"bam","predicate":"mentions","subject":"d012","type":"edge"}
+{"id":"hoh","kind":"name","lines":[20,20],"name":"Hoh","type":"node"}
+{"id":"d012_mentions_hoh","layer":"canon","lines":[20,20],"object":"hoh","predicate":"mentions","subject":"d012","type":"edge"}

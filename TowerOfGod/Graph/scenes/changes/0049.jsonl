@@ -1,0 +1,14 @@
+{"lines":[33,33],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":49,"type":"save","v":1}
+{"id":"d049","kind":"event","lines":[33,33],"name":"S2 E160–165 · Hell Train and the account of the earlier ride","type":"node"}
+{"id":"d049_window","layer":"canon","lines":[33,33],"predicate":"window","subject":"d049","type":"edge","value":"S2 E160–165"}
+{"id":"d049_site","layer":"canon","lines":[33,33],"predicate":"site","subject":"d049","type":"edge","value":"Hell Train and the account of the earlier ride"}
+{"id":"d049_summary","layer":"canon","lines":[33,33],"predicate":"summary","subject":"d049","type":"edge","value":"The veterans have recalled an earlier expedition with Roen. Daniel's attachment to her helps explain his choices."}
+{"id":"d049_knowledge_boundary","layer":"canon","lines":[33,33],"predicate":"knowledge_boundary","subject":"d049","type":"edge","value":"Boro and Sachi can recount the earlier expedition. They have no proof that Roen can return as the person Daniel remembers."}
+{"id":"d049_decision","layer":"narrator","lines":[33,33],"predicate":"decision","subject":"d049","type":"edge","value":"Can a former companion persuade Daniel to question the bargain?"}
+{"id":"d049_mentions_boro","layer":"canon","lines":[33,33],"object":"boro","predicate":"mentions","subject":"d049","type":"edge"}
+{"id":"daniel","kind":"name","lines":[33,33],"name":"Daniel","type":"node"}
+{"id":"d049_mentions_daniel","layer":"canon","lines":[33,33],"object":"daniel","predicate":"mentions","subject":"d049","type":"edge"}
+{"id":"roen","kind":"name","lines":[33,33],"name":"Roen","type":"node"}
+{"id":"d049_mentions_roen","layer":"canon","lines":[33,33],"object":"roen","predicate":"mentions","subject":"d049","type":"edge"}
+{"id":"sachi","kind":"name","lines":[33,33],"name":"Sachi","type":"node"}
+{"id":"d049_mentions_sachi","layer":"canon","lines":[33,33],"object":"sachi","predicate":"mentions","subject":"d049","type":"edge"}

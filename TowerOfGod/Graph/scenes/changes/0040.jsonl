@@ -1,0 +1,9 @@
+{"lines":[24,24],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":40,"type":"save","v":1}
+{"id":"d040","kind":"event","lines":[24,24],"name":"S2 E81–84 · Workshop tournament and chamber","type":"node"}
+{"id":"d040_window","layer":"canon","lines":[24,24],"predicate":"window","subject":"d040","type":"edge","value":"S2 E81–84"}
+{"id":"d040_site","layer":"canon","lines":[24,24],"predicate":"site","subject":"d040","type":"edge","value":"Workshop tournament and chamber"}
+{"id":"d040_summary","layer":"canon","lines":[24,24],"predicate":"summary","subject":"d040","type":"edge","value":"Bam followed Beta's lead to the Thorn and was trapped. A faction has disclosed the plan to dissolve him into a weapon."}
+{"id":"d040_knowledge_boundary","layer":"canon","lines":[24,24],"predicate":"knowledge_boundary","subject":"d040","type":"edge","value":"People in the chamber can identify the danger. Participants watching the public tournament need information from inside."}
+{"id":"d040_decision","layer":"narrator","lines":[24,24],"predicate":"decision","subject":"d040","type":"edge","value":"Who can get a warning to Khun while the game is still running?"}
+{"id":"d040_mentions_bam","layer":"canon","lines":[24,24],"object":"bam","predicate":"mentions","subject":"d040","type":"edge"}
+{"id":"d040_mentions_beta","layer":"canon","lines":[24,24],"object":"beta","predicate":"mentions","subject":"d040","type":"edge"}

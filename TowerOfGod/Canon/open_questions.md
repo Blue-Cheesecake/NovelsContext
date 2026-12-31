@@ -19,3 +19,10 @@
 | Who survived the last attack and who heard about it? | [The final reports](story/season_3.md#s3-n) are separated by place and audience. | Keep the ship, each passenger's condition, Maria’s encounter and the search for Bam on separate records. There is no assumed next main-series scene. |
 
 When correcting a row, identify the edition and the action that resolves it. Move a settled fact to its subject file. Retain a contrary in-world belief if it still motivates someone.
+
+## Additional evidence conflicts
+
+- **Kukoko and Ledodo.** The English [Kukoko entry](https://towerofgod.fandom.com/wiki/Lo_Po_Bia_Kukoko) and [Ledodo entry](https://towerofgod.fandom.com/wiki/Lo_Po_Bia_Ledodo) give opposite starting directions for the territorial aggression. Retain the dispute, Yasratcha's suggestion and Kirin's execution of both under orders. For the initiating act, verify S3 E109 before assigning blame. [Branch register](families/lo_po_bia.md)
+- **Advancement.** A report of reaching a floor can precede formal clearance. Check which criterion a source uses before granting a class, especially around 20F, 30F and 50F. Unshown upper thresholds remain open. [Progression](tests/index.md)
+- **Late prequel events.** Keep the numbered Korean publication record separate from reader translations and hypotheses about how the ending connects to later institutions. [Prequel](side_story/climb.md)
+- **Television.** Where a comparative article conflicts with the official episode summary, preserve the explicit action from the production. Black March on 2F is a concrete example. [Edition notes](screen/continuity.md)

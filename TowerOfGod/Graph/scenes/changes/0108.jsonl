@@ -1,0 +1,12 @@
+{"lines":[47,47],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":108,"type":"save","v":1}
+{"id":"d108","kind":"event","lines":[47,47],"name":"S3 E226–229 · Pursuit near the board","type":"node"}
+{"id":"d108_window","layer":"canon","lines":[47,47],"predicate":"window","subject":"d108","type":"edge","value":"S3 E226–229"}
+{"id":"d108_site","layer":"canon","lines":[47,47],"predicate":"site","subject":"d108","type":"edge","value":"Pursuit near the board"}
+{"id":"d108_summary","layer":"canon","lines":[47,47],"predicate":"summary","subject":"d108","type":"edge","value":"Urek has interrupted the duel. Khun has access to the Lo Po Bia king. Enkidu has tried to bargain over Rak’s missing piece."}
+{"id":"d108_knowledge_boundary","layer":"canon","lines":[47,47],"predicate":"knowledge_boundary","subject":"d108","type":"edge","value":"Bam can hear a voice offering to use his body. Nearby companions have only his visible reaction."}
+{"id":"d108_decision","layer":"narrator","lines":[47,47],"predicate":"decision","subject":"d108","type":"edge","value":"What can Bam communicate to his friends while the exchange is unresolved?"}
+{"id":"d108_mentions_bam","layer":"canon","lines":[47,47],"object":"bam","predicate":"mentions","subject":"d108","type":"edge"}
+{"id":"d108_mentions_khun","layer":"canon","lines":[47,47],"object":"khun","predicate":"mentions","subject":"d108","type":"edge"}
+{"id":"d108_mentions_rak","layer":"canon","lines":[47,47],"object":"rak","predicate":"mentions","subject":"d108","type":"edge"}
+{"id":"d108_mentions_urek","layer":"canon","lines":[47,47],"object":"urek","predicate":"mentions","subject":"d108","type":"edge"}
+{"id":"d108_mentions_enkidu","layer":"canon","lines":[47,47],"object":"enkidu","predicate":"mentions","subject":"d108","type":"edge"}

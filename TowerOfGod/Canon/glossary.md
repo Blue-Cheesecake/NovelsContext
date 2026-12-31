@@ -64,3 +64,15 @@ Look up [the roster](characters/roster.md) for individual arcs. The [character d
 - **Endorsi** or Androssi, **Anaak** or Anak, **Hatz** or Hatsu, **Shibisu** or Leesoo, **Hwa Ryun** or Hwaryun are localization variants. Anaak's mother and daughter share a name and require separate records.
 - **Jahad** also appears as Zahard or Zahad. **Arlen** also appears as Arlene. **Arie** and **Ari** are separate houses.
 - **Yihwa** also appears as Ehwa. **Emile** or Emily refers to the conversational system. **Team Sweet and Sour** also appears as Team Tangsooyook.
+
+## Specialist vocabulary by use
+
+| If a character says… | Check |
+| --- | --- |
+| Baang, Myun, Soo, quality, shape, tension or reinforcement | [Shinsu measurement and technique](techniques/index.md) |
+| Anima, Guide, Scout, Observer or Light Bearer | [Position, specialty and prediction](positions/index.md) · [Gear](artifacts/index.md) |
+| Ranker, Advanced Ranker, High Ranker or Blue Hole | [Status and activity](laws/standing.md) |
+| Award, custody, ignition or living weapon | [Months](artifacts/months.md) · [Weapons and people](artifacts/ignition.md) |
+| Shinheuh, Native One, Ancient or host | [Creatures](species/index.md) · [Peoples](species/ancients.md) |
+| Administrator, ruler, examiner or commander | [Contracts](laws/contracts.md) · [Offices](politics/empire.md) · [Units](politics/army.md) |
+| Ticket, pass, Dallar, name, sworn enemy or data | [Rail](floors/rail.md) · [Games](tests/index.md) · [Mirrors](tests/hidden.md) |

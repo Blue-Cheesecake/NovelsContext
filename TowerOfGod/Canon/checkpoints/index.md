@@ -1,5 +1,7 @@
 # Isolated webtoon scenes
 
+[111 narrower pauses with separate numbering](../../Graph/scenes/README.md) · [S1](detail_s1.md) · [S2](detail_s2.md) · [S3](detail_s3.md)
+
 [Collection](../../INDEX.md) · [Blank scene](blank.md) · [Change record](branch.md) · [Graph guide](../../Graph/webtoon/README.md)
 
 **This directory is for the author.** Read the chosen sheet in isolation for a limited opening. Each sheet stops at one action *within* its reading range. A range locates the source discussion and can extend past that action. The number is the cumulative graph cutoff. Use the preceding number for an earlier moment or omit the graph if the first scene has yet to happen.

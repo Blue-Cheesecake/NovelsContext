@@ -1,0 +1,13 @@
+{"lines":[18,18],"path":"TowerOfGod/Canon/checkpoints/detail_s1.md","project":"TowerOfGod","run":"scenes","save":10,"type":"save","v":1}
+{"id":"d010","kind":"event","lines":[18,18],"name":"S1 E24–25 · Final round beside the throne","type":"node"}
+{"id":"d010_window","layer":"canon","lines":[18,18],"predicate":"window","subject":"d010","type":"edge","value":"S1 E24–25"}
+{"id":"d010_site","layer":"canon","lines":[18,18],"predicate":"site","subject":"d010","type":"edge","value":"Final round beside the throne"}
+{"id":"d010_summary","layer":"canon","lines":[18,18],"predicate":"summary","subject":"d010","type":"edge","value":"Endorsi has intervened against the masked fighter. Bam has recognized Rachel’s voice in the confusion. He still holds the position his teammates fought to secure."}
+{"id":"d010_knowledge_boundary","layer":"canon","lines":[18,18],"predicate":"knowledge_boundary","subject":"d010","type":"edge","value":"Bam has a personal reason to trust that voice. Khun and Rak cannot identify someone from Bam’s memories. The masked fighter’s purpose remains unconfirmed."}
+{"id":"d010_decision","layer":"narrator","lines":[18,18],"predicate":"decision","subject":"d010","type":"edge","value":"Can Bam get a defender to Rachel in time, or does he leave the seat himself?"}
+{"id":"d010_mentions_bam","layer":"canon","lines":[18,18],"object":"bam","predicate":"mentions","subject":"d010","type":"edge"}
+{"id":"d010_mentions_rachel","layer":"canon","lines":[18,18],"object":"rachel","predicate":"mentions","subject":"d010","type":"edge"}
+{"id":"d010_mentions_khun","layer":"canon","lines":[18,18],"object":"khun","predicate":"mentions","subject":"d010","type":"edge"}
+{"id":"d010_mentions_rak","layer":"canon","lines":[18,18],"object":"rak","predicate":"mentions","subject":"d010","type":"edge"}
+{"id":"endorsi","kind":"name","lines":[18,18],"name":"Endorsi","type":"node"}
+{"id":"d010_mentions_endorsi","layer":"canon","lines":[18,18],"object":"endorsi","predicate":"mentions","subject":"d010","type":"edge"}

@@ -1,0 +1,12 @@
+{"lines":[29,29],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":90,"type":"save","v":1}
+{"id":"d090","kind":"event","lines":[29,29],"name":"S3 E116–121 · Traumerei’s position","type":"node"}
+{"id":"d090_window","layer":"canon","lines":[29,29],"predicate":"window","subject":"d090","type":"edge","value":"S3 E116–121"}
+{"id":"d090_site","layer":"canon","lines":[29,29],"predicate":"site","subject":"d090","type":"edge","value":"Traumerei’s position"}
+{"id":"d090_summary","layer":"canon","lines":[29,29],"predicate":"summary","subject":"d090","type":"edge","value":"Yasratcha has challenged Traumerei’s account of Wangwang’s death. Yama has intervened as Yasratcha’s core suffers damage."}
+{"id":"d090_knowledge_boundary","layer":"canon","lines":[29,29],"predicate":"knowledge_boundary","subject":"d090","type":"edge","value":"Yama has heard conflicting claims about his father. A distant fighter may see only two former enemies cooperating."}
+{"id":"d090_decision","layer":"narrator","lines":[29,29],"predicate":"decision","subject":"d090","type":"edge","value":"Who can get the injured fighter out of the reach of the creatures?"}
+{"id":"d090_mentions_yama","layer":"canon","lines":[29,29],"object":"yama","predicate":"mentions","subject":"d090","type":"edge"}
+{"id":"d090_mentions_yasratcha","layer":"canon","lines":[29,29],"object":"yasratcha","predicate":"mentions","subject":"d090","type":"edge"}
+{"id":"d090_mentions_traumerei","layer":"canon","lines":[29,29],"object":"traumerei","predicate":"mentions","subject":"d090","type":"edge"}
+{"id":"wangwang","kind":"name","lines":[29,29],"name":"Wangwang","type":"node"}
+{"id":"d090_mentions_wangwang","layer":"canon","lines":[29,29],"object":"wangwang","predicate":"mentions","subject":"d090","type":"edge"}

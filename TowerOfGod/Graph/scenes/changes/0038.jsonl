@@ -1,0 +1,12 @@
+{"lines":[22,22],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":38,"type":"save","v":1}
+{"id":"d038","kind":"event","lines":[22,22],"name":"S2 E69–76 · Archimedes gambling matches","type":"node"}
+{"id":"d038_window","layer":"canon","lines":[22,22],"predicate":"window","subject":"d038","type":"edge","value":"S2 E69–76"}
+{"id":"d038_site","layer":"canon","lines":[22,22],"predicate":"site","subject":"d038","type":"edge","value":"Archimedes gambling matches"}
+{"id":"d038_summary","layer":"canon","lines":[22,22],"predicate":"summary","subject":"d038","type":"edge","value":"Prince has explained Miseng's altered behavior. Anaak's observation about Viole's eyes has sharpened Endorsi's suspicion."}
+{"id":"d038_knowledge_boundary","layer":"canon","lines":[22,22],"predicate":"knowledge_boundary","subject":"d038","type":"edge","value":"Endorsi has a reason to seek a meeting. She has yet to receive confirmation directly from Viole."}
+{"id":"d038_decision","layer":"narrator","lines":[22,22],"predicate":"decision","subject":"d038","type":"edge","value":"Who can arrange a private approach while the teams are betting?"}
+{"id":"d038_mentions_anaak","layer":"canon","lines":[22,22],"object":"anaak","predicate":"mentions","subject":"d038","type":"edge"}
+{"id":"d038_mentions_prince","layer":"canon","lines":[22,22],"object":"prince","predicate":"mentions","subject":"d038","type":"edge"}
+{"id":"d038_mentions_miseng","layer":"canon","lines":[22,22],"object":"miseng","predicate":"mentions","subject":"d038","type":"edge"}
+{"id":"d038_mentions_endorsi","layer":"canon","lines":[22,22],"object":"endorsi","predicate":"mentions","subject":"d038","type":"edge"}
+{"id":"d038_mentions_viole","layer":"canon","lines":[22,22],"object":"viole","predicate":"mentions","subject":"d038","type":"edge"}
