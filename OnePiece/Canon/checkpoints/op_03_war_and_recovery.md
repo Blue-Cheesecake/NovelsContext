@@ -1,0 +1,56 @@
+# A prison transfer, the Summit War and the missing years
+
+**Manga · saves 7–9 · chapters 514–597 with later testimony.** Use one record for the prisoner, a separate record for each rescue party and a third for the public feed. When an escort leaves, move the captive immediately. Rescuers may still attack the old location. Later chapters in save 9 are research references for events inside the gap. Keep the revelations sealed until the selected viewpoint learns them.
+
+## Amazon Lily and Impel Down
+
+| ID | Save | Ch. | Scene | What changes and who can know | Stop before |
+|---|---|---|---|---|---|
+| AL-01 | 7 | 514–517 | Forest and city | Marguerite's party treats an outsider before recognizing a man. Hospitality turns into a breach of island law. Luffy needs transport, and even his protectors can be punished. | Identifying the stranger, hiding him or guiding him toward the palace. |
+| AL-02 | 7 | 517–521 | Bath and arena | Hancock thinks the mark has exposed her past. Luffy protects Sandersonia's back during combat, then asks for the petrified women to be restored. That choice wins a private hearing. | Revealing a brand, endangering a spectator or choosing between passage and the women. |
+| AL-03 | 7 | 521–524 | A new destination | The sisters choose what to disclose. News of the execution gives the shrinking card a cause and deadline. Hancock can use a summons and Marine transport to approach the prison. | Redirecting the ship, naming the passenger to Momonga or contacting Sabaody. |
+| ID-01 | 7 | 525–528 | Search and entry | Hancock must pass inspection while concealing Luffy. Buggy wants a way out and a treasure clue. Luffy needs someone heading down. A surveillance image can break the cover without identifying the sponsor. | Trading the armband, exposing a hiding place or alerting control. |
+| ID-02 | 7 | 528–533 | Levels 2 and 3 | Mr. 3 can make tools and barriers. Bon Clay wants to find Ivankov. Hancock gets news to Ace independently. The prisoner can know help is coming before his rescuers know where he is. | Diverting toward a friend, opening cells or warning Magellan of the route. |
+| ID-03 | 7 | 533–536 | Level 4 | Heat, poison and guards narrow the escape. Bon Clay initially runs. Luffy keeps fighting at close range because time is scarce. Magellan leaves the poisoned intruder for dead. | Choosing contact, taking a dose intended for someone else or relocating a prisoner. |
+| ID-04 | 7 | 536–538 | Frozen cells and hidden refuge | Bon Clay impersonates an official to retrieve Luffy and searches the cold for help. The hidden community offers a treatment that costs lifespan and still depends on survival. | Revealing the entrance, committing a patient to treatment or spending rescue time elsewhere. |
+| ID-05 | 7 | 538–540 | Empty cell | Ivankov has a personal reason to help after learning Luffy's parentage. Ace is already under escort. Jinbe wants to prevent war with Whitebeard. Crocodile has a different interest in reaching him. | Freeing another inmate, trusting a claim about the convoy or turning back up. |
+| ID-06 | 7 | 540–544 | Revolt and intrusion | Buggy and Mr. 3 draw escapees upward. Teach enters on his own agenda. Jinbe redirects Luffy from revenge. The guards still have the advantage if the ships leave the dock. | Challenging Teach, taking command of a mob or pursuing the warships. |
+| ID-07 | 7 | 545–549 | Pier and Gates of Justice | Wax buys time against poison. Jinbe and allies can recover a ship. Bon Clay's impersonation opens a controlled gate from inside, leaving him behind when the ship passes. | Closing the gate, announcing the volunteer's identity or doubling back. |
+
+## Marineford
+
+| ID | Save | Ch. | Scene | What changes and who can know | Stop before |
+|---|---|---|---|---|---|
+| MF-01 | 7 | 550–552 | Scaffold and bay | Sengoku announces Ace's parentage. The transmission reaches spectators beyond the island. Whitebeard's coated ships surface inside the bay. The raised waves and Aokiji's ice transform the approach. | Exposing a hidden approach or deciding which group a report reaches. |
+| MF-02 | 7 | 553–557 | Frozen bay | Allied captains advance across the ice. Oars Jr. presses toward Ace despite warnings and pays for his size and affection. His fall will affect the encirclement. The escape ship has a separate problem above. | Redirecting the giant or releasing a ship trapped by ice. |
+| MF-03 | 7 | 557–561 | Arrival from above | Ace tries to disown the rescue to spare Luffy. Luffy asserts his own freedom to risk it. Hancock can pass him a key. Sengoku's public identification of Dragon's son changes Marine targeting. | Intercepting a key, broadcasting a name or assigning a guard. |
+| MF-04 | 7 | 561–564 | Squard's suspicion | Akainu exploits grief connected to Roger and the appearance of unequal losses. Squard acts on a supposed bargain. Whitebeard answers by allowing allies to decide for themselves. Buggy's camera complicates censorship. | Presenting evidence to an ally, stopping the blade or cutting a specific feed. |
+| MF-05 | 7 | 564–568 | Encirclement | A wall fails to rise under Oars Jr. The remaining opening matters once magma destroys the ice. A reserve ship and the giant can carry attackers forward. Whitebeard's health deteriorates. | Clearing the obstruction, spending a reserve or ordering an early execution. |
+| MF-06 | 7 | 568–571 | Approach to the platform | Ivankov's intervention lets an exhausted Luffy push on. A burst of Haki interrupts an execution attempt. Inazuma creates a path. Garp faces the conflict between office and family. | Moving an executioner, collapsing the path or stepping between grandfather and grandson. |
+| MF-07 | 7 | 571–572 | Cuff release | Kizaru destroys the original key. Mr. 3 is near enough to make a wax replacement. The scaffold breaks apart. Ace needs his restraints off in time to protect the falling party. | Revealing the disguise, taking the replacement or changing the fall. |
+| MF-08 | 7 | 572–573 | Withdrawal order | Whitebeard intends to stay behind. Ace can escape until Akainu attacks his captain's name and he turns. Luffy's exhaustion and the dropped card create a second vulnerability. | Answering the taunt, moving Luffy or clearing an escape lane. |
+| MF-09 | 7 | 573–575 | Shielding Luffy | Ace intercepts the attack. Medical help reaches a devastating injury. Those close enough hear his final thanks. Luffy shuts down and now requires someone else to carry him. | Changing the line of attack or deciding who can reach each casualty. |
+| MF-10 | 7 | 575–577 | Last stand | Whitebeard confronts Teach and affirms the treasure's existence. Teach's crew obscures the body. Spectators can see the resulting power without witnessing its acquisition mechanism. | Moving the body, recording a private exchange or claiming to know how it worked. |
+| MF-11 | 7 | 577–579 | Evacuation | Jinbe shields Luffy and is wounded. Others relay the casualties toward Law's submarine. Koby is overwhelmed by the voices going silent and challenges further killing. | Trusting a rival surgeon, diverting the wounded or interrupting Koby's appeal. |
+| MF-12 | 7 | 579–580 | Ceasefire | Shanks blocks Akainu and offers to confront anyone who continues. Buggy carries the hat toward the evacuation. Sengoku's acceptance gives soldiers a reason to stop and recover casualties. | Breaking the ceasefire, transferring the dead or pinning a destination on a submerged vessel. |
+
+## Recovery and separation
+
+| ID | Save | Ch. | Scene | What changes and who can know | Stop before |
+|---|---|---|---|---|---|
+| AW-01 | 8 | 581–582 | Aftershocks | Different islands lose Whitebeard's protection at different speeds. The Government faces the missing Level 6 prisoners. Law's work saves a life while leaving the patient's grief untouched. | Releasing a prison list, claiming territory or approaching the recovering survivor. |
+| AW-02 | 8 | 582–589 | Goa memories | Childhood scenes establish why Ace and Sabo feared abandonment and how a shared cup made brothers. The children experience the attack on Sabo's boat as a loss. Keep later evidence outside their scene. | Carrying a letter, contradicting a reported death or disclosing a hidden passenger. |
+| AW-03 | 8 | 590–592 | Grief on the island | Dadan confronts Garp elsewhere. Jinbe helps Luffy count who remains. Rayleigh offers an alternative to rushing back to Sabaody. Luffy has good reason to fear another separation. | Telling the crew a plan before the captain agrees or promising immediate passage. |
+| AW-04 | 8 | 592–597 | Bell and photograph | Luffy's public return creates a photograph. The crew can interpret the crossed-out three days and replacement two years because they share the old rendezvous. The public can read a political gesture instead. | Altering the photograph, suppressing its distribution or sending a misleading confirmation. |
+| AW-05 | 8 | 594–597 | Choosing teachers | Zoro asks a rival to train him. Robin seeks the Revolutionaries. Sanji pursues recipes under pressure. Rayleigh explains three forms of Haki on Rusukaina. Each commitment has a local cost. | Securing a teacher's consent, leaving an island or promising a skill already mastered. |
+| TS-01 | 9 | 597–598, 603, 894, 1102 | Ship watch and training | Kuma guards Sunny under a programmed instruction. Rayleigh leaves Luffy to train alone for the final stretch. Franky's later observations and Kuma's earlier request are distinct pieces of evidence. | Interpreting the guardian's motives, boarding Sunny or shortening training. |
+| TS-02 | 9 | 598, 650, 664, 1081 | Marine succession | Sakazuki wins after ten days on Punk Hazard. Kuzan leaves the service. Headquarters shifts to the New World. Later contact with Teach has a separate audience and no guaranteed public transcript. | Publishing an appointment, using old command authority or treating a former admiral as an ally. |
+| TS-03 | 9 | 650, 700, 802, 820, 1059 | Territory and reputation | Big Mom extends protection. Teach wins the Payback War. Rocky Port connects Koby's reputation, Law's rise and Teach's takeover of Hachinosu. The exact date of each report remains local. | Assigning a witness to Rocky Port or assuming old Warlord rosters still apply. |
+
+## Continuity test
+
+If a UCC prevents Ace turning, check Luffy's legs and the next line of fire before declaring a successful evacuation. If Ace survives, recompute Luffy's reason to accept training, the fruit later offered at Dressrosa and the trigger of Sabo's recovered memory (chapters 751 and 794). Whitebeard's injuries, Teach's recruits and Marine succession each have other causes.
+
+## Reading trail
+
+Start with the official [Amazon Lily](https://one-piece.com/story/amazon_lily/index.html), [Impel Down](https://one-piece.com/story/impel_down/index.html) and [Summit War](https://one-piece.com/story/marineford/index.html) accounts. Check the [prison geography at 533](https://onepiecewiki.org/chapters/one-piece-533), [the rendezvous at 597](https://www.grandlinearchives.com/chapters/597) and the [Rocky Port ship entry](https://onepiecewiki.org/ships/rocky-port) as finding aids. Use the [manga](https://www.viz.com/shonenjump/chapters/one-piece) for the sequence and [the historical timeline](../op_base_timeline.md) for later accounts of the gap.
