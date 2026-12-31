@@ -45,7 +45,6 @@ Keep each collection’s Markdown files together for the links between volumes. 
 | Collection | Volume 1 | Volume 2 | Volume 3 |
 | --- | --- | --- | --- |
 | Demon Slayer | [World, laws and sources](Exports/DemonSlayer/DS_01_World_Laws_and_Sources.md) | [Timeline, adaptations and checkpoints](Exports/DemonSlayer/DS_02_Timeline_Adaptations_and_Checkpoints.md) | [Characters and relationships](Exports/DemonSlayer/DS_03_Characters_and_Relationships.md) |
-| Tower of God | [World, laws and sources](Exports/TowerOfGod/TOG_01_World_Laws_and_Sources.md) | [Timeline, story and checkpoints](Exports/TowerOfGod/TOG_02_Timeline_Story_and_Checkpoints.md) | [Characters and relationships](Exports/TowerOfGod/TOG_03_Characters_and_Relationships.md) |
 
 ### One Piece
 
@@ -54,3 +53,11 @@ Keep each collection’s Markdown files together for the links between volumes. 
 3. [Characters and relationships](Exports/OnePiece/OP_03_Characters_and_Relationships.md)
 4. [Organizations, politics and economy](Exports/OnePiece/OP_04_Organizations_Politics_and_Economy.md)
 5. [Abilities, weapons and technology](Exports/OnePiece/OP_05_Abilities_Weapons_and_Technology.md)
+
+### Tower of God
+
+1. [World, laws and sources](Exports/TowerOfGod/TOG_01_World_Laws_and_Sources.md)
+2. [Timeline, story and checkpoints](Exports/TowerOfGod/TOG_02_Timeline_Story_and_Checkpoints.md)
+3. [Characters and relationships](Exports/TowerOfGod/TOG_03_Characters_and_Relationships.md)
+4. [Tests and interactive scenes](Exports/TowerOfGod/TOG_04_Tests_and_Interactive_Scenes.md)
+5. [Episode index, TV and Urek Mazino](Exports/TowerOfGod/TOG_05_Episode_Index_TV_and_Urek_Mazino.md)

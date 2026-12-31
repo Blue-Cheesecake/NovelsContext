@@ -1,12 +1,10 @@
 # Tower of God · 02 · Timeline, story and checkpoints
 
-[01 World and sources](TOG_01_World_Laws_and_Sources.md) · **02 Story and checkpoints** · [03 Characters and relationships](TOG_03_Characters_and_Relationships.md)
+[01 World and laws](TOG_01_World_Laws_and_Sources.md) · **02 Story and timeline** · [03 Characters](TOG_03_Characters_and_Relationships.md) · [04 Tests and scenes](TOG_04_Tests_and_Interactive_Scenes.md) · [05 Episodes, TV and Urek](TOG_05_Episode_Index_TV_and_Urek_Mazino.md)
 
-**Full spoilers through Season 3 E235.** Choose a [scene by floor and action](#src-checkpoints-index) for a live session. Copy only that sheet from its title through the evidence line. Stop at the next divider. The 38 original sheets and 111 detailed pauses use different graph runs and numbering.
+**Full spoilers through S3 E235.** Start with [the chronology](#src-02-base-timeline) to place an event, then use [scene clocks](#src-history-scene-clocks) to estimate elapsed time. The [checkpoint directory](#src-checkpoints-index) links each story window to a scene sheet in Volume 4.
 
-Use [history](#src-02-base-timeline) for the order of events, [the published route](#src-03-story-progression) for the order of revelations and [intervals](#src-history-intervals) for time actually elapsed. The television and prequel sections have separate scopes.
-
-Keep the three Markdown volumes together for navigation. This volume includes 69 of the 122 Markdown documents in the [source snapshot](https://github.com/Blue-Cheesecake/NovelsContext/tree/2e9f5b2a0cae2b4117cd20f5930ae387aa221d67/TowerOfGod). Graph data and query tools remain in the repository.
+Keep all five Markdown volumes in the same folder for cross-volume links. This volume includes 15 of the 122 documents in the [source snapshot](https://github.com/Blue-Cheesecake/NovelsContext/tree/2e9f5b2a0cae2b4117cd20f5930ae387aa221d67/TowerOfGod). Graph data and query tools remain in the repository.
 
 <a id="volume-contents"></a>
 
@@ -14,109 +12,40 @@ Keep the three Markdown volumes together for navigation. This volume includes 69
 
 ### Find a topic across volumes
 
-| I need | Go to |
+| I need to | Go to |
 | --- | --- |
-| Location and access | [Atlas](TOG_01_World_Laws_and_Sources.md#src-floors-index) · [Train](TOG_01_World_Laws_and_Sources.md#src-floors-rail) · [Costs](TOG_01_World_Laws_and_Sources.md#src-daily-life-residents) · [Advancement](TOG_01_World_Laws_and_Sources.md#src-tests-index) |
-| Who could win | [Contracts](TOG_01_World_Laws_and_Sources.md#src-laws-contracts) · [Team positions](TOG_01_World_Laws_and_Sources.md#src-positions-index) · [Techniques](TOG_01_World_Laws_and_Sources.md#src-techniques-index) · [Months](TOG_01_World_Laws_and_Sources.md#src-artifacts-months) |
-| Story and time | [Clocks](#src-history-scene-clocks) · [S1](#src-checkpoints-detail-s1) · [S2](#src-checkpoints-detail-s2) · [S3](#src-checkpoints-detail-s3) · [Independent climb](#src-play-independent) |
-| Voices and allegiances | [Names](TOG_03_Characters_and_Relationships.md#src-characters-roster) · [Families](TOG_03_Characters_and_Relationships.md#src-families-index) · [Army](TOG_03_Characters_and_Relationships.md#src-politics-army) · [FUG](TOG_03_Characters_and_Relationships.md#src-factions-fug) · [Dialogue](TOG_03_Characters_and_Relationships.md#src-relationships-voices) |
-| Evidence | [Research map](TOG_01_World_Laws_and_Sources.md#src-phase-2) · [Coverage](TOG_01_World_Laws_and_Sources.md#src-coverage) · [Disputes](TOG_01_World_Laws_and_Sources.md#src-open-questions) · [TV](#src-screen-continuity) · [Prequel](#src-side-story-episodes) |
+| Place a scene | [Atlas](TOG_01_World_Laws_and_Sources.md#src-floors-index) · [Train](TOG_01_World_Laws_and_Sources.md#src-floors-rail) · [Costs and residence](TOG_01_World_Laws_and_Sources.md#src-daily-life-residents) · [Tests](TOG_04_Tests_and_Interactive_Scenes.md#src-tests-index) |
+| Set the time | [Clocks](#src-history-scene-clocks) · [Story progression](#src-03-story-progression) · [38 scene sheets](#src-checkpoints-index) · [111 pauses](TOG_04_Tests_and_Interactive_Scenes.md#src-graph-scenes-readme) |
+| Write an exchange | [Roster](TOG_03_Characters_and_Relationships.md#src-characters-roster) · [Knowledge](TOG_03_Characters_and_Relationships.md#src-relationships-knowledge) · [Families](TOG_03_Characters_and_Relationships.md#src-families-index) · [Dialogue](TOG_03_Characters_and_Relationships.md#src-relationships-voices) |
+| Resolve an action | [Contracts](TOG_01_World_Laws_and_Sources.md#src-laws-contracts) · [Techniques](TOG_01_World_Laws_and_Sources.md#src-techniques-index) · [Months](TOG_01_World_Laws_and_Sources.md#src-artifacts-months) · [Changed outcomes](TOG_04_Tests_and_Interactive_Scenes.md#src-play-branches) |
+| Check the evidence | [Sources](TOG_01_World_Laws_and_Sources.md#src-sources) · [Disputed claims](TOG_01_World_Laws_and_Sources.md#src-open-questions) · [Episode finder](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-evidence-webtoon) · [TV](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-screen-continuity) · [Prequel](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-episodes) |
 
-### Chronology and decisions
+### Chronology and scene selection
 
 - [The climb before Bam and the history he inherits](#src-02-base-timeline)
 - [Old conflicts · Reconstructing events from the people who survived them](#src-history-old-conflicts)
 - [Time between scenes · Original WEBTOON Seasons 1–3](#src-history-intervals)
 - [Local chronology · Starting a scene between named events](#src-history-scene-clocks)
 - [Where the published route can change](#src-03-story-progression)
+- [Isolated webtoon scenes](#src-checkpoints-index)
 
-### Main serial in detail
+### Season 1 · The Floor of Tests
 
 - [Season 1 · From the cave to the Floor of Tests](#src-story-season-1)
 - [Season 1 · How the Floor of Tests breaks up the first team](#src-story-floor-of-tests)
+
+### Season 2 · The Workshop and Hell Train
+
 - [Season 2 · Viole, the Workshop and the Hell Train](#src-story-season-2)
 - [Season 2 · From a rented room to the Workshop](#src-story-workshop)
 - [Season 2 · Boarding, the Dallar Show, Name Hunt and 43F](#src-story-hell-train)
 - [Season 2 · The Hidden Floor and the Last Station](#src-story-hidden-floor)
+
+### Season 3 · The Cage, Nest and Family war
+
 - [Season 3 · The rescue, the two Families and the Sprout](#src-story-season-3)
 - [Season 3 · From the shelter to the collapse of the Nest](#src-story-nest)
 - [Season 3 · A marriage, a stolen book and a game between Family Heads](#src-story-sprout)
-
-### Separate editions and stories
-
-- [Television continuity · episode finder](#src-screen-index)
-- [Changing editions at the same event](#src-screen-continuity)
-- [Tower of God · Urek Mazino](#src-side-story-urek-mazino)
-- [Urek Mazino · Korean episode register](#src-side-story-episodes)
-- [Urek’s early climb · scenes, factions and testimony](#src-side-story-climb)
-
-### Independent routes and consequences
-
-- [A story that starts away from Bam](#src-play-independent)
-- [When the UCC changes a cause](#src-play-branches)
-- [After a character changes the route](#src-branch-effects)
-- [Blank scene · copy into the active project](#src-checkpoints-blank)
-- [Change record · copy into the active project](#src-checkpoints-branch)
-
-### Finding a scene
-
-- [Isolated webtoon scenes](#src-checkpoints-index)
-- [Tower of God · webtoon graph](#src-graph-webtoon-readme)
-- [Tower of God · 111 scene cutoffs](#src-graph-scenes-readme)
-- [Tower of God · subject index](#src-graph-reference-readme)
-
-### 111 action cutoffs
-
-- [Season 1 · Decisions within each episode window](#src-checkpoints-detail-s1)
-- [Season 2 · Decisions within each episode window](#src-checkpoints-detail-s2)
-- [Season 3 · Decisions within each episode window](#src-checkpoints-detail-s3)
-
-### Season 1 scene sheets
-
-- [S1-A · The first question](#src-checkpoints-s1-a)
-- [S1-B · Survival on the field](#src-checkpoints-s1-b)
-- [S1-C · An unexpected result](#src-checkpoints-s1-c)
-- [S1-D · A voice in the arena](#src-checkpoints-s1-d)
-- [S1-E · A warning in class](#src-checkpoints-s1-e)
-- [S1-F · The hostage](#src-checkpoints-s1-f)
-- [S1-G · The prognosis](#src-checkpoints-s1-g)
-- [S1-H · After the Bull](#src-checkpoints-s1-h)
-- [S1-I · Two accounts of the fall](#src-checkpoints-s1-i)
-
-### Season 2 scene sheets
-
-- [S2-A · A high score and a refusal](#src-checkpoints-s2-a)
-- [S2-B · A team by result](#src-checkpoints-s2-b)
-- [S2-C · Inside Zygaena](#src-checkpoints-s2-c)
-- [S2-D · Survivors of the Hand](#src-checkpoints-s2-d)
-- [S2-E · Recognition aboard ship](#src-checkpoints-s2-e)
-- [S2-F · The exit from the Workshop](#src-checkpoints-s2-f)
-- [S2-G · A missed departure](#src-checkpoints-s2-g)
-- [S2-H · A month to prepare](#src-checkpoints-s2-h)
-- [S2-I · The price of going farther](#src-checkpoints-s2-i)
-- [S2-J · Two claims to a name](#src-checkpoints-s2-j)
-- [S2-K · News that has not traveled](#src-checkpoints-s2-k)
-- [S2-L · Garam’s account](#src-checkpoints-s2-l)
-- [S2-M · A wager in the data world](#src-checkpoints-s2-m)
-- [S2-N · Orders and evidence](#src-checkpoints-s2-n)
-- [S2-O · Two exits from the Last Station](#src-checkpoints-s2-o)
-
-### Season 3 scene sheets
-
-- [S3-A · A rescue inside a rescue](#src-checkpoints-s3-a)
-- [S3-B · The heart and the population](#src-checkpoints-s3-b)
-- [S3-C · Awakening into a different war](#src-checkpoints-s3-c)
-- [S3-D · A result the office can repeat](#src-checkpoints-s3-d)
-- [S3-E · A provocation during the rescue](#src-checkpoints-s3-e)
-- [S3-F · Leviathan inside](#src-checkpoints-s3-f)
-- [S3-G · The proposed competition](#src-checkpoints-s3-g)
-- [S3-H · Two clocks at the gate](#src-checkpoints-s3-h)
-- [S3-I · The missing contents](#src-checkpoints-s3-i)
-- [S3-J · Pieces before the match](#src-checkpoints-s3-j)
-- [S3-K · A disputed account of a death](#src-checkpoints-s3-k)
-- [S3-L · What a loss can cost](#src-checkpoints-s3-l)
-- [S3-M · The hand that struck](#src-checkpoints-s3-m)
-- [S3-N · Three reports after the match](#src-checkpoints-s3-n)
 
 ---
 
@@ -430,67 +359,124 @@ Start a local Day 0 at the selected action. Assign a floor, a witness, the last 
 <!-- BEGIN TowerOfGod/Canon/03_story_progression.md -->
 # Where the published route can change
 
-[Independent story routes](#src-play-independent) · [Changing a cause](#src-play-branches) · [Story sections by window](TOG_01_World_Laws_and_Sources.md#src-phase-2)
+[Independent story routes](TOG_04_Tests_and_Interactive_Scenes.md#src-play-independent) · [Changing a cause](TOG_04_Tests_and_Interactive_Scenes.md#src-play-branches) · [Story sections by window](TOG_01_World_Laws_and_Sources.md#src-phase-2)
 
-[Historical order](#src-02-base-timeline) · [Timing](#src-history-intervals) · [Scene sheets](#src-checkpoints-index) · [Worked changes](#src-branch-effects) · [Episode numbers](TOG_01_World_Laws_and_Sources.md#src-evidence-webtoon)
+[Historical order](#src-02-base-timeline) · [Timing](#src-history-intervals) · [Scene sheets](#src-checkpoints-index) · [Worked changes](TOG_04_Tests_and_Interactive_Scenes.md#src-branch-effects) · [Episode numbers](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-evidence-webtoon)
 
 **Full spoilers.** Follow each named event into the season guide for its actions, dialogue, witnesses and linked evidence. The dependency column is a writing inference. Preserve plans that still have a cause and enough time to happen. Recheck a plan if its participants, information, means or motive change.
 
-The **scene** link freezes one moment inside each range. Its number is also a graph cutoff. Reading the rest of that row or opening the **story** link can give away the outcome. W numbers are English catalogue positions. Use the [finder](TOG_01_World_Laws_and_Sources.md#src-evidence-webtoon) to go to an individual episode.
+The **scene** link freezes one moment inside each range. Its number is also a graph cutoff. Reading the rest of that row or opening the **story** link can give away the outcome. W numbers are English catalogue positions. Use the [finder](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-evidence-webtoon) to go to an individual episode.
 
 ## Season 1
 
 | Scene | Story and episodes | W positions | What sets it in motion | What to recheck after a change |
 | --- | --- | --- | --- | --- |
-| [1 · S1-A](#src-checkpoints-s1-a) | [0–4 · Two different reasons to enter](#s1-a) | 001–005 | Rachel leaves the cave | Headon’s test forces a choice about danger. An intervention can change the loan without changing the object of Bam’s search. |
-| [2 · S1-B](#src-checkpoints-s1-b) | [5–8 · The field changes the value of a stranger](#s1-b) | 006–009 | The field count reaches the threshold | The new requirement makes survival depend on proximity. Move one survivor and the available trios change. |
-| [3 · S1-C](#src-checkpoints-s1-c) | [9–13 · Two ways of failing a test](#s1-c) | 010–014 | The team stays eligible | Tolerance at the wall and commitment at the doors are separate tests. Knowledge of one need not solve the other. |
-| [4 · S1-D](#src-checkpoints-s1-d) | [14–25 · The Crown Game](#s1-d) | 015–026 | An unusually dangerous parallel group survives | The bonus route can remove a team from later classes. The wager over weapons survives a failed attempt. |
-| [5 · S1-E](#src-checkpoints-s1-e) | [26–34 · Recovery, positions and the two Anaaks](#s1-e) | 027–035 | No team bypasses instruction | Bam’s recovery affects classroom timing. Fast progress threatens Hoh’s place while the Scouts need friends. |
-| [6 · S1-F](#src-checkpoints-s1-f) | [35–51 · Hide-and-Seek](#s1-f) | 036–052 | Students compete for limited positions | A tip reaches Hoh. Interrupt the message, the hostage attempt or the injury separately. The points contest continues. |
-| [7 · S1-G](#src-checkpoints-s1-g) | [52–56 · What the scores leave out](#s1-g) | 053–057 | Rachel’s reported prognosis bars an ordinary climb | Bam seeks an alternative. Ren’s work against Anaak has a separate cause. |
-| [8 · S1-H](#src-checkpoints-s1-h) | [57–74 · One test, three conflicts](#s1-h) | 058–075 | The petition and the team’s consent secure a hunt | The Bull, the royal operation and the privacy of the pair in the bubble are independent risks. |
-| [9 · S1-I](#src-checkpoints-s1-i) | [75–78 · The witness who was missing](#s1-i) | 076–079 | The survivors receive an account of a loss | The promise made above and the offer made below set two routes. Revise each according to the evidence that actually reaches it. |
+| [1 · S1-A](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s1-a) | [0–4 · Two different reasons to enter](#s1-a) | 001–005 | Rachel leaves the cave | Headon’s test forces a choice about danger. An intervention can change the loan without changing the object of Bam’s search. |
+| [2 · S1-B](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s1-b) | [5–8 · The field changes the value of a stranger](#s1-b) | 006–009 | The field count reaches the threshold | The new requirement makes survival depend on proximity. Move one survivor and the available trios change. |
+| [3 · S1-C](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s1-c) | [9–13 · Two ways of failing a test](#s1-c) | 010–014 | The team stays eligible | Tolerance at the wall and commitment at the doors are separate tests. Knowledge of one need not solve the other. |
+| [4 · S1-D](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s1-d) | [14–25 · The Crown Game](#s1-d) | 015–026 | An unusually dangerous parallel group survives | The bonus route can remove a team from later classes. The wager over weapons survives a failed attempt. |
+| [5 · S1-E](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s1-e) | [26–34 · Recovery, positions and the two Anaaks](#s1-e) | 027–035 | No team bypasses instruction | Bam’s recovery affects classroom timing. Fast progress threatens Hoh’s place while the Scouts need friends. |
+| [6 · S1-F](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s1-f) | [35–51 · Hide-and-Seek](#s1-f) | 036–052 | Students compete for limited positions | A tip reaches Hoh. Interrupt the message, the hostage attempt or the injury separately. The points contest continues. |
+| [7 · S1-G](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s1-g) | [52–56 · What the scores leave out](#s1-g) | 053–057 | Rachel’s reported prognosis bars an ordinary climb | Bam seeks an alternative. Ren’s work against Anaak has a separate cause. |
+| [8 · S1-H](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s1-h) | [57–74 · One test, three conflicts](#s1-h) | 058–075 | The petition and the team’s consent secure a hunt | The Bull, the royal operation and the privacy of the pair in the bubble are independent risks. |
+| [9 · S1-I](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s1-i) | [75–78 · The witness who was missing](#s1-i) | 076–079 | The survivors receive an account of a loss | The promise made above and the offer made below set two routes. Revise each according to the evidence that actually reaches it. |
 
 ## Season 2
 
 | Scene | Story and episodes | W positions | What sets it in motion | What to recheck after a change |
 | --- | --- | --- | --- | --- |
-| [10 · S2-A](#src-checkpoints-s2-a) | [0–10 · The missing boy and the regular who cannot afford to fail](#s2-a) | 080–090 | Yuri questions the report while Wangnan needs another try | The exceptional candidate refuses to choose a team. The examiner can change his offer without resolving Wangnan’s debts. |
-| [11 · S2-B](#src-checkpoints-s2-b) | [11–22 · The room test](#s2-b) | 091–102 | Love issues a personal challenge | The device switch links one person’s victory to a group. Nia’s death and Wangnan’s decision about Lurker have lasting personal effects. |
-| [12 · S2-C](#src-checkpoints-s2-c) | [23–37 · Two teams, two protections](#s2-c) | 103–117 | A dangerous teammate changes how others treat the group | Threats against friends and a replacement task lead to new disclosures. Khun pursues a different investigation. |
-| [13 · S2-D](#src-checkpoints-s2-d) | [38–55 · Emile and the Hand of Arlen](#s2-d) | 118–135 | Rumor and the search for Cassano draw several parties together | The trap rearranges teams. Preventing the explosion has no automatic effect on the attack elsewhere. |
-| [14 · S2-E](#src-checkpoints-s2-e) | [56–80 · Approaching the Archimedes](#s2-e) | 136–160 | A scheduled Battle attracts rivals with different goals | Boarding and wagering create opportunities for recognition. A changed encounter affects who can warn the others. |
-| [15 · S2-F](#src-checkpoints-s2-f) | [81–110 · The prize can fight back](#s2-f) | 161–190 | Viole’s classification makes him a prize | A game mechanism supports rescue. Freeing him still leaves the dissolution threat and the need to evacuate. |
-| [16 · S2-G](#src-checkpoints-s2-g) | [111–152 · A year of preparation, a second push](#s2-g) | 191–232 | Cassano and Rachel give the teams overlapping reasons to ride | Tickets, readiness and departure time decide who is stranded. Only those aboard can intervene there. |
-| [17 · S2-H](#src-checkpoints-s2-h) | [153–171 · Passengers, pursuers and a sealed enemy](#s2-h) | 233–251 | The pursuers can still intercept | Hoaqin’s plan to reassemble White and the training offered to Bam proceed on different tracks. |
-| [18 · S2-I](#src-checkpoints-s2-i) | [172–197 · The Dallar Show](#s2-i) | 252–277 | Pedro turns survival into a wager | Rescuing people can cost points. The last clone’s intervention has its own motive. Yuri’s arrival changes access to 43F. |
-| [19 · S2-J](#src-checkpoints-s2-j) | [198–225 · Name Hunt Station](#s2-j) | 278–305 | Yuri wants proof and Endorsi needs her name | Defeating Kaiser and assigning the name are separate outcomes. A battle on the way out can strand companions. |
-| [20 · S2-K](#src-checkpoints-s2-k) | [226–231 · Two sets of losses](#s2-k) | 306–311 | Wangnan tries to recover what Horyang lost | Two deaths have different causes. A change in either may affect captivity or a later provocation. |
-| [21 · S2-L](#src-checkpoints-s2-l) | [232–263 · The Floor of Death](#s2-l) | 312–343 | The visitors take separate routes into 43F | Garam’s disclosures, Joe’s power, the Month weapons and Gustang’s proposal require different participants. |
-| [22 · S2-M](#src-checkpoints-s2-m) | [264–308 · The Hidden Floor](#s2-m) | 344–388 | A retrieval task brings people into a recorded world | Training and the bracelet have different effects. Distinguish acts by data copies, living visitors and the reigning king. |
-| [23 · S2-N](#src-checkpoints-s2-n) | [309–315 · Orders outside, evidence inside](#s2-n) | 389–395 | A royal response and an attack on Khun reach different audiences | Orders create targets. The evidence about Khun changes the terms on which Bam will pursue Rachel. |
-| [24 · S2-O](#src-checkpoints-s2-o) | [316–337 · The Last Station](#s2-o) | 396–417 | Passengers must leave through a defended station | Hostages pull Bam back. The result of Jinsung’s separate interception creates the next rescue problem. |
+| [10 · S2-A](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s2-a) | [0–10 · The missing boy and the regular who cannot afford to fail](#s2-a) | 080–090 | Yuri questions the report while Wangnan needs another try | The exceptional candidate refuses to choose a team. The examiner can change his offer without resolving Wangnan’s debts. |
+| [11 · S2-B](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s2-b) | [11–22 · The room test](#s2-b) | 091–102 | Love issues a personal challenge | The device switch links one person’s victory to a group. Nia’s death and Wangnan’s decision about Lurker have lasting personal effects. |
+| [12 · S2-C](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s2-c) | [23–37 · Two teams, two protections](#s2-c) | 103–117 | A dangerous teammate changes how others treat the group | Threats against friends and a replacement task lead to new disclosures. Khun pursues a different investigation. |
+| [13 · S2-D](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s2-d) | [38–55 · Emile and the Hand of Arlen](#s2-d) | 118–135 | Rumor and the search for Cassano draw several parties together | The trap rearranges teams. Preventing the explosion has no automatic effect on the attack elsewhere. |
+| [14 · S2-E](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s2-e) | [56–80 · Approaching the Archimedes](#s2-e) | 136–160 | A scheduled Battle attracts rivals with different goals | Boarding and wagering create opportunities for recognition. A changed encounter affects who can warn the others. |
+| [15 · S2-F](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s2-f) | [81–110 · The prize can fight back](#s2-f) | 161–190 | Viole’s classification makes him a prize | A game mechanism supports rescue. Freeing him still leaves the dissolution threat and the need to evacuate. |
+| [16 · S2-G](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s2-g) | [111–152 · A year of preparation, a second push](#s2-g) | 191–232 | Cassano and Rachel give the teams overlapping reasons to ride | Tickets, readiness and departure time decide who is stranded. Only those aboard can intervene there. |
+| [17 · S2-H](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s2-h) | [153–171 · Passengers, pursuers and a sealed enemy](#s2-h) | 233–251 | The pursuers can still intercept | Hoaqin’s plan to reassemble White and the training offered to Bam proceed on different tracks. |
+| [18 · S2-I](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s2-i) | [172–197 · The Dallar Show](#s2-i) | 252–277 | Pedro turns survival into a wager | Rescuing people can cost points. The last clone’s intervention has its own motive. Yuri’s arrival changes access to 43F. |
+| [19 · S2-J](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s2-j) | [198–225 · Name Hunt Station](#s2-j) | 278–305 | Yuri wants proof and Endorsi needs her name | Defeating Kaiser and assigning the name are separate outcomes. A battle on the way out can strand companions. |
+| [20 · S2-K](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s2-k) | [226–231 · Two sets of losses](#s2-k) | 306–311 | Wangnan tries to recover what Horyang lost | Two deaths have different causes. A change in either may affect captivity or a later provocation. |
+| [21 · S2-L](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s2-l) | [232–263 · The Floor of Death](#s2-l) | 312–343 | The visitors take separate routes into 43F | Garam’s disclosures, Joe’s power, the Month weapons and Gustang’s proposal require different participants. |
+| [22 · S2-M](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s2-m) | [264–308 · The Hidden Floor](#s2-m) | 344–388 | A retrieval task brings people into a recorded world | Training and the bracelet have different effects. Distinguish acts by data copies, living visitors and the reigning king. |
+| [23 · S2-N](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s2-n) | [309–315 · Orders outside, evidence inside](#s2-n) | 389–395 | A royal response and an attack on Khun reach different audiences | Orders create targets. The evidence about Khun changes the terms on which Bam will pursue Rachel. |
+| [24 · S2-O](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s2-o) | [316–337 · The Last Station](#s2-o) | 396–417 | Passengers must leave through a defended station | Hostages pull Bam back. The result of Jinsung’s separate interception creates the next rescue problem. |
 
 ## Season 3
 
 | Scene | Story and episodes | W positions | What sets it in motion | What to recheck after a change |
 | --- | --- | --- | --- | --- |
-| [25 · S3-A](#src-checkpoints-s3-a) | [1–9 · Finding two boys to reach one Slayer](#s3-a) | 418–426 | An imprisoned teacher requires a rescue force | An errand to reach Yama becomes a promise to someone vulnerable. Protecting a child can conflict with recruitment. |
-| [26 · S3-B](#src-checkpoints-s3-b) | [10–32 · What the Cage depends on](#s3-b) | 427–449 | The fang contest exposes a dispute over control | The heart, the elder’s plan and the safety of residents each create leverage. Track who leaves the Cage. |
-| [27 · S3-C](#src-checkpoints-s3-c) | [33–48 · Separate crises at the Wall of Peaceful Coexistence](#s3-c) | 450–465 | Old peace terms are disturbed | Awakened warriors choose different sides. Domination of the canines gives Yama a separate reason to fight. |
-| [28 · S3-D](#src-checkpoints-s3-d) | [49–66 · Mobilization and the first defensive wall](#s3-d) | 466–483 | A recorded win helps mobilize a rescue | A sacrificed command changes Kallavan’s priorities. The bypass of a defense line does not release the prisoner. |
-| [29 · S3-E](#src-checkpoints-s3-e) | [67–98 · The Cat Tower and White’s provocation](#s3-e) | 484–515 | The game divides the attackers | Allies can change movement on another board. White’s leverage depends on what Bam believes about the two deaths. |
-| [30 · S3-F](#src-checkpoints-s3-f) | [99–128 · The Suspendium and the return of a Family Head](#s3-f) | 516–545 | The jailer trades access for an errand | The rescue and release of a sealed being can have different outcomes. A gate separates parties with different escorts. |
-| [31 · S3-G](#src-checkpoints-s3-g) | [129–138 · Who gets to decide a marriage](#s3-g) | 546–555 | A Family Head wants a permanent tie | Jinsung’s counterproposal opens the field. Another Family is already moving against the proposed arrangement. |
-| [32 · S3-H](#src-checkpoints-s3-h) | [139–159 · The hotel, the Sea Snake and two wagers](#s3-h) | 556–576 | A public invitation brings rivals into the hotel | The Snake, the gate image and the new wager present three separate problems. The first match does not settle the second. |
-| [33 · S3-I](#src-checkpoints-s3-i) | [160–176 · The book and the divided Family](#s3-i) | 577–593 | The book offers political leverage | Retrieving a binding cannot guarantee delivery of its contents. Family commanders have reasons to work at cross purposes. |
-| [34 · S3-J](#src-checkpoints-s3-j) | [177–198 · Pieces scattered through the Sprout](#s3-j) | 594–615 | A race becomes a contest for pieces | The seal, the fight inside the armor and the pursuit of the two kings require separate location records. |
-| [35 · S3-K](#src-checkpoints-s3-k) | [199–209 · Who was blamed for Ameuz’s death](#s3-k) | 616–626 | A participant can recover or disclose a buried memory | Reinterpret the old accusation for those who receive evidence. The present battle continues while the past is shown. |
-| [36 · S3-L](#src-checkpoints-s3-l) | [210–225 · Judgment and a third force](#s3-l) | 627–642 | The Heads put authority itself at risk | Loss of protection depends on adjudication. Revolution can exploit the conflict regardless of which Head wins. |
-| [37 · S3-M](#src-checkpoints-s3-m) | [226–233 · A borrowed body and a final board](#s3-m) | 643–650 | V intervenes through Bam | A rescue, an escape and a checkmate have different causes. Track who protects the man they were fighting. |
-| [38 · S3-N](#src-checkpoints-s3-n) | [234–235 · Three reports that travel separately](#s3-n) | 651–652 | Scattered witnesses leave with different accounts | Stop at the published boundary. The attack on a ship, events at a test and the return to FUG require separate messengers. |
+| [25 · S3-A](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s3-a) | [1–9 · Finding two boys to reach one Slayer](#s3-a) | 418–426 | An imprisoned teacher requires a rescue force | An errand to reach Yama becomes a promise to someone vulnerable. Protecting a child can conflict with recruitment. |
+| [26 · S3-B](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s3-b) | [10–32 · What the Cage depends on](#s3-b) | 427–449 | The fang contest exposes a dispute over control | The heart, the elder’s plan and the safety of residents each create leverage. Track who leaves the Cage. |
+| [27 · S3-C](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s3-c) | [33–48 · Separate crises at the Wall of Peaceful Coexistence](#s3-c) | 450–465 | Old peace terms are disturbed | Awakened warriors choose different sides. Domination of the canines gives Yama a separate reason to fight. |
+| [28 · S3-D](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s3-d) | [49–66 · Mobilization and the first defensive wall](#s3-d) | 466–483 | A recorded win helps mobilize a rescue | A sacrificed command changes Kallavan’s priorities. The bypass of a defense line does not release the prisoner. |
+| [29 · S3-E](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s3-e) | [67–98 · The Cat Tower and White’s provocation](#s3-e) | 484–515 | The game divides the attackers | Allies can change movement on another board. White’s leverage depends on what Bam believes about the two deaths. |
+| [30 · S3-F](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s3-f) | [99–128 · The Suspendium and the return of a Family Head](#s3-f) | 516–545 | The jailer trades access for an errand | The rescue and release of a sealed being can have different outcomes. A gate separates parties with different escorts. |
+| [31 · S3-G](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s3-g) | [129–138 · Who gets to decide a marriage](#s3-g) | 546–555 | A Family Head wants a permanent tie | Jinsung’s counterproposal opens the field. Another Family is already moving against the proposed arrangement. |
+| [32 · S3-H](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s3-h) | [139–159 · The hotel, the Sea Snake and two wagers](#s3-h) | 556–576 | A public invitation brings rivals into the hotel | The Snake, the gate image and the new wager present three separate problems. The first match does not settle the second. |
+| [33 · S3-I](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s3-i) | [160–176 · The book and the divided Family](#s3-i) | 577–593 | The book offers political leverage | Retrieving a binding cannot guarantee delivery of its contents. Family commanders have reasons to work at cross purposes. |
+| [34 · S3-J](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s3-j) | [177–198 · Pieces scattered through the Sprout](#s3-j) | 594–615 | A race becomes a contest for pieces | The seal, the fight inside the armor and the pursuit of the two kings require separate location records. |
+| [35 · S3-K](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s3-k) | [199–209 · Who was blamed for Ameuz’s death](#s3-k) | 616–626 | A participant can recover or disclose a buried memory | Reinterpret the old accusation for those who receive evidence. The present battle continues while the past is shown. |
+| [36 · S3-L](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s3-l) | [210–225 · Judgment and a third force](#s3-l) | 627–642 | The Heads put authority itself at risk | Loss of protection depends on adjudication. Revolution can exploit the conflict regardless of which Head wins. |
+| [37 · S3-M](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s3-m) | [226–233 · A borrowed body and a final board](#s3-m) | 643–650 | V intervenes through Bam | A rescue, an escape and a checkmate have different causes. Track who protects the man they were fighting. |
+| [38 · S3-N](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s3-n) | [234–235 · Three reports that travel separately](#s3-n) | 651–652 | Scattered witnesses leave with different accounts | Stop at the published boundary. The attack on a ship, events at a test and the return to FUG require separate messengers. |
 <!-- END TowerOfGod/Canon/03_story_progression.md -->
+
+---
+
+[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/index.md`
+
+<a id="src-checkpoints-index"></a>
+
+<!-- BEGIN TowerOfGod/Canon/checkpoints/index.md -->
+# Isolated webtoon scenes
+
+[111 narrower pauses with separate numbering](TOG_04_Tests_and_Interactive_Scenes.md#src-graph-scenes-readme) · [S1](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-detail-s1) · [S2](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-detail-s2) · [S3](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-detail-s3)
+
+[Collection](TOG_01_World_Laws_and_Sources.md#src-index) · [Blank scene](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-blank) · [Change record](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-branch) · [Graph guide](TOG_04_Tests_and_Interactive_Scenes.md#src-graph-webtoon-readme)
+
+**This directory is for the author.** Read the chosen sheet in isolation for a limited opening. Each sheet stops at one action *within* its reading range. A range locates the source discussion and can extend past that action. The number is the cumulative graph cutoff. Use the preceding number for an earlier moment or omit the graph if the first scene has yet to happen.
+
+| Graph at | Scene | Locate the moment | Focus |
+| ---: | --- | --- | --- |
+| 1 | [S1-A](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s1-a) | 1F · S1 E0–1 | The first question |
+| 2 | [S1-B](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s1-b) | 2F · S1 E5–8 | Survival on the field |
+| 3 | [S1-C](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s1-c) | 2F · S1 E9–11 | An unexpected result |
+| 4 | [S1-D](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s1-d) | 2F · S1 E24 | A voice in the arena |
+| 5 | [S1-E](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s1-e) | 2F · S1 E28–30 | A warning in class |
+| 6 | [S1-F](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s1-f) | 2F · S1 E35–51 | The hostage |
+| 7 | [S1-G](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s1-g) | 2F · S1 E52–56 | The prognosis |
+| 8 | [S1-H](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s1-h) | 2F · S1 E57–74, late in the hunt | After the Bull |
+| 9 | [S1-I](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s1-i) | 2F · end of S1 E78 | Two accounts of the fall |
+| 10 | [S2-A](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s2-a) | 20F · S2 E1–10 | A high score and a refusal |
+| 11 | [S2-B](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s2-b) | 20F · close of S2 E22 | A team by result |
+| 12 | [S2-C](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s2-c) | 21F · S2 E29–33 | Inside Zygaena |
+| 13 | [S2-D](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s2-d) | 28F · late S2 E38–55 | Survivors of the Hand |
+| 14 | [S2-E](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s2-e) | 30F · S2 E56–80 | Recognition aboard ship |
+| 15 | [S2-F](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s2-f) | 30F · end of S2 E110 | The exit from the Workshop |
+| 16 | [S2-G](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s2-g) | 35F · close of S2 E152 | A missed departure |
+| 17 | [S2-H](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s2-h) | Hell Train · S2 E166–171 | A month to prepare |
+| 18 | [S2-I](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s2-i) | Hell Train · S2 E196–197 | The price of going farther |
+| 19 | [S2-J](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s2-j) | 39F · inside S2 E198–225 | Two claims to a name |
+| 20 | [S2-K](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s2-k) | Hell Train · S2 E226–231 | News that has not traveled |
+| 21 | [S2-L](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s2-l) | 43F · S2 E239–241 | Garam’s account |
+| 22 | [S2-M](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s2-m) | Hidden Floor · S2 E284–297 | A wager in the data world |
+| 23 | [S2-N](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s2-n) | Hell Train · S2 E309–315 | Orders and evidence |
+| 24 | [S2-O](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s2-o) | 44F and evacuation routes · end of S2 E337 | Two exits from the Last Station |
+| 25 | [S3-A](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s3-a) | 52F · S3 E1–9 | A rescue inside a rescue |
+| 26 | [S3-B](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s3-b) | Cage · S3 E20–32 | The heart and the population |
+| 27 | [S3-C](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s3-c) | Wall of Peaceful Coexistence · S3 E33–48 | Awakening into a different war |
+| 28 | [S3-D](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s3-d) | Ranking bureau · S3 E50 | A result the office can repeat |
+| 29 | [S3-E](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s3-e) | Nest · S3 E67–98, pursuit inside the game | A provocation during the rescue |
+| 30 | [S3-F](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s3-f) | Nest · S3 E99–128, inside the operation | Leviathan inside |
+| 31 | [S3-G](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s3-g) | Lo Po Bia custody · S3 E129–138 | The proposed competition |
+| 32 | [S3-H](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s3-h) | Hotel and gate · S3 E139–159 | Two clocks at the gate |
+| 33 | [S3-I](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s3-i) | Book expedition · S3 E160–176 | The missing contents |
+| 34 | [S3-J](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s3-j) | Sprout · S3 E177–198 | Pieces before the match |
+| 35 | [S3-K](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s3-k) | Sprout · S3 E199–209, return from the memory | A disputed account of a death |
+| 36 | [S3-L](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s3-l) | Sprout · S3 E219 | What a loss can cost |
+| 37 | [S3-M](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s3-m) | Sprout · S3 E230–232 | The hand that struck |
+| 38 | [S3-N](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s3-n) | Separated parties · end of S3 E235 | Three reports after the match |
+<!-- END TowerOfGod/Canon/checkpoints/index.md -->
 
 ---
 
@@ -501,7 +487,7 @@ The **scene** link freezes one moment inside each range. Its number is also a gr
 <!-- BEGIN TowerOfGod/Canon/story/season_1.md -->
 # Season 1 · From the cave to the Floor of Tests
 
-[Expanded scene sequence](#src-story-floor-of-tests) · [24 decision points](#src-checkpoints-detail-s1)
+[Expanded scene sequence](#src-story-floor-of-tests) · [24 decision points](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-detail-s1)
 
 [Collection](TOG_01_World_Laws_and_Sources.md#src-index) · [Intervals](#src-history-intervals) · [Next season](#src-story-season-2)
 
@@ -610,7 +596,7 @@ The climbers have a death report and a reason to help Rachel in Bam’s memory. 
 <!-- BEGIN TowerOfGod/Canon/story/floor_of_tests.md -->
 # Season 1 · How the Floor of Tests breaks up the first team
 
-[Season overview](#src-story-season-1) · [Episode finder](TOG_01_World_Laws_and_Sources.md#src-evidence-season-1) · [Clocks](#src-history-scene-clocks) · [Next season](#src-story-workshop)
+[Season overview](#src-story-season-1) · [Episode finder](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-evidence-season-1) · [Clocks](#src-history-scene-clocks) · [Next season](#src-story-workshop)
 
 **Author file. Spoilers through S1 E78 with two labeled later flashbacks.** E means the number printed in the season title. The [chronology](https://togstuff.wordpress.com/tower-of-god-timeline-of-events/) is especially useful for the first day. Use the [Korean Bam account](https://namu.moe/w/스물다섯번째%20밤/작중%20행적/1부) and the linked episode reviews to check which part of the action Bam actually sees. The changes suggested below are consequences to test in a new story, never additional canon.
 
@@ -693,7 +679,7 @@ A credible intervention at this boundary needs only one clear change. Someone wh
 <!-- BEGIN TowerOfGod/Canon/story/season_2.md -->
 # Season 2 · Viole, the Workshop and the Hell Train
 
-[20F to Workshop](#src-story-workshop) · [Hell Train](#src-story-hell-train) · [Mirrors to Last Station](#src-story-hidden-floor) · [45 decision points](#src-checkpoints-detail-s2)
+[20F to Workshop](#src-story-workshop) · [Hell Train](#src-story-hell-train) · [Mirrors to Last Station](#src-story-hidden-floor) · [45 decision points](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-detail-s2)
 
 [Collection](TOG_01_World_Laws_and_Sources.md#src-index) · [Season 1](#src-story-season-1) · [Intervals](#src-history-intervals) · [Season 3](#src-story-season-3)
 
@@ -876,7 +862,7 @@ Jinsung intercepts Kallavan to protect his student. He wounds him severely but i
 <!-- BEGIN TowerOfGod/Canon/story/workshop.md -->
 # Season 2 · From a rented room to the Workshop
 
-[Overview](#src-story-season-2) · [Find an episode](TOG_01_World_Laws_and_Sources.md#src-evidence-season-2) · [Earlier tests](#src-story-floor-of-tests) · [The Train](#src-story-hell-train)
+[Overview](#src-story-season-2) · [Find an episode](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-evidence-season-2) · [Earlier tests](#src-story-floor-of-tests) · [The Train](#src-story-hell-train)
 
 **Full spoilers through S2 E110.** Use the action within each range to locate a scene. The episode titles below are reading cues. The linked English reviews, [Korean action record](https://namu.moe/w/스물다섯번째%20밤/작중%20행적/2부) and [early chronology](https://togstuff.wordpress.com/tower-of-god-timeline-of-events/) give secondary evidence. Questions of what a new witness can prove or what could change are writing judgments.
 
@@ -955,7 +941,7 @@ Jinsung intercepts Kallavan to protect his student. He wounds him severely but i
 <!-- BEGIN TowerOfGod/Canon/story/hell_train.md -->
 # Season 2 · Boarding, the Dallar Show, Name Hunt and 43F
 
-[Earlier story](#src-story-workshop) · [Season overview](#src-story-season-2) · [Episode finder](TOG_01_World_Laws_and_Sources.md#src-evidence-season-2) · [Hidden Floor and Last Station](#src-story-hidden-floor)
+[Earlier story](#src-story-workshop) · [Season overview](#src-story-season-2) · [Episode finder](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-evidence-season-2) · [Hidden Floor and Last Station](#src-story-hidden-floor)
 
 **S2 E111–263, full spoilers.** Ranges follow the [arc index](https://www.aaronngo.com/tog) with scene order expanded from the [Korean S2 chronology, §§6.9–12](https://namu.moe/w/스물다섯번째%20밤/작중%20행적/2부). These are secondary reconstructions. The points about intervention are inferences. Use [intervals](#src-history-intervals) for reported gaps and allow different clocks for the people on and off the train.
 
@@ -1038,7 +1024,7 @@ The second fragment is physically available before Bam considers the question of
 <!-- BEGIN TowerOfGod/Canon/story/hidden_floor.md -->
 # Season 2 · The Hidden Floor and the Last Station
 
-[Train and 43F](#src-story-hell-train) · [Season overview](#src-story-season-2) · [Episodes](TOG_01_World_Laws_and_Sources.md#src-evidence-season-2) · [Later campaign](#src-story-nest)
+[Train and 43F](#src-story-hell-train) · [Season overview](#src-story-season-2) · [Episodes](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-evidence-season-2) · [Later campaign](#src-story-nest)
 
 **Author file. Spoilers through S2 E337.** Use the season-local numbers. The [arc reviews](https://www.aaronngo.com/tog) divide E264–308 into eight movements. The [Train reference, §3](https://namu.moe/w/숨겨진%20층) and [Korean action record, §§13–14](https://namu.moe/w/스물다섯번째%20밤/작중%20행적/2부) give additional mechanics and timing. These descriptions are indirect. For a new character, establish their entry method before deciding what the system can do to them.
 
@@ -1147,7 +1133,7 @@ The apparent handover of the prize and the arrival of the present king's power t
 <!-- BEGIN TowerOfGod/Canon/story/season_3.md -->
 # Season 3 · The rescue, the two Families and the Sprout
 
-[Cage through Nest](#src-story-nest) · [Hotel through Sprout and aftermath](#src-story-sprout) · [42 decision points](#src-checkpoints-detail-s3)
+[Cage through Nest](#src-story-nest) · [Hotel through Sprout and aftermath](#src-story-sprout) · [42 decision points](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-detail-s3)
 
 [Collection](TOG_01_World_Laws_and_Sources.md#src-index) · [Season 2](#src-story-season-2) · [Intervals](#src-history-intervals)
 
@@ -1322,7 +1308,7 @@ Stop here for the original S3 endpoint. Keep later side stories and conjecture o
 <!-- BEGIN TowerOfGod/Canon/story/nest.md -->
 # Season 3 · From the shelter to the collapse of the Nest
 
-[Last Station](#src-story-hidden-floor) · [Season overview](#src-story-season-3) · [Episode finder](TOG_01_World_Laws_and_Sources.md#src-evidence-season-3) · [Next](#src-story-sprout)
+[Last Station](#src-story-hidden-floor) · [Season overview](#src-story-season-3) · [Episode finder](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-evidence-season-3) · [Next](#src-story-sprout)
 
 **Author file. Spoilers through S3 E128.** Read E numbers locally. These are reconstruction windows. Entries sharing a window can run in parallel. The [battle record, §4](https://namu.moe/w/둥지%20전투) gives especially fine resolution for E51–66, considerably less thereafter. For the interior, compare the separate histories of [Bam](https://namu.moe/w/스물다섯번째%20밤/작중%20행적/3부), [Yasratcha](https://www.namu.moe/w/로%20포%20비아%20야스라챠/작중%20행적), [Yama](https://namu.moe/w/베이로드%20야마) and [Traumerei](https://namu.moe/w/로%20포%20비아%20트로이메라이). These are community sources. The suggested responses to intervention are author inferences.
 
@@ -1405,9 +1391,9 @@ A scene starting on a surviving ship should establish who counted the passengers
 <!-- BEGIN TowerOfGod/Canon/story/sprout.md -->
 # Season 3 · A marriage, a stolen book and a game between Family Heads
 
-[The Nest](#src-story-nest) · [Season overview](#src-story-season-3) · [Episode finder](TOG_01_World_Laws_and_Sources.md#src-evidence-season-3) · [Past conflicts](#src-history-old-conflicts)
+[The Nest](#src-story-nest) · [Season overview](#src-story-season-3) · [Episode finder](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-evidence-season-3) · [Past conflicts](#src-history-old-conflicts)
 
-**Author file with ending spoilers, S3 E129–235.** These are episode windows for finding the relevant action. A single chapter cuts between ships, memories and interiors. The French links contain retrospectives on several installments. Compare the numbered section to the [WEBTOON display ordinal](TOG_01_World_Laws_and_Sources.md#src-evidence-season-3) before picking a stopping point. For this season W = E + 417. A review headed 652 also discusses W650 and W651. Treat individual motives and predicted effects of changes as readings. Links to community histories concern particular participants and may include material outside the selected window.
+**Author file with ending spoilers, S3 E129–235.** These are episode windows for finding the relevant action. A single chapter cuts between ships, memories and interiors. The French links contain retrospectives on several installments. Compare the numbered section to the [WEBTOON display ordinal](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-evidence-season-3) before picking a stopping point. For this season W = E + 417. A review headed 652 also discusses W650 and W651. Treat individual motives and predicted effects of changes as readings. Links to community histories concern particular participants and may include material outside the selected window.
 
 ## E129–138 · Invitations that can kill
 
@@ -1477,1914 +1463,3 @@ For a period scene set during the climb, use the [old conflicts file](#src-histo
 
 For a continuation, choose the ship, test site or witness first. A rumor can travel ahead of medical news. A declaration of victory can reach a bereaved Family before anyone knows where a missing friend was taken.
 <!-- END TowerOfGod/Canon/story/sprout.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/screen/index.md`
-
-<a id="src-screen-index"></a>
-
-<!-- BEGIN TowerOfGod/Canon/screen/index.md -->
-# Television continuity · episode finder
-
-[Continuity when switching editions](#src-screen-continuity)
-
-[Return to webtoon research](TOG_01_World_Laws_and_Sources.md#src-index) · [Official first series](https://tog-anime.com/1st/story/) · [Official second series](https://tog-anime.com/story/)
-
-The episode numbers link to the production's own story pages. These are short paraphrases of the Japanese synopses for 2020 and the Japanese/English synopses for 2024. They identify the episode to check. They cannot establish a complete order of shots, exact lines or every omission. No full episode viewing is claimed.
-
-## Find the corresponding stretch of the serial
-
-| Television | Webtoon reading neighborhood | Boundary to preserve |
-| --- | --- | --- |
-| 2020 E01–05 | S1 E0–25 | First Floor to Crown Game. A television episode may start after a test has ended. |
-| 2020 E06–10 | S1 E26–56 | Position instruction, tag and Rachel's injury. Keep the test score separate from the motive. |
-| 2020 E11–13 | S1 E57–78 | Underwater test and recontextualization. E13 revisits the opening from another perspective. |
-| 2024 E01–07 | S2 E0–37 | 20F, two teams and Zygaena. The comic prologue has its own vantage. |
-| 2024 E08–13 | S2 E38–55 vicinity | Convergence around the Hand of Arlen. Use the event to align the stories. |
-| 2024 E14–26 | S2 E55–110 vicinity | Boarding contest through Workshop escape. The train journey lies beyond this guide. |
-
-These are search ranges inferred by comparing the official summaries with the [comic route](#src-03-story-progression). They are deliberately approximate near transitions. The second TV season is only part of the second webtoon season.
-
-## 2020 · The first tests
-
-| TV | Episode landmark |
-| --- | --- |
-| [01](https://tog-anime.com/1st/story/01.php) | Two incompatible wishes drive the entry. Rachel wants the stars. Bam wants to stay with her. |
-| [02](https://tog-anime.com/1st/story/02.php) | Headon's trial is behind Bam. Khun takes an interest in the Black March that Yuri lent him. |
-| [03](https://tog-anime.com/1st/story/03.php) | Hansung's timing problem sets Rak's impatience against Khun's deliberation. Bam tries to calm Rak. |
-| [04](https://tog-anime.com/1st/story/04.php) | Anaak holds the throne with Green April. Bam's team still has to decide when to enter. |
-| [05](https://tog-anime.com/1st/story/05.php) | The defenders fight for the crown. Recognition pulls Bam's attention away from guarding it. |
-| [06](https://tog-anime.com/1st/story/06.php) | Khun encounters Rachel. Lessons divide the survivors by position while friendships develop. |
-| [07](https://tog-anime.com/1st/story/07.php) | Several days separate the princess conflict from the approaching game of tag. |
-| [08](https://tog-anime.com/1st/story/08.php) | Team A tries to delay a Ranker in the dark. Anaak needs the exit and Khun needs another plan. |
-| [09](https://tog-anime.com/1st/story/09.php) | Endorsi turns on teammates and explains her past to Bam. Their reasons for climbing collide. |
-| [10](https://tog-anime.com/1st/story/10.php) | Rachel is badly hurt. Her reunion with Bam creates a decision about how to continue. |
-| [11](https://tog-anime.com/1st/story/11.php) | The final test begins under the weight of earlier losses. The synopsis gives little tactical detail. |
-| [12](https://tog-anime.com/1st/story/12.php) | Different plans collide around the last test. Keep the pair's immediate experience separate from the other fighters. |
-| [13](https://tog-anime.com/1st/story/13.php) | The episode looks back from Rachel's push to the opening door. This is a change of viewpoint within the same history. |
-
-## 2024 · Return of the Prince and Workshop Battle
-
-| TV | Episode landmark |
-| --- | --- |
-| [01](https://tog-anime.com/story/01.html) | A second screening at 20F stands between Wangnan and E rank. He wants the throne. |
-| [02](https://tog-anime.com/story/02.html) | The waiting group fears Viole's affiliation. A high score gets him an unusual offer. |
-| [03](https://tog-anime.com/story/03.html) | Viole wants the others failed. Love offers a personal contest while the others face the room rules. |
-| [04](https://tog-anime.com/story/04.html) | The two contests overlap. Wangnan has to work with people who were recently opponents. |
-| [05](https://tog-anime.com/story/05.html) | On 25F Khun wagers for speedster Edin Dan's services. Neither Viole nor Wangnan is in the room. |
-| [06](https://tog-anime.com/story/06.html) | Yihwa sees a FUG meeting on 21F. The withdrawal of opponents changes the scheduled test. |
-| [07](https://tog-anime.com/story/07.html) | The party must retrieve a flower inside Zygaena. A stranger is after it for his own reasons. |
-| [08](https://tog-anime.com/story/08.html) | Two years after Zygaena, the groups pass on 28F and 29F. A five-yearly Workshop event on 30F is two months away. |
-| [09](https://tog-anime.com/story/09.html) | News of the Devil of the Right Arm brings Horyang's childhood with Cassano into the open. |
-| [10](https://tog-anime.com/story/10.html) | Xia Xia directs Horyang to the Hand of Arlen. Khun's party and the pursuing Viole approach by different routes. |
-| [11](https://tog-anime.com/story/11.html) | Cassano appears in Horyang's fight with Ran and Novick. Khun learns of a setup within his party. |
-| [12](https://tog-anime.com/story/12.html) | Wangnan's group saves Khun from the wreck. His glimpse of a familiar face has yet to become a shared explanation. |
-| [13](https://tog-anime.com/story/13.html) | Hwaryun's explanation redirects Khun toward the Workshop. Viole remains bound to FUG. |
-| [14](https://tog-anime.com/story/14.html) | Two days before boarding, the qualifying game is announced. Viole helps the Traveler evade a robot. |
-| [15](https://tog-anime.com/story/15.html) | Endorsi pursues a FUG candidate without recognizing him. Other groups engage at the hotel and elsewhere. |
-| [16](https://tog-anime.com/story/16.html) | Viole intervenes and then faces former teammates while trying to conceal his identity. |
-| [17](https://tog-anime.com/story/17.html) | Khun and Rak meet aboard the Archimedes. The question is how to get their friend back. |
-| [18](https://tog-anime.com/story/18.html) | Verdi's influence turns Miseng against companions who cannot talk her down. |
-| [19](https://tog-anime.com/story/19.html) | Anaak and Ran fight under special rules while Beta approaches Viole. |
-| [20](https://tog-anime.com/story/20.html) | Tournament results rearrange the teams. Khun and Wangnan start bringing allies into play. |
-| [21](https://tog-anime.com/story/21.html) | Beta sends Viole down to the Thorn. Reflejo and the allied teams reach the trap from different sides. |
-| [22](https://tog-anime.com/story/22.html) | The rescuers need a station. Beta uses Medina to satisfy a participation rule. |
-| [23](https://tog-anime.com/story/23.html) | Viole has the Thorn. Classification as an item offers a possible way to summon him. |
-| [24](https://tog-anime.com/story/24.html) | The trio is together. Lero Ro proposes withdrawal, then Reflejo uses Hwaryun to force a confrontation. |
-| [25](https://tog-anime.com/story/25.html) | The combatants face a dissolving agent while reinforcements encounter opposition. |
-| [26](https://tog-anime.com/story/26.html) | Bongbong and the trio's coordination enable escape. Allies regroup on a Wolhaiksong ship. |
-
-## Where a scene can go wrong
-
-- **An observed effect.** The television Crown Game gives a conspicuous visual intervention much more weight. A serial witness should be limited to the attack, Bam's movement and the injury that can be seen. An observer's explanation about Shinsu still belongs to that speaker. See [webtoon timing notes](https://togstuff.wordpress.com/tower-of-god-timeline-of-events/) and two viewer comparisons of [the reaction](https://www.reddit.com/r/TowerofGod/comments/ge7l4f/) and [the broader changes](https://www.reddit.com/r/TowerofGod/comments/hhp1ju/). The comparisons are secondary leads.
-- **Rachel and Ghost.** The same [viewer comparison](https://www.reddit.com/r/TowerofGod/comments/hhp1ju/) flags a television connection between her injury and Ghost's disappearance. Do not turn this interpretation into a transferable extra life in a webtoon project.
-- **A deadline.** TV E08 supplies two explicit intervals. They can be used directly in that version. For the serial, check the [interval evidence](#src-history-intervals) before carrying the arithmetic over.
-- **Language.** 夜 in Japanese materials and Bam in the English materials can refer to the same protagonist. The alternating forms Viole and Bam, in contrast, can expose a real information difference. A character able to identify one name may still be searching for the other. Compare the official 2024 E12, E15 and E16 entries above.
-<!-- END TowerOfGod/Canon/screen/index.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/screen/continuity.md`
-
-<a id="src-screen-continuity"></a>
-
-<!-- BEGIN TowerOfGod/Canon/screen/continuity.md -->
-# Changing editions at the same event
-
-[39 television episodes](#src-screen-index) · [Comic scenes](#src-checkpoints-index) · [Character knowledge](TOG_03_Characters_and_Relationships.md#src-relationships-knowledge)
-
-Use this page when moving a project from television to the webtoon, or when two collaborators remember different scenes. The table pairs events by action. It does not claim a shot-for-panel equivalence. The production synopses establish the television premise and selected events. Detailed differences come from secondary comparisons and may need direct inspection.
-
-## First series
-
-| Television point | Webtoon location | What can change in a continuation |
-| --- | --- | --- |
-| [2020 E02](https://tog-anime.com/1st/story/02.php), the field | [S1 E5–8](#s1-b) | The [adaptation comparison][src-screen-continuity-diff] flags Levin's larger role in the comic, including later Light Bearer work. When a witness matters, confirm survival and assignment for that edition. A short early appearance cannot establish a death. |
-| [E04](https://tog-anime.com/1st/story/04.php) and [E05](https://tog-anime.com/1st/story/05.php), the crown | [S1 E14–25](#s1-d) | The [comparison][src-screen-continuity-diff] describes Endorsi's use of defensive objects in the comic and more emphasis on physical movement in the show. Also check the scale of the visible reaction when Bam is hurt. A spectator commenting on a defense needs to have seen the one in use. |
-| [E06](https://tog-anime.com/1st/story/06.php) and [E07](https://tog-anime.com/1st/story/07.php), signatures and food | [S1 E26–34](#s1-e) | An [episode comparison][src-screen-continuity-social] describes Khun coaching Bam through the encounter with Endorsi in the webtoon. The distinction matters if Endorsi later catches him using someone else's strategy. Avoid assuming a personal meeting with Anaak's mother from the dramatic presentation of a memory. |
-| [E09](https://tog-anime.com/1st/story/09.php) through [E12](https://tog-anime.com/1st/story/12.php), practice and the Bull | [Tag through the last test](#src-story-floor-of-tests) | The [comparison][src-screen-continuity-diff] points to more time with Endorsi in training and a clearer attempt to restrain the Bull in the comic. Separate what Quant demonstrated, what Bam practiced, what he actually managed under attack and what a witness could identify. |
-| [E13](https://tog-anime.com/1st/story/13.php), Rachel's account | [S1 E75–78](#s1-i) | Both stories return to the entrance. Rachel's recollection gives the audience material unavailable to her traveling companions. Use the [episode guide](#src-screen-index) for the disputed interpretation of Ghost's role. |
-
-Treat the comparisons as leads for these particular differences only. For instance, a claim that the Crown Game first introduces Black March conflicts with [the television production's own E02 synopsis](https://tog-anime.com/1st/story/02.php) and the [earlier loan in the webtoon](#s1-a). Keep the loan at the entrance and distinguish a later intervention by the weapon.
-
-## Second series
-
-| Television point | Webtoon window | Save before switching |
-| --- | --- | --- |
-| [2024 E01–04](https://tog-anime.com/story/04.html), room contest | [S2 E0–22](#src-story-workshop) | State the team result, the losses and what Love knows about Viole's refusal. A television viewer recognizing the face has no authority to introduce him to Wangnan as Bam. |
-| [E08](https://tog-anime.com/story/08.html), two tests | [S2 E36–41 vicinity](#src-history-scene-clocks) | The official television account sets two years after Zygaena and two months to the Workshop competition. Wangnan's team clears a test on 28F and Khun's on 29F. Save their positions separately. Verify the comic's local time before importing a project date. |
-| [E12–13](https://tog-anime.com/story/13.html), rescue after the explosion | [S2 E42–55](#s2-d) | Record the glimpse, survival, source of confirmation and the later plan. A person watching the ruin cannot be presumed to have heard Hwaryun. |
-| [E15](https://tog-anime.com/story/15.html) through [E17](https://tog-anime.com/story/17.html), passage and reunion | [S2 E58–68](#s2-e) | The production explicitly places Khun and Rak together aboard the ship by E17. Keep the instant each learns the truth and whom they can safely tell as separate facts. |
-| [E18–20](https://tog-anime.com/story/20.html), allies fight | [S2 E69–84](#src-story-workshop) | Confirm who controls Miseng, who watches the fight between Ran and Anaak, and which allies are available after the round. Personnel available to a gambler can differ from those a rescuer can reach. |
-| [E22](https://tog-anime.com/story/22.html) and [E23](https://tog-anime.com/story/23.html), exploiting the rules | [S2 E85–94](TOG_01_World_Laws_and_Sources.md#src-artifacts-ignition) | Preserve the separate rules that let Beta participate and let the team attempt to summon Viole. Reclassifying a person for a particular system gives no general permission to store people as equipment. |
-| [E24–26](https://tog-anime.com/story/26.html), escape | [S2 E95–110](#s2-f) | Record the state of the rescue ship, companions recovered, missing people and immediate obligations. Before continuing at E111, read the comic's aftermath for unresolved promises and any intervening interval. |
-
-## A clean handoff
-
-Write the origin edition, last shared action, four or five decisive facts, the differences the project is keeping, and the first event yet to happen. For example, a TV-based project can retain the timing of E08 and continue with the comic's account of the Hand. Mark the two-month interval as inherited from TV. Recheck later travel dates against it. Keep facts learned only from the comic's explanatory scenes out of the television characters' dialogue until they acquire a source.
-
-[src-screen-continuity-diff]: https://animemangatoon.com/tower-of-god-manhwa-vs-anime-season-one/
-[src-screen-continuity-social]: https://www.animegeek.com/tower-of-god-season-2-release-date-kami-no-tou-season-2-2024/
-<!-- END TowerOfGod/Canon/screen/continuity.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/side_story/urek_mazino.md`
-
-<a id="src-side-story-urek-mazino"></a>
-
-<!-- BEGIN TowerOfGod/Canon/side_story/urek_mazino.md -->
-# Tower of God · Urek Mazino
-
-[Story and witnesses](#src-side-story-climb) · [All 70 entries](#src-side-story-episodes) · [Main collection](TOG_01_World_Laws_and_Sources.md#src-index) · [Main-series Urek](TOG_03_Characters_and_Relationships.md#src-characters-allies) · [Publication notes](TOG_01_World_Laws_and_Sources.md#src-sources)
-
-**Separate prequel reference.** [English WEBTOON](https://www.webtoons.com/en/fantasy/tower-of-god-urek-mazino/list?title_no=8136) gives the premise of Urek following Phantaminum into the Tower. His early climb supplies a different cohort on familiar terrain. Keep it separate from the story after S3 E235. Use **UM** plus episode for notes to avoid confusion with Bam’s climb.
-
-## What the episode lists establish
-
-The [Korean series](https://m.comic.naver.com/webtoon/list?titleId=838432&week=tue) has 70 numbered entries from 28 April 2025 to 3 August 2026. Episode 70 carries the ending marker 완. Catalogue headers can change. The English public list exposed five episodes when checked. Use the Korean list for the full numbered range. These are publication dates.
-
-The following is a **title-based finder** built from the Korean catalogue, with descriptive English search cues. It leaves outcomes, elapsed time and speakers open.
-
-| UM | Look here for | Check |
-| --- | --- | --- |
-| 1–5 | Floor of Tests, other candidates, initial games and position training | [Early entries][src-side-story-urek-mazino-early] |
-| 6–10 | Wrestling, darkness, a ghost and the queen | [Early entries][src-side-story-urek-mazino-early] |
-| 11–13 | A three-part Crown Game | [Middle entries][src-side-story-urek-mazino-mid] |
-| 14–25 | Local strength, the queen, Baskerville, an interruption and the hunt | [Middle entries][src-side-story-urek-mazino-mid] |
-| 26–36 | Mago, a new test, support from a family and the final examination | [Middle entries][src-side-story-urek-mazino-mid] |
-| 37–48 | Lightning, Neo, a demon, the explicit Phantaminum reference in UM46, then light | [Middle entries][src-side-story-urek-mazino-mid] · [Later entries][src-side-story-urek-mazino-late] |
-| 49–53 | Garam, Baek Ryun, a city, a challenge involving the king and a vote | [Later entries][src-side-story-urek-mazino-late] |
-| 54–60 | Contests, a spear target, then the Ari family's test | [Later entries][src-side-story-urek-mazino-late] |
-| 61–68 | The well, its keeper, moonlight and the Ari head | [Later entries][src-side-story-urek-mazino-late] |
-| 69–70 | Lightning, light, darkness and the closing moon image in the title | [Later entries][src-side-story-urek-mazino-late] |
-
-## Before using a familiar name
-
-- **Urek and Garam.** The [Korean character directory][src-side-story-urek-mazino-cast] describes a confrontation before cooperation. Start with their aims in that encounter. Later familiarity in the [Floor of Death](#s2-l) cannot establish trust on sight.
-- **Baek Ryun.** UM50 is the title lead. The [directory][src-side-story-urek-mazino-cast] connects him to a later friendship and Wolhaiksong. Check which obligations have actually arisen before placing a member of that organization in his service.
-- **Dorothy, Evelyn and Lu.** The same [directory][src-side-story-urek-mazino-cast] distinguishes a Princess pursuing a Month weapon, a Lo Po Bia Scout reluctant to handle animals and a developing Spear Bearer. These are secondary identification leads. Confirm the edition’s spellings and circumstances before relying on them.
-- **Ari and Arie** are distinct family names. For UM59–60 and 68 the Korean titles say 아리. Keep the [main-series family guide](TOG_01_World_Laws_and_Sources.md#src-institutions-index) handy when searching translations.
-
-A shared type of test can recur with different staff, teams and incentives. Check the local rules before using the second floor's familiar names. This supplementary finder has no entries in the main graph.
-
-[src-side-story-urek-mazino-early]: https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue
-[src-side-story-urek-mazino-mid]: https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue
-[src-side-story-urek-mazino-late]: https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue
-[src-side-story-urek-mazino-cast]: https://www.namu.moe/w/우렉%20마지노%28웹툰%29/등장인물
-<!-- END TowerOfGod/Canon/side_story/urek_mazino.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/side_story/episodes.md`
-
-<a id="src-side-story-episodes"></a>
-
-<!-- BEGIN TowerOfGod/Canon/side_story/episodes.md -->
-# Urek Mazino · Korean episode register
-
-[Story and witnesses](#src-side-story-climb) · [Edition notes](#src-side-story-urek-mazino) · [English series](https://www.webtoons.com/en/fantasy/tower-of-god-urek-mazino/list?title_no=8136)
-
-These are the 70 numbered Korean entries. Dates are the Naver list dates. The short English cues are editorial search aids drawn from the Korean headings. They make no claim about who prevailed, how many days passed or which English title will appear in an app. Open the corresponding source page for the original label. Pagination may change.
-
-| Episode | Korean listing | Search cue | Naver list |
-| --- | --- | --- | --- |
-| UM01 | 2025-04-28 | First selection | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
-| UM02 | 2025-05-05 | A rival in the field | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
-| UM03 | 2025-05-12 | Making teams | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
-| UM04 | 2025-05-19 | Cuckoos | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
-| UM05 | 2025-05-26 | Position classes | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
-| UM06 | 2025-06-02 | Wrestling | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
-| UM07 | 2025-06-09 | Lights out | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
-| UM08 | 2025-06-16 | Ghost | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
-| UM09 | 2025-06-23 | An empty vessel | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
-| UM10 | 2025-06-30 | The queen | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
-| UM11 | 2025-07-07 | Crown round I | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM12 | 2025-07-14 | Crown round II | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM13 | 2025-07-21 | Crown round III | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM14 | 2025-07-28 | Who rules this area? | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM15 | 2025-08-04 | An ambition | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM16 | 2025-08-11 | A queen’s demand | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM17 | 2025-08-18 | Baskerville I | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM18 | 2025-08-18 | Baskerville II | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM19 | 2025-08-25 | Cheongeum I | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM20 | 2025-09-01 | Cheongeum II | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM21 | 2025-09-08 | An intruder | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM22 | 2025-09-15 | Hunting the queen | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM23 | 2025-09-15 | The jewel | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM24 | 2025-09-22 | Anger I | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM25 | 2025-09-29 | Anger II | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM26 | 2025-10-06 | Mago I | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM27 | 2025-10-13 | Mago II | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM28 | 2025-10-20 | Mago III | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM29 | 2025-10-27 | New exam I | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM30 | 2025-11-03 | New exam II | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM31 | 2025-11-10 | New exam III | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM32 | 2025-11-17 | New exam IV | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM33 | 2025-11-24 | Interference | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM34 | 2025-12-01 | Support from a house | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM35 | 2025-12-08 | Final exam I | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM36 | 2025-12-15 | Final exam II | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM37 | 2025-12-22 | Lightning 1 | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM38 | 2025-12-29 | Lightning 2 | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM39 | 2026-01-05 | Lightning 3 | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM40 | 2026-01-12 | Lightning 4 | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM41 | 2026-01-19 | Lightning 5 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM42 | 2026-01-26 | Lightning 6 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM43 | 2026-02-02 | Lightning 7 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM44 | 2026-02-09 | Neo | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM45 | 2026-02-16 | Demon I | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM46 | 2026-02-23 | Demon II and Phantaminum | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM47 | 2026-03-02 | Time of light I | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM48 | 2026-03-09 | Time of light II | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM49 | 2026-03-16 | Garam | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM50 | 2026-03-23 | Baek Ryun | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM51 | 2026-03-30 | Lesters City | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM52 | 2026-04-06 | A promise involving the king | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM53 | 2026-04-13 | Voting | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM54 | 2026-04-20 | Latur I | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM55 | 2026-04-27 | Latur II | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM56 | 2026-04-27 | A spear’s target | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM57 | 2026-05-04 | One contest | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM58 | 2026-05-11 | Onis | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM59 | 2026-05-18 | Ari test I | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM60 | 2026-05-25 | Ari test II | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM61 | 2026-06-01 | Delamode and the keeper 1 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM62 | 2026-06-08 | Delamode and the keeper 2 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM63 | 2026-06-15 | Delamode and the keeper 3 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM64 | 2026-06-22 | Moonlight at the well 1 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM65 | 2026-06-29 | Moonlight at the well 2 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM66 | 2026-07-06 | Moonlight at the well 3 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM67 | 2026-07-13 | Moonlight at the well 4 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM68 | 2026-07-20 | The Ari Head | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM69 | 2026-07-27 | Three powers | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM70 | 2026-08-03 | The moon rises | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-<!-- END TowerOfGod/Canon/side_story/episodes.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/side_story/climb.md`
-
-<a id="src-side-story-climb"></a>
-
-<!-- BEGIN TowerOfGod/Canon/side_story/climb.md -->
-# Urek’s early climb · scenes, factions and testimony
-
-[Series boundary](#src-side-story-urek-mazino) · [UM1–70 locator](#src-side-story-episodes) · [Main series](TOG_01_World_Laws_and_Sources.md#src-index)
-
-**Prequel spoilers throughout.** Use UM for this serial. Its opening follows Urek in pursuit of Phantaminum. His later reputation, responsibilities and friendships cannot be backdated to his first tests. [Publisher premise](https://www.webtoons.com/en/fantasy/tower-of-god-urek-mazino/list?title_no=8136)
-
-The numbered ranges locate surrounding action. Naver establishes the episode labels. The [Korean cast record][src-side-story-climb-cast] and the individual articles linked below supply **indirect** action and characterization. Descriptions of what an observer could infer are writing guidance. Confirm exact entrances, names and the order of blows against the chosen edition. English names vary, especially Rue or Lu, Gojung and the place rendered here as Lesters City.
-
-## What is pursuing what?
-
-The outside account describes six early Shining Ones and a conflict that calls forth an enforcer. Phantaminum defeats them and keeps their power in jewels. The Korean account also describes a break with the command to return. Urek comes later. Understanding that a pursuer exists is easier than understanding what it means to be a source of Light. The [Shining Ones account][src-side-story-climb-light], [Phantaminum record][src-side-story-climb-phant] and [Urek profile][src-side-story-climb-urek] describe this history with very different levels of detail.
-
-Keep three questions separate in play. Does a witness see an outsider using enormous force? Does someone recognize the quality of the light? Has an interested party explained its own version of the mission? A test official can answer the first without knowing either of the others. The story told about the palace in Bam’s era leaves much of this history out.
-
-## UM1–10 · The mistake a strong candidate makes possible
-
-**UM1–4.** Rohan learns what happens when he disturbs a sleeping stranger. The relationship changes before the next game, in which Rohan, Neo and Urek become teammates. Rohan's exaggerated respect can sound like ridicule to someone who missed their first contact. Neo takes Urek's ignorance for provincial inexperience. Let him explain a basic Tower custom with complete confidence while drawing a poor conclusion about the person who needs it. The separate party of Evelyn, Rue and Sancho has its own loyalties. [Early list][src-side-story-climb-early] · [Candidates, §3.1][src-side-story-climb-cast]
-
-**UM5–6.** Instruction exposes different weaknesses. Urek can physically embarrass Danjon in a wrestling exercise while still needing Baskerville to make sense of Shinsu. Neo the Wave Controller learns quickly enough to be pleased with his own progress. Rue struggles to balance a spear. Rohan can show him how to transfer force. A later hit on a target changes what Heidi can reasonably say about him. It gives him no guarantee of success under attack. [Teaching staff and position lessons][src-side-story-climb-cast]
-
-**Evelyn.** Her father's position and talent for controlling animals make Scout training look like a waste to an instructor. Under pressure to touch a dog, she sees the animal turn on its handler. Give a classmate grounds to change their behavior around her. The incident alone cannot establish whether she intended it, whether every species would respond, or whether a relative could compel her to repeat it. [Evelyn and Gisli][src-side-story-climb-cast]
-
-**UM7–10.** The clothing, a scent of salt and Neo’s discomfort connect seemingly ordinary candidates with a hunted group. Rue’s account of his home and his fear of being cursed carry more weight for him than a staff member's classification. A character who recognizes the fabric can ask a dangerous question. A follower at the back of the room might see only that Neo has changed the subject. Keep the identification of Ascetic clothing around UM16 distinct from these early clues. [Rue, Neo, Lapis and Mano][src-side-story-climb-cast]
-
-## UM11–25 · Who benefits when the rules change?
-
-| Turn | Public consequence | Private leverage |
-| --- | --- | --- |
-| UM11–13, Crown Game | Urek sees a way through that could benefit the candidates together. Gojung accepts a competing offer and takes the throne. | The title gives Gojung a way to impress Aru. A private interest and a surveillance device matter more than his claims of fitness to rule. Check who saw the offer. |
-| UM14–18, a queen and a teacher | A clash draws intervention. The threat to the teaching staff becomes personal for Urek when he learns what happened to Baskerville. | The [Mago account][src-side-story-climb-mago] connects Urek’s presence to her early awakening. Her supporters want access to something he carries. A fighter near the throne can miss the order to obtain it. |
-| UM19–23, outside interference | A dangerous animal and intruders make surviving more urgent than ordinary scoring. Sancho and Pax are among the losses in the floor account. | The [staff record][src-side-story-climb-cast] distinguishes Baskerville’s death from apparent losses later revealed to be confinement. Ask whether each witness saw a body, a disappearance or a replacement. |
-| UM24–25, anger | Urek’s willingness to fight has a personal cause in addition to his original pursuit. | A person who discovered the change in personnel can point him toward a culprit. The candidate who survived by hiding may have the best evidence of who entered first. |
-
-**Staff continuity.** Rahab’s response to Urek’s Shinsu establishes that there is more to his authority than an announcement over a speaker. Danjon teaches Fishermen and supervises the early cull. Gisli handles Scouts and Anima. Baskerville oversees the Wave Controller class and Crown Game. Heidi teaches the spear class. The records distinguish Poudre’s Light Bearer post, the removal of staff, and later appointments involving Lapis, Mano and Leo. An announcement by the office may come from a different person tomorrow. [Personnel, §3.2 and §5.2][src-side-story-climb-cast]
-
-## UM26–48 · A bargain inside the examination
-
-1. **UM26–28, Mago.** An older arrangement links Obrion, a jewel in a castle, the Angels and the price paid by Ascetics. Mago’s followers expect wishes to be granted. Their expectation explains obedience. It gives an outsider no reason to accept their interpretation of the cost. [Mago’s history][src-side-story-climb-mago] · [Korean account][src-side-story-climb-magok]
-2. **UM29–36, the new test through the final examination.** Jeanne’s survival is put to a collective choice. A single wish for something else can frustrate it. Her fate reveals a failure of unanimity. It cannot identify the dissenter to ordinary witnesses. Mago has a different view of the wishes, and her approaches to Evelyn, Neo and Gojung exploit that asymmetry. [Mago][src-side-story-climb-mago] · [Middle episodes][src-side-story-climb-mid]
-3. **UM37–43, lightning.** The struggle changes when Eduan attacks. The jewel, the amount of Light transmitted and the time for which it can sustain Mago matter independently. A companion who sees Neo carry out part of the plan may have good reason to accuse him and still lack the arrangement he made with Urek. [Eduan encounter][src-side-story-climb-magok] · [Transfer and expenditure][src-side-story-climb-mago]
-4. **UM44–48, Neo and the aftermath.** The version in the Mago record makes the limited transfer deliberate. Eduan overcomes her after that advantage runs out. Destruction of the principal jewel leaves a separate problem involving residue, Lapis and the Princess. A witness who has seen the jewel break cannot certify who controls another body. UM46 explicitly points back to Phantaminum's will. Keep the later disclosures behind their own scenes. [Final list][src-side-story-climb-late] · [Mago][src-side-story-climb-mago]
-
-**Continuity after the losses.** Follow the hat from Rue to Urek. Preserve Evelyn’s injury and the costs of surviving the old cohort. If a project saves a casualty, revisit the transfer of the hat, the witness list and who can describe the change of staff. A later alliance cannot erase those changes. [Cast record][src-side-story-climb-cast]
-
-## UM49–58 · A hunt and an election
-
-Garam has a mission concerning the unnamed Princess. Opposition to Urek precedes cooperation. Her attitude toward a stranger at this point depends on whether they can identify the target or obstruct her. Dorothy's interest in obtaining a Month weapon has a political purpose. Access to the king, intent to kill him and actual capacity to do it are separate issues. Do not let visual similarity to a different Princess decide identity. [Garam and Dorothy, §2][src-side-story-climb-cast] · [UM49–53][src-side-story-climb-late]
-
-At 3F, Baek Ryun enters the story working in a grocery. The city test involves an official with an interest in removing Regulars and a public performance of rescue. At the vote, Baek Ryun can hear evidence in Shinsu that exposes a fraud. Urek tries to clear the settlement by making himself the apparent villain. Baek Ryun resists when others leave. Their confrontation extends to the forest. The young worker’s decision to climb now has a person behind it. Leave the foundation of Wolhaiksong in the future. [Baek Ryun, UM50 and 53][src-side-story-climb-baek] · [Mayor and attendants][src-side-story-climb-cast]
-
-UM54–55 turn to Latur. The following confrontation and UM58’s Onis belong in a route that includes a 4F canyon and a bunker. For a player leaving the city early, check who can guide them, which staff member can pass them and whether news of the ballot travelled. The titles by themselves do not supply the winner of every contest. [UM54–58][src-side-story-climb-late] · [4F record][src-side-story-climb-cast]
-
-## UM59–70 · The well, the ship and the Ari family
-
-- **UM59–60.** Distinguish Ari Todd’s 4F examination role, Ari Bolt’s 5F role and the 5F ruler Colombo. A ruling by one does not establish permission from another. The people who knew Encho as mayor have different evidence of him from those who know his ties to Ari Jen. [Family and city records, §§4.1–4.2][src-side-story-climb-cast]
-- **UM61–63.** Delamode’s engagement to Ari Marie produces expectations that can matter even away from the family. On a vessel in the Middle Area, a passenger called Jack seeks Urek and Baek Ryun's help for Jasmine, a crew member held by the captain. A passenger can plausibly report the confinement without knowing the intended marriage or the family’s response. [Passengers, §4.3][src-side-story-climb-cast] · [Locator][src-side-story-climb-late]
-- **UM64–67.** The hidden well and moonlight recur across four entries. Track who knows the route, the engagement, the proposed new groom Po Bidau Penin and the sealed creature in the Regular area. The creature’s location and a caller’s story about it require different evidence. The cast record identifies these stakes but leaves the exact order of several ship and well scenes unresolved. [Characters][src-side-story-climb-cast] · [Titles][src-side-story-climb-late]
-- **UM68–70.** The Ari Head, light and darkness, and the rising moon close the numbered run. The [finale record][src-side-story-climb-last] lists participants including Garam, Dorothy, Baek Ryun, Urek and figures of both families. Its synopsis is incomplete. Treat each listed name as a locator. Avoid inferring that everyone attended one encounter or learned what the others learned. Leave exact final positions, disputed identities and any missing transition to the later climb open pending the panels.
-
-## The last tests in closer detail
-
-**Provisional reconstruction.** These episode-specific reader reports add detail unavailable in the catalogue. Several discussions repeat the same translator. They do not count as independent witnesses. The early discussion dates can precede the public Naver dates. Use episode numbers. Recheck the original edition for the exact contract, casualty state, spelling and timing before committing a branch.
-
-| Point of entry | What brings the parties together | What breaks if the scene changes |
-| --- | --- | --- |
-| [UM51–53, ballot](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-53-spoilers-discussion.3038197/page-2) | Encho, also written Enzo, sees a future return with Ranker standing as a way to restore the town. Baek Ryun challenges the result by a means other voters cannot reproduce. | A recount might change public legitimacy. It cannot give the voters Baek's hearing. An honest recount could still leave the inhabitants afraid of Urek. |
-| [UM60, the moon](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-60-spoilers-discussion.3038319/page-5) | Baek checks Urek's origin before asking about the moon. His father’s account comes down through generations. His own ability brings hidden things into view. | Hearing about the Outside through a relative is compatible with being born inside. A missed conversation removes Urek's insight into why he has a follower. |
-| [UM63, an ugly condition](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-63-spoilers-discussion.3038348/page-3) | Urek presents Delamode’s death as the route to a pass. Baek is alert to the risk of antagonizing two houses. | A character offering an extraction has to address the test and the families separately. A threat to kill can be a way to find out what a man does with a reprieve. |
-| [UM64, the pendant](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-64-spoilers-discussion.3038362/) | Marie's continuing obligations limit what she promises Delamode. Penin seizes the pendant as a key. Urek takes up the pursuit while Baek has a different charge. | Whoever follows Penin loses the view of Delamode. Track custody of the key separately from knowledge of its purpose. |
-| [UM65, two sites](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-65-spoilers-discussion.3038369/page-2) | Garam tracks Delamode back toward the Regulars’ lodging. The familiar pool and the apparent well lead different parties to different conclusions. Mago intervenes on Urek’s route. | A guardian posted only at the obvious site can miss the actual opening. A tracking mark shows where its bearer stopped, not what he told Marie. |
-| [UM66, the ceremony](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-66-spoilers-discussion.3038384/page-2) | Urek's account casts the staged wedding as a test of Delamode's intentions. A sincere attachment can coexist with another objective. | Saving a participant changes testimony and access to the well. Do not infer the entire arrangement was genuine from one sincere exchange. |
-| [UM67, restraint](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-67-spoilers-discussion.3038392/page-2) | A direct attack on the creature risks Baek. Urek's ability to injure it and his willingness to finish the attack come apart. | A credible means of separating the two removes a tactical constraint. Someone who sees hesitation might misjudge Urek's strength. |
-| [UM68–70, response](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-70-spoilers-discussion.3038456/page-8) | The Ari Head and Eduan frame a widened rift and escaped creatures as a continuing danger. They use the danger from Baek's power to press Urek toward taking responsibility for him. | A temporary promise of restraint depends on future control. The reported request to recover escapees, any concession and duties the pair actually undertake are distinct commitments. |
-
-In the [closing discussion](https://www.reddit.com/r/TowerofGod/comments/1ucno47/tower_of_god_urek_mazino_chapter_70_end/), Baek’s guilt and the warning he received growing up give his power a personal cost. Urek answers by insisting his friend can choose his direction. Let the invitation sound like one companion speaking to another. Garam’s urgent contact about Evelyn, the conversation about responsibility and the Princess’s encounter with the serpent have different witnesses. This ending establishes pressures for a future journey. It does not date every subsequent meeting on the way to 77F.
-
-## Which version reaches the main climb?
-
-The reader can recognize the hat. A stranger on 21F sees an article of clothing. The reader knows how a grocery worker drew Urek’s attention. A Wolhaiksong member might only know a founding story. Give a witness the smallest defensible account and ask how it travelled. A project that imports prequel revelations should record both the source and the date each character learns them.
-
-[src-side-story-climb-cast]: https://www.namu.moe/w/우렉%20마지노%28웹툰%29/등장인물
-[src-side-story-climb-light]: https://towerofgod.fandom.com/wiki/Shining_Ones
-[src-side-story-climb-phant]: https://namu.moe/w/펜타미넘
-[src-side-story-climb-urek]: https://namu.moe/w/우렉%20마지노
-[src-side-story-climb-mago]: https://towerofgod.fandom.com/wiki/Mago_(Shining_One)
-[src-side-story-climb-magok]: https://namu.moe/w/마고%28신의%20탑%29
-[src-side-story-climb-baek]: https://namu.moe/w/백련%28신의%20탑%29
-[src-side-story-climb-early]: https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue
-[src-side-story-climb-mid]: https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue
-[src-side-story-climb-late]: https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue
-[src-side-story-climb-last]: https://towerofgod.fandom.com/wiki/Ep.70:_Rising_Moon_(Series_Finale)
-<!-- END TowerOfGod/Canon/side_story/climb.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/play/independent.md`
-
-<a id="src-play-independent"></a>
-
-<!-- BEGIN TowerOfGod/Canon/play/independent.md -->
-# A story that starts away from Bam
-
-[Start and modes](TOG_01_World_Laws_and_Sources.md#src-00-start-here) · [Atlas](TOG_01_World_Laws_and_Sources.md#src-floors-index) · [Tests](TOG_01_World_Laws_and_Sources.md#src-tests-index) · [Work, money and papers](TOG_01_World_Laws_and_Sources.md#src-daily-life-residents) · [Branch decisions](#src-play-branches)
-
-The scenarios here are writing applications. Set the main serial to a known action. Keep published events before that action unless the project already changed them. A user-controlled character (UCC) may exist entirely outside the cast's current route. A new party, job, district, local date or contract invented here belongs in the project.
-
-## Pick the doorway into the world
-
-| Starting situation | Establish first | A reasonable first pressure |
-| --- | --- | --- |
-| Outer Tower resident | Community, local authority, language, ties, whether the empire is known, actual selection status | A missing neighbor was last seen with a stranger. Only a witness can describe what Headon offered. Friends cannot volunteer to follow through the same route. |
-| Newly selected Regular | Field, team, equipment, injuries and first official instruction | A former target offers a team slot just before the deadline. Accepting a temporary partner need not imply trust after the test. |
-| Repeat candidate | Last clearance, fee, failures, reason to keep climbing, equipment still owned | The team can afford another attempt or wait for an injured member. A lender knows when registration closes. |
-| E- or D-rank team | Position coverage, announcement, access to transport and next agreed meeting | One member can secure an invitation or ticket. The others have a slower route. Who holds the proof when they split? |
-| Guide, attendant or technician | Employer, employer's actual access, current assignment, signal and route | The client wants a detour into a protected area. The Guide can know a way through while opposing the reason for taking it. |
-| Great Family descendant | Family, branch, parentage if established, recognition, current patron and an order with a real sender | A retainer will pay for training if told who else has approached the child. A relative's reputation supplies a reason to ask, without settling the answer. |
-| Ranker or High Ranker | Completion of the climb, standing at this date, office, duties, applicable restrictions, local rivals | A subordinate requests an extraordinary intervention in a Regular area. Name the emergency, the official who can authorize it and the person who could object. |
-| Outsider | How they entered, who witnessed it and which edition or project fact establishes the exception | Headon's reaction, the consequence of the door and a subsequent test must each be resolved. Unusual strength alone cannot establish Irregular status. |
-
-Use the [selection and contract guide](TOG_01_World_Laws_and_Sources.md#src-laws-contracts), [ranking guide](TOG_01_World_Laws_and_Sources.md#src-laws-standing), [family and faction offices](TOG_01_World_Laws_and_Sources.md#src-institutions-index) and [Administrator reference][src-play-independent-admin] when permission is disputed. A user can supply only visible details first. Leave private identity or ability unresolved until it changes what the scene can reasonably do.
-
-## A parallel climb, with an actual calendar
-
-**Invented example.** The serial is at the approach to [the Workshop](#s2-e). A separate E-rank party is on 29F. These five days belong to that party. They measure its own commitments. They do not fix the length of the Workshop arc.
-
-| Project day | Activity and new information | If the character leaves the main route |
-| --- | --- | --- |
-| 1, morning | The party confirms its last pass. A Scout inspects the route to the next venue. A companion receives a damaged message about an explosion on 28F. | Investigating requires a credible way back and a replacement for the Scout. The message names a landmark, with no verified dead. |
-| 1, evening | The team compares registration proof with a promised sponsor payment. A reply has reached only the Light Bearer. | Sharing the reply affects trust. Waiting for the sender can cost the registration window. |
-| 2 | A local advancement test is available under project rules. Establish the conditions before resolving action. | Failure changes the party's route. The festival clock continues. A rival can take the booking. |
-| 3 | On a pass, the party travels to the 30F port and secures beds. On failure it seeks another fee or work. | An early arrival can watch the port. A late party can receive a report with a named sender. Neither group gets an invitation by proximity. |
-| 4 | News of the boarding game reaches those with a plausible source. A ferryman asks for help moving a wounded passenger. | Taking the job gives a witness and a debt. It may cost the party a place in a queue. |
-| 5 | Compare what the cast has actually done with the party's position. Move only the clocks for which time has passed. | If the main party has already left, use traces, survivors and continuing business. Do not put the festival on again for a late character. |
-
-**An ordinary travel day.** Establish the time and place of the next test, resolve a bill, recover equipment, exchange a report and give the party a private disagreement worth having. Summarize repeated practice with one measurable result and one cost. If two months are open, track the rent, the instructor's availability and what other parties did during the same period. Shorten the jump at the first significant decision the user has reserved.
-
-## Joining, helping and owing are different
-
-- **FUG.** Name the intermediary. A coach offering training, a faction offering protection and an Elder seeking leverage can have competing plans. Record which party knows a recruit's name, family or dependents. Receiving one lesson supplies no entitlement to a Slayer title. Viole's coerced circumstances are a precedent for investigating the price of protection. [S2 E23–35](#s2-c) · [Workshop factions](#src-story-workshop)
-- **Wolhaiksong.** Start with a contact and a reason to take an interest. A traveler can care about leaving the Tower while opposing a particular member's methods. The [organization account][src-play-independent-wing] associates it with the Wing Tree emblem, Baek Ryun, Urek and 77F, and describes recruitment across existing allegiances. Distinguish help, an invitation, an accepted role and actual travel to headquarters. A member's views on the king need not speak for the group.
-- **Workshop.** Start with access to one lab, fabrication contract, trial or venue. Identify who owns a prototype, who maintains it and whether a test subject consented. Knowing how to repair a housing gives no automatic access to the experiment inside it. [Ignition](TOG_01_World_Laws_and_Sources.md#src-artifacts-ignition)
-- **Family or Army.** Give orders a sender, scope, deadline, successor and courier. A branch can authorize an escort while another branch contests the asset. The Army may prioritize a target that the branch wants alive. The person with operational control can still need a gate controller or local permission. [War and retreat](#src-story-nest)
-- **Princess's household.** Separate a candidate, a selected Princess, a sworn attendant and a holder of one of the Months. A person admitting affection to a trusted friend, making a public claim and producing a politically consequential heir create different evidence and exposure. [Royal weapons](TOG_01_World_Laws_and_Sources.md#src-artifacts-months) · [Anaak and Endorsi](#src-story-floor-of-tests)
-
-## A Ranker on a floor they do not run
-
-**Worked incident.** A High Ranker commanding an escort hears that a child is trapped beyond an examination boundary. The first witness is a driver who saw smoke. An assigned proctor reports that the test is still active. Neither has confirmed a hostage. The commander can redirect their own vehicles, seek contact with the director, position a rescue team outside, ask for a pause or risk an unauthorized entry. Which action they take depends on their priorities and the user's control.
-
-Before resolving the choice, identify the area, the mandate, the danger of the technique and the authority likely to intervene. A floor ruler has local power. The [Administrator account][src-play-independent-admin] describes intervention in extraordinary circumstances and constraints on disruptive abilities. Intervention need not be immediate or predictable. If the commander enters, track the proctor's report, collateral damage, survivors and who is now accountable. The rescue might succeed while the commander's career is damaged.
-
-## Starting a settlement or faction
-
-**Original scenario.** A council claims a trading enclave in the Middle Area. Choose a named floor, an existing authority that tolerates the enclave, a source of food, a route carrying it, residents with reasons to stay and the service the council can actually withhold. An Outer Tower community beyond regular royal contact presents a different political problem. In either case a local charter cannot rewrite Shinsu conditions.
-
-A rival family blocks the only contracted carrier. The council can hire another carrier if it knows a second route, reduce shipments, negotiate through the patron, pay a tariff or ask the ruler for access. Ask who has the authority to sign a temporary agreement while the council is unreachable. Give that person a limit, expiry, reporting duty and a way to stop the agreement. Hunger can force concessions before a powerful ally hears the news. A new government can become locally important without a Family Head learning its name.
-
-Consult [residence and commerce](TOG_01_World_Laws_and_Sources.md#src-daily-life-residents), [authority](TOG_01_World_Laws_and_Sources.md#src-institutions-index) and the [branch procedure](#src-play-branches) after each material change.
-
-[src-play-independent-admin]: https://namu.moe/w/관리자%28신의%20탑%29
-[src-play-independent-wing]: https://namu.moe/w/월하익송
-<!-- END TowerOfGod/Canon/play/independent.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/play/branches.md`
-
-<a id="src-play-branches"></a>
-
-<!-- BEGIN TowerOfGod/Canon/play/branches.md -->
-# When the UCC changes a cause
-
-[Default progression](#src-03-story-progression) · [Independent entry](#src-play-independent) · [Earlier examples](#src-branch-effects) · [Project change record](#src-checkpoints-branch)
-
-These are original alternatives to the published chronology. Begin from the last unchanged action. Keep the project history that resulted from play. For every approaching canon event ask who still wants it, whether they have the means, what they know and how long they have to act. Keep every unaffected event moving. A coincidence invented solely to reproduce an outcome is a sign to reconsider the cause.
-
-## How far does the change travel?
-
-| Observed change | Trace first | Continue unchanged until there is a causal link |
-| --- | --- | --- |
-| A private act of kindness or insult | The participants' feelings, immediate reply, cost and memory | Other teams, schedules, and distant politics |
-| Loss of one route, item or team member | Substitutes, timing, transfer of information and whether the same goal is still possible | Independent fronts and anyone who has yet to learn the news |
-| Public evidence of coercion, identity or a prohibited act | Source, authenticity, audience, incentives to suppress or publish, time to respond | Every conclusion the evidence itself cannot establish |
-| A prevented death, imprisonment, pact or transfer of power | Who is alive and available, the incentives of all interested parties and each later event requiring the missing condition | The world's standing rules, unrelated past facts and parallel plans supported by other causes |
-
-## Six interventions worth testing
-
-**1. Someone sees the fall on 2F.** [Published incident](#src-story-floor-of-tests). Identify the observation first. A moving silhouette, the bubble opening, a recording of a hand and an audible admission carry different weight. The witness may be separated from the group and unable to deliver the evidence before it leaves. A credible report to Khun can change surveillance, the way he speaks to Rachel and whom he recruits. It does not automatically expose the people below or rescue Bam. If the fall itself is prevented, reconsider FUG's access to him and the entire basis for the later Viole identity.
-
-**2. A creditor is paid on 20F.** [Room contest](#src-story-workshop). Name the debt, the person accepting payment and whether coercion still benefits anyone. Wangnan may still need a team, and Viole still has reasons to reject the selection process. If Nia is safe, remove the specific bereavement and the decision it prompted. Leave room for Wangnan to oppose an extortionist for other reasons. The roster and the examiner's decision require fresh resolution only if their conditions changed.
-
-**3. A ticket is stolen before departure.** [Train rules](TOG_01_World_Laws_and_Sources.md#src-floors-rail). The traveler with the old itinerary may pursue the ordinary 35F test. A boarding pass can place a person on the train without clearing the Train's tests. Record who actually comes within reach of Hoaqin. Roen's earlier history is fixed. Daniel's access to the room, the witnesses to his bargain and which people can defend the party are open. If the groups meet again at another station, keep costs and absences from both routes.
-
-**4. Prince survives a meeting with Hoaqin.** [Separate losses](#src-story-hell-train). Survival alone cannot prevent a second encounter elsewhere. Place Arkraptor, Wangnan, Miseng and Rachel individually. Decide whether the intervention changed any of their choices. Reassess the leverage compelling cooperation, the information a survivor can carry and how much of it reaches Bam before the Nest. White can lie or taunt. A claim contradicted by a living friend should have a different effect from new, credible news of that friend's death.
-
-**5. A rescue succeeds before the Nest.** [Invasion](#src-story-nest). Establish that Jinsung is free, can travel and has told someone reliable. If Bam hears before committing to the assault, reconsider his immediate objective. If a carrier is already committed, cancellation needs a command channel and time. The Army still has internal rivalries. FUG factions can pursue their own aims. Maschenny needs new leverage. A later meeting with Leviathan now needs an independently credible route into the Suspendium.
-
-**6. The king piece never reaches the board.** [Final contest](#src-story-sprout). Distinguish delay from capture, destruction, refusal and an unresolved ruling. Ask what the participants can prove under the terms. Do not apply the published loss of protection, death and resulting succession as a bundle. People who saw a body struck may send a premature report. The accuracy of that report and the destruction of a different ship are separate questions. A project can cross the end of the covered serial here. Label further events as project developments.
-
-## The same pressure in three modes
-
-**Invented scene.** At a 30F landing, a wounded passenger has a pass bearing another name. A clerk sees it. The user has already instructed the team to take the passenger to safety but reserved all disclosures and bargains.
-
-- **Interactive.** The clerk covers the scanner and quietly asks who issued the pass. A stretcher attendant looks toward the closing gate. Stop before the UCC answers, offers money, reveals a name or uses force.
-- **Narrative.** Follow the authorized movement to the landing. Show the attendant clearing space, the clerk checking the pass and a rival boat leaving on schedule. If the user asked for the rival's viewpoint, the rival can see a delay but cannot hear the quiet question. Stop before a reserved decision.
-- **Hybrid.** Summarize travel and ordinary care. Resume direct exchange at the scanner. If the user answers, resolve that immediate response and carry its consequences through the next routine interval until another material choice arises.
-
-## What to save
-
-Keep the last unchanged scene, project time, local site, who actually saw the difference, any relayed account, the next deadline, costs, health, custody, affected plans and the earliest event needing a fresh decision. When a plan becomes possible again, restore only that possibility. Keep debts, injuries, testimony and friendships earned on the way. Use a project graph or save for the changed facts. The shared reference remains the unaltered story.
-<!-- END TowerOfGod/Canon/play/branches.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/branch_effects.md`
-
-<a id="src-branch-effects"></a>
-
-<!-- BEGIN TowerOfGod/Canon/branch_effects.md -->
-# After a character changes the route
-
-[Published dependencies](#src-03-story-progression) · [Who knows](TOG_03_Characters_and_Relationships.md#src-relationships-knowledge) · [Change record](#src-checkpoints-branch)
-
-**Four invented examples.** Only the linked starting situations belong to the serial. These examples assume that the project has already established the newcomer's access and that the user chose the action.
-
-## 1 · A meal on 2F
-
-**Starting point.** During [position training](#s1-e), the trainees have limited points, different instructors and incentives to cultivate other people. The [ordinary expense](TOG_01_World_Laws_and_Sources.md#src-daily-life-index) matters to the person paying it.
-
-A newcomer pays for a hungry classmate's meal. The classmate remembers. Deduct the cost where the project tracks it. Someone else might see an opportunity to sit down with the pair. Keep the next class and Hide-and-Seek on schedule.
-
-**Recheck** if the purchase leaves the donor unable to pay for something crucial, or a student actually signs a list that changes the ranking. Gratitude alone cannot decide the examiner's scoring. A friendly exchange can remain important to two people even if the examination proceeds exactly as published.
-
-## 2 · A witness inside the last examination
-
-**Starting point.** Just after [the Bull](#src-checkpoints-s1-h), the climb depends on a pair inside a bubble and teammates elsewhere. In the original [aftermath](#s1-i), the group has to rely on an account of what happened.
-
-Suppose a Scout sees a hand move and one figure fall. Ask what the angle, water and distance allow the Scout to identify. A warning delivered privately to Khun gives him a reason to compare accounts and control who hears the accusation. Publicly naming Rachel could expose the witness to pressure and make her change her approach. Neither report puts Bam back on the surface.
-
-**Recheck** the escort promise, information Rachel can gather, Khun's surveillance and what the staff can conceal. FUG still has an interest in Bam. If the newcomer instead catches him before he falls, first resolve the pair's actual position and test result. The later separation, cover story and forced training each need a new cause. Do not simply restore the fall in another room.
-
-## 3 · A warning reaches Viole
-
-**Starting point.** After [the Hand of Arlen](#src-checkpoints-s2-d), Khun is alive. Viole has reason to fear for his companions. The [Workshop](#s2-e) has independent hosts, contestants and schedules.
-
-A newcomer convinces a messenger to carry proof of survival. Establish what authenticates it. If Viole alone receives the message, relief can change what he risks without making a public reunion safe. If intercepted, the same proof can tell an enemy where to look. If delivery fails, the attempt may still expose the messenger.
-
-**Recheck** who attends, who expects to meet, FUG's leverage and whether a rescue can be coordinated. Keep the competition running unless its organizers have a reason to change it. A public contest can rejoin the route while the teams enter with different plans.
-
-## 4 · A second clock at the gate
-
-**Starting point.** The image in [the hotel wager](#src-checkpoints-s3-h) trails the gate by two minutes. Use the [actual interval](#src-history-intervals) for this incident only.
-
-Suppose an observer at the gate makes an independent call. Record the real time of closure, the message's arrival and when the image catches up. If the recipient receives and trusts the warning early enough, a pursuit order can change. A delayed warning may expose the trick while leaving the escape intact. Neither case changes moves already played on the chessboard.
-
-**Recheck** the credibility of the operator, available vessels and whether anyone can still reach the correct side of the gate. Revisit the later bargain only if its participants or leverage changed. The Family Heads' conflict has causes beyond the display.
-
-## When to rejoin
-
-Advance each unaffected thread on its own clock. For a changed thread identify the next event whose conditions are again satisfied. Two people may reach the same station on the same day carrying a new debt and a private suspicion. Keep both. If a necessary participant, motive or route is gone, continue from the new situation. Date the branch against the last shared action and keep future canon as a comparison in the author's notes.
-<!-- END TowerOfGod/Canon/branch_effects.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/blank.md`
-
-<a id="src-checkpoints-blank"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/blank.md -->
-# Blank scene · copy into the active project
-
-[Guide](TOG_01_World_Laws_and_Sources.md#src-00-start-here) · [Published pauses](#src-checkpoints-index) · [Record a departure](#src-checkpoints-branch)
-
-## Point in time
-
-- Continuity, language and edition
-- Season and local episode, W reference, source link
-- Last action completed and first action still open
-- Nearest completed graph cutoff, or none
-- Local day or range, elapsed time since last contact, running deadlines
-- Floor, district, room or vehicle, access in and out
-
-## Situation
-
-| Person or group | Location and condition | Wants now | Direct observation | Report and sender | Doubt or false belief |
-| --- | --- | --- | --- | --- | --- |
-| Viewpoint | | | | | |
-| Counterparty | | | | | |
-| Absent party | | | | | |
-
-- Governing authority, active test, victory condition and interference limits
-- Contracts, equipment actually held, injuries, points, tickets and communications
-- Author-only information to withhold, including events occurring elsewhere
-- Relevant project changes and evidence still needed
-- Mode and player permissions, visible pressure, next unchosen decision
-<!-- END TowerOfGod/Canon/checkpoints/blank.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/branch.md`
-
-<a id="src-checkpoints-branch"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/branch.md -->
-# Change record · copy into the active project
-
-[Starting state](#src-checkpoints-blank) · [Published route](#src-03-story-progression) · [Examples](#src-branch-effects)
-
-## What happened
-
-- Project, save, local time and last compatible canon pause
-- Source episode and previous cause
-- Declared action, means and relevant limit
-- Observed result, price paid and who can verify it
-
-## What can follow
-
-| Thread | Necessary cause | Still present? | Who can act and how soon? | Next check |
-| --- | --- | --- | --- | --- |
-| Local consequence | | | | |
-| Information traveling | | | | |
-| Affected future event | | | | |
-| Independent event | | | | |
-
-## Next scene
-
-- Persisting injuries, resources, trust, suspicion or promises
-- Facts still private and claims still disputed
-- Event to retain, reschedule, replace or leave unresolved, with reason
-- Earliest evidence that could bring the routes together again
-- Current viewpoint and next decision reserved for the user
-
-Keep the shared canon and its graph unchanged. Carry the change in project saves and the project's graph. An event occurring in both versions does not erase different witnesses or costs.
-<!-- END TowerOfGod/Canon/checkpoints/branch.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/index.md`
-
-<a id="src-checkpoints-index"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/index.md -->
-# Isolated webtoon scenes
-
-[111 narrower pauses with separate numbering](#src-graph-scenes-readme) · [S1](#src-checkpoints-detail-s1) · [S2](#src-checkpoints-detail-s2) · [S3](#src-checkpoints-detail-s3)
-
-[Collection](TOG_01_World_Laws_and_Sources.md#src-index) · [Blank scene](#src-checkpoints-blank) · [Change record](#src-checkpoints-branch) · [Graph guide](#src-graph-webtoon-readme)
-
-**This directory is for the author.** Read the chosen sheet in isolation for a limited opening. Each sheet stops at one action *within* its reading range. A range locates the source discussion and can extend past that action. The number is the cumulative graph cutoff. Use the preceding number for an earlier moment or omit the graph if the first scene has yet to happen.
-
-| Graph at | Scene | Locate the moment | Focus |
-| ---: | --- | --- | --- |
-| 1 | [S1-A](#src-checkpoints-s1-a) | 1F · S1 E0–1 | The first question |
-| 2 | [S1-B](#src-checkpoints-s1-b) | 2F · S1 E5–8 | Survival on the field |
-| 3 | [S1-C](#src-checkpoints-s1-c) | 2F · S1 E9–11 | An unexpected result |
-| 4 | [S1-D](#src-checkpoints-s1-d) | 2F · S1 E24 | A voice in the arena |
-| 5 | [S1-E](#src-checkpoints-s1-e) | 2F · S1 E28–30 | A warning in class |
-| 6 | [S1-F](#src-checkpoints-s1-f) | 2F · S1 E35–51 | The hostage |
-| 7 | [S1-G](#src-checkpoints-s1-g) | 2F · S1 E52–56 | The prognosis |
-| 8 | [S1-H](#src-checkpoints-s1-h) | 2F · S1 E57–74, late in the hunt | After the Bull |
-| 9 | [S1-I](#src-checkpoints-s1-i) | 2F · end of S1 E78 | Two accounts of the fall |
-| 10 | [S2-A](#src-checkpoints-s2-a) | 20F · S2 E1–10 | A high score and a refusal |
-| 11 | [S2-B](#src-checkpoints-s2-b) | 20F · close of S2 E22 | A team by result |
-| 12 | [S2-C](#src-checkpoints-s2-c) | 21F · S2 E29–33 | Inside Zygaena |
-| 13 | [S2-D](#src-checkpoints-s2-d) | 28F · late S2 E38–55 | Survivors of the Hand |
-| 14 | [S2-E](#src-checkpoints-s2-e) | 30F · S2 E56–80 | Recognition aboard ship |
-| 15 | [S2-F](#src-checkpoints-s2-f) | 30F · end of S2 E110 | The exit from the Workshop |
-| 16 | [S2-G](#src-checkpoints-s2-g) | 35F · close of S2 E152 | A missed departure |
-| 17 | [S2-H](#src-checkpoints-s2-h) | Hell Train · S2 E166–171 | A month to prepare |
-| 18 | [S2-I](#src-checkpoints-s2-i) | Hell Train · S2 E196–197 | The price of going farther |
-| 19 | [S2-J](#src-checkpoints-s2-j) | 39F · inside S2 E198–225 | Two claims to a name |
-| 20 | [S2-K](#src-checkpoints-s2-k) | Hell Train · S2 E226–231 | News that has not traveled |
-| 21 | [S2-L](#src-checkpoints-s2-l) | 43F · S2 E239–241 | Garam’s account |
-| 22 | [S2-M](#src-checkpoints-s2-m) | Hidden Floor · S2 E284–297 | A wager in the data world |
-| 23 | [S2-N](#src-checkpoints-s2-n) | Hell Train · S2 E309–315 | Orders and evidence |
-| 24 | [S2-O](#src-checkpoints-s2-o) | 44F and evacuation routes · end of S2 E337 | Two exits from the Last Station |
-| 25 | [S3-A](#src-checkpoints-s3-a) | 52F · S3 E1–9 | A rescue inside a rescue |
-| 26 | [S3-B](#src-checkpoints-s3-b) | Cage · S3 E20–32 | The heart and the population |
-| 27 | [S3-C](#src-checkpoints-s3-c) | Wall of Peaceful Coexistence · S3 E33–48 | Awakening into a different war |
-| 28 | [S3-D](#src-checkpoints-s3-d) | Ranking bureau · S3 E50 | A result the office can repeat |
-| 29 | [S3-E](#src-checkpoints-s3-e) | Nest · S3 E67–98, pursuit inside the game | A provocation during the rescue |
-| 30 | [S3-F](#src-checkpoints-s3-f) | Nest · S3 E99–128, inside the operation | Leviathan inside |
-| 31 | [S3-G](#src-checkpoints-s3-g) | Lo Po Bia custody · S3 E129–138 | The proposed competition |
-| 32 | [S3-H](#src-checkpoints-s3-h) | Hotel and gate · S3 E139–159 | Two clocks at the gate |
-| 33 | [S3-I](#src-checkpoints-s3-i) | Book expedition · S3 E160–176 | The missing contents |
-| 34 | [S3-J](#src-checkpoints-s3-j) | Sprout · S3 E177–198 | Pieces before the match |
-| 35 | [S3-K](#src-checkpoints-s3-k) | Sprout · S3 E199–209, return from the memory | A disputed account of a death |
-| 36 | [S3-L](#src-checkpoints-s3-l) | Sprout · S3 E219 | What a loss can cost |
-| 37 | [S3-M](#src-checkpoints-s3-m) | Sprout · S3 E230–232 | The hand that struck |
-| 38 | [S3-N](#src-checkpoints-s3-n) | Separated parties · end of S3 E235 | Three reports after the match |
-<!-- END TowerOfGod/Canon/checkpoints/index.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Graph/webtoon/README.md`
-
-<a id="src-graph-webtoon-readme"></a>
-
-<!-- BEGIN TowerOfGod/Graph/webtoon/README.md -->
-# Tower of God · webtoon graph
-
-[Finer scene cutoffs](#src-graph-scenes-readme) · [Full subject lookup](#src-graph-reference-readme)
-
-[Collection](TOG_01_World_Laws_and_Sources.md#src-index) · [All 38 numbered pauses](#src-checkpoints-index) · [Graph utility](https://github.com/Blue-Cheesecake/NovelsContext/blob/2e9f5b2a0cae2b4117cd20f5930ae387aa221d67/Utilities/KnowledgeGraph/README.md) · [Compiled graph](https://github.com/Blue-Cheesecake/NovelsContext/blob/2e9f5b2a0cae2b4117cd20f5930ae387aa221d67/TowerOfGod/Graph/webtoon/graph.jsonl)
-
-Use project `TowerOfGod`, run `webtoon`, layer `canon`. This graph is an author’s index of events. Each number includes the preceding pauses and the named action on its own sheet. A pause can be **inside** its reading range. Select the last pause already reached. Before the first encounter, omit the graph.
-
-| `at` | Sheets | Time boundary |
-| ---: | --- | --- |
-| 1–9 | [S1-A](#src-checkpoints-s1-a) to [S1-I](#src-checkpoints-s1-i) | Entrance through the two accounts of the fall |
-| 10–15 | [S2-A](#src-checkpoints-s2-a) to [S2-F](#src-checkpoints-s2-f) | 20F through the Workshop |
-| 16–24 | [S2-G](#src-checkpoints-s2-g) to [S2-O](#src-checkpoints-s2-o) | Train journey through Last Station |
-| 25–32 | [S3-A](#src-checkpoints-s3-a) to [S3-H](#src-checkpoints-s3-h) | Recruitment, Nest, hotel and gate |
-| 33–38 | [S3-I](#src-checkpoints-s3-i) to [S3-N](#src-checkpoints-s3-n) | Family conflict, match and reports through E235 |
-
-## Query from the repository root
-
-```sh
-kg=Utilities/KnowledgeGraph/kg.py
-graph=TowerOfGod/Graph/webtoon/graph.jsonl
-python3 -B "$kg" query "$graph" --project TowerOfGod --run webtoon --layer canon --at 8 --entity s1-h --predicate knowledge_boundary
-python3 -B "$kg" query "$graph" --project TowerOfGod --run webtoon --layer canon --at 8 --entity rachel --predicate pushed
-python3 -B "$kg" query "$graph" --project TowerOfGod --run webtoon --layer canon --at 9 --entity rachel --predicate pushed
-python3 -B "$kg" query "$graph" --project TowerOfGod --run webtoon --layer canon --at 10 --entity bam --predicate uses_name
-```
-
-The first query returns the witness limit for the bubble. The second returns no match. The third finds the push. The fourth identifies the name in use for the author. Wangnan cannot use the result as a personal introduction. An entity absent at an earlier cutoff can produce an unknown-entity error. Drop the entity filter and inspect the predicate if checking for its first appearance.
-
-For a remote query append `--repo Blue-Cheesecake/NovelsContext --ref` and a revision containing the graph. For a project that [inherits canon](https://github.com/Blue-Cheesecake/NovelsContext/blob/2e9f5b2a0cae2b4117cd20f5930ae387aa221d67/Utilities/KnowledgeGraph/README.md#share-canon-across-stories), insert an entry like this into the save's `inherits` array. Adjust the cutoff to the last compatible pause.
-
-```json
-{"as":"tog","path":"TowerOfGod/Graph/webtoon/graph.jsonl","project":"TowerOfGod","run":"webtoon","at":8}
-```
-
-## Interpret results
-
-- Every scene ID has `summary` and `knowledge_boundary` extracts plus `mentions` links. A mention may concern a missing person. It establishes neither attendance nor direct contact.
-- Relations such as `lent`, `uses_name`, `seeks` and `informed` record an occurrence at a pause. They stay searchable as history. Check the last handover, change of aim or separation before assuming current possession, identity in use or allegiance.
-- No player state or automatic character POV is indexed. Check the [knowledge guide](TOG_03_Characters_and_Relationships.md#src-relationships-knowledge) and the active project's evidence. The graph covers selected facts from pauses, so an empty search can mean a detail is unindexed.
-- Review [the changes](https://github.com/Blue-Cheesecake/NovelsContext/tree/2e9f5b2a0cae2b4117cd20f5930ae387aa221d67/TowerOfGod/Graph/webtoon/changes) in numeric order. To reproduce the graph after correcting the Markdown or the changes, choose a fresh output path. The tool verifies the source excerpts. Review their meaning separately.
-
-```sh
-python3 -B "$kg" check "$graph"
-scratch=$(mktemp -d)
-python3 -B "$kg" update "$scratch/rebuilt.jsonl" TowerOfGod/Graph/webtoon/changes/*.jsonl
-cmp "$graph" "$scratch/rebuilt.jsonl"
-```
-<!-- END TowerOfGod/Graph/webtoon/README.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Graph/scenes/README.md`
-
-<a id="src-graph-scenes-readme"></a>
-
-<!-- BEGIN TowerOfGod/Graph/scenes/README.md -->
-# Tower of God · 111 scene cutoffs
-
-[Collection](TOG_01_World_Laws_and_Sources.md#src-index) · [Original 38 pauses](#src-graph-webtoon-readme) · [Full subject index](#src-graph-reference-readme) · [Compiled scenes](https://github.com/Blue-Cheesecake/NovelsContext/blob/2e9f5b2a0cae2b4117cd20f5930ae387aa221d67/TowerOfGod/Graph/scenes/graph.jsonl) · [Changes](https://github.com/Blue-Cheesecake/NovelsContext/tree/2e9f5b2a0cae2b4117cd20f5930ae387aa221d67/TowerOfGod/Graph/scenes/changes)
-
-Use project `TowerOfGod`, run `scenes`. [Season 1](#src-checkpoints-detail-s1) covers 1–24, [Season 2](#src-checkpoints-detail-s2) covers 25–69 and [Season 3](#src-checkpoints-detail-s3) covers 70–111. The tables contain later spoilers. To retrieve one moment without loading later rows, query its ID in this run. Use the last action reached, even when the next action shares its episode range. Before the opening action omit the run.
-
-## What the number means
-
-A scene is numbered in **disclosure order**. When the story presents a memory, that number marks when readers receive it. A remote team may still be unaware. The original `webtoon` run retains its own numbering, directed facts and full scene sheets. Keep an existing project pinned to its chosen run. These ranges point to scenes within the same story section. They do not assert that every action in the section has happened at the original sheet's pause.
-
-| Story section and original sheet | Scene cutoffs | Episode window | First site in this group |
-| --- | --- | --- | --- |
-| [S1-A](#s1-a) · [1](#src-checkpoints-s1-a) | 1–2 | S1 Ep. 0–4 | Cave entrance |
-| [S1-B](#s1-b) · [2](#src-checkpoints-s1-b) | 3–4 | S1 Ep. 5–8 | 2F, tall grass |
-| [S1-C](#s1-c) · [3](#src-checkpoints-s1-c) | 5–6 | S1 Ep. 9–13 | Shinsu barrier |
-| [S1-D](#s1-d) · [4](#src-checkpoints-s1-d) | 7–10 | S1 Ep. 14–25 | Crown Game waiting room |
-| [S1-E](#s1-e) · [5](#src-checkpoints-s1-e) | 11–13 | S1 Ep. 26–34 | Bam’s bedside |
-| [S1-F](#s1-f) · [6](#src-checkpoints-s1-f) | 14–16 | S1 Ep. 35–51 | Hide-and-Seek, Team A |
-| [S1-G](#s1-g) · [7](#src-checkpoints-s1-g) | 17 | S1 Ep. 52–56 | Infirmary after the game |
-| [S1-H](#s1-h) · [8](#src-checkpoints-s1-h) | 18–22 | S1 Ep. 57–74 | Test announcement |
-| [S1-I](#s1-i) · [9](#src-checkpoints-s1-i) | 23–24 | S1 Ep. 75–78 | Survivors on the Floor of Tests |
-| [S2-A](#s2-a) · [10](#src-checkpoints-s2-a) | 25–26 | S2 Ep. 0–10 | 20F survival room |
-| [S2-B](#s2-b) · [11](#src-checkpoints-s2-b) | 27–28 | S2 Ep. 11–22 | 20F room test |
-| [S2-C](#s2-c) · [12](#src-checkpoints-s2-c) | 29–31 | S2 Ep. 23–37 | 25F and Khun's residence |
-| [S2-D](#s2-d) · [13](#src-checkpoints-s2-d) | 32–34 | S2 Ep. 38–55 | Approach to the Hand of Arlen |
-| [S2-E](#s2-e) · [14](#src-checkpoints-s2-e) | 35–39 | S2 Ep. 56–80 | 30F approaches to Archimedes |
-| [S2-F](#s2-f) · [15](#src-checkpoints-s2-f) | 40–44 | S2 Ep. 81–110 | Workshop tournament and chamber |
-| [S2-G](#s2-g) · [16](#src-checkpoints-s2-g) | 45–47 | S2 Ep. 111–152 | Planning the next climb |
-| [S2-H](#s2-h) · [17](#src-checkpoints-s2-h) | 48–50 | S2 Ep. 153–171 | Conventional tests and moving Train |
-| [S2-I](#s2-i) · [18](#src-checkpoints-s2-i) | 51–53 | S2 Ep. 172–197 | Dallar Show opening games |
-| [S2-J](#s2-j) · [19](#src-checkpoints-s2-j) | 54–55 | S2 Ep. 198–225 | Name Hunt Station |
-| [S2-K](#s2-k) · [20](#src-checkpoints-s2-k) | 56 | S2 Ep. 226–231 | Wangnan's party aboard the Train |
-| [S2-L](#s2-l) · [21](#src-checkpoints-s2-l) | 57–59 | S2 Ep. 232–263 | 43F entry and Garam's account |
-| [S2-M](#s2-m) · [22](#src-checkpoints-s2-m) | 60–64 | S2 Ep. 264–308 | Hidden Floor entry stages |
-| [S2-N](#s2-n) · [23](#src-checkpoints-s2-n) | 65 | S2 Ep. 309–315 | Royal Altar and Hell Train |
-| [S2-O](#s2-o) · [24](#src-checkpoints-s2-o) | 66–69 | S2 Ep. 316–337 | 44F Last Station approaches |
-| [S3-A](#s3-a) · [25](#src-checkpoints-s3-a) | 70–72 | S3 Ep. 1–9 | 52F shelter |
-| [S3-B](#s3-b) · [26](#src-checkpoints-s3-b) | 73–76 | S3 Ep. 10–32 | Cage during the festival |
-| [S3-C](#s3-c) · [27](#src-checkpoints-s3-c) | 77–79 | S3 Ep. 33–48 | Wall facing the canine force |
-| [S3-D](#s3-d) · [28](#src-checkpoints-s3-d) | 80–84 | S3 Ep. 49–66 | Approach to the Nest |
-| [S3-E](#s3-e) · [29](#src-checkpoints-s3-e) | 85–87 | S3 Ep. 67–98 | Cat Tower and game fields |
-| [S3-F](#s3-f) · [30](#src-checkpoints-s3-f) | 88–91 | S3 Ep. 99–128 | Suspendium and arriving fleet |
-| [S3-G](#s3-g) · [31](#src-checkpoints-s3-g) | 92–93 | S3 Ep. 129–138 | Lo Po Bia guest quarters |
-| [S3-H](#s3-h) · [32](#src-checkpoints-s3-h) | 94–97 | S3 Ep. 139–159 | Hotel during the intrusion |
-| [S3-I](#s3-i) · [33](#src-checkpoints-s3-i) | 98–100 | S3 Ep. 160–176 | Aquarium exit and Lobadon’s force |
-| [S3-J](#s3-j) · [34](#src-checkpoints-s3-j) | 101–103 | S3 Ep. 177–198 | Approach to the Sprout |
-| [S3-K](#s3-k) · [35](#src-checkpoints-s3-k) | 104–105 | S3 Ep. 199–209 | Recollection of Ameuz’s departure |
-| [S3-L](#s3-l) · [36](#src-checkpoints-s3-l) | 106–107 | S3 Ep. 210–225 | Duel and release from the armor |
-| [S3-M](#s3-m) · [37](#src-checkpoints-s3-m) | 108–110 | S3 Ep. 226–233 | Pursuit near the board |
-| [S3-N](#s3-n) · [38](#src-checkpoints-s3-n) | 111 | S3 Ep. 234–235 | FUG vessel, 52F test and Po Bidau mothership |
-
-## Query one action and its limits
-
-Each event from `d001` to `d111` has `window`, `site`, `summary` and `knowledge_boundary` in the canon layer. The optional `decision` question is a writing aid in the narrator layer. The `mentions` links index name strings in the site, action or limit. A name can occur in an absence, a reported statement or a title. Confirm the individual and the state of the meeting from the linked row. Names such as Viole remain separate to avoid premature identification. Only selected events have additional directed relations.
-
-```sh
-kg=Utilities/KnowledgeGraph/kg.py
-graph=TowerOfGod/Graph/scenes/graph.jsonl
-python3 -B "$kg" query "$graph" --project TowerOfGod --run scenes --at 21 --layer canon --entity rachel --predicate pushed
-python3 -B "$kg" query "$graph" --project TowerOfGod --run scenes --at 22 --layer canon --entity rachel --predicate pushed
-python3 -B "$kg" query "$graph" --project TowerOfGod --run scenes --at 34 --layer canon --entity hwaryun --predicate informed
-python3 -B "$kg" query "$graph" --project TowerOfGod --run scenes --at 37 --layer canon --entity hwaryun --predicate informed
-python3 -B "$kg" query "$graph" --project TowerOfGod --run scenes --at 86 --layer canon --entity d086 --predicate knowledge_boundary
-python3 -B "$kg" query "$graph" --project TowerOfGod --run scenes --at 86 --layer narrator --entity d086 --predicate decision
-```
-
-The bubble push first appears at 22. The second push on the platform has its own relation at 47. The two information queries show Khun reached first and Rak added later. At 86, distinguish White's claim from what Bam saw. All examples assume the unaltered series. On a divergent route retain the last compatible pause and supply project evidence for developments after it.
-
-## Verify the source rows
-
-```sh
-python3 -B "$kg" check "$graph"
-scratch=$(mktemp -d)
-python3 -B "$kg" update "$scratch/scenes.jsonl" TowerOfGod/Graph/scenes/changes/*.jsonl
-cmp "$graph" "$scratch/scenes.jsonl"
-```
-
-An integrity check verifies that each excerpt still matches its source. Episode evidence and attribution require editorial review. The [utility guide](https://github.com/Blue-Cheesecake/NovelsContext/blob/2e9f5b2a0cae2b4117cd20f5930ae387aa221d67/Utilities/KnowledgeGraph/README.md) covers remote lookups, project saves and inheritance.
-<!-- END TowerOfGod/Graph/scenes/README.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Graph/reference/README.md`
-
-<a id="src-graph-reference-readme"></a>
-
-<!-- BEGIN TowerOfGod/Graph/reference/README.md -->
-# Tower of God · subject index
-
-Author lookup only. This index includes late disclosures and supplementary accounts. For a time-limited scene use [scene cutoffs](#src-graph-scenes-readme) or [the original pauses](#src-graph-webtoon-readme).
-
-The **reference** run indexes 320 selected names and terms in 36 guides. The one save contains 1432 lookup links. Each `indexed_in` edge points from a term to a guide and cites a line where it appears. For a common name, inspect the surrounding paragraph for the intended person, title or historical version. The link asserts only that the string occurs in that guide. It makes no claim of attendance, membership, ownership or current status. Spelling variants and incidental mentions may be omitted.
-
-Use the **narrator** layer. There is no chronological cutoff inside this index. Do not use it to populate a character's knowledge or import it into project canon.
-
-```sh
-kg=Utilities/KnowledgeGraph/kg.py
-graph=TowerOfGod/Graph/reference/graph.jsonl
-python3 -B "$kg" query "$graph" --project TowerOfGod --run reference --layer narrator --entity hockney
-python3 -B "$kg" query "$graph" --project TowerOfGod --run reference --layer narrator --entity black_march
-python3 -B "$kg" query "$graph" --project TowerOfGod --run reference --layer narrator --entity kukoko
-python3 -B "$kg" check "$graph"
-```
-
-[Compiled lookup](https://github.com/Blue-Cheesecake/NovelsContext/blob/2e9f5b2a0cae2b4117cd20f5930ae387aa221d67/TowerOfGod/Graph/reference/graph.jsonl) · [Reviewed input](https://github.com/Blue-Cheesecake/NovelsContext/blob/2e9f5b2a0cae2b4117cd20f5930ae387aa221d67/TowerOfGod/Graph/reference/changes/0001.jsonl) · [Research map](TOG_01_World_Laws_and_Sources.md#src-phase-2) · [Graph utility](https://github.com/Blue-Cheesecake/NovelsContext/blob/2e9f5b2a0cae2b4117cd20f5930ae387aa221d67/Utilities/KnowledgeGraph/README.md)
-
-Rebuild from the repository root into a new file with the utility's update command and the change file above. If a paragraph moves, check its meaning again and correct the source lines before rebuilding.
-<!-- END TowerOfGod/Graph/reference/README.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/detail_s1.md`
-
-<a id="src-checkpoints-detail-s1"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/detail_s1.md -->
-# Season 1 · Decisions within each episode window
-
-[How to query a single row](#src-graph-scenes-readme) · [Original scene sheets](#src-checkpoints-index) · [Episode finder](TOG_01_World_Laws_and_Sources.md#src-evidence-season-1)
-
-Read in disclosure order. Stop at the last action actually witnessed, even if the next row shares its episode range. In a different part of the same test, wait for a report before sharing information. The questions identify possible decisions at that instant.
-
-| Scene cutoff and window | Site | Action already seen | Knowledge boundary | Decision still open |
-| --- | --- | --- | --- | --- |
-| 1 · [S1 E0–1](#s1-a) | Cave entrance | Rachel has told Bam she wants to see the stars. Bam has tried to keep her with him and is losing his hold on her. | Bam knows the person who taught him about the world is leaving. He has no account of anyone waiting on the other side. | Does Bam keep calling after Rachel or risk following her through the opening? |
-| 2 · [S1 E2–4](#s1-a) | 1F, outside the tank | Headon has made breaking the ball the objective. Yuri has objected to the eel. Evan has given Bam a Pocket and Yuri has lent him Black March. | Bam can follow the conversation now. Yuri can vouch for the weapon’s provenance but has seen no sign that it will answer Bam. | Will Bam ask Evan for a way past the eel or enter while the others are arguing? |
-| 3 · [S1 E5–6](#s1-b) | 2F, tall grass | The field has orders to reduce four hundred participants to two hundred. An archer has struck down the swordsman threatening Bam. Khun has intervened. | Bam has seen how quickly an apparent rescuer can become another target. Khun has had a chance to notice what Bam carries. Neither has heard the other’s whole story. | How much should Bam disclose about the needle before agreeing to move with Khun? |
-| 4 · [S1 E7–8](#s1-b) | 2F, open field | The killing phase has ended. Survivors have five minutes to make groups of three. Rak has been hunting strong prey and is within reach of Bam and Khun. | All three heard the changed condition. Only Khun knows how he means to exploit the pursuit. Rak has made no promise to protect either boy. | Who will get close enough to make contact with Rak before the count expires? |
-| 5 · [S1 E9–10](#s1-c) | Shinsu barrier | Lero Ro has swept the teams back. Bam is still beside him on the qualifying side while his teammates face the barrier. | Lero Ro can see that Bam stayed put. Bam cannot explain how he did it. A teammate across the barrier cannot rely on hearing their private exchange. | Should Bam ask why the wave missed him or use the time to ask how someone enters the Tower? |
-| 6 · [S1 E11–13](#s1-c) | Twelve doors | The group has heard signs of other teams failing. Hansung Yu has put Khun, Rak and Bam before twelve doors and a running clock. Khun is checking the clues again. | The repeated interval is observable. Khun’s memories of his family are private. No contestant in this room has verified what is behind each door. | How long will the others leave the choice to Khun before someone tries a handle? |
-| 7 · [S1 E14–15](#s1-d) | Crown Game waiting room | Lero Ro has offered a way past the remaining tests. Anaak has secured the crown and throne in the opening round. Bam’s team has watched from outside. | The contestants know the entry rule and the cost of leaving the throne. Quant’s report to Hansung Yu has not been read to them. | Does the team enter against a rested defender or let another challenger reveal her reach? |
-| 8 · [S1 E16–19](#s1-d) | Entrance to Bam’s waiting room | Green April has extended across the fight. Black March has reacted. Anaak has broken into the room and proposed staking the two weapons on the game. | Anaak recognizes the other Month. Recognition gives her no first-hand account of Yuri’s loan. Bam knows he is bargaining with someone else’s property. | Can Bam refuse without inviting pursuit outside the game, and what protection can Khun actually offer? |
-| 9 · [S1 E20–23](#s1-d) | Crown Game throne | Khun has put decoys into play. Bam is seated with the crown. Extra allies have appeared and Khun has explained their presence to Rak. | A rival chasing a duplicate can see the bag at work without knowing whom Khun brought through the field. Rak has heard Khun’s reason for wanting this team to stay together. | Which approach should Rak guard while Khun watches the teams still holding back? |
-| 10 · [S1 E24–25](#s1-d) | Final round beside the throne | Endorsi has intervened against the masked fighter. Bam has recognized Rachel’s voice in the confusion. He still holds the position his teammates fought to secure. | Bam has a personal reason to trust that voice. Khun and Rak cannot identify someone from Bam’s memories. The masked fighter’s purpose remains unconfirmed. | Can Bam get a defender to Rachel in time, or does he leave the seat himself? |
-| 11 · [S1 E26–27](#s1-e) | Bam’s bedside | The game has ended without a winner. Bam is unconscious. Rachel has come to see him, told Khun about the stars and asked him to conceal her identity. | Khun has heard Rachel’s request directly. Bam has heard none of it. A visitor entering now could see Rachel leave without knowing what she asked. | What can Khun promise Rachel while leaving Bam free to make his own choice when he wakes? |
-| 12 · [S1 E28–30](#s1-e) | Wave Controller class | The students have been assigned positions. Bam has contacted the Administrator through his Pocket and received a warning about what a contract means for him. | The class shares an exercise. The Administrator addressed Bam individually. Hoh can compare progress without knowing what Bam was told. | Does Bam bring the warning to his instructor or try the exercise under the same conditions as everyone else? |
-| 13 · [S1 E31–34](#s1-e) | Fisherman training grounds | Khun has found a record of a dead Princess. Endorsi has challenged the girl carrying Green April. The living Anaak has identified her mother. | The record establishes a death. Only the people within earshot have Anaak’s account of her family. A spectator arriving during the fight may know only the accusation. | Who can interrupt the fight without repeating the circumstances of Anaak’s birth to the entire class? |
-| 14 · [S1 E35–51](#s1-f) | Hide-and-Seek, Team A | Quant is hunting the runner. Khun has placed teammates along a route and can direct them by Lighthouse. Passing places still depend on individual position scores. | A teammate receiving a location can check it locally. Only Khun knows which friends on the other team he is weighing against the immediate objective. | Does Khun commit the remaining support to the runner or preserve an opening for Quant? |
-| 15 · [S1 E35–51](#s1-f) | Hide-and-Seek, Team B | Team A has lost. Endorsi has turned on rival Fishermen. Hatz has stood against Quant. Rachel is apart from the main fighting. | A fighter beside Hatz knows where Quant was last seen. That fighter has no direct view of Rachel. Hoh alone among the nearby students has received his particular instructions by letter. | Who can leave the pursuit to check on an isolated teammate without exposing the runner? |
-| 16 · [S1 E35–51](#s1-f) | Hide-and-Seek, hostage position | Hoh has taken Rachel hostage. Quant has shown Bam how Shinsu can arrest movement. Bam is close enough to try what he just experienced. | Bam can see the weapon against Rachel. He has never established how long he can stop Hoh. Seeing Hoh threaten her reveals little about who directed him here. | Will Bam risk a brief stop immediately or signal for someone to catch Rachel first? |
-| 17 · [S1 E52–56](#s1-g) | Infirmary after the game | Endorsi has secured Quant’s badge. Hoh is dead. Rachel has suffered a stab wound and the group has been told she cannot walk. Bam has offered to help her climb. | The injury was witnessed. The prognosis comes through a report. Khun’s discussion with Lero Ro about the failed intervention is separate from what Bam heard at the bedside. | Who will help Bam find a way to keep Rachel eligible, and who wants to establish what happened to Hoh first? |
-| 18 · [S1 E57–74](#s1-h) | Test announcement | Bam has asked for a direct test from the Administrator. His eligibility exposes him as an Irregular. Khun has challenged the others to say where they stand. | The assembled climbers now know that Bam entered as an Irregular. They still have their own experiences of him and no shared evidence about what accepting the test will cost. | Which teammates will volunteer before hearing a guarantee that they can pass? |
-| 19 · [S1 E57–74](#s1-h) | Submerged hunt, outer lanes | The net dolphins have begun driving the catch with Bam and Rachel inside the bubble. Thieves and predators threaten different parts of the formation. | A Scout can see a worm approaching the catch while a distant Spear Bearer sees only the dolphins change course. Neither can hear the pair inside. | Should the Scout mark the worm for a throw or lead the predators toward the thieves? |
-| 20 · [S1 E57–74](#s1-h) | Hunt, isolated Princesses | Ren has confronted Anaak and used the history of her mother against her. Endorsi is close enough to intervene while the rest of the team is occupied. | Endorsi can hear what Ren wants. The hunters have no reason to interpret a missed signal as a royal operation. Ren’s account comes from an interested party. | Does Endorsi protect Anaak openly, stall for help or let Ren believe she will cooperate? |
-| 21 · [S1 E57–74](#s1-h) | Inside the bubble | Bam has struggled to hold the Bull still while attacking. His hand is injured. A concentrated blast has brought the creature down and the immediate attack has stopped. | Rachel can see the condition of Bam’s hand. Bam knows what he spent stopping the Bull. Neither has watched the entire confrontation around Anaak. | Does Bam check Rachel first, tend his hand or look for a way to signal the others? |
-| 22 · [S1 E57–74](#s1-h) | Edge of the bubble | Rachel has stood and pushed Bam out. The distance between them is opening. | Bam has experienced the push. Rachel knows what she did. Seeing a figure fall from a distance would establish neither who moved first nor what was said. | Can anyone with a real line of sight reach the falling boy or send a warning before losing sight of him? |
-| 23 · [S1 E75–78](#s1-i) | Survivors on the Floor of Tests | The climbers have received a report of Bam’s death. Rachel is with them. Shibisu has the wing-tree badge Yuri intended for Bam. | The group has a report and a missing teammate. The reader has seen Rachel’s memories of Headon and the ball test. Her companions have heard no such account. | What commitment can Khun make to help Rachel, and who should keep the undelivered badge? |
-| 24 · [S1 E75–78](#s1-i) | Below the hunt | Bam is alive. Hwaryun has found him and offered a way to seek answers by climbing. | Bam knows Rachel pushed him and can hear what Hwaryun offers. He cannot vouch for her sources. His friends above have received no correction to the death report. | Which question does Bam insist she answer before he agrees to go anywhere with her? |
-
-The [season account](#src-story-season-1) links the reviews behind each window. The [episode chronology](https://togstuff.wordpress.com/tower-of-god-timeline-of-events/) helps separate the early rounds and recovery. Wider windows follow the [Hide-and-Seek](https://www.aaronngo.com/blogthread/2020/10/10/tower-of-god-volume-1-hide-and-seek-episodes-35-through-51-webtoon-review), [last examination](https://www.aaronngo.com/blogthread/2020/10/10/tower-of-god-volume-1-last-examination-episodes-57-through-74-webtoon-review) and [epilogue](https://www.aaronngo.com/blogthread/2020/10/10/tower-of-god-volume-1-epilogue-rachel-episodes-75-through-78-webtoon-review) recaps. These are reconstructed stopping points and original prompts. The linked pages are secondary evidence.
-<!-- END TowerOfGod/Canon/checkpoints/detail_s1.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/detail_s2.md`
-
-<a id="src-checkpoints-detail-s2"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/detail_s2.md -->
-# Season 2 · Decisions within each episode window
-
-[How to query a single row](#src-graph-scenes-readme) · [Original scene sheets](#src-checkpoints-index) · [Episode finder](TOG_01_World_Laws_and_Sources.md#src-evidence-season-2)
-
-Read each row at the close of its window. Follow the episode link for context and sources. Use only the information available to the current witness. The last column offers an open decision for play.
-
-| Scene cutoff and window | Site | Action already seen | Knowledge boundary | Decision still open |
-| --- | --- | --- | --- | --- |
-| 25 · [S2 E0–5](#s2-a) | 20F survival room | Wangnan has bought another attempt on credit and proposed waiting out the clock with the long-haired contestant. | Wangnan has seen the stranger accept a truce. Yuri's private search for Bam has reached neither contestant. | Who will risk opening the room to another arrival? |
-| 26 · [S2 E6–10](#s2-a) | 20F strength assessment and lodging | The strongest contestant has given the name Jue Viole Grace, declared his FUG candidacy and refused seven partners. | Love and the contestants heard the refusal. No one in the hall has established why Viole wants to go alone. | Will Wangnan seek terms with Viole or recruit around him? |
-| 27 · [S2 E11–18](#s2-b) | 20F room test | The test began in the lodging. Viole has taken up Love's challenge for the connector while the others contest rooms. | A team can verify its own occupied rooms. The contestants fighting elsewhere cannot see each exchange with Love. | Who can leave a room to protect an ally without losing access? |
-| 28 · [S2 E19–22](#s2-b) | 20F result board | Nia is dead. Wangnan spared Lurker. The switched controls have put Wangnan and Viole in the same group of eight who passed. | The board proves the result. Viole heard Wangnan explain his mercy. The other six need their own account. | What terms will the eight accept for sharing a home and a climb? |
-| 29 · [S2 E23–25](#s2-c) | 25F and Khun's residence | Khun has recruited Dan while publicly arranging care and an escort for Rachel. | Khun suspects Rachel's account of her injuries. He never saw what happened to Bam under the water. | How much of the private investigation should Dan hear? |
-| 30 · [S2 E26–28](#s2-c) | 21F shared lodging | Hwaryun and Jinsung have made the cost of Viole's candidacy apparent. Wangnan understands that other lives enforce his obedience. | Wangnan's conversation gives him information the other housemates lack. | Can he offer friendship without exposing the people Viole fears for? |
-| 31 · [S2 E29–37](#s2-c) | 21F Zygaena and aftermath | Viole protected Miseng during the flower test. Urek and the climbers left with different prizes. Yihwa has reason to question the trade. | A witness can describe the young Zygaena. The encounter alone supplies no full account of the Yeon family's decisions. | Whom can Yihwa ask about the harvest without endangering her team? |
-| 32 · [S2 E38–41](#s2-d) | Approach to the Hand of Arlen | Emile circulates answers among Regulars. A report about the Devil of the Right Arm has reached climbers pursuing different interests. | A shared title and a popular answer leave the identity of the person in the report uncertain. | Which traveler can verify the sighting independently? |
-| 33 · [S2 E42–51](#s2-d) | Hand of Arlen and Khun's base | The search for Cassano has brought Viole and Khun into a trap. The base has suffered a separate betrayal. Rachel attacked Dan's legs. | The blast and the assault have different survivors. Someone at the Hand needs a message to know what happened to Dan. | Which witness or injured companion can be reached first? |
-| 34 · [S2 E52–55](#s2-d) | Separate groups after the Hand | Hwaryun has confirmed to Khun that Viole is Bam. Khun has taken charge of Sweet and Sour. Ran and Novick have learned that Khun survived. | An account blaming Viole for Khun's death still circulates beyond those conversations. | Can the survivors signal one another without exposing Khun? |
-| 35 · [S2 E56–57](#s2-e) | 30F approaches to Archimedes | Competitors have gathered for the Workshop Battle. The group has split up around the observation area. | A person who saw Prince stay with Miseng can give a last location. They have no view of every route from there. | Who will keep the party in contact while people explore? |
-| 36 · [S2 E58–65](#s2-e) | 30F admission game | Gunfire has determined access to the ship. Traveler crossed paths with Viole. Verdi took Prince and Miseng. | A shot establishes an admission result. Anyone searching for the missing pair still needs a witness to the abduction. | Which admitted competitor can trace the missing pair on the ship? |
-| 37 · [S2 E66–68](#s2-e) | Archimedes between contests | Hwaryun has told Rak that Bam is alive as Viole. Rak has pressed Khun to help reunite them. | Rak has a source he trusts. Their private exchange leaves the other competitors with their own impressions of Viole. | How can Rak reach Bam without inviting the attention of his handlers? |
-| 38 · [S2 E69–76](#s2-e) | Archimedes gambling matches | Prince has explained Miseng's altered behavior. Anaak's observation about Viole's eyes has sharpened Endorsi's suspicion. | Endorsi has a reason to seek a meeting. She has yet to receive confirmation directly from Viole. | Who can arrange a private approach while the teams are betting? |
-| 39 · [S2 E77–80](#s2-e) | Archimedes party and corridors | Rak reached Bam and embraced him. Endorsi raised the promised date. Bam has also obtained a lead from Beta about the Thorn. | The friends have personal recognition. They still need to discover what the people managing the tournament intend. | Can the friends stay in contact without identifying more of Bam's allies? |
-| 40 · [S2 E81–84](#s2-f) | Workshop tournament and chamber | Bam followed Beta's lead to the Thorn and was trapped. A faction has disclosed the plan to dissolve him into a weapon. | People in the chamber can identify the danger. Participants watching the public tournament need information from inside. | Who can get a warning to Khun while the game is still running? |
-| 41 · [S2 E85–90](#s2-f) | Chamber and tournament floor | Khun has kept his group in the game for access to the summoning system. Bam has broken his restraint through the Thorn connection. | The rescue group has its plan. It cannot assume that Bam knows where to meet it or that the passages are clear. | Which route can bring the two efforts together? |
-| 42 · [S2 E91–94](#s2-f) | Summoning point | The teams made contact through the well. Beta struck Wangnan from behind. Rak and the others intervened to keep the summon possible. | Bam saw the attack through the link. The extent of Wangnan's injury still needs direct assessment. | Who can protect the point while someone attends to Wangnan? |
-| 43 · [S2 E95–107](#s2-f) | Workshop final and evacuation | Bam, Khun and Rak fought Reflejo. The escaping groups have received help from Lero Ro, Quant and Endorsi. | Seeing one group transported by Bong Bong gives no count of the people still inside or on another craft. | Whose name is missing from the survivors' list? |
-| 44 · [S2 E108–110](#s2-f) | Wolhaiksong refuge | The survivors have time together. Bam has kept the date with Endorsi. Horyang still needs help and the climbing parties have different grades. | Visitors can report Horyang's condition. They need a separate lead on Cassano and the means of treatment. | Who will remain with Horyang and who can afford to keep searching? |
-| 45 · [S2 E111–112](#s2-g) | Planning the next climb | Hwaryun has explained the D-rank Hell Train. Wangnan's party needs a way to secure tickets independently of Bam. | Khun has given the others a route and a goal while keeping some of his intentions toward Rachel private. | What can each party learn or practice before the attempt? |
-| 46 · [S2 E113–130](#s2-g) | 35F Train City ticket contest | Bam has recruited Boro and entered the ticket contest. Ha Yura has used her claim to know Rachel's location to draw his attention. | Bam knows what Yura promised. An opponent's claim in a match is still an unverified lead. | Will he pursue an answer at the expense of his teammates' position? |
-| 47 · [S2 E131–152](#s2-g) | Hell Train platform | Rachel pushed Bam away and boarded. Hwaryun is captive. Wangnan and Yihwa made it aboard separately. Bam has repeatedly lost consciousness. | A person left on the platform can describe the departure. The captives' present location needs a report from inside. | Can the people left behind travel safely with Bam in this condition? |
-| 48 · [S2 E153–159](#s2-h) | Conventional tests and moving Train | Bam's party has begun trying to catch the Train. Jinsung has warned against pursuing Hoaqin. Those already aboard have encountered the danger directly. | Jinsung's warning leaves the locations of individual passengers uncertain. Accounts from aboard can become obsolete between stops. | What risks will the pursuers accept to recover their Guide? |
-| 49 · [S2 E160–165](#s2-h) | Hell Train and the account of the earlier ride | The veterans have recalled an earlier expedition with Roen. Daniel's attachment to her helps explain his choices. | Boro and Sachi can recount the earlier expedition. They have no proof that Roen can return as the person Daniel remembers. | Can a former companion persuade Daniel to question the bargain? |
-| 50 · [S2 E166–171](#s2-h) | Hell Train preparation interval | Pedro has set a contest with time to prepare. Bam has entered the Rice Pot. Hoaqin is seeking the other parts of White. | Only Bam has experienced his own inner encounter. The passengers can see Hoaqin's movements only where they have observers. | How should the party divide training time, reconnaissance and protection? |
-| 51 · [S2 E172–184](#s2-i) | Dallar Show opening games | Khun has used Dan's fate to provoke Rachel in the fish contest. Bam has intervened when Hoaqin threatened Daniel. | The spectators can see the competition. Dan's history and the reason for Khun's anger belong to fewer people. | What can the team spend to protect someone who was working against it? |
-| 52 · [S2 E185–195](#s2-i) | Dallar Show hostage stage | Bam has spent chances saving people. The final clone intervened and shared power drawn from White's victims. Yuri has reached Bam. | The people saved can describe the rescue. They need testimony from those directly involved to explain the source of the power. | What will Bam tell Yuri about the years since they parted? |
-| 53 · [S2 E196–197](#s2-i) | Hell Train after the contest | Yuri has heard Bam's account of FUG. He has argued against indiscriminate retaliation. She wants proof the group can survive the journey toward 43F. | Yuri knows what Bam has chosen to describe. She has yet to hear from everyone implicated in his treatment. | What demonstration can the climbers give her? |
-| 54 · [S2 E198–211](#s2-j) | Name Hunt Station | Yuri wants Kaiser's name. Endorsi has lost her own. Her friends and Bam's party have conflicting claims on the result. | The rival parties can explain their needs. Neither can assume a victory credited to one group will release the other. | Who can negotiate terms before the friends start choosing opponents? |
-| 55 · [S2 E212–225](#s2-j) | Kaiser's station and auction | Bam has confronted Elaine's history and defeated her. Help at the auction has given her a way out of the arrangement. | A bidder can report a price. Elaine and those she confided in know how she came to owe the family. | Which obligations can be settled now and where can the freed people go? |
-| 56 · [S2 E226–231](#s2-k) | Wangnan's party aboard the Train | Hoaqin consumed Prince. While protecting Wangnan, Arkraptor died on the weapon held by Rachel. The survivors face pressure to cooperate. | Wangnan and Miseng have separate vantage points. Bam has received no complete eyewitness report. | What terms can the survivors accept to stay alive and help Horyang? |
-| 57 · [S2 E232–241](#s2-l) | 43F entry and Garam's account | Currents separated the travelers. Hockney helped Bam. Garam has told Bam about Arlene, V and the child in her account. | The story comes through Garam and the material available to her. The other arrivals have yet to hear the same account. | Which part will Bam share with a companion who finds him? |
-| 58 · [S2 E242–259](#s2-l) | 43F cities and Soul Room | Yuri's double ignition led to possession. Garam intervened. Bam helped Urek reach Hell Joe. Gustang confronted White's theft of souls. | Each crisis had its own witnesses. Someone who saw Yuri lose control still needs Garam's account to understand the earlier case. | Who can locate the separated survivors and secure treatment for the injured? |
-| 59 · [S2 E260–263](#s2-l) | Departure from 43F | Gustang has made a retrieval bargain with Bam. The second Thorn fragment is in Bam's possession. Bam has proposed a contest to Rachel. | Holding the fragment gives Bam no assurance that he can call on its power when he chooses. | What terms will the rivals observe when they search? |
-| 60 · [S2 E264–277](#s2-m) | Hidden Floor entry stages | The arrivals have been separated. Big Breeders have issued quests. Rachel has appeared in the data world under the appearance of Icarus. | A resident who meets Icarus sees the avatar. Rachel's identity requires another source. | Which instructions can be checked against a resident's experience? |
-| 61 · [S2 E278–287](#s2-m) | Concealed layer and Golden Dome | The party has encountered the young data Jahad. Data Eduan intervened and secured a wager with time for preparation. | Data Eduan can speak from the point of his recording. The present Family Head's views remain outside that experience. | What should Bam ask the data warrior while he has access? |
-| 62 · [S2 E288–297](#s2-m) | Data Eduan's training ground | Khun, Rak and Bam have trained to identify their own shinsu properties and forms. Bam has confronted the counterpart who looks like Viole. | The others can observe the exercises. Bam's recollection of living as Viole is his to explain. | Which newly discovered ability is reliable enough to use under pressure? |
-| 63 · [S2 E298–305](#s2-m) | Data duel arena | Bam has engaged the young Jahad under the rules of the duel. Their exchanges have forced both to reveal more of their power. | Witnesses can assess the recorded opponent's actions. A contest with a data copy gives no reliable measure of the reigning king. | How much strength can Bam spend while his friends have tasks elsewhere? |
-| 64 · [S2 E306–308](#s2-m) | Hidden Floor collapse | The reigning Jahad intervened. The second Thorn fragment responded under extreme pressure. Rachel lost Icarus. Wangnan encountered a speaking weapon. | The duel, the loss of the avatar and the weapon's offer have separate witnesses. The weapon's intended target remains unclear. | Who can account for the missing companions as the exits fail? |
-| 65 · [S2 E309–315](#s2-n) | Royal Altar and Hell Train | The court has received three targets. On the Train Bam has seen evidence of Rachel's attack on Khun and confronted her. Khun remains in ice. | The people at the Altar and the climbers viewing the evidence have different information. Rachel's claims about Arlene are her account. | Who can verify a lead on treatment for Khun while the crew prepares to disembark? |
-| 66 · [S2 E316–322](#s2-o) | 44F Last Station approaches | The army has pressured the station authorities. Hwaryun's escape plan has divided the passengers. Some have been seized. | A group that reached the station by one route needs a message or a sighting to identify those captured on another. | Can the escapees locate the prisoners without exposing the people carrying Khun? |
-| 67 · [S2 E323–326](#s2-o) | Last Station and hostage lines | The threat to the captives has drawn Bam back into danger. The intervention of powerful allies has changed which routes are contested. | Rescuers can report a gap in the line where they stand. They cannot promise that another ship has a clear departure. | Who will guide the remaining passengers through the opening? |
-| 68 · [S2 E327–335](#s2-o) | Station battle and Jinsung's separate interception | Jinsung fought Kallavan. The wounded commander reached Bam and claimed Jinsung was dead. Bam attacked despite the opportunity to evacuate. | Bam heard Kallavan's account. He was absent when Maschenny intervened in the earlier fight. | Who can bring Bam within reach of transport and obtain an independent account? |
-| 69 · [S2 E336–337](#s2-o) | Evacuation and prisoner transfer | Bam has accepted Evankhell's training. Jinsung is a prisoner. Gustang has extracted Rachel and Yura and offered Rachel three wishes. | The ship carrying Bam has no shared view of Gustang's conversation or Jinsung's custody. The wishes remain unspecified. | Which surviving group can send reliable news and who will receive it? |
-<!-- END TowerOfGod/Canon/checkpoints/detail_s2.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/detail_s3.md`
-
-<a id="src-checkpoints-detail-s3"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/detail_s3.md -->
-# Season 3 · Decisions within each episode window
-
-[How to query a single row](#src-graph-scenes-readme) · [Original scene sheets](#src-checkpoints-index) · [Episode finder](TOG_01_World_Laws_and_Sources.md#src-evidence-season-3)
-
-Each row places the pause immediately after the stated action within the linked episode window. Select a witness at the site. The last column offers a decision for a new scene. Later rows contain spoilers.
-
-| Scene cutoff and window | Site | Action already seen | Knowledge boundary | Decision still open |
-| --- | --- | --- | --- | --- |
-| 70 · [S3 E1–3](#s3-a) | 52F shelter | Bam has helped Louie evade pursuit and asked him about Deng Deng. | Louie knows his friend’s circumstances. The handler has seen a runaway and an intruder. | Who can lead Bam to the fighting pit without handing Louie back? |
-| 71 · [S3 E4–7](#s3-a) | Fighting pit | Bam has reached Deng Deng through Baragav and heard why the boy fears winning. | Deng Deng knows what recruitment means for him. He has little reason to trust a stranger offering to take him to the Cage. | What assurance of freedom can Bam actually give? |
-| 72 · [S3 E8–9](#s3-a) | Yama’s audience chamber | Bam has demanded freedom for Deng Deng in front of Yama and Karaka. Yama has offered a contest. | Karaka understands the rescue he needs help with. The audience has heard a challenge to Yama’s authority. | How can Khun turn the contest into a way out for the boy? |
-| 73 · [S3 E10–16](#s3-b) | Cage during the festival | Paul’s attack has interrupted the fang contest. Bam and Jordan need to reach Yama. | Bam has seen Ghost use a startling technique. Jordan’s loyalty to Yama supplies no explanation for it. | Which threat warrants abandoning the original contest? |
-| 74 · [S3 E17–21](#s3-b) | Cage and sealed chamber | Doom has awakened through the heart taken from Deng Deng. Khun and Rak have to escape his reach. | Knowing whose heart was removed gives no location for the boy’s own heart. | Can anyone stop Doom without endangering the canine people who depend on him? |
-| 75 · [S3 E22–26](#s3-b) | Cage contest ground | Karaka has staked his standing. Bam has beaten a canine Ranker and encountered Doom’s attempt to control him. | Spectators can describe the victory. They have no official ranking-office record of it. | Who can get close enough to interrupt the struggle over Doom? |
-| 76 · [S3 E27–32](#s3-b) | Cage after Gado’s fall | Bam has used Transformation against Gado. Doom has struck Gado down. Louie’s survival depends on the heart Deng Deng needs. | Bam has heard Gado’s challenge. Louie cannot infer how hard Bam tried from the outcome alone. | What can Bam tell Louie about the promise he made? |
-| 77 · [S3 E33–37](#s3-c) | Wall facing the canine force | Yasratcha has made Yama turn on himself and used canine officers as shields. | Evankhell can see the danger of striking. She has no account of how these fighters became vulnerable to control. | How can the defenders separate the officers from the commander directing them? |
-| 78 · [S3 E38–44](#s3-c) | Dowon’s seal | White has engaged Kallavan. Khane has had to reckon with the price of waking Dowon. | Someone watching the duel may miss the role of Khane’s memories in opening the seal. | Who is close enough to help Khane through the release? |
-| 79 · [S3 E45–48](#s3-c) | Two sections of the Wall | Dowon and Cha have awakened. Each has reason to remember a visitor who spoke about a boy. | Neither hero heard the other’s entire exchange with the visitor. A similar description cannot establish his identity. | Whose account of the present conflict should each hero seek? |
-| 80 · [S3 E49–52](#s3-d) | Approach to the Nest | Bam has beaten Pan on record and reached the Nest with Hwaryun. Charlie has engaged him. | Recruits can verify the public challenge. Only the briefing party has heard Hwaryun’s assessment of this approach. | Which approaching force should Charlie report first? |
-| 81 · [S3 E53–55](#s3-d) | Cage beyond the first barrier | Khel Hellam and Soo-oh have helped move the Cage. Dokoko has engaged Doom and Paul. The siege shot has failed. | Yama has seen what the barrier resisted. His brothers are occupied with the windbird. | Who can keep the weapon safe while the barrier still holds? |
-| 82 · [S3 E56–59](#s3-d) | Fourth Squadron firing lanes | Lefav has hit Evankhell. Dokoko’s body has been destroyed. Kallavan is blocking Bam and Karaka. | The sniper saw a fall. The brothers saw a body break. Neither observation settles what remains behind cover or inside the bird. | Can Khun confirm either target’s condition before committing his reserve? |
-| 83 · [S3 E60–61](#s3-d) | Second barrier approach | Bam has wounded Kallavan. Dowon has intervened. Dokoko’s soul has helped White return to the fight. | Bam can see White protecting him. Khun and his collaborators know what that help cost. | Who is willing to tell Bam how White recovered? |
-| 84 · [S3 E62–66](#s3-d) | Wreckage of the first engagement | The flagship has exploded. Bam has moved people out of danger. Kallavan has cause to turn against Lyborick. | Survivors can name missing comrades. Their accounts cannot establish who devised the sacrifice. | What terms will the two sides accept for crossing the breach together? |
-| 85 · [S3 E67–73](#s3-e) | Cat Tower and game fields | Yasratcha has divided the forces. Runners advance on separate paths while their companions hunt mice. | A runner can see the next obstacle. The search team has its own view of available routes and captives. | Whose route most urgently needs help from the tower? |
-| 86 · [S3 E74–88](#s3-e) | Jump point on Bam’s field | Aria has bargained with Bam over her spell. White has used the deaths of Prince and Arkraptor to provoke Bam. | Bam has White’s claim. He did not see either death. Aria can judge the danger of remaining here. | Can Aria persuade Bam to keep moving toward his teacher? |
-| 87 · [S3 E89–98](#s3-e) | Field after the confrontation | Aria has survived an extraordinary reversal. Khun and Rak have intervened against White. Vicente has come to the fore. | The witnesses saw power pass to the three. They cannot inventory every soul or memory that moved. | How should the group respond to the person now speaking for White’s siblings? |
-| 88 · [S3 E99–107](#s3-f) | Suspendium and arriving fleet | Maschenny has offered a way to release Jinsung in exchange for an expedition. Traumerei has arrived at the Nest. | The expedition heard the exchange. The arriving force has a report about Bam’s location which may already be stale. | Who can check the report without exposing the bargain? |
-| 89 · [S3 E108–115](#s3-f) | Interior of the Nest | Bam has encountered the voice inside the seal. On another front Yasratcha has tried to confine Yama and Doom. | Hearing the voice gives Bam access to an appeal for revenge. The brothers know only what they have experienced or inherited. | What should the expedition report about what was inside? |
-| 90 · [S3 E116–121](#s3-f) | Traumerei’s position | Yasratcha has challenged Traumerei’s account of Wangwang’s death. Yama has intervened as Yasratcha’s core suffers damage. | Yama has heard conflicting claims about his father. A distant fighter may see only two former enemies cooperating. | Who can get the injured fighter out of the reach of the creatures? |
-| 91 · [S3 E122–128](#s3-f) | Separated warp routes | Traumerei has proposed marriage. Jinsung has objected. The escape has separated Bam’s party from Khun and Rak. | A traveler on one craft can check its occupants. A broken gate gives no passenger list for the other craft. | How can each group establish who escaped and where to look for the others? |
-| 92 · [S3 E129–133](#s3-g) | Lo Po Bia guest quarters | Jinsung has proposed a competition. Lilial has attacked Bam in protest against the imposed match. | Bam knows why he held back. An observer could mistake his restraint for inability to fight. | Can the two people facing compulsory marriage agree on any shared demand? |
-| 93 · [S3 E134–138](#s3-g) | Po Bidau prison after the Reading | Gustang has condemned the rival Family’s history in public and offered Khun a way out through Tiara’s mission. | Khun has heard his part of the bargain. Tiara answers to Gustang independently. | What should Khun disclose to his companions before leaving custody? |
-| 94 · [S3 E139–145](#s3-h) | Hotel during the intrusion | The Sea Snake has attacked the gathering. Ren has taken advantage of the confusion to pursue Bam. | Guests who heard the threat in the corridor cannot see the full encounter between Bam and Ren. | Which routes are still safe for candidates trying to reach the others? |
-| 95 · [S3 E146–152](#s3-h) | Hotel search for Laura | Endorsi’s mention of Laura has changed Lilial’s immediate priorities. The Sea Snake has given its account of fatherhood. | Lilial has heard a claim about her family. Shilial has her own history with the secret. | Whose cooperation can get the twins to their mother? |
-| 96 · [S3 E153–156](#s3-h) | Gate and submarine approach | Khun has lost a chess match while showing a delayed image. Bam’s party has passed the gate and encountered another interception. | Traumerei saw an image two minutes behind events. The escorts beyond the gate must assess their present attackers themselves. | How can the separated escorts reach the submarine? |
-| 97 · [S3 E157–159](#s3-h) | Confrontation between the Heads | Gustang has intervened through Khun’s Lighthouse. The Heads have accepted a new proposal with a venue chosen by Gustang. | Khun knows the condition for leaving Bam alone. He cannot guarantee either Family will stop pursuing them on the way. | Which route gives the party a chance to arrive before play? |
-| 98 · [S3 E160–166](#s3-i) | Aquarium exit and Lobadon’s force | Bam has faced the danger in the aquarium. Elsewhere Yasratcha has discussed obtaining a book for Lobadon. | Bam knows the conditions outside the submarine. His escape provides no details of the deal concerning the beastkin. | What assurance can Lobadon provide for the people whose freedom is at stake? |
-| 99 · [S3 E167–172](#s3-i) | Book convoy | Dumas has survived damage to his armor and secured the volume despite Jinsung and Karaka’s intervention. | The courier can verify possession of the book. Bam has a different connection to what it contained. | Who can establish whether the delivery includes the information being sought? |
-| 100 · [S3 E173–176](#s3-i) | Divided Lo Po Bia fleet | Yama has lost Yasratcha. Kirin’s assault has put Laura and the twins at risk. Lobadon has confronted Kirin. | The survivors of the attack can describe who aided them. They lack a complete list of compromised officers. | Which orders should the survivors trust when choosing a ship? |
-| 101 · [S3 E177–185](#s3-j) | Approach to the Sprout | Gustang has found the book emptied. Luslec has delayed Urek. Bellerir has offered a preliminary hunt for chess pieces. | The terms announced to the players give little indication of what the Heads hope to remember. | Who should stay together if the game separates the parties? |
-| 102 · [S3 E186–191](#s3-j) | Sprout and the sealed prison | Rachel has opened a seal. Elsewhere Khun has claimed Rak is a king and Rak has answered a branch leader with extraordinary force. | The pursuers heard Khun’s claim. It gives them no proof of the piece Rak received. Rachel’s witnesses are elsewhere. | How can the separated players verify a piece without broadcasting its location? |
-| 103 · [S3 E192–198](#s3-j) | Inside Dumas’s armor and on the field | Khun and Rak have been wounded inside the armor. Tiara has confronted Bellerir and fallen to Enkidu. | An observer outside the armor cannot see the injuries. Recognizing a host’s face gives no certainty about who is speaking. | Who has a reliable way to locate the missing players? |
-| 104 · [S3 E199–205](#s3-k) | Recollection of Ameuz’s departure | Enkidu has used Luslec’s likeness, killed Ameuz and accused V. Gustang has heard evidence that challenges the accusation. | The investigator’s later information was unavailable to people who heard only the first confession. | What account can the historian defend to the people who trusted him? |
-| 105 · [S3 E206–209](#s3-k) | Sprout near Holan | Enkidu has challenged Traumerei over responsibility for the killing. Holan’s defection has exposed the possibility of controlling a human host. | Endorsi can follow the struggle for a king without knowing the terms of Enkidu’s old protection. | How can a carrier protect a piece when an apparent ally may be controlled? |
-| 106 · [S3 E210–218](#s3-l) | Duel and release from the armor | Gustang has returned in the role of judge after decapitation. Bam has obtained passage past Dumas. | A witness who left at the apparent death could send a mistaken report. Bam has no direct view of the judgment. | Where should Bam look for the people holding the pieces? |
-| 107 · [S3 E219–225](#s3-l) | Fleet during Revolution’s intervention | The danger to a losing Head’s standing has emerged. Dowon and Doom have fallen amid a new attack. | Cha’s warning and the attack itself reach different witnesses. A shared enemy gives no assurance of common command. | Who can identify the new attackers well enough to direct an evacuation? |
-| 108 · [S3 E226–229](#s3-m) | Pursuit near the board | Urek has interrupted the duel. Khun has access to the Lo Po Bia king. Enkidu has tried to bargain over Rak’s missing piece. | Bam can hear a voice offering to use his body. Nearby companions have only his visible reaction. | What can Bam communicate to his friends while the exchange is unresolved? |
-| 109 · [S3 E230–231](#s3-m) | The Heads’ battlefield | V has acted through Bam’s body and struck Traumerei. Gustang has protected his opponent. Luslec has helped V escape. | Gustang and Luslec recognize someone a distant witness might report simply as Bam. | How can Urek follow without endangering the body he wants to recover? |
-| 110 · [S3 E232–233](#s3-m) | Final chessboard | Khun and Endorsi have delivered the king. Gustang has won. Traumerei has lost protection and taken his own life. | A witness to the earlier attack by V has no basis to describe the final game without a later report. | Who can carry an accurate account of the death to the surviving Family? |
-| 111 · [S3 E234–235](#s3-n) | FUG vessel, 52F test and Po Bidau mothership | Bam has heard another presence. Maria has confronted Anaak’s group. Adori has struck the Po Bidau mothership. | These are separate witnesses. Khun has no automatic report from the test. Destruction of a ship cannot confirm every casualty. | Whose location and condition can the selected observer verify first? |
-<!-- END TowerOfGod/Canon/checkpoints/detail_s3.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/s1-a.md`
-
-<a id="src-checkpoints-s1-a"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/s1-a.md -->
-# S1-A · The first question
-
-**1F · S1 E0–1** · Original webtoon · Scene reconstruction
-
-Rachel has disappeared through the entrance. Twenty-Fifth Bam has followed and meets Headon. Stop before Bam attempts the test.
-
-## Who can know
-
-Bam wants to reach Rachel. The only account of the Tower he brings comes from his life with her. Headon controls the encounter. The boy has no way to reconstruct what the caretaker has already seen.
-
-## Leave open
-
-Headon can answer the question about Rachel. Bam has yet to receive a weapon or help with the test.
-
-**Evidence.** [S1-A and its sources](#s1-a) provide the wider episode context, including events beyond this pause. This sheet uses indirect scene evidence. Keep any later project corrections in the project.
-<!-- END TowerOfGod/Canon/checkpoints/s1-a.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/s1-b.md`
-
-<a id="src-checkpoints-s1-b"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/s1-b.md -->
-# S1-B · Survival on the field
-
-**2F · S1 E5–8** · Original webtoon · Scene reconstruction
-
-With Evan’s Pocket and the Black March borrowed from Yuri, Bam has passed Headon’s ball test. On the field the order is to cut the number of competitors from 400 to 200.
-
-## Who can know
-
-A nearby competitor can see a weapon. Whether they can identify it, identify the lender or connect the bearer to a special entry is a separate question.
-
-## Leave open
-
-Establish distance to the nearest attacker before moving anyone. No lasting team has formed.
-
-**Evidence.** [S1-B and its sources](#s1-b) provide the wider episode context, including events beyond this pause. This sheet uses indirect scene evidence. Keep any later project corrections in the project.
-<!-- END TowerOfGod/Canon/checkpoints/s1-b.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/s1-c.md`
-
-<a id="src-checkpoints-s1-c"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/s1-c.md -->
-# S1-C · An unexpected result
-
-**2F · S1 E9–11** · Original webtoon · Scene reconstruction
-
-Bam, Khun Aguero Agnis and Rak have qualified as a trio. Lero Ro has sent out a wall of Shinsu. Bam is still on the qualifying side when the others are pushed back.
-
-## Who can know
-
-The others have to get through. Bam can be as surprised by his position as the Ranker is. Nobody has yet watched him direct a comparable wave.
-
-## Leave open
-
-Give Lero Ro room to examine the result. The party still needs to satisfy the test rules.
-
-**Evidence.** [S1-C and its sources](#s1-c) provide the wider episode context, including events beyond this pause. This sheet uses indirect scene evidence. Keep any later project corrections in the project.
-<!-- END TowerOfGod/Canon/checkpoints/s1-c.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/s1-d.md`
-
-<a id="src-checkpoints-s1-d"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/s1-d.md -->
-# S1-D · A voice in the arena
-
-**2F · S1 E24** · Original webtoon · Scene reconstruction
-
-Bam holds the throne in the Crown Game. Khun and Rak have to defend it. A familiar voice gives Bam reason to look for Rachel as a masked attacker closes in.
-
-## Who can know
-
-Bam has personal grounds for recognition. For someone in the stands this may look like a split second of inattention. The wager over Black March still matters to Anaak.
-
-## Leave open
-
-Stop before Bam leaves his seat. The cost of breaking position is already real, the result still open.
-
-**Evidence.** [S1-D and its sources](#s1-d) provide the wider episode context, including events beyond this pause. This sheet uses indirect scene evidence. Keep any later project corrections in the project.
-<!-- END TowerOfGod/Canon/checkpoints/s1-d.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/s1-e.md`
-
-<a id="src-checkpoints-s1-e"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/s1-e.md -->
-# S1-E · A warning in class
-
-**2F · S1 E28–30** · Original webtoon · Scene reconstruction
-
-Recovering from the Crown Game, Bam joins Wave Controller instruction. His contract with the 2F Administrator brings a private warning about the constraint he has accepted.
-
-## Who can know
-
-The class hears the general lesson. Another student cannot quote the private answer. Hoh has reason to watch a newcomer who learns unusually fast.
-
-## Leave open
-
-Begin with the exercise due in class. Knowing the vocabulary gives a newcomer no automatic control over Shinsu.
-
-**Evidence.** [S1-E and its sources](#s1-e) provide the wider episode context, including events beyond this pause. This sheet uses indirect scene evidence. Keep any later project corrections in the project.
-<!-- END TowerOfGod/Canon/checkpoints/s1-e.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/s1-f.md`
-
-<a id="src-checkpoints-s1-f"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/s1-f.md -->
-# S1-F · The hostage
-
-**2F · S1 E35–51** · Original webtoon · Scene reconstruction
-
-During Team B’s Hide-and-Seek round Hoh has taken Rachel hostage. Bam faces a danger the scoring system does not reward him for solving. Quant is the opposing Ranker.
-
-## Who can know
-
-Hoh has read a message about how to remove a rival. Seeing him threaten Rachel does not establish who sent it. A pursuer outside the room needs a sight line or a report.
-
-## Leave open
-
-Hold the contest clock and hostage crisis together. Stop before the intervention and injury resolve.
-
-**Evidence.** [S1-F and its sources](#s1-f) provide the wider episode context, including events beyond this pause. This sheet uses indirect scene evidence. Keep any later project corrections in the project.
-<!-- END TowerOfGod/Canon/checkpoints/s1-f.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/s1-g.md`
-
-<a id="src-checkpoints-s1-g"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/s1-g.md -->
-# S1-G · The prognosis
-
-**2F · S1 E52–56** · Original webtoon · Scene reconstruction
-
-Hoh is dead. Rachel has been wounded and is reported unable to walk. Bam wants a way to keep climbing with her.
-
-## Who can know
-
-A wound can be real even if an assessment of its consequences is unreliable. Khun has the results of his own maneuvers to reconsider.
-
-## Leave open
-
-The practical issue is whether the pair can still qualify. No special trial has yet been completed.
-
-**Evidence.** [S1-G and its sources](#s1-g) provide the wider episode context, including events beyond this pause. This sheet uses indirect scene evidence. Keep any later project corrections in the project.
-<!-- END TowerOfGod/Canon/checkpoints/s1-g.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/s1-h.md`
-
-<a id="src-checkpoints-s1-h"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/s1-h.md -->
-# S1-H · After the Bull
-
-**2F · S1 E57–74, late in the hunt** · Original webtoon · Scene reconstruction
-
-Bam has revealed his Irregular status to the group to request the test. Inside the bubble Bam and Rachel have survived the immediate danger from the Bull.
-
-## Who can know
-
-Other participants have different jobs. An ally tracking the hunt can know that the way is clearing without seeing the pair’s hands or hearing their words.
-
-## Leave open
-
-Stop with both still inside. Preserve who could see into the bubble before advancing the exchange.
-
-**Evidence.** [S1-H and its sources](#s1-h) provide the wider episode context, including events beyond this pause. This sheet uses indirect scene evidence. Keep any later project corrections in the project.
-<!-- END TowerOfGod/Canon/checkpoints/s1-h.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/s1-i.md`
-
-<a id="src-checkpoints-s1-i"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/s1-i.md -->
-# S1-I · Two accounts of the fall
-
-**2F · end of S1 E78** · Original webtoon · Scene reconstruction
-
-Rachel stood and pushed Bam out of the bubble. The party above has a report of his loss and a reason to help her ascend. Below, Bam is alive and Hwaryun offers a way to seek answers.
-
-## Who can know
-
-Bam saw what Rachel did. The companions upstairs do not share that view. Rachel’s earlier exchange with Headon belongs to its participants. Khun’s suspicions can coexist with support in public.
-
-## Leave open
-
-Choose the upper group or the survivor before continuing. Neither side can hear the other by default.
-
-**Evidence.** [S1-I and its sources](#s1-i) provide the wider episode context, including events beyond this pause. This sheet uses indirect scene evidence. Keep any later project corrections in the project.
-<!-- END TowerOfGod/Canon/checkpoints/s1-i.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/s2-a.md`
-
-<a id="src-checkpoints-s2-a"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/s2-a.md -->
-# S2-A · A high score and a refusal
-
-**20F · S2 E1–10** · Original webtoon · Scene reconstruction
-
-Ja Wangnan cannot afford another failure. The strongest test taker, Jue Viole Grace, has identified himself as a FUG Slayer candidate and refused to select partners. Mule Love has a problem.
-
-## Who can know
-
-People in the room can react to FUG and the score. Readers can connect Bam and Viole. Wangnan has no such introduction.
-
-## Leave open
-
-The examiner needs to deal with a candidate whose stated aim conflicts with team selection. Leave the outcome of the next test open.
-
-**Evidence.** [S2-A and its sources](#s2-a) provide the wider episode context, including events beyond this pause. This sheet uses indirect scene evidence. Keep any later project corrections in the project.
-<!-- END TowerOfGod/Canon/checkpoints/s2-a.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/s2-b.md`
-
-<a id="src-checkpoints-s2-b"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/s2-b.md -->
-# S2-B · A team by result
-
-**20F · close of S2 E22** · Original webtoon · Scene reconstruction
-
-Wangnan’s switch has made the victory count for a group. Viole, Wangnan, Yihwa, Horyang, Arkraptor, Prince, Miseng and Goseng pass together. Nia is dead.
-
-## Who can know
-
-Wangnan has reasons for sparing Lurker that interest Viole. Those reasons are more personal than the public result. Viole has made no general promise to protect every new teammate.
-
-## Leave open
-
-A shared result forces practical contact. Let the group work out meals and sleeping arrangements before assuming friendship.
-
-**Evidence.** [S2-B and its sources](#s2-b) provide the wider episode context, including events beyond this pause. This sheet uses indirect scene evidence. Keep any later project corrections in the project.
-<!-- END TowerOfGod/Canon/checkpoints/s2-b.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/s2-c.md`
-
-<a id="src-checkpoints-s2-c"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/s2-c.md -->
-# S2-C · Inside Zygaena
-
-**21F · S2 E29–33** · Original webtoon · Scene reconstruction
-
-Wangnan’s team has entered Zygaena for its flower. Their search has put them in the path of another interested party.
-
-## Who can know
-
-A test brief can establish the value of retrieving a flower without explaining who benefits from scarcity. The team has yet to learn everything the stranger knows.
-
-## Leave open
-
-Set the distance between the flower, the stranger and the people who might be hurt if Viole goes straight for it.
-
-**Evidence.** [S2-C and its sources](#s2-c) provide the wider episode context, including events beyond this pause. This sheet uses indirect scene evidence. Keep any later project corrections in the project.
-<!-- END TowerOfGod/Canon/checkpoints/s2-c.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/s2-d.md`
-
-<a id="src-checkpoints-s2-d"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/s2-d.md -->
-# S2-D · Survivors of the Hand
-
-**28F · late S2 E38–55** · Original webtoon · Scene reconstruction
-
-The explosion at the Hand of Arlen has separated the parties. Khun has survived. Hwaryun has confirmed that Viole is Bam, and Khun’s route now runs through Wangnan’s team.
-
-## Who can know
-
-A survivor at the ruin cannot describe the attack on Dan elsewhere from observation. FUG can exploit uncertainty over Khun’s fate.
-
-## Leave open
-
-A message that someone survived has to get past the people watching Viole. Track the sender and recipient.
-
-**Evidence.** [S2-D and its sources](#s2-d) provide the wider episode context, including events beyond this pause. This sheet uses indirect scene evidence. Keep any later project corrections in the project.
-<!-- END TowerOfGod/Canon/checkpoints/s2-d.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/s2-e.md`
-
-<a id="src-checkpoints-s2-e"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/s2-e.md -->
-# S2-E · Recognition aboard ship
-
-**30F · S2 E56–80** · Original webtoon · Scene reconstruction
-
-Aboard the Archimedes, Rak has found and embraced Viole. Endorsi recognizes the person who owes her a date. The Workshop Battle still has public rules and spectators.
-
-## Who can know
-
-FUG can use a friendship that becomes visible. An embrace tells an onlooker that two people know one another without revealing the whole history of 2F.
-
-## Leave open
-
-Return to who is watching and who has time for a private meeting. Leave the tournament result unplayed.
-
-**Evidence.** [S2-E and its sources](#s2-e) provide the wider episode context, including events beyond this pause. This sheet uses indirect scene evidence. Keep any later project corrections in the project.
-<!-- END TowerOfGod/Canon/checkpoints/s2-e.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/s2-f.md`
-
-<a id="src-checkpoints-s2-f"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/s2-f.md -->
-# S2-F · The exit from the Workshop
-
-**30F · end of S2 E110** · Original webtoon · Scene reconstruction
-
-Bam has connected to a Thorn fragment and escaped with his friends. Khun and Rak can talk to him again without having to arrange a rescue through the game. Horyang still needs help.
-
-## Who can know
-
-The people aboard the evacuation ship know who got out with them. The location of Cassano and the full uses of Emile require other evidence.
-
-## Leave open
-
-Reunion permits an ordinary conversation. Separate the promise to help Horyang from a confirmed way to do it.
-
-**Evidence.** [S2-F and its sources](#s2-f) provide the wider episode context, including events beyond this pause. This sheet uses indirect scene evidence. Keep any later project corrections in the project.
-<!-- END TowerOfGod/Canon/checkpoints/s2-f.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/s2-g.md`
-
-<a id="src-checkpoints-s2-g"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/s2-g.md -->
-# S2-G · A missed departure
-
-**35F · close of S2 E152** · Original webtoon · Scene reconstruction
-
-Rachel has pushed Bam away at the platform and boarded the Hell Train. Hwaryun is a captive. Wangnan and Yihwa got aboard. Bam’s party has missed the departure.
-
-## Who can know
-
-A witness to Bam’s collapse knows he overextended himself. Someone aboard cannot see how quickly those left behind can resume the chase.
-
-## Leave open
-
-An interception needs another route, ordinary tests and enough time. Keep the two groups on separate clocks.
-
-**Evidence.** [S2-G and its sources](#s2-g) provide the wider episode context, including events beyond this pause. This sheet uses indirect scene evidence. Keep any later project corrections in the project.
-<!-- END TowerOfGod/Canon/checkpoints/s2-g.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/s2-h.md`
-
-<a id="src-checkpoints-s2-h"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/s2-h.md -->
-# S2-H · A month to prepare
-
-**Hell Train · S2 E166–171** · Original webtoon · Scene reconstruction
-
-Pedro has imposed a preparation period. Hoaqin wants to restore White. Bam’s encounter with the God of Guardians in the Rice Pot gives him a different kind of training problem.
-
-## Who can know
-
-Boro and Daniel have a history with Roen that newer passengers lack. Neither combatant can see the other’s full preparation.
-
-## Leave open
-
-Choose a day inside the allotted month only if the project has fixed it. No result from the coming contest is available.
-
-**Evidence.** [S2-H and its sources](#s2-h) provide the wider episode context, including events beyond this pause. This sheet uses indirect scene evidence. Keep any later project corrections in the project.
-<!-- END TowerOfGod/Canon/checkpoints/s2-h.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/s2-i.md`
-
-<a id="src-checkpoints-s2-i"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/s2-i.md -->
-# S2-I · The price of going farther
-
-**Hell Train · S2 E196–197** · Original webtoon · Scene reconstruction
-
-Bam received help from the souls carried by the last clone during the Dallar Show. Yuri has reached him and heard enough about FUG to want retaliation. The party wants access to 43F.
-
-## Who can know
-
-Yuri’s concern for Bam and his reluctance to widen the harm lead them toward different solutions. Rescuing a hostage did not confer permanent control over every soul.
-
-## Leave open
-
-Yuri needs some reason to trust the party’s survival prospects. No station challenge has been won for her yet.
-
-**Evidence.** [S2-I and its sources](#s2-i) provide the wider episode context, including events beyond this pause. This sheet uses indirect scene evidence. Keep any later project corrections in the project.
-<!-- END TowerOfGod/Canon/checkpoints/s2-i.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/s2-j.md`
-
-<a id="src-checkpoints-s2-j"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/s2-j.md -->
-# S2-J · Two claims to a name
-
-**39F · inside S2 E198–225** · Original webtoon · Scene reconstruction
-
-At Name Hunt Station, Kaiser’s name matters to both groups. Endorsi needs to restore her standing. Bam needs proof for Yuri before going to 43F.
-
-## Who can know
-
-Agreement about whom to defeat leaves a dispute over who receives credit. A public name can be controlled by station rules even while friends remember its owner.
-
-## Leave open
-
-Identify who can challenge whom and what the station will record. Leave the result and any transfer open.
-
-**Evidence.** [S2-J and its sources](#s2-j) provide the wider episode context, including events beyond this pause. This sheet uses indirect scene evidence. Keep any later project corrections in the project.
-<!-- END TowerOfGod/Canon/checkpoints/s2-j.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/s2-k.md`
-
-<a id="src-checkpoints-s2-k"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/s2-k.md -->
-# S2-K · News that has not traveled
-
-**Hell Train · S2 E226–231** · Original webtoon · Scene reconstruction
-
-Hoaqin has consumed Prince. Arkraptor died on the weapon Rachel held as he intervened for Wangnan. Wangnan and Miseng are under pressure.
-
-## Who can know
-
-The two deaths have different immediate causes. Bam is already worried about companions missing after the station. He has no full account of these losses.
-
-## Leave open
-
-Choose a surviving witness before sending a report. Do not give a distant party a survivor’s words automatically.
-
-**Evidence.** [S2-K and its sources](#s2-k) provide the wider episode context, including events beyond this pause. This sheet uses indirect scene evidence. Keep any later project corrections in the project.
-<!-- END TowerOfGod/Canon/checkpoints/s2-k.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/s2-l.md`
-
-<a id="src-checkpoints-s2-l"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/s2-l.md -->
-# S2-L · Garam’s account
-
-**43F · S2 E239–241** · Original webtoon · Scene reconstruction
-
-Garam has related the story of Arlene, V and the child to Bam. The death of the Administrator has shaped the floor they stand on. Enryu’s name is tied to the Thorn.
-
-## Who can know
-
-The account reaches Bam through Garam. Someone in a different part of the floor has no access to this conversation. Garam can still withhold parts of the story.
-
-## Leave open
-
-Let Bam distinguish what he has been told from what he can test here. Other parties still have their own problems on the floor.
-
-**Evidence.** [S2-L and its sources](#s2-l) provide the wider episode context, including events beyond this pause. This sheet uses indirect scene evidence. Keep any later project corrections in the project.
-<!-- END TowerOfGod/Canon/checkpoints/s2-l.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/s2-m.md`
-
-<a id="src-checkpoints-s2-m"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/s2-m.md -->
-# S2-M · A wager in the data world
-
-**Hidden Floor · S2 E284–297** · Original webtoon · Scene reconstruction
-
-Data Eduan has intervened. The wager buys Bam time to train before facing Data Jahad again. Khun and Rak have their own training to do.
-
-## Who can know
-
-The recorded Eduan can speak about the companions of his climb. The present Family Head has no established memory of this new conversation.
-
-## Leave open
-
-Choose the exercise and how much of the agreed interval has passed. A training target is still a target.
-
-**Evidence.** [S2-M and its sources](#s2-m) provide the wider episode context, including events beyond this pause. This sheet uses indirect scene evidence. Keep any later project corrections in the project.
-<!-- END TowerOfGod/Canon/checkpoints/s2-m.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/s2-n.md`
-
-<a id="src-checkpoints-s2-n"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/s2-n.md -->
-# S2-N · Orders and evidence
-
-**Hell Train · S2 E309–315** · Original webtoon · Scene reconstruction
-
-Khun is incapacitated and preserved in ice. Bam has confronted Rachel using Beta’s evidence. She has answered with a claim about Arlene. Separately, Jahad’s orders target FUG, the train’s Regulars and the Po Bidau family.
-
-## Who can know
-
-People aboard see the immediate crisis. Military recipients have orders. Neither group has an automatic view of the other briefing. Rachel’s claim about Arlene is a statement with a strategic use.
-
-## Leave open
-
-Keep the party’s exchange apart from military deliberations. A treatment lead cannot yet stand in for recovery.
-
-**Evidence.** [S2-N and its sources](#s2-n) provide the wider episode context, including events beyond this pause. This sheet uses indirect scene evidence. Keep any later project corrections in the project.
-<!-- END TowerOfGod/Canon/checkpoints/s2-n.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/s2-o.md`
-
-<a id="src-checkpoints-s2-o"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/s2-o.md -->
-# S2-O · Two exits from the Last Station
-
-**44F and evacuation routes · end of S2 E337** · Original webtoon · Scene reconstruction
-
-Bam has survived the Last Station and accepted training from Evankhell. Ha Jinsung is a prisoner despite Kallavan’s account of his death. Gustang has separately offered Rachel three wishes.
-
-## Who can know
-
-The audience can connect the evacuation, the prisoner and the offer. The evacuees do not collectively possess those three reports. Keep the wish terms open.
-
-## Leave open
-
-Choose the evacuees or the prisoners before cutting away. The offered training is still ahead of Bam.
-
-**Evidence.** [S2-O and its sources](#s2-o) provide the wider episode context, including events beyond this pause. This sheet uses indirect scene evidence. Keep any later project corrections in the project.
-<!-- END TowerOfGod/Canon/checkpoints/s2-o.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/s3-a.md`
-
-<a id="src-checkpoints-s3-a"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/s3-a.md -->
-# S3-A · A rescue inside a rescue
-
-**52F · S3 E1–9** · Original webtoon · Scene reconstruction
-
-Two years have passed since the Last Station. Bam is trying to recruit Baylord Yama for the rescue of Ha Jinsung. Louie can lead him toward Deng Deng, who wants a future away from the Cage.
-
-## Who can know
-
-The boy’s willingness to help does not give Bam authority to promise what Yama will accept. Karaka and Bam share a teacher but bring different influence to the negotiation.
-
-## Leave open
-
-Start with the boy or the people guarding him. Negotiating with the Slayer requires reaching him at the Cage.
-
-**Evidence.** [S3-A and its sources](#s3-a) provide the wider episode context, including events beyond this pause. This sheet uses indirect scene evidence. Keep any later project corrections in the project.
-<!-- END TowerOfGod/Canon/checkpoints/s3-a.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/s3-b.md`
-
-<a id="src-checkpoints-s3-b"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/s3-b.md -->
-# S3-B · The heart and the population
-
-**Cage · S3 E20–32** · Original webtoon · Scene reconstruction
-
-Doom’s return has exposed what the recovery of his heart costs Deng Deng. Yama has had to confront the threat to the canine population. Khel Hellam needs fighters at the Wall.
-
-## Who can know
-
-A spectator at the festival knows less than a brother who remembers why Doom was sealed. The elder's forecast gives him a motive to act, without revealing the outcome.
-
-## Leave open
-
-Separate rescue of an individual from protection of the population. Check which fighters have already been moved away from the Cage.
-
-**Evidence.** [S3-B and its sources](#s3-b) provide the wider episode context, including events beyond this pause. This sheet uses indirect scene evidence. Keep any later project corrections in the project.
-<!-- END TowerOfGod/Canon/checkpoints/s3-b.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/s3-c.md`
-
-<a id="src-checkpoints-s3-c"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/s3-c.md -->
-# S3-C · Awakening into a different war
-
-**Wall of Peaceful Coexistence · S3 E33–48** · Original webtoon · Scene reconstruction
-
-Yasratcha has demonstrated control over canine fighters. Dowon and Cha are awake. Bam now has to reckon with both the old war and the price of mobilizing for his master.
-
-## Who can know
-
-The two awakened warriors can draw opposite conclusions from a warning. Yama has experienced a loss on another front. None of them possesses a complete record of the intervening years.
-
-## Leave open
-
-Establish which section of the Wall the viewpoint can reach. A person who fears renewed war has reason to obstruct a rescue.
-
-**Evidence.** [S3-C and its sources](#s3-c) provide the wider episode context, including events beyond this pause. This sheet uses indirect scene evidence. Keep any later project corrections in the project.
-<!-- END TowerOfGod/Canon/checkpoints/s3-c.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/s3-d.md`
-
-<a id="src-checkpoints-s3-d"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/s3-d.md -->
-# S3-D · A result the office can repeat
-
-**Ranking bureau · S3 E50** · Original webtoon · Scene reconstruction
-
-Bam has beaten the test Ranker Pan in an official match. He is still a C-rank Regular. The victory gives people considering the Nest rescue a result they can check.
-
-## Who can know
-
-Witnesses can report a result. They cannot report that every possible opponent would lose or that Jinsung has been freed. Volunteers still have to travel.
-
-## Leave open
-
-Use the first reactions to the record. A single victory has not changed the climb’s administrative requirements.
-
-**Evidence.** [S3-D and its sources](#s3-d) provide the wider episode context, including events beyond this pause. This sheet uses indirect scene evidence. Keep any later project corrections in the project.
-<!-- END TowerOfGod/Canon/checkpoints/s3-d.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/s3-e.md`
-
-<a id="src-checkpoints-s3-e"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/s3-e.md -->
-# S3-E · A provocation during the rescue
-
-**Nest · S3 E67–98, pursuit inside the game** · Original webtoon · Scene reconstruction
-
-White has caught up with Bam during the Cat Tower operation. He claims responsibility for the deaths of both Prince and Arkraptor. Aria has reason to get Bam away from this confrontation.
-
-## Who can know
-
-White can provoke using a partial truth. Compare the survivors’ separate knowledge of each death. Allies on other boards cannot hear this exchange without a link.
-
-## Leave open
-
-Stop at the provocation. The rescue clock still matters, and the next injury has yet to happen.
-
-**Evidence.** [S3-E and its sources](#s3-e) provide the wider episode context, including events beyond this pause. This sheet uses indirect scene evidence. Keep any later project corrections in the project.
-<!-- END TowerOfGod/Canon/checkpoints/s3-e.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/s3-f.md`
-
-<a id="src-checkpoints-s3-f"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/s3-f.md -->
-# S3-F · Leviathan inside
-
-**Nest · S3 E99–128, inside the operation** · Original webtoon · Scene reconstruction
-
-Maschenny has used access to Jinsung as leverage. Bam has taken Leviathan into himself inside the Suspendium. Traumerei’s discarded memories are now a danger to more than one faction.
-
-## Who can know
-
-A passenger inside Bam and the public display of a power are different sources. His friends cannot hear everything he hears. Knowing what was sealed does not secure a path home.
-
-## Leave open
-
-Account for the gate, the captors and the remaining escape route. Stop before assigning every evacuee a destination.
-
-**Evidence.** [S3-F and its sources](#s3-f) provide the wider episode context, including events beyond this pause. This sheet uses indirect scene evidence. Keep any later project corrections in the project.
-<!-- END TowerOfGod/Canon/checkpoints/s3-f.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/s3-g.md`
-
-<a id="src-checkpoints-s3-g"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/s3-g.md -->
-# S3-G · The proposed competition
-
-**Lo Po Bia custody · S3 E129–138** · Original webtoon · Scene reconstruction
-
-Traumerei wants to bind Bam to the Lo Po Bia family through marriage. Lilial objects. Jinsung has proposed a contest. Bam has pressed a claim to compete for his own freedom.
-
-## Who can know
-
-A father or sponsor can want an alliance a candidate rejects. Reaching the competition requires an invitation or a credible route into the venue.
-
-## Leave open
-
-The immediate question is who sets the terms. A place in the competition implies no consent to its intended result.
-
-**Evidence.** [S3-G and its sources](#s3-g) provide the wider episode context, including events beyond this pause. This sheet uses indirect scene evidence. Keep any later project corrections in the project.
-<!-- END TowerOfGod/Canon/checkpoints/s3-g.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/s3-h.md`
-
-<a id="src-checkpoints-s3-h"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/s3-h.md -->
-# S3-H · Two clocks at the gate
-
-**Hotel and gate · S3 E139–159** · Original webtoon · Scene reconstruction
-
-Khun has lost a chess match against Traumerei. The Lighthouse showed a gate image delayed by two minutes. Winning the board and intercepting the escape have become separate questions.
-
-## Who can know
-
-Distinguish the operator of the feed, the observer who trusted it and anyone actually standing by the gate. This trick establishes a local delay only.
-
-## Leave open
-
-Check the true gate state before an order to pursue. Leave the terms of any further wager to the next exchange.
-
-**Evidence.** [S3-H and its sources](#s3-h) provide the wider episode context, including events beyond this pause. This sheet uses indirect scene evidence. Keep any later project corrections in the project.
-<!-- END TowerOfGod/Canon/checkpoints/s3-h.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/s3-i.md`
-
-<a id="src-checkpoints-s3-i"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/s3-i.md -->
-# S3-I · The missing contents
-
-**Book expedition · S3 E160–176** · Original webtoon · Scene reconstruction
-
-Dumas has recovered Gustang’s volume. Bam carries the information that was in it. Lobadon’s effort to obtain leverage over the war cannot be assessed from the cover alone.
-
-## Who can know
-
-A courier can verify physical possession. A recipient must inspect the book to report its state. Carrying information does not establish full conscious recall.
-
-## Leave open
-
-Choose which carrier is being tracked. A message about one of them can send a pursuer to the wrong person.
-
-**Evidence.** [S3-I and its sources](#s3-i) provide the wider episode context, including events beyond this pause. This sheet uses indirect scene evidence. Keep any later project corrections in the project.
-<!-- END TowerOfGod/Canon/checkpoints/s3-i.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/s3-j.md`
-
-<a id="src-checkpoints-s3-j"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/s3-j.md -->
-# S3-J · Pieces before the match
-
-**Sprout · S3 E177–198** · Original webtoon · Scene reconstruction
-
-At the Sprout the contest over pieces is underway. Endorsi has the Po Bidau king. Dumas has turned the struggle over his armor into an immediate danger to Khun and Rak. Urek and Luslec have separate reasons to intervene.
-
-## Who can know
-
-Someone who can see a chess piece has no necessary view inside the armor. A Family order also needs to reach a branch leader who still intends to obey it.
-
-## Leave open
-
-Pick one front. Decide which pieces can physically reach the board before resolving a wager about arrival.
-
-**Evidence.** [S3-J and its sources](#s3-j) provide the wider episode context, including events beyond this pause. This sheet uses indirect scene evidence. Keep any later project corrections in the project.
-<!-- END TowerOfGod/Canon/checkpoints/s3-j.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/s3-k.md`
-
-<a id="src-checkpoints-s3-k"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/s3-k.md -->
-# S3-K · A disputed account of a death
-
-**Sprout · S3 E199–209, return from the memory** · Original webtoon · Scene reconstruction
-
-The account of Ameuz’s murder has exposed two incompatible accusations. Enkidu blamed V publicly and implicated Traumerei in private. Gustang must face his own treatment of the evidence.
-
-## Who can know
-
-The memory concerns the old companions. Participants fighting at the Sprout have no automatic access to the inquiry. The face Enkidu wore and the will behind an act are separate questions.
-
-## Leave open
-
-Resume in the present with the people who can use that testimony. No fighter outside the memory has gained extra days of preparation.
-
-**Evidence.** [S3-K and its sources](#s3-k) provide the wider episode context, including events beyond this pause. This sheet uses indirect scene evidence. Keep any later project corrections in the project.
-<!-- END TowerOfGod/Canon/checkpoints/s3-k.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/s3-l.md`
-
-<a id="src-checkpoints-s3-l"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/s3-l.md -->
-# S3-L · What a loss can cost
-
-**Sprout · S3 E219** · Original webtoon · Scene reconstruction
-
-The stakes of the duel between Gustang and Traumerei now include the position and protection of a Family Head. The contest for pieces and the conflict around Bam continue.
-
-## Who can know
-
-Both combatants still enjoy their protection until a loss is adjudicated. A participant who learned only the original terms may still be trying to free Bam.
-
-## Leave open
-
-Check the king pieces separately from injuries suffered during combat. A spectacular blow is insufficient to adjudicate the game.
-
-**Evidence.** [S3-L and its sources](#s3-l) provide the wider episode context, including events beyond this pause. This sheet uses indirect scene evidence. Keep any later project corrections in the project.
-<!-- END TowerOfGod/Canon/checkpoints/s3-l.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/s3-m.md`
-
-<a id="src-checkpoints-s3-m"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/s3-m.md -->
-# S3-M · The hand that struck
-
-**Sprout · S3 E230–232** · Original webtoon · Scene reconstruction
-
-V has acted through Bam’s body and struck Traumerei. Gustang recognizes V. Urek intervenes. Luslec helps V escape. The game still has to be decided.
-
-## Who can know
-
-A distant witness might accurately describe Bam’s face and misidentify the person acting. Recognition by an old companion has different weight from a view across the battlefield.
-
-## Leave open
-
-Stop before the verdict of the board. Separate interception, evacuation and the delivery of each king.
-
-**Evidence.** [S3-M and its sources](#s3-m) provide the wider episode context, including events beyond this pause. This sheet uses indirect scene evidence. Keep any later project corrections in the project.
-<!-- END TowerOfGod/Canon/checkpoints/s3-m.md -->
-
----
-
-[Contents](#volume-contents) · `TowerOfGod/Canon/checkpoints/s3-n.md`
-
-<a id="src-checkpoints-s3-n"></a>
-
-<!-- BEGIN TowerOfGod/Canon/checkpoints/s3-n.md -->
-# S3-N · Three reports after the match
-
-**Separated parties · end of S3 E235** · Original webtoon · Scene reconstruction
-
-Gustang won. Traumerei lost his protection and died. Khun and Endorsi have a promise of help in finding Bam. On the FUG side Bam can hear V. Elsewhere Maria has confronted members of the old party, and Adori has attacked the Po Bidau mothership.
-
-## Who can know
-
-Jinsung has reason to distinguish his student from the presence he encountered. A report about the ship does not confirm every passenger’s fate. Khun needs a route to hear what happened with Maria.
-
-## Leave open
-
-This is the main-series boundary. No next move, complete casualty list, stable division of control or continuation date is assumed.
-
-**Evidence.** [S3-N and its sources](#s3-n) provide the wider episode context, including events beyond this pause. This sheet uses indirect scene evidence. Keep any later project corrections in the project.
-<!-- END TowerOfGod/Canon/checkpoints/s3-n.md -->

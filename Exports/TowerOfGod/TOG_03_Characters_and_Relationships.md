@@ -1,10 +1,10 @@
 # Tower of God · 03 · Characters and relationships
 
-[01 World and sources](TOG_01_World_Laws_and_Sources.md) · [02 Story and checkpoints](TOG_02_Timeline_Story_and_Checkpoints.md) · **03 Characters and relationships**
+[01 World and laws](TOG_01_World_Laws_and_Sources.md) · [02 Story and timeline](TOG_02_Timeline_Story_and_Checkpoints.md) · **03 Characters** · [04 Tests and scenes](TOG_04_Tests_and_Interactive_Scenes.md) · [05 Episodes, TV and Urek](TOG_05_Episode_Index_TV_and_Urek_Mazino.md)
 
-**Author notes through Season 3 E235.** Match the [name or alias](#src-characters-roster) to the selected scene. Read the latest applicable profile entry, then check [what reached the speaker](#src-relationships-knowledge) before writing an exchange. The [dialogue examples](#src-dialogue) are original exercises.
+**Author notes through S3 E235.** Match a [name or alias](#src-characters-roster) to the selected scene. Read the latest applicable profile, then check [what reached the speaker](#src-relationships-knowledge) before writing an exchange. The [dialogue examples](#src-dialogue) are original exercises.
 
-Keep the three Markdown volumes together for navigation. This volume includes 20 of the 122 Markdown documents in the [source snapshot](https://github.com/Blue-Cheesecake/NovelsContext/tree/2e9f5b2a0cae2b4117cd20f5930ae387aa221d67/TowerOfGod). Graph data and query tools remain in the repository.
+Keep all five Markdown volumes in the same folder for cross-volume links. This volume includes 20 of the 122 documents in the [source snapshot](https://github.com/Blue-Cheesecake/NovelsContext/tree/2e9f5b2a0cae2b4117cd20f5930ae387aa221d67/TowerOfGod). Graph data and query tools remain in the repository.
 
 <a id="volume-contents"></a>
 
@@ -12,13 +12,13 @@ Keep the three Markdown volumes together for navigation. This volume includes 20
 
 ### Find a topic across volumes
 
-| I need | Go to |
+| I need to | Go to |
 | --- | --- |
-| Location and access | [Atlas](TOG_01_World_Laws_and_Sources.md#src-floors-index) · [Train](TOG_01_World_Laws_and_Sources.md#src-floors-rail) · [Costs](TOG_01_World_Laws_and_Sources.md#src-daily-life-residents) · [Advancement](TOG_01_World_Laws_and_Sources.md#src-tests-index) |
-| Who could win | [Contracts](TOG_01_World_Laws_and_Sources.md#src-laws-contracts) · [Team positions](TOG_01_World_Laws_and_Sources.md#src-positions-index) · [Techniques](TOG_01_World_Laws_and_Sources.md#src-techniques-index) · [Months](TOG_01_World_Laws_and_Sources.md#src-artifacts-months) |
-| Story and time | [Clocks](TOG_02_Timeline_Story_and_Checkpoints.md#src-history-scene-clocks) · [S1](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-detail-s1) · [S2](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-detail-s2) · [S3](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-detail-s3) · [Independent climb](TOG_02_Timeline_Story_and_Checkpoints.md#src-play-independent) |
-| Voices and allegiances | [Names](#src-characters-roster) · [Families](#src-families-index) · [Army](#src-politics-army) · [FUG](#src-factions-fug) · [Dialogue](#src-relationships-voices) |
-| Evidence | [Research map](TOG_01_World_Laws_and_Sources.md#src-phase-2) · [Coverage](TOG_01_World_Laws_and_Sources.md#src-coverage) · [Disputes](TOG_01_World_Laws_and_Sources.md#src-open-questions) · [TV](TOG_02_Timeline_Story_and_Checkpoints.md#src-screen-continuity) · [Prequel](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-episodes) |
+| Place a scene | [Atlas](TOG_01_World_Laws_and_Sources.md#src-floors-index) · [Train](TOG_01_World_Laws_and_Sources.md#src-floors-rail) · [Costs and residence](TOG_01_World_Laws_and_Sources.md#src-daily-life-residents) · [Tests](TOG_04_Tests_and_Interactive_Scenes.md#src-tests-index) |
+| Set the time | [Clocks](TOG_02_Timeline_Story_and_Checkpoints.md#src-history-scene-clocks) · [Story progression](TOG_02_Timeline_Story_and_Checkpoints.md#src-03-story-progression) · [38 scene sheets](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-index) · [111 pauses](TOG_04_Tests_and_Interactive_Scenes.md#src-graph-scenes-readme) |
+| Write an exchange | [Roster](#src-characters-roster) · [Knowledge](#src-relationships-knowledge) · [Families](#src-families-index) · [Dialogue](#src-relationships-voices) |
+| Resolve an action | [Contracts](TOG_01_World_Laws_and_Sources.md#src-laws-contracts) · [Techniques](TOG_01_World_Laws_and_Sources.md#src-techniques-index) · [Months](TOG_01_World_Laws_and_Sources.md#src-artifacts-months) · [Changed outcomes](TOG_04_Tests_and_Interactive_Scenes.md#src-play-branches) |
+| Check the evidence | [Sources](TOG_01_World_Laws_and_Sources.md#src-sources) · [Disputed claims](TOG_01_World_Laws_and_Sources.md#src-open-questions) · [Episode finder](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-evidence-webtoon) · [TV](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-screen-continuity) · [Prequel](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-episodes) |
 
 ### Climbers and the people they encounter
 
@@ -293,7 +293,7 @@ Garam’s seclusion on 43F limits who can approach her. She has reason to test B
 | --- | --- | --- |
 | Phantaminum · 펜타미넘 | The [palace account](https://namu.moe/w/펜타미넘) describes an intruder who killed royal Rankers, reached the king and disappeared. Yuri is linked to the encounter. | The reason for leaving, the details of any private exchange and a complete account of the attack. The silhouette in the early serial supplies little basis for a physical description. |
 | Enryu · 엔류 | The [43F account](https://namu.moe/w/엔류) associates red Shinsu and the death of an Administrator with Enryu. [S2 E240–241](TOG_02_Timeline_Story_and_Checkpoints.md#s2-l) places the incident in a larger account involving Arlen and the Thorn. | Seeing the remains, hearing a prophecy and personally witnessing the battle provide very different grounds for a statement. Enryu's feat alone cannot tell someone how another outsider would fare. |
-| Urek Mazino · 우렉 마지노 | A celebrity with exceptional force, personal attachments and a goal beyond the Tower. [Zygaena](TOG_02_Timeline_Story_and_Checkpoints.md#s2-c) puts an interested outsider in a local test. [43F](TOG_02_Timeline_Story_and_Checkpoints.md#s2-l) shows him trying to reach Hell Joe under unusual environmental constraints. | People who know the legend may initially fail to identify him. His interest in getting outside does not make him a ready recruit for a war against the king. See [his profile](#src-characters-allies) and the [separate prequel](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-urek-mazino). |
+| Urek Mazino · 우렉 마지노 | A celebrity with exceptional force, personal attachments and a goal beyond the Tower. [Zygaena](TOG_02_Timeline_Story_and_Checkpoints.md#s2-c) puts an interested outsider in a local test. [43F](TOG_02_Timeline_Story_and_Checkpoints.md#s2-l) shows him trying to reach Hell Joe under unusual environmental constraints. | People who know the legend may initially fail to identify him. His interest in getting outside does not make him a ready recruit for a war against the king. See [his profile](#src-characters-allies) and the [separate prequel](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-urek-mazino). |
 
 **Ranking background.** The [Korean Irregular directory](https://www.namu.moe/w/비선별인원) gives the familiar order of Phantaminum, Enryu, Jahad and Urek in positions one through four. Treat the list as supplementary context. It records institutional standing, leaves unobserved matchups unresolved and does not determine a fight's objective. Claims about a wider cosmology need independent support in the selected continuity.
 
@@ -647,7 +647,7 @@ Three early tests of this distinction are [Khun's account of Maria](TOG_02_Timel
 
 Ari Bright Sharon encounters White in royal service at the Last Station. Their discussion of her family makes the usual association with peace striking in a division commander. Her needle work and ability to suppress her presence distinguish the example from an Arie sword demonstration. A pacifist reputation can motivate a request to mediate or a pointed accusation of hypocrisy. It cannot force her to release a prisoner. [Family directory, Ari section](https://namu.moe/w/위대한%20가문) · [Royal command](https://namu.moe/w/자하드%20왕가)
 
-**Name and timeline warning.** Older supplementary accounts use **Ari Han**. The current Korean directory gives **Ari Shin** (아리 신) and includes material from the [Urek prequel](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-urek-mazino), including UM59–60 and UM68. Keep those source labels visible. An early main-series character can say “the Head of the Ari family” if the edition in use has yet to establish a personal name. Do not introduce two Heads to solve a naming change.
+**Name and timeline warning.** Older supplementary accounts use **Ari Han**. The current Korean directory gives **Ari Shin** (아리 신) and includes material from the [Urek prequel](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-urek-mazino), including UM59–60 and UM68. Keep those source labels visible. An early main-series character can say “the Head of the Ari family” if the edition in use has yet to establish a personal name. Do not introduce two Heads to solve a naming change.
 
 ## Eurasia · talent, refusal and a sealed daughter
 
@@ -706,7 +706,7 @@ Before giving the user character a choice, make the price visible in ordinary te
 
 [Ten houses](#src-families-index) · [Po Bidau register](#src-families-po-bidau) · [Royal squadrons](#src-politics-army) · [War witnesses](#src-characters-war) · [Season 3](TOG_02_Timeline_Story_and_Checkpoints.md#src-story-season-3)
 
-**Author reference through S3 E235.** This register follows the 38 entries beginning with Lo Po Bia in the English [Rankers category](https://towerofgod.fandom.com/wiki/Category:Rankers) used for the coverage audit. It adds prominent family members outside that sample. That category supplies search names. The [Korean family directory, especially §§3 and 5](https://namu.moe/w/로%20포%20비아%20가문) gives branch and duty assignments unless a more specific account is linked. All are secondary. Check the relevant [serial entry](TOG_01_World_Laws_and_Sources.md#src-evidence-season-3) before making a succession, exact rank, death or family relationship decisive. Suggested reactions and limits on disclosure are writing inferences.
+**Author reference through S3 E235.** This register follows the 38 entries beginning with Lo Po Bia in the English [Rankers category](https://towerofgod.fandom.com/wiki/Category:Rankers) used for the coverage audit. It adds prominent family members outside that sample. That category supplies search names. The [Korean family directory, especially §§3 and 5](https://namu.moe/w/로%20포%20비아%20가문) gives branch and duty assignments unless a more specific account is linked. All are secondary. Check the relevant [serial entry](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-evidence-season-3) before making a succession, exact rank, death or family relationship decisive. Suggested reactions and limits on disclosure are writing inferences.
 
 ## Three people can issue incompatible orders
 
@@ -1007,7 +1007,7 @@ Use this file to choose **who could actually help**. An emblem, a contract, a co
 
 ## Wolhaiksong and the search for a way outside
 
-[Organization and member register](https://namu.moe/w/월하익송) · [Zygaena, S2 E23–37](TOG_02_Timeline_Story_and_Checkpoints.md#s2-c) · [After the Workshop, E107–110](TOG_02_Timeline_Story_and_Checkpoints.md#s2-f) · [Urek side-story boundary](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-urek-mazino)
+[Organization and member register](https://namu.moe/w/월하익송) · [Zygaena, S2 E23–37](TOG_02_Timeline_Story_and_Checkpoints.md#s2-c) · [After the Workshop, E107–110](TOG_02_Timeline_Story_and_Checkpoints.md#s2-f) · [Urek side-story boundary](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-urek-mazino)
 
 Baek Ryun leads the organization based on 77F. Urek Mazino is its co-founder and deputy. Interest in reaching the outside can bring people together across political lines. Urek's personal offer to Viole illustrates that openness. His later concern for who survives the conflict between Family Heads gives him very specific reasons to intervene. A traveler can hold a Wing Tree token and still owe an answer to an invitation.
 
@@ -1246,15 +1246,15 @@ A stranger offers to carry a message and asks who should receive it. First check
 
 | Moment | Possible reply | What the answer protects |
 | --- | --- | --- |
-| [Bam at the threshold](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-s1-a) | “Rachel. Did you see her come through here?” | The offer becomes a lead. He has little reason yet to consider what a stranger could do with her name. |
-| [Viole at 20F](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-s2-a) | “I don't have anyone to send it to.” | The brief answer steers attention away from people who can be used against him. The stranger hears a refusal and may draw the wrong conclusion. |
-| [Khun after the Hand](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-s2-d) | “Who told you I needed a messenger?” | A question tests the source. Confirming survival or naming a destination has a cost. |
-| [Rak at the Workshop](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-s2-e) | “Move. I'll tell the turtle myself.” | Direct action suits someone who has just regained a companion. His name for someone can betray familiarity in front of strangers. |
-| [Wangnan under pressure](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-s2-k) | “Can you get her out of here first?” | An immediate obligation can outrank the full account of a loss. A protective demand need not explain the danger to its listener. |
+| [Bam at the threshold](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s1-a) | “Rachel. Did you see her come through here?” | The offer becomes a lead. He has little reason yet to consider what a stranger could do with her name. |
+| [Viole at 20F](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s2-a) | “I don't have anyone to send it to.” | The brief answer steers attention away from people who can be used against him. The stranger hears a refusal and may draw the wrong conclusion. |
+| [Khun after the Hand](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s2-d) | “Who told you I needed a messenger?” | A question tests the source. Confirming survival or naming a destination has a cost. |
+| [Rak at the Workshop](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s2-e) | “Move. I'll tell the turtle myself.” | Direct action suits someone who has just regained a companion. His name for someone can betray familiarity in front of strangers. |
+| [Wangnan under pressure](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s2-k) | “Can you get her out of here first?” | An immediate obligation can outrank the full account of a loss. A protective demand need not explain the danger to its listener. |
 
 ## Write a conversation that leaves someone wrong
 
-**After the [test on 2F](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-s1-i).** A participant away from the bubble is trying to remember the last time an order came through. Khun wants a sequence before he decides what to share.
+**After the [test on 2F](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s1-i).** A participant away from the bubble is trying to remember the last time an order came through. Khun wants a sequence before he decides what to share.
 
 > “She said he went under.”
 >
@@ -1266,7 +1266,7 @@ A stranger offers to carry a message and asks who should receive it. First check
 
 The participant has repeated a report. Khun has acquired a gap in observation. Neither has a second eyewitness to the decisive movement. A later account can change what Khun suspects without retroactively giving him a better view.
 
-**At [the gate](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-s3-h).** Two officers disagree. One has a direct view and the other has been watching a Lighthouse.
+**At [the gate](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s3-h).** Two officers disagree. One has a direct view and the other has been watching a Lighthouse.
 
 > “Close it.”
 >
@@ -1284,7 +1284,7 @@ The detail gives the first officer something to check. Whether the ship really p
 - **Endorsi.** Determine whether the other person is treating her as a Princess, an opponent or a friend with an unpaid promise. A change in address or a pointed reminder can move the conversation between those roles.
 - **Hansung and Lero-Ro.** Give both a reason to care about the test. An objection about a contestant's actual chance of survival can meet a careful answer about the organizer's authority. What the organizer omits may matter later.
 - **Garam and Gustang.** Consider which part of a story the listener can verify and what the disclosure will make them do. An old witness can describe a concrete incident and still leave the crucial inference to someone else.
-- **Jinsung.** A teacher can notice the way a student speaks before understanding why it changed. In the [last sequence](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-s3-n), separate recognition of the face from trust in the speaker.
+- **Jinsung.** A teacher can notice the way a student speaks before understanding why it changed. In the [last sequence](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s3-n), separate recognition of the face from trust in the speaker.
 
 For the underlying actions, check [companions](#src-characters-allies), [rivals and patrons](#src-characters-rivals) and [the central five](#src-characters-dossiers). Translate the intention, hierarchy and familiarity into the project's chosen language. Nicknames and verbal habits work best when the listener's response matters.
 <!-- END TowerOfGod/Canon/dialogue.md -->
