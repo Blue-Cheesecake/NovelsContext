@@ -1,0 +1,10 @@
+{"lines":[36,36],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":97,"type":"save","v":1}
+{"id":"d097","kind":"event","lines":[36,36],"name":"S3 E157–159 · Confrontation between the Heads","type":"node"}
+{"id":"d097_window","layer":"canon","lines":[36,36],"predicate":"window","subject":"d097","type":"edge","value":"S3 E157–159"}
+{"id":"d097_site","layer":"canon","lines":[36,36],"predicate":"site","subject":"d097","type":"edge","value":"Confrontation between the Heads"}
+{"id":"d097_summary","layer":"canon","lines":[36,36],"predicate":"summary","subject":"d097","type":"edge","value":"Gustang has intervened through Khun’s Lighthouse. The Heads have accepted a new proposal with a venue chosen by Gustang."}
+{"id":"d097_knowledge_boundary","layer":"canon","lines":[36,36],"predicate":"knowledge_boundary","subject":"d097","type":"edge","value":"Khun knows the condition for leaving Bam alone. He cannot guarantee either Family will stop pursuing them on the way."}
+{"id":"d097_decision","layer":"narrator","lines":[36,36],"predicate":"decision","subject":"d097","type":"edge","value":"Which route gives the party a chance to arrive before play?"}
+{"id":"d097_mentions_bam","layer":"canon","lines":[36,36],"object":"bam","predicate":"mentions","subject":"d097","type":"edge"}
+{"id":"d097_mentions_khun","layer":"canon","lines":[36,36],"object":"khun","predicate":"mentions","subject":"d097","type":"edge"}
+{"id":"d097_mentions_gustang","layer":"canon","lines":[36,36],"object":"gustang","predicate":"mentions","subject":"d097","type":"edge"}

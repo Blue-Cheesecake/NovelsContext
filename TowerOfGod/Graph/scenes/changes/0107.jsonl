@@ -1,0 +1,10 @@
+{"lines":[46,46],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":107,"type":"save","v":1}
+{"id":"d107","kind":"event","lines":[46,46],"name":"S3 E219–225 · Fleet during Revolution’s intervention","type":"node"}
+{"id":"d107_window","layer":"canon","lines":[46,46],"predicate":"window","subject":"d107","type":"edge","value":"S3 E219–225"}
+{"id":"d107_site","layer":"canon","lines":[46,46],"predicate":"site","subject":"d107","type":"edge","value":"Fleet during Revolution’s intervention"}
+{"id":"d107_summary","layer":"canon","lines":[46,46],"predicate":"summary","subject":"d107","type":"edge","value":"The danger to a losing Head’s standing has emerged. Dowon and Doom have fallen amid a new attack."}
+{"id":"d107_knowledge_boundary","layer":"canon","lines":[46,46],"predicate":"knowledge_boundary","subject":"d107","type":"edge","value":"Cha’s warning and the attack itself reach different witnesses. A shared enemy gives no assurance of common command."}
+{"id":"d107_decision","layer":"narrator","lines":[46,46],"predicate":"decision","subject":"d107","type":"edge","value":"Who can identify the new attackers well enough to direct an evacuation?"}
+{"id":"d107_mentions_doom","layer":"canon","lines":[46,46],"object":"doom","predicate":"mentions","subject":"d107","type":"edge"}
+{"id":"d107_mentions_dowon","layer":"canon","lines":[46,46],"object":"dowon","predicate":"mentions","subject":"d107","type":"edge"}
+{"id":"d107_mentions_cha","layer":"canon","lines":[46,46],"object":"cha","predicate":"mentions","subject":"d107","type":"edge"}

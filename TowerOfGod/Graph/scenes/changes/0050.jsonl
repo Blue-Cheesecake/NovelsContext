@@ -1,0 +1,13 @@
+{"lines":[34,34],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":50,"type":"save","v":1}
+{"id":"d050","kind":"event","lines":[34,34],"name":"S2 E166–171 · Hell Train preparation interval","type":"node"}
+{"id":"d050_window","layer":"canon","lines":[34,34],"predicate":"window","subject":"d050","type":"edge","value":"S2 E166–171"}
+{"id":"d050_site","layer":"canon","lines":[34,34],"predicate":"site","subject":"d050","type":"edge","value":"Hell Train preparation interval"}
+{"id":"d050_summary","layer":"canon","lines":[34,34],"predicate":"summary","subject":"d050","type":"edge","value":"Pedro has set a contest with time to prepare. Bam has entered the Rice Pot. Hoaqin is seeking the other parts of White."}
+{"id":"d050_knowledge_boundary","layer":"canon","lines":[34,34],"predicate":"knowledge_boundary","subject":"d050","type":"edge","value":"Only Bam has experienced his own inner encounter. The passengers can see Hoaqin's movements only where they have observers."}
+{"id":"d050_decision","layer":"narrator","lines":[34,34],"predicate":"decision","subject":"d050","type":"edge","value":"How should the party divide training time, reconnaissance and protection?"}
+{"id":"d050_mentions_bam","layer":"canon","lines":[34,34],"object":"bam","predicate":"mentions","subject":"d050","type":"edge"}
+{"id":"pedro","kind":"name","lines":[34,34],"name":"Pedro","type":"node"}
+{"id":"d050_mentions_pedro","layer":"canon","lines":[34,34],"object":"pedro","predicate":"mentions","subject":"d050","type":"edge"}
+{"id":"d050_mentions_hoaqin","layer":"canon","lines":[34,34],"object":"hoaqin","predicate":"mentions","subject":"d050","type":"edge"}
+{"id":"white","kind":"name","lines":[34,34],"name":"White","type":"node"}
+{"id":"d050_mentions_white","layer":"canon","lines":[34,34],"object":"white","predicate":"mentions","subject":"d050","type":"edge"}

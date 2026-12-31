@@ -1,0 +1,11 @@
+{"lines":[37,37],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":98,"type":"save","v":1}
+{"id":"d098","kind":"event","lines":[37,37],"name":"S3 E160–166 · Aquarium exit and Lobadon’s force","type":"node"}
+{"id":"d098_window","layer":"canon","lines":[37,37],"predicate":"window","subject":"d098","type":"edge","value":"S3 E160–166"}
+{"id":"d098_site","layer":"canon","lines":[37,37],"predicate":"site","subject":"d098","type":"edge","value":"Aquarium exit and Lobadon’s force"}
+{"id":"d098_summary","layer":"canon","lines":[37,37],"predicate":"summary","subject":"d098","type":"edge","value":"Bam has faced the danger in the aquarium. Elsewhere Yasratcha has discussed obtaining a book for Lobadon."}
+{"id":"d098_knowledge_boundary","layer":"canon","lines":[37,37],"predicate":"knowledge_boundary","subject":"d098","type":"edge","value":"Bam knows the conditions outside the submarine. His escape provides no details of the deal concerning the beastkin."}
+{"id":"d098_decision","layer":"narrator","lines":[37,37],"predicate":"decision","subject":"d098","type":"edge","value":"What assurance can Lobadon provide for the people whose freedom is at stake?"}
+{"id":"d098_mentions_bam","layer":"canon","lines":[37,37],"object":"bam","predicate":"mentions","subject":"d098","type":"edge"}
+{"id":"d098_mentions_yasratcha","layer":"canon","lines":[37,37],"object":"yasratcha","predicate":"mentions","subject":"d098","type":"edge"}
+{"id":"lobadon","kind":"name","lines":[37,37],"name":"Lobadon","type":"node"}
+{"id":"d098_mentions_lobadon","layer":"canon","lines":[37,37],"object":"lobadon","predicate":"mentions","subject":"d098","type":"edge"}

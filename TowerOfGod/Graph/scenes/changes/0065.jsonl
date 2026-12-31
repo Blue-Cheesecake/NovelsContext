@@ -1,0 +1,11 @@
+{"lines":[49,49],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":65,"type":"save","v":1}
+{"id":"d065","kind":"event","lines":[49,49],"name":"S2 E309–315 · Royal Altar and Hell Train","type":"node"}
+{"id":"d065_window","layer":"canon","lines":[49,49],"predicate":"window","subject":"d065","type":"edge","value":"S2 E309–315"}
+{"id":"d065_site","layer":"canon","lines":[49,49],"predicate":"site","subject":"d065","type":"edge","value":"Royal Altar and Hell Train"}
+{"id":"d065_summary","layer":"canon","lines":[49,49],"predicate":"summary","subject":"d065","type":"edge","value":"The court has received three targets. On the Train Bam has seen evidence of Rachel's attack on Khun and confronted her. Khun remains in ice."}
+{"id":"d065_knowledge_boundary","layer":"canon","lines":[49,49],"predicate":"knowledge_boundary","subject":"d065","type":"edge","value":"The people at the Altar and the climbers viewing the evidence have different information. Rachel's claims about Arlene are her account."}
+{"id":"d065_decision","layer":"narrator","lines":[49,49],"predicate":"decision","subject":"d065","type":"edge","value":"Who can verify a lead on treatment for Khun while the crew prepares to disembark?"}
+{"id":"d065_mentions_bam","layer":"canon","lines":[49,49],"object":"bam","predicate":"mentions","subject":"d065","type":"edge"}
+{"id":"d065_mentions_rachel","layer":"canon","lines":[49,49],"object":"rachel","predicate":"mentions","subject":"d065","type":"edge"}
+{"id":"d065_mentions_khun","layer":"canon","lines":[49,49],"object":"khun","predicate":"mentions","subject":"d065","type":"edge"}
+{"id":"d065_mentions_arlene","layer":"canon","lines":[49,49],"object":"arlene","predicate":"mentions","subject":"d065","type":"edge"}

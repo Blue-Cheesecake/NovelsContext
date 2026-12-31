@@ -1,0 +1,12 @@
+{"lines":[38,38],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":99,"type":"save","v":1}
+{"id":"d099","kind":"event","lines":[38,38],"name":"S3 E167–172 · Book convoy","type":"node"}
+{"id":"d099_window","layer":"canon","lines":[38,38],"predicate":"window","subject":"d099","type":"edge","value":"S3 E167–172"}
+{"id":"d099_site","layer":"canon","lines":[38,38],"predicate":"site","subject":"d099","type":"edge","value":"Book convoy"}
+{"id":"d099_summary","layer":"canon","lines":[38,38],"predicate":"summary","subject":"d099","type":"edge","value":"Dumas has survived damage to his armor and secured the volume despite Jinsung and Karaka’s intervention."}
+{"id":"d099_knowledge_boundary","layer":"canon","lines":[38,38],"predicate":"knowledge_boundary","subject":"d099","type":"edge","value":"The courier can verify possession of the book. Bam has a different connection to what it contained."}
+{"id":"d099_decision","layer":"narrator","lines":[38,38],"predicate":"decision","subject":"d099","type":"edge","value":"Who can establish whether the delivery includes the information being sought?"}
+{"id":"d099_mentions_bam","layer":"canon","lines":[38,38],"object":"bam","predicate":"mentions","subject":"d099","type":"edge"}
+{"id":"d099_mentions_jinsung","layer":"canon","lines":[38,38],"object":"jinsung","predicate":"mentions","subject":"d099","type":"edge"}
+{"id":"d099_mentions_karaka","layer":"canon","lines":[38,38],"object":"karaka","predicate":"mentions","subject":"d099","type":"edge"}
+{"id":"dumas","kind":"name","lines":[38,38],"name":"Dumas","type":"node"}
+{"id":"d099_mentions_dumas","layer":"canon","lines":[38,38],"object":"dumas","predicate":"mentions","subject":"d099","type":"edge"}

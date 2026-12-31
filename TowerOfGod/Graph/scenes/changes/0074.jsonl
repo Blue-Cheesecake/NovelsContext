@@ -1,0 +1,12 @@
+{"lines":[13,13],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":74,"type":"save","v":1}
+{"id":"d074","kind":"event","lines":[13,13],"name":"S3 E17–21 · Cage and sealed chamber","type":"node"}
+{"id":"d074_window","layer":"canon","lines":[13,13],"predicate":"window","subject":"d074","type":"edge","value":"S3 E17–21"}
+{"id":"d074_site","layer":"canon","lines":[13,13],"predicate":"site","subject":"d074","type":"edge","value":"Cage and sealed chamber"}
+{"id":"d074_summary","layer":"canon","lines":[13,13],"predicate":"summary","subject":"d074","type":"edge","value":"Doom has awakened through the heart taken from Deng Deng. Khun and Rak have to escape his reach."}
+{"id":"d074_knowledge_boundary","layer":"canon","lines":[13,13],"predicate":"knowledge_boundary","subject":"d074","type":"edge","value":"Knowing whose heart was removed gives no location for the boy’s own heart."}
+{"id":"d074_decision","layer":"narrator","lines":[13,13],"predicate":"decision","subject":"d074","type":"edge","value":"Can anyone stop Doom without endangering the canine people who depend on him?"}
+{"id":"d074_mentions_khun","layer":"canon","lines":[13,13],"object":"khun","predicate":"mentions","subject":"d074","type":"edge"}
+{"id":"d074_mentions_rak","layer":"canon","lines":[13,13],"object":"rak","predicate":"mentions","subject":"d074","type":"edge"}
+{"id":"d074_mentions_deng_deng","layer":"canon","lines":[13,13],"object":"deng_deng","predicate":"mentions","subject":"d074","type":"edge"}
+{"id":"doom","kind":"name","lines":[13,13],"name":"Doom","type":"node"}
+{"id":"d074_mentions_doom","layer":"canon","lines":[13,13],"object":"doom","predicate":"mentions","subject":"d074","type":"edge"}

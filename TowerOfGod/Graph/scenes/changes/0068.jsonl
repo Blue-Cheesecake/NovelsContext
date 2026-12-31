@@ -1,0 +1,13 @@
+{"lines":[52,52],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":68,"type":"save","v":1}
+{"id":"d068","kind":"event","lines":[52,52],"name":"S2 E327–335 · Station battle and Jinsung's separate interception","type":"node"}
+{"id":"d068_window","layer":"canon","lines":[52,52],"predicate":"window","subject":"d068","type":"edge","value":"S2 E327–335"}
+{"id":"d068_site","layer":"canon","lines":[52,52],"predicate":"site","subject":"d068","type":"edge","value":"Station battle and Jinsung's separate interception"}
+{"id":"d068_summary","layer":"canon","lines":[52,52],"predicate":"summary","subject":"d068","type":"edge","value":"Jinsung fought Kallavan. The wounded commander reached Bam and claimed Jinsung was dead. Bam attacked despite the opportunity to evacuate."}
+{"id":"d068_knowledge_boundary","layer":"canon","lines":[52,52],"predicate":"knowledge_boundary","subject":"d068","type":"edge","value":"Bam heard Kallavan's account. He was absent when Maschenny intervened in the earlier fight."}
+{"id":"d068_decision","layer":"narrator","lines":[52,52],"predicate":"decision","subject":"d068","type":"edge","value":"Who can bring Bam within reach of transport and obtain an independent account?"}
+{"id":"d068_mentions_bam","layer":"canon","lines":[52,52],"object":"bam","predicate":"mentions","subject":"d068","type":"edge"}
+{"id":"d068_mentions_jinsung","layer":"canon","lines":[52,52],"object":"jinsung","predicate":"mentions","subject":"d068","type":"edge"}
+{"id":"kallavan","kind":"name","lines":[52,52],"name":"Kallavan","type":"node"}
+{"id":"d068_mentions_kallavan","layer":"canon","lines":[52,52],"object":"kallavan","predicate":"mentions","subject":"d068","type":"edge"}
+{"id":"maschenny","kind":"name","lines":[52,52],"name":"Maschenny","type":"node"}
+{"id":"d068_mentions_maschenny","layer":"canon","lines":[52,52],"object":"maschenny","predicate":"mentions","subject":"d068","type":"edge"}

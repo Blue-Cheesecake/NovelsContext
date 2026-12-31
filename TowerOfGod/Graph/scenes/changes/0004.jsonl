@@ -1,0 +1,11 @@
+{"lines":[12,12],"path":"TowerOfGod/Canon/checkpoints/detail_s1.md","project":"TowerOfGod","run":"scenes","save":4,"type":"save","v":1}
+{"id":"d004","kind":"event","lines":[12,12],"name":"S1 E7–8 · 2F, open field","type":"node"}
+{"id":"d004_window","layer":"canon","lines":[12,12],"predicate":"window","subject":"d004","type":"edge","value":"S1 E7–8"}
+{"id":"d004_site","layer":"canon","lines":[12,12],"predicate":"site","subject":"d004","type":"edge","value":"2F, open field"}
+{"id":"d004_summary","layer":"canon","lines":[12,12],"predicate":"summary","subject":"d004","type":"edge","value":"The killing phase has ended. Survivors have five minutes to make groups of three. Rak has been hunting strong prey and is within reach of Bam and Khun."}
+{"id":"d004_knowledge_boundary","layer":"canon","lines":[12,12],"predicate":"knowledge_boundary","subject":"d004","type":"edge","value":"All three heard the changed condition. Only Khun knows how he means to exploit the pursuit. Rak has made no promise to protect either boy."}
+{"id":"d004_decision","layer":"narrator","lines":[12,12],"predicate":"decision","subject":"d004","type":"edge","value":"Who will get close enough to make contact with Rak before the count expires?"}
+{"id":"d004_mentions_bam","layer":"canon","lines":[12,12],"object":"bam","predicate":"mentions","subject":"d004","type":"edge"}
+{"id":"d004_mentions_khun","layer":"canon","lines":[12,12],"object":"khun","predicate":"mentions","subject":"d004","type":"edge"}
+{"id":"rak","kind":"name","lines":[12,12],"name":"Rak","type":"node"}
+{"id":"d004_mentions_rak","layer":"canon","lines":[12,12],"object":"rak","predicate":"mentions","subject":"d004","type":"edge"}

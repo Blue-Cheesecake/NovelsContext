@@ -1,0 +1,12 @@
+{"lines":[14,14],"path":"TowerOfGod/Canon/checkpoints/detail_s1.md","project":"TowerOfGod","run":"scenes","save":6,"type":"save","v":1}
+{"id":"d006","kind":"event","lines":[14,14],"name":"S1 E11–13 · Twelve doors","type":"node"}
+{"id":"d006_window","layer":"canon","lines":[14,14],"predicate":"window","subject":"d006","type":"edge","value":"S1 E11–13"}
+{"id":"d006_site","layer":"canon","lines":[14,14],"predicate":"site","subject":"d006","type":"edge","value":"Twelve doors"}
+{"id":"d006_summary","layer":"canon","lines":[14,14],"predicate":"summary","subject":"d006","type":"edge","value":"The group has heard signs of other teams failing. Hansung Yu has put Khun, Rak and Bam before twelve doors and a running clock. Khun is checking the clues again."}
+{"id":"d006_knowledge_boundary","layer":"canon","lines":[14,14],"predicate":"knowledge_boundary","subject":"d006","type":"edge","value":"The repeated interval is observable. Khun’s memories of his family are private. No contestant in this room has verified what is behind each door."}
+{"id":"d006_decision","layer":"narrator","lines":[14,14],"predicate":"decision","subject":"d006","type":"edge","value":"How long will the others leave the choice to Khun before someone tries a handle?"}
+{"id":"d006_mentions_bam","layer":"canon","lines":[14,14],"object":"bam","predicate":"mentions","subject":"d006","type":"edge"}
+{"id":"d006_mentions_khun","layer":"canon","lines":[14,14],"object":"khun","predicate":"mentions","subject":"d006","type":"edge"}
+{"id":"d006_mentions_rak","layer":"canon","lines":[14,14],"object":"rak","predicate":"mentions","subject":"d006","type":"edge"}
+{"id":"hansung","kind":"name","lines":[14,14],"name":"Hansung","type":"node"}
+{"id":"d006_mentions_hansung","layer":"canon","lines":[14,14],"object":"hansung","predicate":"mentions","subject":"d006","type":"edge"}

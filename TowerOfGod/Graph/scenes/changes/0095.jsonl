@@ -1,0 +1,13 @@
+{"lines":[34,34],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":95,"type":"save","v":1}
+{"id":"d095","kind":"event","lines":[34,34],"name":"S3 E146–152 · Hotel search for Laura","type":"node"}
+{"id":"d095_window","layer":"canon","lines":[34,34],"predicate":"window","subject":"d095","type":"edge","value":"S3 E146–152"}
+{"id":"d095_site","layer":"canon","lines":[34,34],"predicate":"site","subject":"d095","type":"edge","value":"Hotel search for Laura"}
+{"id":"d095_summary","layer":"canon","lines":[34,34],"predicate":"summary","subject":"d095","type":"edge","value":"Endorsi’s mention of Laura has changed Lilial’s immediate priorities. The Sea Snake has given its account of fatherhood."}
+{"id":"d095_knowledge_boundary","layer":"canon","lines":[34,34],"predicate":"knowledge_boundary","subject":"d095","type":"edge","value":"Lilial has heard a claim about her family. Shilial has her own history with the secret."}
+{"id":"d095_decision","layer":"narrator","lines":[34,34],"predicate":"decision","subject":"d095","type":"edge","value":"Whose cooperation can get the twins to their mother?"}
+{"id":"d095_mentions_endorsi","layer":"canon","lines":[34,34],"object":"endorsi","predicate":"mentions","subject":"d095","type":"edge"}
+{"id":"d095_mentions_lilial","layer":"canon","lines":[34,34],"object":"lilial","predicate":"mentions","subject":"d095","type":"edge"}
+{"id":"laura","kind":"name","lines":[34,34],"name":"Laura","type":"node"}
+{"id":"d095_mentions_laura","layer":"canon","lines":[34,34],"object":"laura","predicate":"mentions","subject":"d095","type":"edge"}
+{"id":"shilial","kind":"name","lines":[34,34],"name":"Shilial","type":"node"}
+{"id":"d095_mentions_shilial","layer":"canon","lines":[34,34],"object":"shilial","predicate":"mentions","subject":"d095","type":"edge"}

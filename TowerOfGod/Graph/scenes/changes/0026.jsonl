@@ -1,0 +1,11 @@
+{"lines":[10,10],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":26,"type":"save","v":1}
+{"id":"d026","kind":"event","lines":[10,10],"name":"S2 E6–10 · 20F strength assessment and lodging","type":"node"}
+{"id":"d026_window","layer":"canon","lines":[10,10],"predicate":"window","subject":"d026","type":"edge","value":"S2 E6–10"}
+{"id":"d026_site","layer":"canon","lines":[10,10],"predicate":"site","subject":"d026","type":"edge","value":"20F strength assessment and lodging"}
+{"id":"d026_summary","layer":"canon","lines":[10,10],"predicate":"summary","subject":"d026","type":"edge","value":"The strongest contestant has given the name Jue Viole Grace, declared his FUG candidacy and refused seven partners."}
+{"id":"d026_knowledge_boundary","layer":"canon","lines":[10,10],"predicate":"knowledge_boundary","subject":"d026","type":"edge","value":"Love and the contestants heard the refusal. No one in the hall has established why Viole wants to go alone."}
+{"id":"d026_decision","layer":"narrator","lines":[10,10],"predicate":"decision","subject":"d026","type":"edge","value":"Will Wangnan seek terms with Viole or recruit around him?"}
+{"id":"love","kind":"name","lines":[10,10],"name":"Love","type":"node"}
+{"id":"d026_mentions_love","layer":"canon","lines":[10,10],"object":"love","predicate":"mentions","subject":"d026","type":"edge"}
+{"id":"viole","kind":"name","lines":[10,10],"name":"Viole","type":"node"}
+{"id":"d026_mentions_viole","layer":"canon","lines":[10,10],"object":"viole","predicate":"mentions","subject":"d026","type":"edge"}

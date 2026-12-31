@@ -1,0 +1,10 @@
+{"lines":[19,19],"path":"TowerOfGod/Canon/checkpoints/detail_s1.md","project":"TowerOfGod","run":"scenes","save":11,"type":"save","v":1}
+{"id":"d011","kind":"event","lines":[19,19],"name":"S1 E26–27 · Bam’s bedside","type":"node"}
+{"id":"d011_window","layer":"canon","lines":[19,19],"predicate":"window","subject":"d011","type":"edge","value":"S1 E26–27"}
+{"id":"d011_site","layer":"canon","lines":[19,19],"predicate":"site","subject":"d011","type":"edge","value":"Bam’s bedside"}
+{"id":"d011_summary","layer":"canon","lines":[19,19],"predicate":"summary","subject":"d011","type":"edge","value":"The game has ended without a winner. Bam is unconscious. Rachel has come to see him, told Khun about the stars and asked him to conceal her identity."}
+{"id":"d011_knowledge_boundary","layer":"canon","lines":[19,19],"predicate":"knowledge_boundary","subject":"d011","type":"edge","value":"Khun has heard Rachel’s request directly. Bam has heard none of it. A visitor entering now could see Rachel leave without knowing what she asked."}
+{"id":"d011_decision","layer":"narrator","lines":[19,19],"predicate":"decision","subject":"d011","type":"edge","value":"What can Khun promise Rachel while leaving Bam free to make his own choice when he wakes?"}
+{"id":"d011_mentions_bam","layer":"canon","lines":[19,19],"object":"bam","predicate":"mentions","subject":"d011","type":"edge"}
+{"id":"d011_mentions_rachel","layer":"canon","lines":[19,19],"object":"rachel","predicate":"mentions","subject":"d011","type":"edge"}
+{"id":"d011_mentions_khun","layer":"canon","lines":[19,19],"object":"khun","predicate":"mentions","subject":"d011","type":"edge"}

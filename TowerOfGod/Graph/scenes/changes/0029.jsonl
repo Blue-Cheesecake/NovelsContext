@@ -1,0 +1,12 @@
+{"lines":[13,13],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":29,"type":"save","v":1}
+{"id":"d029","kind":"event","lines":[13,13],"name":"S2 E23–25 · 25F and Khun's residence","type":"node"}
+{"id":"d029_window","layer":"canon","lines":[13,13],"predicate":"window","subject":"d029","type":"edge","value":"S2 E23–25"}
+{"id":"d029_site","layer":"canon","lines":[13,13],"predicate":"site","subject":"d029","type":"edge","value":"25F and Khun's residence"}
+{"id":"d029_summary","layer":"canon","lines":[13,13],"predicate":"summary","subject":"d029","type":"edge","value":"Khun has recruited Dan while publicly arranging care and an escort for Rachel."}
+{"id":"d029_knowledge_boundary","layer":"canon","lines":[13,13],"predicate":"knowledge_boundary","subject":"d029","type":"edge","value":"Khun suspects Rachel's account of her injuries. He never saw what happened to Bam under the water."}
+{"id":"d029_decision","layer":"narrator","lines":[13,13],"predicate":"decision","subject":"d029","type":"edge","value":"How much of the private investigation should Dan hear?"}
+{"id":"d029_mentions_bam","layer":"canon","lines":[13,13],"object":"bam","predicate":"mentions","subject":"d029","type":"edge"}
+{"id":"d029_mentions_rachel","layer":"canon","lines":[13,13],"object":"rachel","predicate":"mentions","subject":"d029","type":"edge"}
+{"id":"d029_mentions_khun","layer":"canon","lines":[13,13],"object":"khun","predicate":"mentions","subject":"d029","type":"edge"}
+{"id":"dan","kind":"name","lines":[13,13],"name":"Dan","type":"node"}
+{"id":"d029_mentions_dan","layer":"canon","lines":[13,13],"object":"dan","predicate":"mentions","subject":"d029","type":"edge"}

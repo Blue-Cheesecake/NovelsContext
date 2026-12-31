@@ -1,0 +1,13 @@
+{"lines":[21,21],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":37,"type":"save","v":1}
+{"id":"d037","kind":"event","lines":[21,21],"name":"S2 E66–68 · Archimedes between contests","type":"node"}
+{"id":"d037_window","layer":"canon","lines":[21,21],"predicate":"window","subject":"d037","type":"edge","value":"S2 E66–68"}
+{"id":"d037_site","layer":"canon","lines":[21,21],"predicate":"site","subject":"d037","type":"edge","value":"Archimedes between contests"}
+{"id":"d037_summary","layer":"canon","lines":[21,21],"predicate":"summary","subject":"d037","type":"edge","value":"Hwaryun has told Rak that Bam is alive as Viole. Rak has pressed Khun to help reunite them."}
+{"id":"d037_knowledge_boundary","layer":"canon","lines":[21,21],"predicate":"knowledge_boundary","subject":"d037","type":"edge","value":"Rak has a source he trusts. Their private exchange leaves the other competitors with their own impressions of Viole."}
+{"id":"d037_decision","layer":"narrator","lines":[21,21],"predicate":"decision","subject":"d037","type":"edge","value":"How can Rak reach Bam without inviting the attention of his handlers?"}
+{"id":"d037_mentions_bam","layer":"canon","lines":[21,21],"object":"bam","predicate":"mentions","subject":"d037","type":"edge"}
+{"id":"d037_mentions_khun","layer":"canon","lines":[21,21],"object":"khun","predicate":"mentions","subject":"d037","type":"edge"}
+{"id":"d037_mentions_rak","layer":"canon","lines":[21,21],"object":"rak","predicate":"mentions","subject":"d037","type":"edge"}
+{"id":"d037_mentions_hwaryun","layer":"canon","lines":[21,21],"object":"hwaryun","predicate":"mentions","subject":"d037","type":"edge"}
+{"id":"d037_mentions_viole","layer":"canon","lines":[21,21],"object":"viole","predicate":"mentions","subject":"d037","type":"edge"}
+{"id":"d037_told","layer":"canon","lines":[21,21],"object":"rak","predicate":"informed","subject":"hwaryun","type":"edge"}

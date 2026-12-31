@@ -1,0 +1,10 @@
+{"lines":[19,19],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":35,"type":"save","v":1}
+{"id":"d035","kind":"event","lines":[19,19],"name":"S2 E56–57 · 30F approaches to Archimedes","type":"node"}
+{"id":"d035_window","layer":"canon","lines":[19,19],"predicate":"window","subject":"d035","type":"edge","value":"S2 E56–57"}
+{"id":"d035_site","layer":"canon","lines":[19,19],"predicate":"site","subject":"d035","type":"edge","value":"30F approaches to Archimedes"}
+{"id":"d035_summary","layer":"canon","lines":[19,19],"predicate":"summary","subject":"d035","type":"edge","value":"Competitors have gathered for the Workshop Battle. The group has split up around the observation area."}
+{"id":"d035_knowledge_boundary","layer":"canon","lines":[19,19],"predicate":"knowledge_boundary","subject":"d035","type":"edge","value":"A person who saw Prince stay with Miseng can give a last location. They have no view of every route from there."}
+{"id":"d035_decision","layer":"narrator","lines":[19,19],"predicate":"decision","subject":"d035","type":"edge","value":"Who will keep the party in contact while people explore?"}
+{"id":"prince","kind":"name","lines":[19,19],"name":"Prince","type":"node"}
+{"id":"d035_mentions_prince","layer":"canon","lines":[19,19],"object":"prince","predicate":"mentions","subject":"d035","type":"edge"}
+{"id":"d035_mentions_miseng","layer":"canon","lines":[19,19],"object":"miseng","predicate":"mentions","subject":"d035","type":"edge"}

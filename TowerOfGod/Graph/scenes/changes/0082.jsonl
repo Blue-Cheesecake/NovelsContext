@@ -1,0 +1,14 @@
+{"lines":[21,21],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":82,"type":"save","v":1}
+{"id":"d082","kind":"event","lines":[21,21],"name":"S3 E56–59 · Fourth Squadron firing lanes","type":"node"}
+{"id":"d082_window","layer":"canon","lines":[21,21],"predicate":"window","subject":"d082","type":"edge","value":"S3 E56–59"}
+{"id":"d082_site","layer":"canon","lines":[21,21],"predicate":"site","subject":"d082","type":"edge","value":"Fourth Squadron firing lanes"}
+{"id":"d082_summary","layer":"canon","lines":[21,21],"predicate":"summary","subject":"d082","type":"edge","value":"Lefav has hit Evankhell. Dokoko’s body has been destroyed. Kallavan is blocking Bam and Karaka."}
+{"id":"d082_knowledge_boundary","layer":"canon","lines":[21,21],"predicate":"knowledge_boundary","subject":"d082","type":"edge","value":"The sniper saw a fall. The brothers saw a body break. Neither observation settles what remains behind cover or inside the bird."}
+{"id":"d082_decision","layer":"narrator","lines":[21,21],"predicate":"decision","subject":"d082","type":"edge","value":"Can Khun confirm either target’s condition before committing his reserve?"}
+{"id":"d082_mentions_bam","layer":"canon","lines":[21,21],"object":"bam","predicate":"mentions","subject":"d082","type":"edge"}
+{"id":"d082_mentions_evankhell","layer":"canon","lines":[21,21],"object":"evankhell","predicate":"mentions","subject":"d082","type":"edge"}
+{"id":"d082_mentions_kallavan","layer":"canon","lines":[21,21],"object":"kallavan","predicate":"mentions","subject":"d082","type":"edge"}
+{"id":"d082_mentions_karaka","layer":"canon","lines":[21,21],"object":"karaka","predicate":"mentions","subject":"d082","type":"edge"}
+{"id":"lefav","kind":"name","lines":[21,21],"name":"Lefav","type":"node"}
+{"id":"d082_mentions_lefav","layer":"canon","lines":[21,21],"object":"lefav","predicate":"mentions","subject":"d082","type":"edge"}
+{"id":"d082_mentions_dokoko","layer":"canon","lines":[21,21],"object":"dokoko","predicate":"mentions","subject":"d082","type":"edge"}

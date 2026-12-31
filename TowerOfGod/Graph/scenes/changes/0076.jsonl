@@ -1,0 +1,13 @@
+{"lines":[15,15],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":76,"type":"save","v":1}
+{"id":"d076","kind":"event","lines":[15,15],"name":"S3 E27–32 · Cage after Gado’s fall","type":"node"}
+{"id":"d076_window","layer":"canon","lines":[15,15],"predicate":"window","subject":"d076","type":"edge","value":"S3 E27–32"}
+{"id":"d076_site","layer":"canon","lines":[15,15],"predicate":"site","subject":"d076","type":"edge","value":"Cage after Gado’s fall"}
+{"id":"d076_summary","layer":"canon","lines":[15,15],"predicate":"summary","subject":"d076","type":"edge","value":"Bam has used Transformation against Gado. Doom has struck Gado down. Louie’s survival depends on the heart Deng Deng needs."}
+{"id":"d076_knowledge_boundary","layer":"canon","lines":[15,15],"predicate":"knowledge_boundary","subject":"d076","type":"edge","value":"Bam has heard Gado’s challenge. Louie cannot infer how hard Bam tried from the outcome alone."}
+{"id":"d076_decision","layer":"narrator","lines":[15,15],"predicate":"decision","subject":"d076","type":"edge","value":"What can Bam tell Louie about the promise he made?"}
+{"id":"d076_mentions_bam","layer":"canon","lines":[15,15],"object":"bam","predicate":"mentions","subject":"d076","type":"edge"}
+{"id":"d076_mentions_louie","layer":"canon","lines":[15,15],"object":"louie","predicate":"mentions","subject":"d076","type":"edge"}
+{"id":"d076_mentions_deng_deng","layer":"canon","lines":[15,15],"object":"deng_deng","predicate":"mentions","subject":"d076","type":"edge"}
+{"id":"d076_mentions_doom","layer":"canon","lines":[15,15],"object":"doom","predicate":"mentions","subject":"d076","type":"edge"}
+{"id":"gado","kind":"name","lines":[15,15],"name":"Gado","type":"node"}
+{"id":"d076_mentions_gado","layer":"canon","lines":[15,15],"object":"gado","predicate":"mentions","subject":"d076","type":"edge"}

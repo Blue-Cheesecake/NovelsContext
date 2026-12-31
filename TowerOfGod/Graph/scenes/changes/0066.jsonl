@@ -1,0 +1,8 @@
+{"lines":[50,50],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":66,"type":"save","v":1}
+{"id":"d066","kind":"event","lines":[50,50],"name":"S2 E316–322 · 44F Last Station approaches","type":"node"}
+{"id":"d066_window","layer":"canon","lines":[50,50],"predicate":"window","subject":"d066","type":"edge","value":"S2 E316–322"}
+{"id":"d066_site","layer":"canon","lines":[50,50],"predicate":"site","subject":"d066","type":"edge","value":"44F Last Station approaches"}
+{"id":"d066_summary","layer":"canon","lines":[50,50],"predicate":"summary","subject":"d066","type":"edge","value":"The army has pressured the station authorities. Hwaryun's escape plan has divided the passengers. Some have been seized."}
+{"id":"d066_knowledge_boundary","layer":"canon","lines":[50,50],"predicate":"knowledge_boundary","subject":"d066","type":"edge","value":"A group that reached the station by one route needs a message or a sighting to identify those captured on another."}
+{"id":"d066_decision","layer":"narrator","lines":[50,50],"predicate":"decision","subject":"d066","type":"edge","value":"Can the escapees locate the prisoners without exposing the people carrying Khun?"}
+{"id":"d066_mentions_hwaryun","layer":"canon","lines":[50,50],"object":"hwaryun","predicate":"mentions","subject":"d066","type":"edge"}

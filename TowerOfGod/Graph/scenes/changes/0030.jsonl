@@ -1,0 +1,12 @@
+{"lines":[14,14],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":30,"type":"save","v":1}
+{"id":"d030","kind":"event","lines":[14,14],"name":"S2 E26–28 · 21F shared lodging","type":"node"}
+{"id":"d030_window","layer":"canon","lines":[14,14],"predicate":"window","subject":"d030","type":"edge","value":"S2 E26–28"}
+{"id":"d030_site","layer":"canon","lines":[14,14],"predicate":"site","subject":"d030","type":"edge","value":"21F shared lodging"}
+{"id":"d030_summary","layer":"canon","lines":[14,14],"predicate":"summary","subject":"d030","type":"edge","value":"Hwaryun and Jinsung have made the cost of Viole's candidacy apparent. Wangnan understands that other lives enforce his obedience."}
+{"id":"d030_knowledge_boundary","layer":"canon","lines":[14,14],"predicate":"knowledge_boundary","subject":"d030","type":"edge","value":"Wangnan's conversation gives him information the other housemates lack."}
+{"id":"d030_decision","layer":"narrator","lines":[14,14],"predicate":"decision","subject":"d030","type":"edge","value":"Can he offer friendship without exposing the people Viole fears for?"}
+{"id":"d030_mentions_hwaryun","layer":"canon","lines":[14,14],"object":"hwaryun","predicate":"mentions","subject":"d030","type":"edge"}
+{"id":"d030_mentions_wangnan","layer":"canon","lines":[14,14],"object":"wangnan","predicate":"mentions","subject":"d030","type":"edge"}
+{"id":"jinsung","kind":"name","lines":[14,14],"name":"Jinsung","type":"node"}
+{"id":"d030_mentions_jinsung","layer":"canon","lines":[14,14],"object":"jinsung","predicate":"mentions","subject":"d030","type":"edge"}
+{"id":"d030_mentions_viole","layer":"canon","lines":[14,14],"object":"viole","predicate":"mentions","subject":"d030","type":"edge"}

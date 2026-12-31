@@ -1,0 +1,10 @@
+{"lines":[29,29],"path":"TowerOfGod/Canon/checkpoints/detail_s1.md","project":"TowerOfGod","run":"scenes","save":21,"type":"save","v":1}
+{"id":"d021","kind":"event","lines":[29,29],"name":"S1 E57–74 · Inside the bubble","type":"node"}
+{"id":"d021_window","layer":"canon","lines":[29,29],"predicate":"window","subject":"d021","type":"edge","value":"S1 E57–74"}
+{"id":"d021_site","layer":"canon","lines":[29,29],"predicate":"site","subject":"d021","type":"edge","value":"Inside the bubble"}
+{"id":"d021_summary","layer":"canon","lines":[29,29],"predicate":"summary","subject":"d021","type":"edge","value":"Bam has struggled to hold the Bull still while attacking. His hand is injured. A concentrated blast has brought the creature down and the immediate attack has stopped."}
+{"id":"d021_knowledge_boundary","layer":"canon","lines":[29,29],"predicate":"knowledge_boundary","subject":"d021","type":"edge","value":"Rachel can see the condition of Bam’s hand. Bam knows what he spent stopping the Bull. Neither has watched the entire confrontation around Anaak."}
+{"id":"d021_decision","layer":"narrator","lines":[29,29],"predicate":"decision","subject":"d021","type":"edge","value":"Does Bam check Rachel first, tend his hand or look for a way to signal the others?"}
+{"id":"d021_mentions_bam","layer":"canon","lines":[29,29],"object":"bam","predicate":"mentions","subject":"d021","type":"edge"}
+{"id":"d021_mentions_rachel","layer":"canon","lines":[29,29],"object":"rachel","predicate":"mentions","subject":"d021","type":"edge"}
+{"id":"d021_mentions_anaak","layer":"canon","lines":[29,29],"object":"anaak","predicate":"mentions","subject":"d021","type":"edge"}

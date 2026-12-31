@@ -1,0 +1,13 @@
+{"lines":[40,40],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":101,"type":"save","v":1}
+{"id":"d101","kind":"event","lines":[40,40],"name":"S3 E177–185 · Approach to the Sprout","type":"node"}
+{"id":"d101_window","layer":"canon","lines":[40,40],"predicate":"window","subject":"d101","type":"edge","value":"S3 E177–185"}
+{"id":"d101_site","layer":"canon","lines":[40,40],"predicate":"site","subject":"d101","type":"edge","value":"Approach to the Sprout"}
+{"id":"d101_summary","layer":"canon","lines":[40,40],"predicate":"summary","subject":"d101","type":"edge","value":"Gustang has found the book emptied. Luslec has delayed Urek. Bellerir has offered a preliminary hunt for chess pieces."}
+{"id":"d101_knowledge_boundary","layer":"canon","lines":[40,40],"predicate":"knowledge_boundary","subject":"d101","type":"edge","value":"The terms announced to the players give little indication of what the Heads hope to remember."}
+{"id":"d101_decision","layer":"narrator","lines":[40,40],"predicate":"decision","subject":"d101","type":"edge","value":"Who should stay together if the game separates the parties?"}
+{"id":"d101_mentions_gustang","layer":"canon","lines":[40,40],"object":"gustang","predicate":"mentions","subject":"d101","type":"edge"}
+{"id":"d101_mentions_urek","layer":"canon","lines":[40,40],"object":"urek","predicate":"mentions","subject":"d101","type":"edge"}
+{"id":"luslec","kind":"name","lines":[40,40],"name":"Luslec","type":"node"}
+{"id":"d101_mentions_luslec","layer":"canon","lines":[40,40],"object":"luslec","predicate":"mentions","subject":"d101","type":"edge"}
+{"id":"bellerir","kind":"name","lines":[40,40],"name":"Bellerir","type":"node"}
+{"id":"d101_mentions_bellerir","layer":"canon","lines":[40,40],"object":"bellerir","predicate":"mentions","subject":"d101","type":"edge"}

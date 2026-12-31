@@ -1,0 +1,12 @@
+{"lines":[46,46],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":62,"type":"save","v":1}
+{"id":"d062","kind":"event","lines":[46,46],"name":"S2 E288–297 · Data Eduan's training ground","type":"node"}
+{"id":"d062_window","layer":"canon","lines":[46,46],"predicate":"window","subject":"d062","type":"edge","value":"S2 E288–297"}
+{"id":"d062_site","layer":"canon","lines":[46,46],"predicate":"site","subject":"d062","type":"edge","value":"Data Eduan's training ground"}
+{"id":"d062_summary","layer":"canon","lines":[46,46],"predicate":"summary","subject":"d062","type":"edge","value":"Khun, Rak and Bam have trained to identify their own shinsu properties and forms. Bam has confronted the counterpart who looks like Viole."}
+{"id":"d062_knowledge_boundary","layer":"canon","lines":[46,46],"predicate":"knowledge_boundary","subject":"d062","type":"edge","value":"The others can observe the exercises. Bam's recollection of living as Viole is his to explain."}
+{"id":"d062_decision","layer":"narrator","lines":[46,46],"predicate":"decision","subject":"d062","type":"edge","value":"Which newly discovered ability is reliable enough to use under pressure?"}
+{"id":"d062_mentions_bam","layer":"canon","lines":[46,46],"object":"bam","predicate":"mentions","subject":"d062","type":"edge"}
+{"id":"d062_mentions_khun","layer":"canon","lines":[46,46],"object":"khun","predicate":"mentions","subject":"d062","type":"edge"}
+{"id":"d062_mentions_rak","layer":"canon","lines":[46,46],"object":"rak","predicate":"mentions","subject":"d062","type":"edge"}
+{"id":"d062_mentions_data_eduan","layer":"canon","lines":[46,46],"object":"data_eduan","predicate":"mentions","subject":"d062","type":"edge"}
+{"id":"d062_mentions_viole","layer":"canon","lines":[46,46],"object":"viole","predicate":"mentions","subject":"d062","type":"edge"}

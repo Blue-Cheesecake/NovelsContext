@@ -1,0 +1,7 @@
+{"lines":[16,16],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":32,"type":"save","v":1}
+{"id":"d032","kind":"event","lines":[16,16],"name":"S2 E38–41 · Approach to the Hand of Arlen","type":"node"}
+{"id":"d032_window","layer":"canon","lines":[16,16],"predicate":"window","subject":"d032","type":"edge","value":"S2 E38–41"}
+{"id":"d032_site","layer":"canon","lines":[16,16],"predicate":"site","subject":"d032","type":"edge","value":"Approach to the Hand of Arlen"}
+{"id":"d032_summary","layer":"canon","lines":[16,16],"predicate":"summary","subject":"d032","type":"edge","value":"Emile circulates answers among Regulars. A report about the Devil of the Right Arm has reached climbers pursuing different interests."}
+{"id":"d032_knowledge_boundary","layer":"canon","lines":[16,16],"predicate":"knowledge_boundary","subject":"d032","type":"edge","value":"A shared title and a popular answer leave the identity of the person in the report uncertain."}
+{"id":"d032_decision","layer":"narrator","lines":[16,16],"predicate":"decision","subject":"d032","type":"edge","value":"Which traveler can verify the sighting independently?"}

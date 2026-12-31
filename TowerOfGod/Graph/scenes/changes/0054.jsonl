@@ -1,0 +1,12 @@
+{"lines":[38,38],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":54,"type":"save","v":1}
+{"id":"d054","kind":"event","lines":[38,38],"name":"S2 E198–211 · Name Hunt Station","type":"node"}
+{"id":"d054_window","layer":"canon","lines":[38,38],"predicate":"window","subject":"d054","type":"edge","value":"S2 E198–211"}
+{"id":"d054_site","layer":"canon","lines":[38,38],"predicate":"site","subject":"d054","type":"edge","value":"Name Hunt Station"}
+{"id":"d054_summary","layer":"canon","lines":[38,38],"predicate":"summary","subject":"d054","type":"edge","value":"Yuri wants Kaiser's name. Endorsi has lost her own. Her friends and Bam's party have conflicting claims on the result."}
+{"id":"d054_knowledge_boundary","layer":"canon","lines":[38,38],"predicate":"knowledge_boundary","subject":"d054","type":"edge","value":"The rival parties can explain their needs. Neither can assume a victory credited to one group will release the other."}
+{"id":"d054_decision","layer":"narrator","lines":[38,38],"predicate":"decision","subject":"d054","type":"edge","value":"Who can negotiate terms before the friends start choosing opponents?"}
+{"id":"d054_mentions_bam","layer":"canon","lines":[38,38],"object":"bam","predicate":"mentions","subject":"d054","type":"edge"}
+{"id":"d054_mentions_yuri","layer":"canon","lines":[38,38],"object":"yuri","predicate":"mentions","subject":"d054","type":"edge"}
+{"id":"d054_mentions_endorsi","layer":"canon","lines":[38,38],"object":"endorsi","predicate":"mentions","subject":"d054","type":"edge"}
+{"id":"kaiser","kind":"name","lines":[38,38],"name":"Kaiser","type":"node"}
+{"id":"d054_mentions_kaiser","layer":"canon","lines":[38,38],"object":"kaiser","predicate":"mentions","subject":"d054","type":"edge"}

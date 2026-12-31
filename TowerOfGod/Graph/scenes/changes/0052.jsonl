@@ -1,0 +1,10 @@
+{"lines":[36,36],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":52,"type":"save","v":1}
+{"id":"d052","kind":"event","lines":[36,36],"name":"S2 E185–195 · Dallar Show hostage stage","type":"node"}
+{"id":"d052_window","layer":"canon","lines":[36,36],"predicate":"window","subject":"d052","type":"edge","value":"S2 E185–195"}
+{"id":"d052_site","layer":"canon","lines":[36,36],"predicate":"site","subject":"d052","type":"edge","value":"Dallar Show hostage stage"}
+{"id":"d052_summary","layer":"canon","lines":[36,36],"predicate":"summary","subject":"d052","type":"edge","value":"Bam has spent chances saving people. The final clone intervened and shared power drawn from White's victims. Yuri has reached Bam."}
+{"id":"d052_knowledge_boundary","layer":"canon","lines":[36,36],"predicate":"knowledge_boundary","subject":"d052","type":"edge","value":"The people saved can describe the rescue. They need testimony from those directly involved to explain the source of the power."}
+{"id":"d052_decision","layer":"narrator","lines":[36,36],"predicate":"decision","subject":"d052","type":"edge","value":"What will Bam tell Yuri about the years since they parted?"}
+{"id":"d052_mentions_bam","layer":"canon","lines":[36,36],"object":"bam","predicate":"mentions","subject":"d052","type":"edge"}
+{"id":"d052_mentions_yuri","layer":"canon","lines":[36,36],"object":"yuri","predicate":"mentions","subject":"d052","type":"edge"}
+{"id":"d052_mentions_white","layer":"canon","lines":[36,36],"object":"white","predicate":"mentions","subject":"d052","type":"edge"}

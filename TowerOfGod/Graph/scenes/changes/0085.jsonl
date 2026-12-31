@@ -1,0 +1,8 @@
+{"lines":[24,24],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":85,"type":"save","v":1}
+{"id":"d085","kind":"event","lines":[24,24],"name":"S3 E67–73 · Cat Tower and game fields","type":"node"}
+{"id":"d085_window","layer":"canon","lines":[24,24],"predicate":"window","subject":"d085","type":"edge","value":"S3 E67–73"}
+{"id":"d085_site","layer":"canon","lines":[24,24],"predicate":"site","subject":"d085","type":"edge","value":"Cat Tower and game fields"}
+{"id":"d085_summary","layer":"canon","lines":[24,24],"predicate":"summary","subject":"d085","type":"edge","value":"Yasratcha has divided the forces. Runners advance on separate paths while their companions hunt mice."}
+{"id":"d085_knowledge_boundary","layer":"canon","lines":[24,24],"predicate":"knowledge_boundary","subject":"d085","type":"edge","value":"A runner can see the next obstacle. The search team has its own view of available routes and captives."}
+{"id":"d085_decision","layer":"narrator","lines":[24,24],"predicate":"decision","subject":"d085","type":"edge","value":"Whose route most urgently needs help from the tower?"}
+{"id":"d085_mentions_yasratcha","layer":"canon","lines":[24,24],"object":"yasratcha","predicate":"mentions","subject":"d085","type":"edge"}

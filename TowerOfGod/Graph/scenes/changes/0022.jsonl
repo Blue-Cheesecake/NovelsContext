@@ -1,0 +1,10 @@
+{"lines":[30,30],"path":"TowerOfGod/Canon/checkpoints/detail_s1.md","project":"TowerOfGod","run":"scenes","save":22,"type":"save","v":1}
+{"id":"d022","kind":"event","lines":[30,30],"name":"S1 E57–74 · Edge of the bubble","type":"node"}
+{"id":"d022_window","layer":"canon","lines":[30,30],"predicate":"window","subject":"d022","type":"edge","value":"S1 E57–74"}
+{"id":"d022_site","layer":"canon","lines":[30,30],"predicate":"site","subject":"d022","type":"edge","value":"Edge of the bubble"}
+{"id":"d022_summary","layer":"canon","lines":[30,30],"predicate":"summary","subject":"d022","type":"edge","value":"Rachel has stood and pushed Bam out. The distance between them is opening."}
+{"id":"d022_knowledge_boundary","layer":"canon","lines":[30,30],"predicate":"knowledge_boundary","subject":"d022","type":"edge","value":"Bam has experienced the push. Rachel knows what she did. Seeing a figure fall from a distance would establish neither who moved first nor what was said."}
+{"id":"d022_decision","layer":"narrator","lines":[30,30],"predicate":"decision","subject":"d022","type":"edge","value":"Can anyone with a real line of sight reach the falling boy or send a warning before losing sight of him?"}
+{"id":"d022_mentions_bam","layer":"canon","lines":[30,30],"object":"bam","predicate":"mentions","subject":"d022","type":"edge"}
+{"id":"d022_mentions_rachel","layer":"canon","lines":[30,30],"object":"rachel","predicate":"mentions","subject":"d022","type":"edge"}
+{"id":"d022_push","layer":"canon","lines":[30,30],"object":"bam","predicate":"pushed","subject":"rachel","type":"edge"}

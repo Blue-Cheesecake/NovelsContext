@@ -1,0 +1,12 @@
+{"lines":[49,49],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":110,"type":"save","v":1}
+{"id":"d110","kind":"event","lines":[49,49],"name":"S3 E232–233 · Final chessboard","type":"node"}
+{"id":"d110_window","layer":"canon","lines":[49,49],"predicate":"window","subject":"d110","type":"edge","value":"S3 E232–233"}
+{"id":"d110_site","layer":"canon","lines":[49,49],"predicate":"site","subject":"d110","type":"edge","value":"Final chessboard"}
+{"id":"d110_summary","layer":"canon","lines":[49,49],"predicate":"summary","subject":"d110","type":"edge","value":"Khun and Endorsi have delivered the king. Gustang has won. Traumerei has lost protection and taken his own life."}
+{"id":"d110_knowledge_boundary","layer":"canon","lines":[49,49],"predicate":"knowledge_boundary","subject":"d110","type":"edge","value":"A witness to the earlier attack by V has no basis to describe the final game without a later report."}
+{"id":"d110_decision","layer":"narrator","lines":[49,49],"predicate":"decision","subject":"d110","type":"edge","value":"Who can carry an accurate account of the death to the surviving Family?"}
+{"id":"d110_mentions_khun","layer":"canon","lines":[49,49],"object":"khun","predicate":"mentions","subject":"d110","type":"edge"}
+{"id":"d110_mentions_endorsi","layer":"canon","lines":[49,49],"object":"endorsi","predicate":"mentions","subject":"d110","type":"edge"}
+{"id":"d110_mentions_v","layer":"canon","lines":[49,49],"object":"v","predicate":"mentions","subject":"d110","type":"edge"}
+{"id":"d110_mentions_gustang","layer":"canon","lines":[49,49],"object":"gustang","predicate":"mentions","subject":"d110","type":"edge"}
+{"id":"d110_mentions_traumerei","layer":"canon","lines":[49,49],"object":"traumerei","predicate":"mentions","subject":"d110","type":"edge"}

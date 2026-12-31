@@ -1,0 +1,13 @@
+{"lines":[23,23],"path":"TowerOfGod/Canon/checkpoints/detail_s1.md","project":"TowerOfGod","run":"scenes","save":15,"type":"save","v":1}
+{"id":"d015","kind":"event","lines":[23,23],"name":"S1 E35–51 · Hide-and-Seek, Team B","type":"node"}
+{"id":"d015_window","layer":"canon","lines":[23,23],"predicate":"window","subject":"d015","type":"edge","value":"S1 E35–51"}
+{"id":"d015_site","layer":"canon","lines":[23,23],"predicate":"site","subject":"d015","type":"edge","value":"Hide-and-Seek, Team B"}
+{"id":"d015_summary","layer":"canon","lines":[23,23],"predicate":"summary","subject":"d015","type":"edge","value":"Team A has lost. Endorsi has turned on rival Fishermen. Hatz has stood against Quant. Rachel is apart from the main fighting."}
+{"id":"d015_knowledge_boundary","layer":"canon","lines":[23,23],"predicate":"knowledge_boundary","subject":"d015","type":"edge","value":"A fighter beside Hatz knows where Quant was last seen. That fighter has no direct view of Rachel. Hoh alone among the nearby students has received his particular instructions by letter."}
+{"id":"d015_decision","layer":"narrator","lines":[23,23],"predicate":"decision","subject":"d015","type":"edge","value":"Who can leave the pursuit to check on an isolated teammate without exposing the runner?"}
+{"id":"d015_mentions_rachel","layer":"canon","lines":[23,23],"object":"rachel","predicate":"mentions","subject":"d015","type":"edge"}
+{"id":"d015_mentions_hoh","layer":"canon","lines":[23,23],"object":"hoh","predicate":"mentions","subject":"d015","type":"edge"}
+{"id":"d015_mentions_quant","layer":"canon","lines":[23,23],"object":"quant","predicate":"mentions","subject":"d015","type":"edge"}
+{"id":"d015_mentions_endorsi","layer":"canon","lines":[23,23],"object":"endorsi","predicate":"mentions","subject":"d015","type":"edge"}
+{"id":"hatz","kind":"name","lines":[23,23],"name":"Hatz","type":"node"}
+{"id":"d015_mentions_hatz","layer":"canon","lines":[23,23],"object":"hatz","predicate":"mentions","subject":"d015","type":"edge"}

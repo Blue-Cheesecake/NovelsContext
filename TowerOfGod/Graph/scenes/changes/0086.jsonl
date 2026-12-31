@@ -1,0 +1,13 @@
+{"lines":[25,25],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":86,"type":"save","v":1}
+{"id":"d086","kind":"event","lines":[25,25],"name":"S3 E74–88 · Jump point on Bam’s field","type":"node"}
+{"id":"d086_window","layer":"canon","lines":[25,25],"predicate":"window","subject":"d086","type":"edge","value":"S3 E74–88"}
+{"id":"d086_site","layer":"canon","lines":[25,25],"predicate":"site","subject":"d086","type":"edge","value":"Jump point on Bam’s field"}
+{"id":"d086_summary","layer":"canon","lines":[25,25],"predicate":"summary","subject":"d086","type":"edge","value":"Aria has bargained with Bam over her spell. White has used the deaths of Prince and Arkraptor to provoke Bam."}
+{"id":"d086_knowledge_boundary","layer":"canon","lines":[25,25],"predicate":"knowledge_boundary","subject":"d086","type":"edge","value":"Bam has White’s claim. He did not see either death. Aria can judge the danger of remaining here."}
+{"id":"d086_decision","layer":"narrator","lines":[25,25],"predicate":"decision","subject":"d086","type":"edge","value":"Can Aria persuade Bam to keep moving toward his teacher?"}
+{"id":"d086_mentions_bam","layer":"canon","lines":[25,25],"object":"bam","predicate":"mentions","subject":"d086","type":"edge"}
+{"id":"d086_mentions_arkraptor","layer":"canon","lines":[25,25],"object":"arkraptor","predicate":"mentions","subject":"d086","type":"edge"}
+{"id":"d086_mentions_prince","layer":"canon","lines":[25,25],"object":"prince","predicate":"mentions","subject":"d086","type":"edge"}
+{"id":"d086_mentions_white","layer":"canon","lines":[25,25],"object":"white","predicate":"mentions","subject":"d086","type":"edge"}
+{"id":"aria","kind":"name","lines":[25,25],"name":"Aria","type":"node"}
+{"id":"d086_mentions_aria","layer":"canon","lines":[25,25],"object":"aria","predicate":"mentions","subject":"d086","type":"edge"}

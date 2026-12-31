@@ -1,0 +1,9 @@
+{"lines":[37,37],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":53,"type":"save","v":1}
+{"id":"d053","kind":"event","lines":[37,37],"name":"S2 E196–197 · Hell Train after the contest","type":"node"}
+{"id":"d053_window","layer":"canon","lines":[37,37],"predicate":"window","subject":"d053","type":"edge","value":"S2 E196–197"}
+{"id":"d053_site","layer":"canon","lines":[37,37],"predicate":"site","subject":"d053","type":"edge","value":"Hell Train after the contest"}
+{"id":"d053_summary","layer":"canon","lines":[37,37],"predicate":"summary","subject":"d053","type":"edge","value":"Yuri has heard Bam's account of FUG. He has argued against indiscriminate retaliation. She wants proof the group can survive the journey toward 43F."}
+{"id":"d053_knowledge_boundary","layer":"canon","lines":[37,37],"predicate":"knowledge_boundary","subject":"d053","type":"edge","value":"Yuri knows what Bam has chosen to describe. She has yet to hear from everyone implicated in his treatment."}
+{"id":"d053_decision","layer":"narrator","lines":[37,37],"predicate":"decision","subject":"d053","type":"edge","value":"What demonstration can the climbers give her?"}
+{"id":"d053_mentions_bam","layer":"canon","lines":[37,37],"object":"bam","predicate":"mentions","subject":"d053","type":"edge"}
+{"id":"d053_mentions_yuri","layer":"canon","lines":[37,37],"object":"yuri","predicate":"mentions","subject":"d053","type":"edge"}

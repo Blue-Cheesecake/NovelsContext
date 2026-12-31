@@ -1,0 +1,10 @@
+{"lines":[18,18],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":79,"type":"save","v":1}
+{"id":"d079","kind":"event","lines":[18,18],"name":"S3 E45–48 · Two sections of the Wall","type":"node"}
+{"id":"d079_window","layer":"canon","lines":[18,18],"predicate":"window","subject":"d079","type":"edge","value":"S3 E45–48"}
+{"id":"d079_site","layer":"canon","lines":[18,18],"predicate":"site","subject":"d079","type":"edge","value":"Two sections of the Wall"}
+{"id":"d079_summary","layer":"canon","lines":[18,18],"predicate":"summary","subject":"d079","type":"edge","value":"Dowon and Cha have awakened. Each has reason to remember a visitor who spoke about a boy."}
+{"id":"d079_knowledge_boundary","layer":"canon","lines":[18,18],"predicate":"knowledge_boundary","subject":"d079","type":"edge","value":"Neither hero heard the other’s entire exchange with the visitor. A similar description cannot establish his identity."}
+{"id":"d079_decision","layer":"narrator","lines":[18,18],"predicate":"decision","subject":"d079","type":"edge","value":"Whose account of the present conflict should each hero seek?"}
+{"id":"d079_mentions_dowon","layer":"canon","lines":[18,18],"object":"dowon","predicate":"mentions","subject":"d079","type":"edge"}
+{"id":"cha","kind":"name","lines":[18,18],"name":"Cha","type":"node"}
+{"id":"d079_mentions_cha","layer":"canon","lines":[18,18],"object":"cha","predicate":"mentions","subject":"d079","type":"edge"}

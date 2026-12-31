@@ -1,0 +1,14 @@
+{"lines":[53,53],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":69,"type":"save","v":1}
+{"id":"d069","kind":"event","lines":[53,53],"name":"S2 E336–337 · Evacuation and prisoner transfer","type":"node"}
+{"id":"d069_window","layer":"canon","lines":[53,53],"predicate":"window","subject":"d069","type":"edge","value":"S2 E336–337"}
+{"id":"d069_site","layer":"canon","lines":[53,53],"predicate":"site","subject":"d069","type":"edge","value":"Evacuation and prisoner transfer"}
+{"id":"d069_summary","layer":"canon","lines":[53,53],"predicate":"summary","subject":"d069","type":"edge","value":"Bam has accepted Evankhell's training. Jinsung is a prisoner. Gustang has extracted Rachel and Yura and offered Rachel three wishes."}
+{"id":"d069_knowledge_boundary","layer":"canon","lines":[53,53],"predicate":"knowledge_boundary","subject":"d069","type":"edge","value":"The ship carrying Bam has no shared view of Gustang's conversation or Jinsung's custody. The wishes remain unspecified."}
+{"id":"d069_decision","layer":"narrator","lines":[53,53],"predicate":"decision","subject":"d069","type":"edge","value":"Which surviving group can send reliable news and who will receive it?"}
+{"id":"d069_mentions_bam","layer":"canon","lines":[53,53],"object":"bam","predicate":"mentions","subject":"d069","type":"edge"}
+{"id":"d069_mentions_rachel","layer":"canon","lines":[53,53],"object":"rachel","predicate":"mentions","subject":"d069","type":"edge"}
+{"id":"evankhell","kind":"name","lines":[53,53],"name":"Evankhell","type":"node"}
+{"id":"d069_mentions_evankhell","layer":"canon","lines":[53,53],"object":"evankhell","predicate":"mentions","subject":"d069","type":"edge"}
+{"id":"d069_mentions_jinsung","layer":"canon","lines":[53,53],"object":"jinsung","predicate":"mentions","subject":"d069","type":"edge"}
+{"id":"d069_mentions_gustang","layer":"canon","lines":[53,53],"object":"gustang","predicate":"mentions","subject":"d069","type":"edge"}
+{"id":"d069_mentions_yura","layer":"canon","lines":[53,53],"object":"yura","predicate":"mentions","subject":"d069","type":"edge"}

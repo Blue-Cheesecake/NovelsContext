@@ -1,0 +1,9 @@
+{"lines":[26,26],"path":"TowerOfGod/Canon/checkpoints/detail_s1.md","project":"TowerOfGod","run":"scenes","save":18,"type":"save","v":1}
+{"id":"d018","kind":"event","lines":[26,26],"name":"S1 E57–74 · Test announcement","type":"node"}
+{"id":"d018_window","layer":"canon","lines":[26,26],"predicate":"window","subject":"d018","type":"edge","value":"S1 E57–74"}
+{"id":"d018_site","layer":"canon","lines":[26,26],"predicate":"site","subject":"d018","type":"edge","value":"Test announcement"}
+{"id":"d018_summary","layer":"canon","lines":[26,26],"predicate":"summary","subject":"d018","type":"edge","value":"Bam has asked for a direct test from the Administrator. His eligibility exposes him as an Irregular. Khun has challenged the others to say where they stand."}
+{"id":"d018_knowledge_boundary","layer":"canon","lines":[26,26],"predicate":"knowledge_boundary","subject":"d018","type":"edge","value":"The assembled climbers now know that Bam entered as an Irregular. They still have their own experiences of him and no shared evidence about what accepting the test will cost."}
+{"id":"d018_decision","layer":"narrator","lines":[26,26],"predicate":"decision","subject":"d018","type":"edge","value":"Which teammates will volunteer before hearing a guarantee that they can pass?"}
+{"id":"d018_mentions_bam","layer":"canon","lines":[26,26],"object":"bam","predicate":"mentions","subject":"d018","type":"edge"}
+{"id":"d018_mentions_khun","layer":"canon","lines":[26,26],"object":"khun","predicate":"mentions","subject":"d018","type":"edge"}

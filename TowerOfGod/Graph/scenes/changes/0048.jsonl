@@ -1,0 +1,11 @@
+{"lines":[32,32],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":48,"type":"save","v":1}
+{"id":"d048","kind":"event","lines":[32,32],"name":"S2 E153–159 · Conventional tests and moving Train","type":"node"}
+{"id":"d048_window","layer":"canon","lines":[32,32],"predicate":"window","subject":"d048","type":"edge","value":"S2 E153–159"}
+{"id":"d048_site","layer":"canon","lines":[32,32],"predicate":"site","subject":"d048","type":"edge","value":"Conventional tests and moving Train"}
+{"id":"d048_summary","layer":"canon","lines":[32,32],"predicate":"summary","subject":"d048","type":"edge","value":"Bam's party has begun trying to catch the Train. Jinsung has warned against pursuing Hoaqin. Those already aboard have encountered the danger directly."}
+{"id":"d048_knowledge_boundary","layer":"canon","lines":[32,32],"predicate":"knowledge_boundary","subject":"d048","type":"edge","value":"Jinsung's warning leaves the locations of individual passengers uncertain. Accounts from aboard can become obsolete between stops."}
+{"id":"d048_decision","layer":"narrator","lines":[32,32],"predicate":"decision","subject":"d048","type":"edge","value":"What risks will the pursuers accept to recover their Guide?"}
+{"id":"d048_mentions_bam","layer":"canon","lines":[32,32],"object":"bam","predicate":"mentions","subject":"d048","type":"edge"}
+{"id":"hoaqin","kind":"name","lines":[32,32],"name":"Hoaqin","type":"node"}
+{"id":"d048_mentions_hoaqin","layer":"canon","lines":[32,32],"object":"hoaqin","predicate":"mentions","subject":"d048","type":"edge"}
+{"id":"d048_mentions_jinsung","layer":"canon","lines":[32,32],"object":"jinsung","predicate":"mentions","subject":"d048","type":"edge"}

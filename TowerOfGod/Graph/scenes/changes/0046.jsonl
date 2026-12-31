@@ -1,0 +1,13 @@
+{"lines":[30,30],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":46,"type":"save","v":1}
+{"id":"d046","kind":"event","lines":[30,30],"name":"S2 E113–130 · 35F Train City ticket contest","type":"node"}
+{"id":"d046_window","layer":"canon","lines":[30,30],"predicate":"window","subject":"d046","type":"edge","value":"S2 E113–130"}
+{"id":"d046_site","layer":"canon","lines":[30,30],"predicate":"site","subject":"d046","type":"edge","value":"35F Train City ticket contest"}
+{"id":"d046_summary","layer":"canon","lines":[30,30],"predicate":"summary","subject":"d046","type":"edge","value":"Bam has recruited Boro and entered the ticket contest. Ha Yura has used her claim to know Rachel's location to draw his attention."}
+{"id":"d046_knowledge_boundary","layer":"canon","lines":[30,30],"predicate":"knowledge_boundary","subject":"d046","type":"edge","value":"Bam knows what Yura promised. An opponent's claim in a match is still an unverified lead."}
+{"id":"d046_decision","layer":"narrator","lines":[30,30],"predicate":"decision","subject":"d046","type":"edge","value":"Will he pursue an answer at the expense of his teammates' position?"}
+{"id":"d046_mentions_bam","layer":"canon","lines":[30,30],"object":"bam","predicate":"mentions","subject":"d046","type":"edge"}
+{"id":"d046_mentions_rachel","layer":"canon","lines":[30,30],"object":"rachel","predicate":"mentions","subject":"d046","type":"edge"}
+{"id":"boro","kind":"name","lines":[30,30],"name":"Boro","type":"node"}
+{"id":"d046_mentions_boro","layer":"canon","lines":[30,30],"object":"boro","predicate":"mentions","subject":"d046","type":"edge"}
+{"id":"yura","kind":"name","lines":[30,30],"name":"Yura","type":"node"}
+{"id":"d046_mentions_yura","layer":"canon","lines":[30,30],"object":"yura","predicate":"mentions","subject":"d046","type":"edge"}

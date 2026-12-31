@@ -1,0 +1,13 @@
+{"lines":[17,17],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":78,"type":"save","v":1}
+{"id":"d078","kind":"event","lines":[17,17],"name":"S3 E38–44 · Dowon’s seal","type":"node"}
+{"id":"d078_window","layer":"canon","lines":[17,17],"predicate":"window","subject":"d078","type":"edge","value":"S3 E38–44"}
+{"id":"d078_site","layer":"canon","lines":[17,17],"predicate":"site","subject":"d078","type":"edge","value":"Dowon’s seal"}
+{"id":"d078_summary","layer":"canon","lines":[17,17],"predicate":"summary","subject":"d078","type":"edge","value":"White has engaged Kallavan. Khane has had to reckon with the price of waking Dowon."}
+{"id":"d078_knowledge_boundary","layer":"canon","lines":[17,17],"predicate":"knowledge_boundary","subject":"d078","type":"edge","value":"Someone watching the duel may miss the role of Khane’s memories in opening the seal."}
+{"id":"d078_decision","layer":"narrator","lines":[17,17],"predicate":"decision","subject":"d078","type":"edge","value":"Who is close enough to help Khane through the release?"}
+{"id":"d078_mentions_white","layer":"canon","lines":[17,17],"object":"white","predicate":"mentions","subject":"d078","type":"edge"}
+{"id":"d078_mentions_kallavan","layer":"canon","lines":[17,17],"object":"kallavan","predicate":"mentions","subject":"d078","type":"edge"}
+{"id":"dowon","kind":"name","lines":[17,17],"name":"Dowon","type":"node"}
+{"id":"d078_mentions_dowon","layer":"canon","lines":[17,17],"object":"dowon","predicate":"mentions","subject":"d078","type":"edge"}
+{"id":"khane","kind":"name","lines":[17,17],"name":"Khane","type":"node"}
+{"id":"d078_mentions_khane","layer":"canon","lines":[17,17],"object":"khane","predicate":"mentions","subject":"d078","type":"edge"}

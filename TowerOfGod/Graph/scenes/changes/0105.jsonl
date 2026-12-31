@@ -1,0 +1,12 @@
+{"lines":[44,44],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":105,"type":"save","v":1}
+{"id":"d105","kind":"event","lines":[44,44],"name":"S3 E206–209 · Sprout near Holan","type":"node"}
+{"id":"d105_window","layer":"canon","lines":[44,44],"predicate":"window","subject":"d105","type":"edge","value":"S3 E206–209"}
+{"id":"d105_site","layer":"canon","lines":[44,44],"predicate":"site","subject":"d105","type":"edge","value":"Sprout near Holan"}
+{"id":"d105_summary","layer":"canon","lines":[44,44],"predicate":"summary","subject":"d105","type":"edge","value":"Enkidu has challenged Traumerei over responsibility for the killing. Holan’s defection has exposed the possibility of controlling a human host."}
+{"id":"d105_knowledge_boundary","layer":"canon","lines":[44,44],"predicate":"knowledge_boundary","subject":"d105","type":"edge","value":"Endorsi can follow the struggle for a king without knowing the terms of Enkidu’s old protection."}
+{"id":"d105_decision","layer":"narrator","lines":[44,44],"predicate":"decision","subject":"d105","type":"edge","value":"How can a carrier protect a piece when an apparent ally may be controlled?"}
+{"id":"d105_mentions_endorsi","layer":"canon","lines":[44,44],"object":"endorsi","predicate":"mentions","subject":"d105","type":"edge"}
+{"id":"d105_mentions_traumerei","layer":"canon","lines":[44,44],"object":"traumerei","predicate":"mentions","subject":"d105","type":"edge"}
+{"id":"d105_mentions_enkidu","layer":"canon","lines":[44,44],"object":"enkidu","predicate":"mentions","subject":"d105","type":"edge"}
+{"id":"holan","kind":"name","lines":[44,44],"name":"Holan","type":"node"}
+{"id":"d105_mentions_holan","layer":"canon","lines":[44,44],"object":"holan","predicate":"mentions","subject":"d105","type":"edge"}

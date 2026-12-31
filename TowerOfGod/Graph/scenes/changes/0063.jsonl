@@ -1,0 +1,8 @@
+{"lines":[47,47],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":63,"type":"save","v":1}
+{"id":"d063","kind":"event","lines":[47,47],"name":"S2 E298–305 · Data duel arena","type":"node"}
+{"id":"d063_window","layer":"canon","lines":[47,47],"predicate":"window","subject":"d063","type":"edge","value":"S2 E298–305"}
+{"id":"d063_site","layer":"canon","lines":[47,47],"predicate":"site","subject":"d063","type":"edge","value":"Data duel arena"}
+{"id":"d063_summary","layer":"canon","lines":[47,47],"predicate":"summary","subject":"d063","type":"edge","value":"Bam has engaged the young Jahad under the rules of the duel. Their exchanges have forced both to reveal more of their power."}
+{"id":"d063_knowledge_boundary","layer":"canon","lines":[47,47],"predicate":"knowledge_boundary","subject":"d063","type":"edge","value":"Witnesses can assess the recorded opponent's actions. A contest with a data copy gives no reliable measure of the reigning king."}
+{"id":"d063_decision","layer":"narrator","lines":[47,47],"predicate":"decision","subject":"d063","type":"edge","value":"How much strength can Bam spend while his friends have tasks elsewhere?"}
+{"id":"d063_mentions_bam","layer":"canon","lines":[47,47],"object":"bam","predicate":"mentions","subject":"d063","type":"edge"}

@@ -1,0 +1,14 @@
+{"lines":[20,20],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":81,"type":"save","v":1}
+{"id":"d081","kind":"event","lines":[20,20],"name":"S3 E53–55 · Cage beyond the first barrier","type":"node"}
+{"id":"d081_window","layer":"canon","lines":[20,20],"predicate":"window","subject":"d081","type":"edge","value":"S3 E53–55"}
+{"id":"d081_site","layer":"canon","lines":[20,20],"predicate":"site","subject":"d081","type":"edge","value":"Cage beyond the first barrier"}
+{"id":"d081_summary","layer":"canon","lines":[20,20],"predicate":"summary","subject":"d081","type":"edge","value":"Khel Hellam and Soo-oh have helped move the Cage. Dokoko has engaged Doom and Paul. The siege shot has failed."}
+{"id":"d081_knowledge_boundary","layer":"canon","lines":[20,20],"predicate":"knowledge_boundary","subject":"d081","type":"edge","value":"Yama has seen what the barrier resisted. His brothers are occupied with the windbird."}
+{"id":"d081_decision","layer":"narrator","lines":[20,20],"predicate":"decision","subject":"d081","type":"edge","value":"Who can keep the weapon safe while the barrier still holds?"}
+{"id":"d081_mentions_yama","layer":"canon","lines":[20,20],"object":"yama","predicate":"mentions","subject":"d081","type":"edge"}
+{"id":"d081_mentions_doom","layer":"canon","lines":[20,20],"object":"doom","predicate":"mentions","subject":"d081","type":"edge"}
+{"id":"khel_hellam","kind":"name","lines":[20,20],"name":"Khel Hellam","type":"node"}
+{"id":"d081_mentions_khel_hellam","layer":"canon","lines":[20,20],"object":"khel_hellam","predicate":"mentions","subject":"d081","type":"edge"}
+{"id":"d081_mentions_paul","layer":"canon","lines":[20,20],"object":"paul","predicate":"mentions","subject":"d081","type":"edge"}
+{"id":"dokoko","kind":"name","lines":[20,20],"name":"Dokoko","type":"node"}
+{"id":"d081_mentions_dokoko","layer":"canon","lines":[20,20],"object":"dokoko","predicate":"mentions","subject":"d081","type":"edge"}

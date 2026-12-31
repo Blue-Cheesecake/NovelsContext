@@ -1,0 +1,15 @@
+{"lines":[40,40],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":56,"type":"save","v":1}
+{"id":"d056","kind":"event","lines":[40,40],"name":"S2 E226–231 · Wangnan's party aboard the Train","type":"node"}
+{"id":"d056_window","layer":"canon","lines":[40,40],"predicate":"window","subject":"d056","type":"edge","value":"S2 E226–231"}
+{"id":"d056_site","layer":"canon","lines":[40,40],"predicate":"site","subject":"d056","type":"edge","value":"Wangnan's party aboard the Train"}
+{"id":"d056_summary","layer":"canon","lines":[40,40],"predicate":"summary","subject":"d056","type":"edge","value":"Hoaqin consumed Prince. While protecting Wangnan, Arkraptor died on the weapon held by Rachel. The survivors face pressure to cooperate."}
+{"id":"d056_knowledge_boundary","layer":"canon","lines":[40,40],"predicate":"knowledge_boundary","subject":"d056","type":"edge","value":"Wangnan and Miseng have separate vantage points. Bam has received no complete eyewitness report."}
+{"id":"d056_decision","layer":"narrator","lines":[40,40],"predicate":"decision","subject":"d056","type":"edge","value":"What terms can the survivors accept to stay alive and help Horyang?"}
+{"id":"d056_mentions_bam","layer":"canon","lines":[40,40],"object":"bam","predicate":"mentions","subject":"d056","type":"edge"}
+{"id":"d056_mentions_rachel","layer":"canon","lines":[40,40],"object":"rachel","predicate":"mentions","subject":"d056","type":"edge"}
+{"id":"d056_mentions_wangnan","layer":"canon","lines":[40,40],"object":"wangnan","predicate":"mentions","subject":"d056","type":"edge"}
+{"id":"arkraptor","kind":"name","lines":[40,40],"name":"Arkraptor","type":"node"}
+{"id":"d056_mentions_arkraptor","layer":"canon","lines":[40,40],"object":"arkraptor","predicate":"mentions","subject":"d056","type":"edge"}
+{"id":"d056_mentions_prince","layer":"canon","lines":[40,40],"object":"prince","predicate":"mentions","subject":"d056","type":"edge"}
+{"id":"d056_mentions_miseng","layer":"canon","lines":[40,40],"object":"miseng","predicate":"mentions","subject":"d056","type":"edge"}
+{"id":"d056_mentions_hoaqin","layer":"canon","lines":[40,40],"object":"hoaqin","predicate":"mentions","subject":"d056","type":"edge"}

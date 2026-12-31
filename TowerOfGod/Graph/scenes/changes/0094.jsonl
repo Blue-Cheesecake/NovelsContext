@@ -1,0 +1,9 @@
+{"lines":[33,33],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":94,"type":"save","v":1}
+{"id":"d094","kind":"event","lines":[33,33],"name":"S3 E139–145 · Hotel during the intrusion","type":"node"}
+{"id":"d094_window","layer":"canon","lines":[33,33],"predicate":"window","subject":"d094","type":"edge","value":"S3 E139–145"}
+{"id":"d094_site","layer":"canon","lines":[33,33],"predicate":"site","subject":"d094","type":"edge","value":"Hotel during the intrusion"}
+{"id":"d094_summary","layer":"canon","lines":[33,33],"predicate":"summary","subject":"d094","type":"edge","value":"The Sea Snake has attacked the gathering. Ren has taken advantage of the confusion to pursue Bam."}
+{"id":"d094_knowledge_boundary","layer":"canon","lines":[33,33],"predicate":"knowledge_boundary","subject":"d094","type":"edge","value":"Guests who heard the threat in the corridor cannot see the full encounter between Bam and Ren."}
+{"id":"d094_decision","layer":"narrator","lines":[33,33],"predicate":"decision","subject":"d094","type":"edge","value":"Which routes are still safe for candidates trying to reach the others?"}
+{"id":"d094_mentions_bam","layer":"canon","lines":[33,33],"object":"bam","predicate":"mentions","subject":"d094","type":"edge"}
+{"id":"d094_mentions_ren","layer":"canon","lines":[33,33],"object":"ren","predicate":"mentions","subject":"d094","type":"edge"}

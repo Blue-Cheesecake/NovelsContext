@@ -1,0 +1,11 @@
+{"lines":[9,9],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":25,"type":"save","v":1}
+{"id":"d025","kind":"event","lines":[9,9],"name":"S2 E0–5 · 20F survival room","type":"node"}
+{"id":"d025_window","layer":"canon","lines":[9,9],"predicate":"window","subject":"d025","type":"edge","value":"S2 E0–5"}
+{"id":"d025_site","layer":"canon","lines":[9,9],"predicate":"site","subject":"d025","type":"edge","value":"20F survival room"}
+{"id":"d025_summary","layer":"canon","lines":[9,9],"predicate":"summary","subject":"d025","type":"edge","value":"Wangnan has bought another attempt on credit and proposed waiting out the clock with the long-haired contestant."}
+{"id":"d025_knowledge_boundary","layer":"canon","lines":[9,9],"predicate":"knowledge_boundary","subject":"d025","type":"edge","value":"Wangnan has seen the stranger accept a truce. Yuri's private search for Bam has reached neither contestant."}
+{"id":"d025_decision","layer":"narrator","lines":[9,9],"predicate":"decision","subject":"d025","type":"edge","value":"Who will risk opening the room to another arrival?"}
+{"id":"d025_mentions_bam","layer":"canon","lines":[9,9],"object":"bam","predicate":"mentions","subject":"d025","type":"edge"}
+{"id":"d025_mentions_yuri","layer":"canon","lines":[9,9],"object":"yuri","predicate":"mentions","subject":"d025","type":"edge"}
+{"id":"wangnan","kind":"name","lines":[9,9],"name":"Wangnan","type":"node"}
+{"id":"d025_mentions_wangnan","layer":"canon","lines":[9,9],"object":"wangnan","predicate":"mentions","subject":"d025","type":"edge"}

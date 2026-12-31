@@ -1,0 +1,9 @@
+{"lines":[45,45],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":61,"type":"save","v":1}
+{"id":"d061","kind":"event","lines":[45,45],"name":"S2 E278–287 · Concealed layer and Golden Dome","type":"node"}
+{"id":"d061_window","layer":"canon","lines":[45,45],"predicate":"window","subject":"d061","type":"edge","value":"S2 E278–287"}
+{"id":"d061_site","layer":"canon","lines":[45,45],"predicate":"site","subject":"d061","type":"edge","value":"Concealed layer and Golden Dome"}
+{"id":"d061_summary","layer":"canon","lines":[45,45],"predicate":"summary","subject":"d061","type":"edge","value":"The party has encountered the young data Jahad. Data Eduan intervened and secured a wager with time for preparation."}
+{"id":"d061_knowledge_boundary","layer":"canon","lines":[45,45],"predicate":"knowledge_boundary","subject":"d061","type":"edge","value":"Data Eduan can speak from the point of his recording. The present Family Head's views remain outside that experience."}
+{"id":"d061_decision","layer":"narrator","lines":[45,45],"predicate":"decision","subject":"d061","type":"edge","value":"What should Bam ask the data warrior while he has access?"}
+{"id":"data_eduan","kind":"name","lines":[45,45],"name":"Data Eduan","type":"node"}
+{"id":"d061_mentions_data_eduan","layer":"canon","lines":[45,45],"object":"data_eduan","predicate":"mentions","subject":"d061","type":"edge"}

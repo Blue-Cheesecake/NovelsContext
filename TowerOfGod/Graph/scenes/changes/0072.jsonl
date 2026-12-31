@@ -1,0 +1,13 @@
+{"lines":[11,11],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":72,"type":"save","v":1}
+{"id":"d072","kind":"event","lines":[11,11],"name":"S3 E8–9 · Yama’s audience chamber","type":"node"}
+{"id":"d072_window","layer":"canon","lines":[11,11],"predicate":"window","subject":"d072","type":"edge","value":"S3 E8–9"}
+{"id":"d072_site","layer":"canon","lines":[11,11],"predicate":"site","subject":"d072","type":"edge","value":"Yama’s audience chamber"}
+{"id":"d072_summary","layer":"canon","lines":[11,11],"predicate":"summary","subject":"d072","type":"edge","value":"Bam has demanded freedom for Deng Deng in front of Yama and Karaka. Yama has offered a contest."}
+{"id":"d072_knowledge_boundary","layer":"canon","lines":[11,11],"predicate":"knowledge_boundary","subject":"d072","type":"edge","value":"Karaka understands the rescue he needs help with. The audience has heard a challenge to Yama’s authority."}
+{"id":"d072_decision","layer":"narrator","lines":[11,11],"predicate":"decision","subject":"d072","type":"edge","value":"How can Khun turn the contest into a way out for the boy?"}
+{"id":"d072_mentions_bam","layer":"canon","lines":[11,11],"object":"bam","predicate":"mentions","subject":"d072","type":"edge"}
+{"id":"yama","kind":"name","lines":[11,11],"name":"Yama","type":"node"}
+{"id":"d072_mentions_yama","layer":"canon","lines":[11,11],"object":"yama","predicate":"mentions","subject":"d072","type":"edge"}
+{"id":"d072_mentions_deng_deng","layer":"canon","lines":[11,11],"object":"deng_deng","predicate":"mentions","subject":"d072","type":"edge"}
+{"id":"karaka","kind":"name","lines":[11,11],"name":"Karaka","type":"node"}
+{"id":"d072_mentions_karaka","layer":"canon","lines":[11,11],"object":"karaka","predicate":"mentions","subject":"d072","type":"edge"}

@@ -1,0 +1,11 @@
+{"lines":[9,9],"path":"TowerOfGod/Canon/checkpoints/detail_s1.md","project":"TowerOfGod","run":"scenes","save":1,"type":"save","v":1}
+{"id":"d001","kind":"event","lines":[9,9],"name":"S1 E0–1 · Cave entrance","type":"node"}
+{"id":"d001_window","layer":"canon","lines":[9,9],"predicate":"window","subject":"d001","type":"edge","value":"S1 E0–1"}
+{"id":"d001_site","layer":"canon","lines":[9,9],"predicate":"site","subject":"d001","type":"edge","value":"Cave entrance"}
+{"id":"d001_summary","layer":"canon","lines":[9,9],"predicate":"summary","subject":"d001","type":"edge","value":"Rachel has told Bam she wants to see the stars. Bam has tried to keep her with him and is losing his hold on her."}
+{"id":"d001_knowledge_boundary","layer":"canon","lines":[9,9],"predicate":"knowledge_boundary","subject":"d001","type":"edge","value":"Bam knows the person who taught him about the world is leaving. He has no account of anyone waiting on the other side."}
+{"id":"d001_decision","layer":"narrator","lines":[9,9],"predicate":"decision","subject":"d001","type":"edge","value":"Does Bam keep calling after Rachel or risk following her through the opening?"}
+{"id":"bam","kind":"name","lines":[9,9],"name":"Bam","type":"node"}
+{"id":"d001_mentions_bam","layer":"canon","lines":[9,9],"object":"bam","predicate":"mentions","subject":"d001","type":"edge"}
+{"id":"rachel","kind":"name","lines":[9,9],"name":"Rachel","type":"node"}
+{"id":"d001_mentions_rachel","layer":"canon","lines":[9,9],"object":"rachel","predicate":"mentions","subject":"d001","type":"edge"}

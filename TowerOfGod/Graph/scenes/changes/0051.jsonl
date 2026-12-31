@@ -1,0 +1,13 @@
+{"lines":[35,35],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":51,"type":"save","v":1}
+{"id":"d051","kind":"event","lines":[35,35],"name":"S2 E172–184 · Dallar Show opening games","type":"node"}
+{"id":"d051_window","layer":"canon","lines":[35,35],"predicate":"window","subject":"d051","type":"edge","value":"S2 E172–184"}
+{"id":"d051_site","layer":"canon","lines":[35,35],"predicate":"site","subject":"d051","type":"edge","value":"Dallar Show opening games"}
+{"id":"d051_summary","layer":"canon","lines":[35,35],"predicate":"summary","subject":"d051","type":"edge","value":"Khun has used Dan's fate to provoke Rachel in the fish contest. Bam has intervened when Hoaqin threatened Daniel."}
+{"id":"d051_knowledge_boundary","layer":"canon","lines":[35,35],"predicate":"knowledge_boundary","subject":"d051","type":"edge","value":"The spectators can see the competition. Dan's history and the reason for Khun's anger belong to fewer people."}
+{"id":"d051_decision","layer":"narrator","lines":[35,35],"predicate":"decision","subject":"d051","type":"edge","value":"What can the team spend to protect someone who was working against it?"}
+{"id":"d051_mentions_bam","layer":"canon","lines":[35,35],"object":"bam","predicate":"mentions","subject":"d051","type":"edge"}
+{"id":"d051_mentions_rachel","layer":"canon","lines":[35,35],"object":"rachel","predicate":"mentions","subject":"d051","type":"edge"}
+{"id":"d051_mentions_khun","layer":"canon","lines":[35,35],"object":"khun","predicate":"mentions","subject":"d051","type":"edge"}
+{"id":"d051_mentions_dan","layer":"canon","lines":[35,35],"object":"dan","predicate":"mentions","subject":"d051","type":"edge"}
+{"id":"d051_mentions_hoaqin","layer":"canon","lines":[35,35],"object":"hoaqin","predicate":"mentions","subject":"d051","type":"edge"}
+{"id":"d051_mentions_daniel","layer":"canon","lines":[35,35],"object":"daniel","predicate":"mentions","subject":"d051","type":"edge"}

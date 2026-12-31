@@ -1,0 +1,14 @@
+{"lines":[27,27],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":43,"type":"save","v":1}
+{"id":"d043","kind":"event","lines":[27,27],"name":"S2 E95–107 · Workshop final and evacuation","type":"node"}
+{"id":"d043_window","layer":"canon","lines":[27,27],"predicate":"window","subject":"d043","type":"edge","value":"S2 E95–107"}
+{"id":"d043_site","layer":"canon","lines":[27,27],"predicate":"site","subject":"d043","type":"edge","value":"Workshop final and evacuation"}
+{"id":"d043_summary","layer":"canon","lines":[27,27],"predicate":"summary","subject":"d043","type":"edge","value":"Bam, Khun and Rak fought Reflejo. The escaping groups have received help from Lero Ro, Quant and Endorsi."}
+{"id":"d043_knowledge_boundary","layer":"canon","lines":[27,27],"predicate":"knowledge_boundary","subject":"d043","type":"edge","value":"Seeing one group transported by Bong Bong gives no count of the people still inside or on another craft."}
+{"id":"d043_decision","layer":"narrator","lines":[27,27],"predicate":"decision","subject":"d043","type":"edge","value":"Whose name is missing from the survivors' list?"}
+{"id":"d043_mentions_bam","layer":"canon","lines":[27,27],"object":"bam","predicate":"mentions","subject":"d043","type":"edge"}
+{"id":"d043_mentions_khun","layer":"canon","lines":[27,27],"object":"khun","predicate":"mentions","subject":"d043","type":"edge"}
+{"id":"d043_mentions_rak","layer":"canon","lines":[27,27],"object":"rak","predicate":"mentions","subject":"d043","type":"edge"}
+{"id":"d043_mentions_quant","layer":"canon","lines":[27,27],"object":"quant","predicate":"mentions","subject":"d043","type":"edge"}
+{"id":"d043_mentions_endorsi","layer":"canon","lines":[27,27],"object":"endorsi","predicate":"mentions","subject":"d043","type":"edge"}
+{"id":"reflejo","kind":"name","lines":[27,27],"name":"Reflejo","type":"node"}
+{"id":"d043_mentions_reflejo","layer":"canon","lines":[27,27],"object":"reflejo","predicate":"mentions","subject":"d043","type":"edge"}

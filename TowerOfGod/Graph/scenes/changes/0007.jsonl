@@ -1,0 +1,13 @@
+{"lines":[15,15],"path":"TowerOfGod/Canon/checkpoints/detail_s1.md","project":"TowerOfGod","run":"scenes","save":7,"type":"save","v":1}
+{"id":"d007","kind":"event","lines":[15,15],"name":"S1 E14–15 · Crown Game waiting room","type":"node"}
+{"id":"d007_window","layer":"canon","lines":[15,15],"predicate":"window","subject":"d007","type":"edge","value":"S1 E14–15"}
+{"id":"d007_site","layer":"canon","lines":[15,15],"predicate":"site","subject":"d007","type":"edge","value":"Crown Game waiting room"}
+{"id":"d007_summary","layer":"canon","lines":[15,15],"predicate":"summary","subject":"d007","type":"edge","value":"Lero Ro has offered a way past the remaining tests. Anaak has secured the crown and throne in the opening round. Bam’s team has watched from outside."}
+{"id":"d007_knowledge_boundary","layer":"canon","lines":[15,15],"predicate":"knowledge_boundary","subject":"d007","type":"edge","value":"The contestants know the entry rule and the cost of leaving the throne. Quant’s report to Hansung Yu has not been read to them."}
+{"id":"d007_decision","layer":"narrator","lines":[15,15],"predicate":"decision","subject":"d007","type":"edge","value":"Does the team enter against a rested defender or let another challenger reveal her reach?"}
+{"id":"d007_mentions_bam","layer":"canon","lines":[15,15],"object":"bam","predicate":"mentions","subject":"d007","type":"edge"}
+{"id":"anaak","kind":"name","lines":[15,15],"name":"Anaak","type":"node"}
+{"id":"d007_mentions_anaak","layer":"canon","lines":[15,15],"object":"anaak","predicate":"mentions","subject":"d007","type":"edge"}
+{"id":"d007_mentions_hansung","layer":"canon","lines":[15,15],"object":"hansung","predicate":"mentions","subject":"d007","type":"edge"}
+{"id":"quant","kind":"name","lines":[15,15],"name":"Quant","type":"node"}
+{"id":"d007_mentions_quant","layer":"canon","lines":[15,15],"object":"quant","predicate":"mentions","subject":"d007","type":"edge"}

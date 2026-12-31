@@ -1,0 +1,14 @@
+{"lines":[10,10],"path":"TowerOfGod/Canon/checkpoints/detail_s1.md","project":"TowerOfGod","run":"scenes","save":2,"type":"save","v":1}
+{"id":"d002","kind":"event","lines":[10,10],"name":"S1 E2–4 · 1F, outside the tank","type":"node"}
+{"id":"d002_window","layer":"canon","lines":[10,10],"predicate":"window","subject":"d002","type":"edge","value":"S1 E2–4"}
+{"id":"d002_site","layer":"canon","lines":[10,10],"predicate":"site","subject":"d002","type":"edge","value":"1F, outside the tank"}
+{"id":"d002_summary","layer":"canon","lines":[10,10],"predicate":"summary","subject":"d002","type":"edge","value":"Headon has made breaking the ball the objective. Yuri has objected to the eel. Evan has given Bam a Pocket and Yuri has lent him Black March."}
+{"id":"d002_knowledge_boundary","layer":"canon","lines":[10,10],"predicate":"knowledge_boundary","subject":"d002","type":"edge","value":"Bam can follow the conversation now. Yuri can vouch for the weapon’s provenance but has seen no sign that it will answer Bam."}
+{"id":"d002_decision","layer":"narrator","lines":[10,10],"predicate":"decision","subject":"d002","type":"edge","value":"Will Bam ask Evan for a way past the eel or enter while the others are arguing?"}
+{"id":"d002_mentions_bam","layer":"canon","lines":[10,10],"object":"bam","predicate":"mentions","subject":"d002","type":"edge"}
+{"id":"headon","kind":"name","lines":[10,10],"name":"Headon","type":"node"}
+{"id":"d002_mentions_headon","layer":"canon","lines":[10,10],"object":"headon","predicate":"mentions","subject":"d002","type":"edge"}
+{"id":"evan","kind":"name","lines":[10,10],"name":"Evan","type":"node"}
+{"id":"d002_mentions_evan","layer":"canon","lines":[10,10],"object":"evan","predicate":"mentions","subject":"d002","type":"edge"}
+{"id":"yuri","kind":"name","lines":[10,10],"name":"Yuri","type":"node"}
+{"id":"d002_mentions_yuri","layer":"canon","lines":[10,10],"object":"yuri","predicate":"mentions","subject":"d002","type":"edge"}

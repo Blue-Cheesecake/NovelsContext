@@ -1,0 +1,9 @@
+{"lines":[10,10],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":71,"type":"save","v":1}
+{"id":"d071","kind":"event","lines":[10,10],"name":"S3 E4–7 · Fighting pit","type":"node"}
+{"id":"d071_window","layer":"canon","lines":[10,10],"predicate":"window","subject":"d071","type":"edge","value":"S3 E4–7"}
+{"id":"d071_site","layer":"canon","lines":[10,10],"predicate":"site","subject":"d071","type":"edge","value":"Fighting pit"}
+{"id":"d071_summary","layer":"canon","lines":[10,10],"predicate":"summary","subject":"d071","type":"edge","value":"Bam has reached Deng Deng through Baragav and heard why the boy fears winning."}
+{"id":"d071_knowledge_boundary","layer":"canon","lines":[10,10],"predicate":"knowledge_boundary","subject":"d071","type":"edge","value":"Deng Deng knows what recruitment means for him. He has little reason to trust a stranger offering to take him to the Cage."}
+{"id":"d071_decision","layer":"narrator","lines":[10,10],"predicate":"decision","subject":"d071","type":"edge","value":"What assurance of freedom can Bam actually give?"}
+{"id":"d071_mentions_bam","layer":"canon","lines":[10,10],"object":"bam","predicate":"mentions","subject":"d071","type":"edge"}
+{"id":"d071_mentions_deng_deng","layer":"canon","lines":[10,10],"object":"deng_deng","predicate":"mentions","subject":"d071","type":"edge"}

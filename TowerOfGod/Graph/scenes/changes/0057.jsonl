@@ -1,0 +1,16 @@
+{"lines":[41,41],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":57,"type":"save","v":1}
+{"id":"d057","kind":"event","lines":[41,41],"name":"S2 E232–241 · 43F entry and Garam's account","type":"node"}
+{"id":"d057_window","layer":"canon","lines":[41,41],"predicate":"window","subject":"d057","type":"edge","value":"S2 E232–241"}
+{"id":"d057_site","layer":"canon","lines":[41,41],"predicate":"site","subject":"d057","type":"edge","value":"43F entry and Garam's account"}
+{"id":"d057_summary","layer":"canon","lines":[41,41],"predicate":"summary","subject":"d057","type":"edge","value":"Currents separated the travelers. Hockney helped Bam. Garam has told Bam about Arlene, V and the child in her account."}
+{"id":"d057_knowledge_boundary","layer":"canon","lines":[41,41],"predicate":"knowledge_boundary","subject":"d057","type":"edge","value":"The story comes through Garam and the material available to her. The other arrivals have yet to hear the same account."}
+{"id":"d057_decision","layer":"narrator","lines":[41,41],"predicate":"decision","subject":"d057","type":"edge","value":"Which part will Bam share with a companion who finds him?"}
+{"id":"d057_mentions_bam","layer":"canon","lines":[41,41],"object":"bam","predicate":"mentions","subject":"d057","type":"edge"}
+{"id":"garam","kind":"name","lines":[41,41],"name":"Garam","type":"node"}
+{"id":"d057_mentions_garam","layer":"canon","lines":[41,41],"object":"garam","predicate":"mentions","subject":"d057","type":"edge"}
+{"id":"arlene","kind":"name","lines":[41,41],"name":"Arlene","type":"node"}
+{"id":"d057_mentions_arlene","layer":"canon","lines":[41,41],"object":"arlene","predicate":"mentions","subject":"d057","type":"edge"}
+{"id":"v","kind":"name","lines":[41,41],"name":"V","type":"node"}
+{"id":"d057_mentions_v","layer":"canon","lines":[41,41],"object":"v","predicate":"mentions","subject":"d057","type":"edge"}
+{"id":"hockney","kind":"name","lines":[41,41],"name":"Hockney","type":"node"}
+{"id":"d057_mentions_hockney","layer":"canon","lines":[41,41],"object":"hockney","predicate":"mentions","subject":"d057","type":"edge"}

@@ -1,0 +1,14 @@
+{"lines":[15,15],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":31,"type":"save","v":1}
+{"id":"d031","kind":"event","lines":[15,15],"name":"S2 E29–37 · 21F Zygaena and aftermath","type":"node"}
+{"id":"d031_window","layer":"canon","lines":[15,15],"predicate":"window","subject":"d031","type":"edge","value":"S2 E29–37"}
+{"id":"d031_site","layer":"canon","lines":[15,15],"predicate":"site","subject":"d031","type":"edge","value":"21F Zygaena and aftermath"}
+{"id":"d031_summary","layer":"canon","lines":[15,15],"predicate":"summary","subject":"d031","type":"edge","value":"Viole protected Miseng during the flower test. Urek and the climbers left with different prizes. Yihwa has reason to question the trade."}
+{"id":"d031_knowledge_boundary","layer":"canon","lines":[15,15],"predicate":"knowledge_boundary","subject":"d031","type":"edge","value":"A witness can describe the young Zygaena. The encounter alone supplies no full account of the Yeon family's decisions."}
+{"id":"d031_decision","layer":"narrator","lines":[15,15],"predicate":"decision","subject":"d031","type":"edge","value":"Whom can Yihwa ask about the harvest without endangering her team?"}
+{"id":"yihwa","kind":"name","lines":[15,15],"name":"Yihwa","type":"node"}
+{"id":"d031_mentions_yihwa","layer":"canon","lines":[15,15],"object":"yihwa","predicate":"mentions","subject":"d031","type":"edge"}
+{"id":"miseng","kind":"name","lines":[15,15],"name":"Miseng","type":"node"}
+{"id":"d031_mentions_miseng","layer":"canon","lines":[15,15],"object":"miseng","predicate":"mentions","subject":"d031","type":"edge"}
+{"id":"urek","kind":"name","lines":[15,15],"name":"Urek","type":"node"}
+{"id":"d031_mentions_urek","layer":"canon","lines":[15,15],"object":"urek","predicate":"mentions","subject":"d031","type":"edge"}
+{"id":"d031_mentions_viole","layer":"canon","lines":[15,15],"object":"viole","predicate":"mentions","subject":"d031","type":"edge"}

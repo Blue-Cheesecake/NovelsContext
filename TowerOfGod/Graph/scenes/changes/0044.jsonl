@@ -1,0 +1,12 @@
+{"lines":[28,28],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":44,"type":"save","v":1}
+{"id":"d044","kind":"event","lines":[28,28],"name":"S2 E108–110 · Wolhaiksong refuge","type":"node"}
+{"id":"d044_window","layer":"canon","lines":[28,28],"predicate":"window","subject":"d044","type":"edge","value":"S2 E108–110"}
+{"id":"d044_site","layer":"canon","lines":[28,28],"predicate":"site","subject":"d044","type":"edge","value":"Wolhaiksong refuge"}
+{"id":"d044_summary","layer":"canon","lines":[28,28],"predicate":"summary","subject":"d044","type":"edge","value":"The survivors have time together. Bam has kept the date with Endorsi. Horyang still needs help and the climbing parties have different grades."}
+{"id":"d044_knowledge_boundary","layer":"canon","lines":[28,28],"predicate":"knowledge_boundary","subject":"d044","type":"edge","value":"Visitors can report Horyang's condition. They need a separate lead on Cassano and the means of treatment."}
+{"id":"d044_decision","layer":"narrator","lines":[28,28],"predicate":"decision","subject":"d044","type":"edge","value":"Who will remain with Horyang and who can afford to keep searching?"}
+{"id":"d044_mentions_bam","layer":"canon","lines":[28,28],"object":"bam","predicate":"mentions","subject":"d044","type":"edge"}
+{"id":"horyang","kind":"name","lines":[28,28],"name":"Horyang","type":"node"}
+{"id":"d044_mentions_horyang","layer":"canon","lines":[28,28],"object":"horyang","predicate":"mentions","subject":"d044","type":"edge"}
+{"id":"d044_mentions_endorsi","layer":"canon","lines":[28,28],"object":"endorsi","predicate":"mentions","subject":"d044","type":"edge"}
+{"id":"d044_mentions_cassano","layer":"canon","lines":[28,28],"object":"cassano","predicate":"mentions","subject":"d044","type":"edge"}

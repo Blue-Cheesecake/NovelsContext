@@ -1,0 +1,12 @@
+{"lines":[29,29],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":45,"type":"save","v":1}
+{"id":"d045","kind":"event","lines":[29,29],"name":"S2 E111–112 · Planning the next climb","type":"node"}
+{"id":"d045_window","layer":"canon","lines":[29,29],"predicate":"window","subject":"d045","type":"edge","value":"S2 E111–112"}
+{"id":"d045_site","layer":"canon","lines":[29,29],"predicate":"site","subject":"d045","type":"edge","value":"Planning the next climb"}
+{"id":"d045_summary","layer":"canon","lines":[29,29],"predicate":"summary","subject":"d045","type":"edge","value":"Hwaryun has explained the D-rank Hell Train. Wangnan's party needs a way to secure tickets independently of Bam."}
+{"id":"d045_knowledge_boundary","layer":"canon","lines":[29,29],"predicate":"knowledge_boundary","subject":"d045","type":"edge","value":"Khun has given the others a route and a goal while keeping some of his intentions toward Rachel private."}
+{"id":"d045_decision","layer":"narrator","lines":[29,29],"predicate":"decision","subject":"d045","type":"edge","value":"What can each party learn or practice before the attempt?"}
+{"id":"d045_mentions_bam","layer":"canon","lines":[29,29],"object":"bam","predicate":"mentions","subject":"d045","type":"edge"}
+{"id":"d045_mentions_rachel","layer":"canon","lines":[29,29],"object":"rachel","predicate":"mentions","subject":"d045","type":"edge"}
+{"id":"d045_mentions_khun","layer":"canon","lines":[29,29],"object":"khun","predicate":"mentions","subject":"d045","type":"edge"}
+{"id":"d045_mentions_hwaryun","layer":"canon","lines":[29,29],"object":"hwaryun","predicate":"mentions","subject":"d045","type":"edge"}
+{"id":"d045_mentions_wangnan","layer":"canon","lines":[29,29],"object":"wangnan","predicate":"mentions","subject":"d045","type":"edge"}

@@ -1,0 +1,12 @@
+{"lines":[48,48],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":109,"type":"save","v":1}
+{"id":"d109","kind":"event","lines":[48,48],"name":"S3 E230–231 · The Heads’ battlefield","type":"node"}
+{"id":"d109_window","layer":"canon","lines":[48,48],"predicate":"window","subject":"d109","type":"edge","value":"S3 E230–231"}
+{"id":"d109_site","layer":"canon","lines":[48,48],"predicate":"site","subject":"d109","type":"edge","value":"The Heads’ battlefield"}
+{"id":"d109_summary","layer":"canon","lines":[48,48],"predicate":"summary","subject":"d109","type":"edge","value":"V has acted through Bam’s body and struck Traumerei. Gustang has protected his opponent. Luslec has helped V escape."}
+{"id":"d109_knowledge_boundary","layer":"canon","lines":[48,48],"predicate":"knowledge_boundary","subject":"d109","type":"edge","value":"Gustang and Luslec recognize someone a distant witness might report simply as Bam."}
+{"id":"d109_decision","layer":"narrator","lines":[48,48],"predicate":"decision","subject":"d109","type":"edge","value":"How can Urek follow without endangering the body he wants to recover?"}
+{"id":"d109_mentions_bam","layer":"canon","lines":[48,48],"object":"bam","predicate":"mentions","subject":"d109","type":"edge"}
+{"id":"d109_mentions_v","layer":"canon","lines":[48,48],"object":"v","predicate":"mentions","subject":"d109","type":"edge"}
+{"id":"d109_mentions_gustang","layer":"canon","lines":[48,48],"object":"gustang","predicate":"mentions","subject":"d109","type":"edge"}
+{"id":"d109_mentions_traumerei","layer":"canon","lines":[48,48],"object":"traumerei","predicate":"mentions","subject":"d109","type":"edge"}
+{"id":"d109_mentions_luslec","layer":"canon","lines":[48,48],"object":"luslec","predicate":"mentions","subject":"d109","type":"edge"}

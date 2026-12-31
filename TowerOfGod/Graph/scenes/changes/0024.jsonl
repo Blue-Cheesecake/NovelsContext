@@ -1,0 +1,11 @@
+{"lines":[32,32],"path":"TowerOfGod/Canon/checkpoints/detail_s1.md","project":"TowerOfGod","run":"scenes","save":24,"type":"save","v":1}
+{"id":"d024","kind":"event","lines":[32,32],"name":"S1 E75–78 · Below the hunt","type":"node"}
+{"id":"d024_window","layer":"canon","lines":[32,32],"predicate":"window","subject":"d024","type":"edge","value":"S1 E75–78"}
+{"id":"d024_site","layer":"canon","lines":[32,32],"predicate":"site","subject":"d024","type":"edge","value":"Below the hunt"}
+{"id":"d024_summary","layer":"canon","lines":[32,32],"predicate":"summary","subject":"d024","type":"edge","value":"Bam is alive. Hwaryun has found him and offered a way to seek answers by climbing."}
+{"id":"d024_knowledge_boundary","layer":"canon","lines":[32,32],"predicate":"knowledge_boundary","subject":"d024","type":"edge","value":"Bam knows Rachel pushed him and can hear what Hwaryun offers. He cannot vouch for her sources. His friends above have received no correction to the death report."}
+{"id":"d024_decision","layer":"narrator","lines":[32,32],"predicate":"decision","subject":"d024","type":"edge","value":"Which question does Bam insist she answer before he agrees to go anywhere with her?"}
+{"id":"d024_mentions_bam","layer":"canon","lines":[32,32],"object":"bam","predicate":"mentions","subject":"d024","type":"edge"}
+{"id":"d024_mentions_rachel","layer":"canon","lines":[32,32],"object":"rachel","predicate":"mentions","subject":"d024","type":"edge"}
+{"id":"hwaryun","kind":"name","lines":[32,32],"name":"Hwaryun","type":"node"}
+{"id":"d024_mentions_hwaryun","layer":"canon","lines":[32,32],"object":"hwaryun","predicate":"mentions","subject":"d024","type":"edge"}

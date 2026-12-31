@@ -1,0 +1,16 @@
+{"lines":[18,18],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":34,"type":"save","v":1}
+{"id":"d034","kind":"event","lines":[18,18],"name":"S2 E52–55 · Separate groups after the Hand","type":"node"}
+{"id":"d034_window","layer":"canon","lines":[18,18],"predicate":"window","subject":"d034","type":"edge","value":"S2 E52–55"}
+{"id":"d034_site","layer":"canon","lines":[18,18],"predicate":"site","subject":"d034","type":"edge","value":"Separate groups after the Hand"}
+{"id":"d034_summary","layer":"canon","lines":[18,18],"predicate":"summary","subject":"d034","type":"edge","value":"Hwaryun has confirmed to Khun that Viole is Bam. Khun has taken charge of Sweet and Sour. Ran and Novick have learned that Khun survived."}
+{"id":"d034_knowledge_boundary","layer":"canon","lines":[18,18],"predicate":"knowledge_boundary","subject":"d034","type":"edge","value":"An account blaming Viole for Khun's death still circulates beyond those conversations."}
+{"id":"d034_decision","layer":"narrator","lines":[18,18],"predicate":"decision","subject":"d034","type":"edge","value":"Can the survivors signal one another without exposing Khun?"}
+{"id":"d034_mentions_bam","layer":"canon","lines":[18,18],"object":"bam","predicate":"mentions","subject":"d034","type":"edge"}
+{"id":"d034_mentions_khun","layer":"canon","lines":[18,18],"object":"khun","predicate":"mentions","subject":"d034","type":"edge"}
+{"id":"d034_mentions_hwaryun","layer":"canon","lines":[18,18],"object":"hwaryun","predicate":"mentions","subject":"d034","type":"edge"}
+{"id":"ran","kind":"name","lines":[18,18],"name":"Ran","type":"node"}
+{"id":"d034_mentions_ran","layer":"canon","lines":[18,18],"object":"ran","predicate":"mentions","subject":"d034","type":"edge"}
+{"id":"novick","kind":"name","lines":[18,18],"name":"Novick","type":"node"}
+{"id":"d034_mentions_novick","layer":"canon","lines":[18,18],"object":"novick","predicate":"mentions","subject":"d034","type":"edge"}
+{"id":"d034_mentions_viole","layer":"canon","lines":[18,18],"object":"viole","predicate":"mentions","subject":"d034","type":"edge"}
+{"id":"d034_told","layer":"canon","lines":[18,18],"object":"khun","predicate":"informed","subject":"hwaryun","type":"edge"}

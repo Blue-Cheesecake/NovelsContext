@@ -1,0 +1,10 @@
+{"lines":[41,41],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":102,"type":"save","v":1}
+{"id":"d102","kind":"event","lines":[41,41],"name":"S3 E186–191 · Sprout and the sealed prison","type":"node"}
+{"id":"d102_window","layer":"canon","lines":[41,41],"predicate":"window","subject":"d102","type":"edge","value":"S3 E186–191"}
+{"id":"d102_site","layer":"canon","lines":[41,41],"predicate":"site","subject":"d102","type":"edge","value":"Sprout and the sealed prison"}
+{"id":"d102_summary","layer":"canon","lines":[41,41],"predicate":"summary","subject":"d102","type":"edge","value":"Rachel has opened a seal. Elsewhere Khun has claimed Rak is a king and Rak has answered a branch leader with extraordinary force."}
+{"id":"d102_knowledge_boundary","layer":"canon","lines":[41,41],"predicate":"knowledge_boundary","subject":"d102","type":"edge","value":"The pursuers heard Khun’s claim. It gives them no proof of the piece Rak received. Rachel’s witnesses are elsewhere."}
+{"id":"d102_decision","layer":"narrator","lines":[41,41],"predicate":"decision","subject":"d102","type":"edge","value":"How can the separated players verify a piece without broadcasting its location?"}
+{"id":"d102_mentions_rachel","layer":"canon","lines":[41,41],"object":"rachel","predicate":"mentions","subject":"d102","type":"edge"}
+{"id":"d102_mentions_khun","layer":"canon","lines":[41,41],"object":"khun","predicate":"mentions","subject":"d102","type":"edge"}
+{"id":"d102_mentions_rak","layer":"canon","lines":[41,41],"object":"rak","predicate":"mentions","subject":"d102","type":"edge"}

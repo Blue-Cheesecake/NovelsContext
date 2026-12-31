@@ -1,0 +1,13 @@
+{"lines":[26,26],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":87,"type":"save","v":1}
+{"id":"d087","kind":"event","lines":[26,26],"name":"S3 E89–98 · Field after the confrontation","type":"node"}
+{"id":"d087_window","layer":"canon","lines":[26,26],"predicate":"window","subject":"d087","type":"edge","value":"S3 E89–98"}
+{"id":"d087_site","layer":"canon","lines":[26,26],"predicate":"site","subject":"d087","type":"edge","value":"Field after the confrontation"}
+{"id":"d087_summary","layer":"canon","lines":[26,26],"predicate":"summary","subject":"d087","type":"edge","value":"Aria has survived an extraordinary reversal. Khun and Rak have intervened against White. Vicente has come to the fore."}
+{"id":"d087_knowledge_boundary","layer":"canon","lines":[26,26],"predicate":"knowledge_boundary","subject":"d087","type":"edge","value":"The witnesses saw power pass to the three. They cannot inventory every soul or memory that moved."}
+{"id":"d087_decision","layer":"narrator","lines":[26,26],"predicate":"decision","subject":"d087","type":"edge","value":"How should the group respond to the person now speaking for White’s siblings?"}
+{"id":"d087_mentions_khun","layer":"canon","lines":[26,26],"object":"khun","predicate":"mentions","subject":"d087","type":"edge"}
+{"id":"d087_mentions_rak","layer":"canon","lines":[26,26],"object":"rak","predicate":"mentions","subject":"d087","type":"edge"}
+{"id":"d087_mentions_white","layer":"canon","lines":[26,26],"object":"white","predicate":"mentions","subject":"d087","type":"edge"}
+{"id":"d087_mentions_aria","layer":"canon","lines":[26,26],"object":"aria","predicate":"mentions","subject":"d087","type":"edge"}
+{"id":"vicente","kind":"name","lines":[26,26],"name":"Vicente","type":"node"}
+{"id":"d087_mentions_vicente","layer":"canon","lines":[26,26],"object":"vicente","predicate":"mentions","subject":"d087","type":"edge"}

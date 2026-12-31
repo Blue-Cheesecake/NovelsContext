@@ -1,0 +1,10 @@
+{"lines":[14,14],"path":"TowerOfGod/Canon/checkpoints/detail_s3.md","project":"TowerOfGod","run":"scenes","save":75,"type":"save","v":1}
+{"id":"d075","kind":"event","lines":[14,14],"name":"S3 E22–26 · Cage contest ground","type":"node"}
+{"id":"d075_window","layer":"canon","lines":[14,14],"predicate":"window","subject":"d075","type":"edge","value":"S3 E22–26"}
+{"id":"d075_site","layer":"canon","lines":[14,14],"predicate":"site","subject":"d075","type":"edge","value":"Cage contest ground"}
+{"id":"d075_summary","layer":"canon","lines":[14,14],"predicate":"summary","subject":"d075","type":"edge","value":"Karaka has staked his standing. Bam has beaten a canine Ranker and encountered Doom’s attempt to control him."}
+{"id":"d075_knowledge_boundary","layer":"canon","lines":[14,14],"predicate":"knowledge_boundary","subject":"d075","type":"edge","value":"Spectators can describe the victory. They have no official ranking-office record of it."}
+{"id":"d075_decision","layer":"narrator","lines":[14,14],"predicate":"decision","subject":"d075","type":"edge","value":"Who can get close enough to interrupt the struggle over Doom?"}
+{"id":"d075_mentions_bam","layer":"canon","lines":[14,14],"object":"bam","predicate":"mentions","subject":"d075","type":"edge"}
+{"id":"d075_mentions_karaka","layer":"canon","lines":[14,14],"object":"karaka","predicate":"mentions","subject":"d075","type":"edge"}
+{"id":"d075_mentions_doom","layer":"canon","lines":[14,14],"object":"doom","predicate":"mentions","subject":"d075","type":"edge"}

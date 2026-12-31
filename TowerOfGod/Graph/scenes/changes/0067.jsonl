@@ -1,0 +1,8 @@
+{"lines":[51,51],"path":"TowerOfGod/Canon/checkpoints/detail_s2.md","project":"TowerOfGod","run":"scenes","save":67,"type":"save","v":1}
+{"id":"d067","kind":"event","lines":[51,51],"name":"S2 E323–326 · Last Station and hostage lines","type":"node"}
+{"id":"d067_window","layer":"canon","lines":[51,51],"predicate":"window","subject":"d067","type":"edge","value":"S2 E323–326"}
+{"id":"d067_site","layer":"canon","lines":[51,51],"predicate":"site","subject":"d067","type":"edge","value":"Last Station and hostage lines"}
+{"id":"d067_summary","layer":"canon","lines":[51,51],"predicate":"summary","subject":"d067","type":"edge","value":"The threat to the captives has drawn Bam back into danger. The intervention of powerful allies has changed which routes are contested."}
+{"id":"d067_knowledge_boundary","layer":"canon","lines":[51,51],"predicate":"knowledge_boundary","subject":"d067","type":"edge","value":"Rescuers can report a gap in the line where they stand. They cannot promise that another ship has a clear departure."}
+{"id":"d067_decision","layer":"narrator","lines":[51,51],"predicate":"decision","subject":"d067","type":"edge","value":"Who will guide the remaining passengers through the opening?"}
+{"id":"d067_mentions_bam","layer":"canon","lines":[51,51],"object":"bam","predicate":"mentions","subject":"d067","type":"edge"}
