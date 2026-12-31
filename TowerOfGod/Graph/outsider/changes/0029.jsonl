@@ -1,0 +1,3 @@
+{"lines":[256,258],"path":"TowerOfGod/Canon/outside/disclosures.md","project":"TowerOfGod","run":"outsider","save":29,"type":"save","v":1}
+{"basis":"Bam heard Rachel’s statement during the break between them.","holder":"bam","id":"o29_1","layer":"pov","lines":[262,262],"predicate":"accusation","stance":"knows","subject":"rachel","type":"edge","value":"Rachel claimed that Arlen had called him a monster."}
+{"basis":"Bam received the evidence before confronting her.","holder":"bam","id":"o29_2","layer":"pov","lines":[263,263],"predicate":"injury_evidence","stance":"knows","subject":"khun","type":"edge","value":"Beta provided evidence linking Rachel to Khun’s injury."}

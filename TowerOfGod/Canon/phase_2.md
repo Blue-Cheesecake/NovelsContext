@@ -1,5 +1,7 @@
 # Research map · Tower of God
 
+**For Phase 3** use [an Irregular entering from Outside](outside/index.md), [the two timelines](outside/timeline.md) and [character-specific evidence](../Graph/outsider/README.md).
+
 [Collection](../INDEX.md) · [Reading method](00_start_here.md) · [Extent and verification](coverage.md) · [Outstanding questions](open_questions.md)
 
 **Full main-series spoilers through S3 E235.** For a spoiler-limited opening, load [the first pause alone](checkpoints/s1-a.md). For an author preparing a later scene, choose the narrowest entry below and check both the action already completed and the relevant witness.

@@ -1,0 +1,6 @@
+{"lines":[110,112],"path":"TowerOfGod/Canon/outside/disclosures.md","project":"TowerOfGod","run":"outsider","save":12,"type":"save","v":1}
+{"basis":"Her earlier interview is disclosed retrospectively.","holder":"rachel","id":"o12_1","layer":"pov","lines":[116,116],"predicate":"selection_claim","stance":"knows","subject":"headon","type":"edge","value":"Headon disputed that she was the one chosen."}
+{"basis":"She watched the attempt from concealment. This is an earlier memory.","holder":"rachel","id":"o12_2","layer":"pov","lines":[117,117],"predicate":"help_seen","stance":"knows","subject":"bam","type":"edge","value":"Bam received outside help for the challenge."}
+{"basis":"Headon took part in the earlier meeting.","holder":"headon","id":"o12_3","layer":"pov","lines":[118,118],"predicate":"alternative","stance":"knows","subject":"rachel","type":"edge","value":"He offered Rachel another way forward."}
+{"id":"hwaryun","kind":"character","lines":[119,119],"name":"Hwaryun","type":"node"}
+{"basis":"Hwaryun found him below the hunt.","holder":"hwaryun","id":"o12_4","layer":"pov","lines":[119,119],"predicate":"survival","stance":"knows","subject":"bam","type":"edge","value":"Bam survived the fall."}

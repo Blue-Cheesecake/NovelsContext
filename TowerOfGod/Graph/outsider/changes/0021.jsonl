@@ -1,0 +1,4 @@
+{"lines":[187,189],"path":"TowerOfGod/Canon/outside/disclosures.md","project":"TowerOfGod","run":"outsider","save":21,"type":"save","v":1}
+{"id":"alumik","kind":"character","lines":[193,193],"name":"Alumik","type":"node"}
+{"basis":"Alumik gives his interpretation to Evan.","holder":"alumik","id":"o21_1","layer":"pov","lines":[193,193],"predicate":"doors","stance":"believes","subject":"alumik","type":"edge","value":"The Tower admits people who bring something it needs."}
+{"basis":"Evan heard the explanation. It does not identify a newcomer’s mission.","holder":"evan","id":"o21_2","layer":"pov","lines":[194,194],"predicate":"doors","stance":"knows","subject":"alumik","type":"edge","value":"Alumik attributes purpose to the Tower’s admissions."}

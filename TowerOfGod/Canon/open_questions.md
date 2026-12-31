@@ -1,5 +1,7 @@
 # Details worth leaving open
 
+[Outside entry](outside/precedents.md) leaves the exact selection mechanism, shared crossings, a replicable route home and the scope of individual exceptions open. See [how to decide a specific interaction](outside/abilities.md) before making a general rule.
+
 [Sources](sources.md) · [Coverage](coverage.md) · [Historical accounts](02_base_timeline.md)
 
 **Author notes through S3 E235.** Several questions have an answer for a particular witness or edition while the broader claim remains uncertain.

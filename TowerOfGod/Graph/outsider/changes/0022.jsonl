@@ -1,0 +1,3 @@
+{"lines":[196,198],"path":"TowerOfGod/Canon/outside/disclosures.md","project":"TowerOfGod","run":"outsider","save":22,"type":"save","v":1}
+{"id":"gog","kind":"character","lines":[202,202],"name":"God of Guardians","type":"node"}
+{"basis":"Bam experienced the training inside the Rice Pot.","holder":"bam","id":"o22_1","layer":"pov","lines":[202,202],"predicate":"training","stance":"knows","subject":"gog","type":"edge","value":"The guardian’s exercise takes him into an encounter with himself."}

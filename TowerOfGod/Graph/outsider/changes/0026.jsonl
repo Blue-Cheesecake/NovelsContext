@@ -1,0 +1,4 @@
+{"lines":[231,233],"path":"TowerOfGod/Canon/outside/disclosures.md","project":"TowerOfGod","run":"outsider","save":26,"type":"save","v":1}
+{"id":"gustang","kind":"character","lines":[237,237],"name":"Gustang","type":"node"}
+{"basis":"Bam received the terms.","holder":"bam","id":"o26_1","layer":"pov","lines":[237,237],"predicate":"bargain","stance":"knows","subject":"gustang","type":"edge","value":"Gustang proposed a retrieval tied to the second Thorn fragment."}
+{"basis":"Gustang made the arrangement himself.","holder":"gustang","id":"o26_2","layer":"pov","lines":[238,238],"predicate":"bargain","stance":"knows","subject":"bam","type":"edge","value":"He entrusted a retrieval task to Bam."}

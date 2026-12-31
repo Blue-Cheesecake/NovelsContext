@@ -1,5 +1,7 @@
 # Coverage and limits
 
+[Phase 3](outside/index.md) adds an independent Irregular opening, a timeline aligned to all 111 scene stops and [39 disclosure cutoffs](../Graph/outsider/README.md) with 66 dated POV records for 22 holders. See the [evidence register](outside/sources.md) for direct panel checks and limits. Alternate outcomes remain project choices.
+
 [Collection](../INDEX.md) · [Evidence directory](sources.md) · [Unsettled details](open_questions.md)
 
 [Phase 2 map](phase_2.md) · [Scene cutoffs](../Graph/scenes/README.md) · [Subject lookup](../Graph/reference/README.md)

@@ -1,0 +1,4 @@
+{"lines":[139,141],"path":"TowerOfGod/Canon/outside/disclosures.md","project":"TowerOfGod","run":"outsider","save":15,"type":"save","v":1}
+{"id":"urek","kind":"character","lines":[145,145],"name":"Urek","type":"node"}
+{"id":"viole","kind":"character","lines":[145,145],"name":"Viole","type":"node"}
+{"basis":"Urek encountered the fighter personally.","holder":"urek","id":"o15_1","layer":"pov","lines":[145,145],"predicate":"encounter","stance":"knows","subject":"viole","type":"edge","value":"A young fighter confronted him inside the Zygaena."}

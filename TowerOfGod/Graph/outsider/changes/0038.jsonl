@@ -1,0 +1,5 @@
+{"lines":[333,335],"path":"TowerOfGod/Canon/outside/disclosures.md","project":"TowerOfGod","run":"outsider","save":38,"type":"save","v":1}
+{"basis":"Jinsung encountered the returning party.","holder":"jinsung","id":"o38_1","layer":"pov","lines":[339,339],"predicate":"reunion","stance":"knows","subject":"bam","type":"edge","value":"The familiar body returned to the ship with a disturbing change."}
+{"id":"anaak","kind":"character","lines":[340,340],"name":"Anaak","type":"node"}
+{"id":"maria","kind":"character","lines":[340,340],"name":"Maria","type":"node"}
+{"basis":"Anaak was at the 52F encounter.","holder":"anaak","id":"o38_2","layer":"pov","lines":[340,340],"predicate":"encounter","stance":"knows","subject":"maria","type":"edge","value":"Maria confronted her group at the test."}

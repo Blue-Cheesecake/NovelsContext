@@ -1,5 +1,7 @@
 # A story that starts away from Bam
 
+For an Irregular UCC, begin with [the crossing](../outside/opening.md). Choose a [contact window](../outside/timeline.md) separately and carry [daily consequences](../outside/life.md) into the next scene.
+
 [Start and modes](../00_start_here.md) · [Atlas](../floors/index.md) · [Tests](../tests/index.md) · [Work, money and papers](../daily_life/residents.md) · [Branch decisions](branches.md)
 
 The scenarios here are writing applications. Set the main serial to a known action. Keep published events before that action unless the project already changed them. A user-controlled character (UCC) may exist entirely outside the cast's current route. A new party, job, district, local date or contract invented here belongs in the project.

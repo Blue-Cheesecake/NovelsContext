@@ -1,0 +1,5 @@
+{"lines":[11,13],"path":"TowerOfGod/Canon/outside/disclosures.md","project":"TowerOfGod","run":"outsider","save":1,"type":"save","v":1}
+{"id":"headon","kind":"character","lines":[17,17],"name":"Headon","type":"node"}
+{"id":"bam","kind":"character","lines":[17,17],"name":"Bam","type":"node"}
+{"basis":"Headon hears the request himself.","holder":"headon","id":"o01_1","layer":"pov","lines":[17,17],"predicate":"request","stance":"knows","subject":"bam","type":"edge","value":"The newcomer is asking after Rachel."}
+{"basis":"Bam can follow this exchange before a Pocket is supplied.","holder":"bam","id":"o01_2","layer":"pov","lines":[18,18],"predicate":"directions","stance":"knows","subject":"headon","type":"edge","value":"Headon points upward for answers and links advancement to a test."}

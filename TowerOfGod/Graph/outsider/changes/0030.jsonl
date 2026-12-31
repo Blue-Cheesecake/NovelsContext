@@ -1,0 +1,5 @@
+{"lines":[265,267],"path":"TowerOfGod/Canon/outside/disclosures.md","project":"TowerOfGod","run":"outsider","save":30,"type":"save","v":1}
+{"id":"maschenny","kind":"character","lines":[271,271],"name":"Maschenny","type":"node"}
+{"id":"jinsung","kind":"character","lines":[271,271],"name":"Jinsung","type":"node"}
+{"basis":"Maschenny had access to the surviving captive.","holder":"maschenny","id":"o30_1","layer":"pov","lines":[271,271],"predicate":"custody","stance":"knows","subject":"jinsung","type":"edge","value":"Jinsung survived and became a prisoner."}
+{"basis":"Rachel was the direct recipient of his offer.","holder":"rachel","id":"o30_2","layer":"pov","lines":[272,272],"predicate":"wishes","stance":"knows","subject":"gustang","type":"edge","value":"Gustang offered three wishes."}
