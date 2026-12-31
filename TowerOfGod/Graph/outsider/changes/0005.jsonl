@@ -1,0 +1,3 @@
+{"lines":[50,52],"path":"TowerOfGod/Canon/outside/disclosures.md","project":"TowerOfGod","run":"outsider","save":5,"type":"save","v":1}
+{"id":"khun","kind":"character","lines":[56,56],"name":"Khun","type":"node"}
+{"basis":"Khun can hear the rules before committing his team.","holder":"khun","id":"o05_1","layer":"pov","lines":[56,56],"predicate":"round_limit","stance":"knows","subject":"lero_ro","type":"edge","value":"The briefing gives ten minutes per round and a separate early throne condition before five."}

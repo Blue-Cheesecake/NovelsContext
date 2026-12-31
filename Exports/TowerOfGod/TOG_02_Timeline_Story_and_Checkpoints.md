@@ -2,13 +2,21 @@
 
 [01 World and laws](TOG_01_World_Laws_and_Sources.md) · **02 Story and timeline** · [03 Characters](TOG_03_Characters_and_Relationships.md) · [04 Tests and scenes](TOG_04_Tests_and_Interactive_Scenes.md) · [05 Episodes, TV and Urek](TOG_05_Episode_Index_TV_and_Urek_Mazino.md)
 
+**Phase 3 · Irregular UCC** · [Spoiler-limited opening](TOG_04_Tests_and_Interactive_Scenes.md#src-outside-opening) · [Narrator guide](TOG_04_Tests_and_Interactive_Scenes.md#src-outside-index) · [Timeline](#src-outside-timeline) · [Witnesses](#src-outside-disclosures) · [Evidence](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-outside-sources)
+
 **Full spoilers through S3 E235.** Start with [the chronology](#src-02-base-timeline) to place an event, then use [scene clocks](#src-history-scene-clocks) to estimate elapsed time. The [checkpoint directory](#src-checkpoints-index) links each story window to a scene sheet in Volume 4.
 
-Keep all five Markdown volumes in the same folder for cross-volume links. This volume includes 15 of the 122 documents in the [source snapshot](https://github.com/Blue-Cheesecake/NovelsContext/tree/2e9f5b2a0cae2b4117cd20f5930ae387aa221d67/TowerOfGod). Graph data and query tools remain in the repository.
+Keep all five Markdown volumes in the same folder for cross-volume links. This volume includes 18 of the 137 documents in the [source snapshot](https://github.com/Blue-Cheesecake/NovelsContext/tree/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/TowerOfGod). Graph data and query tools remain in the repository.
 
 <a id="volume-contents"></a>
 
 ## Contents
+
+### Phase 3 in this volume
+
+- [The first floor, reconstructed twice](#src-outside-threshold)
+- [When did the outsider enter, and where are they now?](#src-outside-timeline)
+- [Who could say this, and when?](#src-outside-disclosures)
 
 ### Find a topic across volumes
 
@@ -46,6 +54,500 @@ Keep all five Markdown volumes in the same folder for cross-volume links. This v
 - [Season 3 · The rescue, the two Families and the Sprout](#src-story-season-3)
 - [Season 3 · From the shelter to the collapse of the Nest](#src-story-nest)
 - [Season 3 · A marriage, a stolen book and a game between Family Heads](#src-story-sprout)
+
+---
+
+[Contents](#volume-contents) · `TowerOfGod/Canon/outside/threshold.md`
+
+<a id="src-outside-threshold"></a>
+
+<!-- BEGIN TowerOfGod/Canon/outside/threshold.md -->
+# The first floor, reconstructed twice
+
+[Entry guide](TOG_04_Tests_and_Interactive_Scenes.md#src-outside-index) · [Opening without later disclosures](TOG_04_Tests_and_Interactive_Scenes.md#src-outside-opening) · [First witnesses](TOG_03_Characters_and_Relationships.md#src-outside-witnesses) · [Second Floor](TOG_04_Tests_and_Interactive_Scenes.md#src-outside-second-floor)
+
+**Author spoilers through the Season 1 epilogue.** This sheet uses the opening as an example of how specific people gained access, how help changed a test and what one participant could miss. An Irregular UCC can interrupt that chain at any point. The transfer of a weapon, the existence of an observer and the result of an exam each need their own cause.
+
+## First reading, following Bam
+
+| Stop | What has happened | Consequence for a second arrival |
+| --- | --- | --- |
+| [S1 E0](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-0/viewer?episode_no=1&title_no=95) and [E1](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-1-1fheadons-floor/viewer?episode_no=2&title_no=95) · pursuit | Rachel’s wish to reach the stars and Bam’s wish to keep her near lead into the separation. The opening lets us follow a loss without explaining the complete selection mechanism. | A second crossing does not supply a shared childhood. Witnessing the door from one side does not establish who was meant to enter. |
+| [E1](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-1-1fheadons-floor/viewer?episode_no=2&title_no=95) · questions | Bam asks about Rachel. Headon directs him upward. The conversation works before Evan provides equipment. Headon ties progress to passing tests and mentions the authorities on each floor. | An answer about what lies above can serve Headon’s purpose without settling the question that prompted it. A different desire gives him a different opening. |
+| E1 · enclosure | The Ball is the target. A huge eel occupies the tank. Headon draws attention to the season. The danger concerns entry, movement in the medium and contact with the creature as well as breaking the target. | Keep target, obstacle and test boundary distinct. A party that kills or distracts the eel still owes a result on the Ball. |
+| [E2](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-2/viewer?episode_no=3&title_no=95) · intervention | Yuri and Evan reach the scene with an interest in the new Irregular. Yuri disputes the difficulty. Bam cannot converse with these visitors as he has with Headon. Evan supplies an A-grade Pocket. | Their interest in a reported entrant gives them a reason to investigate. An unexpected second person creates an identification problem. Their presence requires a route and timing. |
+| E2 to [E3](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-3/viewer?episode_no=4&title_no=95) · aid | Headon draws Yuri into the problem of what she is willing to lend. She risks allowing a stranger to handle Black March. Evan has practical grounds to object. | A single loan creates one holder and a recovery problem. If the weapon is elsewhere, the original solution has lost a prerequisite. No duplicate appears for a second applicant. |
+| E3 to [E4](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-4/viewer?episode_no=5&title_no=95) · attempt | Closing with the eel exposes Bam to its mouth. A desperate attack from inside gives him an opening. Even reaching the target with the weapon fails to settle the test immediately. He has to obtain a response from Black March. | Distinguish access, contact, penetration, ignition and result. Evan’s estimate of a possible method is his judgment. An observer sees a weapon respond and cannot reproduce the exchange with its spirit from that alone. |
+| E4 to [E5](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-5/viewer?episode_no=6&title_no=95) · separation | The Ball breaks, Bam leaves the floor with the loan and the next setting exposes him to a large field of candidates. The Rankers have their own travel problem. | A witness to departure need not know the landing point. A co-applicant’s presence at the test cannot establish a shared pass or simultaneous landing. |
+
+**Basis.** The pursuit, Headon’s response, the explanation of floor authorities, the displayed target and the seasonal warning were checked in selected English E1 panels. For the rest compare the [opening review][src-outside-threshold-review], [episode chronology][src-outside-threshold-order], [Headon account][src-outside-threshold-head] and [Pocket reference][src-outside-threshold-pocket]. The animal is usually rendered White Steel Eel. A claim about the usual floor for a test this hard is a character’s comparison. It does not identify a standardized examination or a numerical strength requirement.
+
+## Second reading, following Rachel
+
+Return to [E75](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-75/viewer?episode_no=76&title_no=95), [E76](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-76/viewer?episode_no=77&title_no=95), [E77](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-77/viewer?episode_no=78&title_no=95) and [E78](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-78/viewer?episode_no=79&title_no=95) only after the relevant reveal. The [epilogue review][src-outside-threshold-after], [Rachel’s account][src-outside-threshold-rachel] and [chronology][src-outside-threshold-order] help separate three orders of events.
+
+1. **Encounter order.** Rachel has an encounter with Headon before Bam’s test. She is confronted with the difference between wanting to climb and being the person he says was chosen. The dangerous task terrifies her. He can address her without giving her the treatment Bam receives.
+2. **Observation order.** Rachel is in a position to see Bam receive help and risk the test. Bam lacks equivalent access to what happened to her. The comparison becomes evidence in her own grievance. A stranger appearing in view can change her interpretation without learning that she was watching.
+3. **Disclosure order.** Readers recover the earlier meeting after the events of the final exam. Headon’s alternative offer and the later involvement of others make an arrangement credible. Preserve the gaps in the terms. Do not import a complete order to kill, payment schedule, life exchange or motive from a screen dramatization or an inference about the push.
+
+Headon has direct knowledge of his conduct. His statements about the Tower’s will are attributed claims. Rachel’s access is already unusual, even if a narrator believes every word he says about intended selection. See [the distinction between entry and selection](TOG_01_World_Laws_and_Sources.md#src-outside-precedents).
+
+## Inserting someone into this room
+
+All rows below are original alternatives. Choose one only when compatible with the user’s timing. The character may have seen, heard and understood different things.
+
+| Entry point | What can still happen as published | First dependency to revisit |
+| --- | --- | --- |
+| A separate test earlier | Rachel and Bam can still have private encounters later. | A remaining object, witness or delay could alert the next person. Check whether any trace persists. |
+| Between the two interviews | Bam can still ask the same question. | Who can see whom now? A visible stranger could contradict Headon or attract Rachel’s attention. Never reveal her location solely because the author knows it. |
+| Before Yuri intervenes | The challenge is still active. | An entrant who actually makes the obstacle safer may remove Yuri’s immediate reason for the loan. Curiosity and concern about the test can remain. |
+| After the loan | The weapon is in someone’s possession. | If someone intercepts it, preserve custody, the risk to Yuri and what Bam can now try. Decide who has standing to accept outside assistance. |
+| After Bam departs | The published success can stand. | Determine whether the visitors are still within reach, what the newcomer actually finds, and whether any evidence connects this room to the next cohort. |
+
+## Giving an independent entrant a fair scene
+
+Use the Ball only with an explicit decision to reuse that challenge. A new test authored for a story should identify the authority, exact success condition, start signal, boundaries, permitted aid if known and visible cost of failure. If the user proposes a shortcut, compare it with the actual words. Leave motives and undisclosed traps open. An objection can produce an answer, a clarification, a demand or silence. The webtoon provides no general appeal process, automatic retry, compulsory fatal outcome for refusal or guaranteed safe exit.
+
+**Worked alternative, entirely invented.** Headon sets a small bell beyond a moving current and asks for one clear ring while its cord remains intact. No time limit has been announced. A projectile that rings the bell without cutting the cord meets those words. Freezing the current only opens an approach. A visitor offering to ring it raises an unanswered question about who must perform the act. Let the user request terms, refuse or try something else. Carry forward any exposed ability and witness even on failure. This test belongs only to the run that elects to use it.
+
+**At transfer** record authorizing act, successful applicant, destination if stated, elapsed time if known, equipment and owner, exposed capabilities, remaining people and last view. If 2F follows, choose a field before using [its counts and deadlines](TOG_04_Tests_and_Interactive_Scenes.md#src-outside-second-floor).
+
+[src-outside-threshold-review]: https://www.aaronngo.com/blogthread/2020/10/10/tower-of-god-volume-1-headons-floor-episodes-1-through-4-webtoon-review
+[src-outside-threshold-after]: https://www.aaronngo.com/blogthread/2020/10/10/tower-of-god-volume-1-epilogue-rachel-episodes-75-through-78-webtoon-review
+[src-outside-threshold-order]: https://togstuff.wordpress.com/tower-of-god-timeline-of-events/
+[src-outside-threshold-head]: https://namu.moe/w/헤돈
+[src-outside-threshold-pocket]: https://namu.moe/w/포켓%28신의%20탑%29
+[src-outside-threshold-rachel]: https://namu.moe/w/라헬%28신의%20탑%29
+<!-- END TowerOfGod/Canon/outside/threshold.md -->
+
+---
+
+[Contents](#volume-contents) · `TowerOfGod/Canon/outside/timeline.md`
+
+<a id="src-outside-timeline"></a>
+
+<!-- BEGIN TowerOfGod/Canon/outside/timeline.md -->
+# When did the outsider enter, and where are they now?
+
+[Phase 3](TOG_04_Tests_and_Interactive_Scenes.md#src-outside-index) · [Intervals and evidence](#src-history-intervals) · [Local clocks](#src-history-scene-clocks) · [Travel and access](TOG_01_World_Laws_and_Sources.md#src-floors-index) · [Who knows](#src-outside-disclosures)
+
+**Main webtoon through S3 E235.** These windows connect the published plot with a second climb. Each row links to the corresponding reconstruction and its sources. The first column also gives the numbered stops in the [111-scene guide](TOG_04_Tests_and_Interactive_Scenes.md#src-graph-scenes-readme). Numbers refer to editorial stops. The last column is an original test of causality. It grants no presence, action, allegiance or result to the user-controlled character (UCC).
+
+## How to place a day
+
+Keep three dates even when there is no calendar. **Crossing** is the personal Day 0 of a new arrival. **Contact** is the first time the two stories touch. **Disclosure** is the first time a particular person learns of that contact. A character might hear a rumor before meeting its subject, or first hear of a decades-old event today. In that case date the report separately from the event. Describe elapsed time using intervals the story supplies. Do not multiply floors by a standard number of days.
+
+A request to “enter during the Nest” usually establishes a crossing concurrent with distant events. A request to “join the rescue at the Nest” establishes a desired encounter. If both are explicit, agree on a route that changes the normal access assumptions. Otherwise use a separate 1F opening for the former and establish prior clearance or transport for the latter. A parallel cut to the war is an author viewpoint. It gives the entrant no briefing.
+
+## Season 1 · Personal evidence becomes public
+
+| Scene and episodes | Canon pressure and timing | What one outsider can change |
+| --- | --- | --- |
+| [1–2 · E0–4](#s1-a) | The pursuit, Headon’s offer, intervention and departure are close in presentation. The earlier encounter on 1F is revealed much later. | A separate arrival avoids an immediate impact on Bam. Sharing the room can change a line of sight, the offer of aid or custody of the loan. |
+| [3–6 · E5–13](#s1-b) | A field falls from 400 to 200. A five-minute requirement to form trios follows. The barrier and doors introduce further filters and their own clocks. | Decide which field and existing slot are involved. A displaced survivor changes the team arithmetic before anyone befriends Bam. |
+| [7–11 · E14–27](#s1-d) | An optional game can grant an early pass. Five rounds of up to ten minutes have a separate early-win condition. Three days of rest follow. Bam’s own recovery stretches beyond the break. | A different winner may never attend the classes that drive later relationships. Someone who merely observed can still identify a weapon. |
+| [12–17 · E28–56](#s1-e) | Courses, contracts, social assignments, points and Hide and Seek create overlapping incentives. Allow repeated lessons. The month estimate is approximate. | A meal shared with Hoh can alter access and trust. Removing his immediate leverage requires more than improving his mood. Preserve the author of the note and its route unless disturbed. |
+| [18–22 · E57–74](#s1-h) | A direct petition puts Bam’s origin before other candidates. Preparation precedes the hunt. What happens inside the bubble and what is reported outside diverge. | Another petitioner could change who has to disclose anything. A rescuer must first have a position, means and time. A successful rescue changes the premises of the disappearance. |
+| [23–24 · E75–78](#s1-i) | Survivors act on a report. The reader gains access to withheld events. A later S2 flashback belongs near the fall in event time. | A genuine sighting can undermine the report. Decide whether the witness escapes, has a channel to the team and can persuade anyone before the next departure. |
+
+## Season 2 · From the separated teams through the Train
+
+The [animated Workshop finale](https://tog-anime.com/story/26.html) is a useful comparison point. Continue through the **webtoon’s** Workshop aftermath and [S2 E111](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-111/viewer?episode_no=191&title_no=95) transition. Preserve the original distribution of information even if the user first learned the story from television.
+
+| Scene and episodes | Canon pressure and timing | Contact or consequence to establish |
+| --- | --- | --- |
+| [25–28 · E0–22](#s2-a) | A five-year prologue and the later six-year reference in Khun’s thread should not be added. Wangnan risks debt and another failure on 20F. Viole faces pressure over companions. | A fresh entrant on 1F has no place in this room yet. An established applicant could alter the last available team place, a room claim or who owes a favor. |
+| [29–31 · E23–37](#s2-c) | Khun investigates his own household. About a month after clearance the other team is on 21F. A FUG visit precedes the Zygaena encounter with Urek. | A witness can carry a message toward Wolhaiksong. A delivered message and an escort to 77F would be separate accomplishments. |
+| [32–34 · E38–55](#s2-d) | Roughly two years lead toward the Workshop. The shorter lead time to the event sits within this span. Emile, a rendezvous, an ambush and private confirmation give different parties different answers. | A false reply may redirect a traveler who trusts it. An eyewitness can challenge the reply without knowing the identity behind the network. |
+| [35–44 · E56–110](#s2-f) | Admission, betting, the living weapon plan, rescue, possession of the Thorn and refuge are separate stages on and around 30F. | A new Irregular can attract a competing proposal. Check who has a vessel, a specific fragment, facilities and leverage before redirecting the experiment. |
+| [45–47 · E111–152](#s2-g) | A month to the next plan, then a year of preparation. A three-day ticket deadline at Train City is much shorter. A confrontation at boarding leaves parties separated. | Use the year for a plausible rendezvous by an eligible climber. A ticket can change who boards. It cannot confer retroactive training, friendships or memories. |
+| [48–50 · E153–171](#s2-h) | Conventional tests and pursuit after a missed boarding take time. A later month for Pedro’s contest includes renewed training, clone movements and access to the Rice Pot. | Missing the Train need not end a story. Map a later interception and costs. Entry to the training space and instruction are separate achievements. |
+| [51–53 · E172–197](#s2-i) | Dallar choices, rescue and the threat of White’s restoration evolve together. The prize and a person’s survival are different objectives. | Saving a hostage changes spending, timing and emotional leverage. The opponent can still pursue another route to power. |
+| [54–56 · E198–231](#s2-j) | At Name Hunt the right to use a name matters. The auction and Kaiser’s obligations matter beyond a duel. Wangnan’s party later suffers two losses away from Bam. | Freeing a fighter can change the auction. Carry changed custody and witnesses aboard. A death elsewhere enters Bam’s knowledge through an actual messenger or a later taunt. |
+| [57–59 · E232–263](#s2-l) | On 43F, access, Garam’s testimony, the conditions under Hell Joe, Urek’s intervention and Gustang’s bargain have separate audiences. | An account of the Outside could alter a private bargain. It cannot put its teller inside the Soul Room or the conversation with Garam. |
+| [60–64 · E264–308](#s2-m) | The Hidden Floor contains records, hidden regions, a local month of training, a rematch and intervention across the boundary. | Track physical and data versions separately. Decide what survives departure before allowing a message, object or relationship to reach the living Heads. |
+| [65–69 · E309–337](#s2-n) | Orders against FUG, Train Regulars and Po Bidau create military pressure. A local month in the treatment thread precedes the station battle. Jinsung is intercepted on a different front. | A passenger can become a target by association. A rescued passenger alters the hostage situation. Reaching Jinsung also needs a route and information before his capture. |
+
+## Season 3 · Who can actually reach a war?
+
+| Scene and episodes | Canon pressure and timing | Contact or consequence to establish |
+| --- | --- | --- |
+| [70–76 · E1–32](#s3-a) | Roughly two years after the station, Bam seeks help for Jinsung. A shelter, a pit and a negotiation with Yama lead into the struggle over the Cage. Ghost’s unusual technique is seen in a specific encounter. | A local helper may know about one missing person without knowing the rescue coalition. A comparison with Ghost can redirect suspicion without identifying either entrant. |
+| [77–79 · E33–48](#s3-c) | Separate Wall fronts awaken different histories. A rendezvous and training fit inside the roughly month-and-a-half approach to the Nest. | A warning has to reach the correct seal or commander. Securing a meeting can change mobilization without determining the awakened hero’s choice. |
+| [80–84 · E49–66](#s3-d) | The first barrier, fleet movements, artillery and sacrifices create a sequence of openings. The mission still centers on a prisoner. | A civilian evacuation, a diverted shot and a rescue operate at different ranges. Moving a ship changes its later firing line and passenger list. |
+| [85–87 · E67–98](#s3-e) | The Cat Tower and separate boards split the work. White uses the earlier deaths to provoke Bam. | A witness with a better account may change the provocation. Someone in another game area must first deliver it. Recalculate time and the route to Jinsung. |
+| [88–91 · E99–128](#s3-f) | The Suspendium, Leviathan, Traumerei’s arrival and divided warp routes break up the parties. | An extra passenger changes one destination. Track who saw which power and who is now separated from the person able to explain it. |
+| [92–97 · E129–159](#s3-g) | A proposed marriage becomes a competition. The one-month proposal is vulnerable to disruption. The Reading, hotel events and two wagers overlap. A two-minute image delay affects a gate. | A different candidate, a witness to Laura’s situation or a live view of the gate changes a specific negotiation. Preserve each participant’s ability to refuse or exploit it. |
+| [98–103 · E160–198](#s3-i) | Rival commands, a book carrying memory, the race to the Sprout and Dumas’s armor produce different kinds of confinement. | Carrying a book, reading its contents, remembering them and persuading a Head are four events. A rescue outside the armor may leave the people within unreachable. |
+| [104–108 · E199–229](#s3-k) | Recollections concerning Ameuz occupy episodes inside a live conflict. Judgment, Revolution’s attack, the duel and Urek’s intervention alter the balance. | A witness to combat receives no automatic memory of the historical dispute. A warning to a ship can still matter even if it never reaches the board. |
+| [109–110 · E230–233](#s3-m) | V acts through Bam’s body. Gustang intervenes, Luslec aids the escape, the king piece arrives and a game ends. Loss of protection and the final act are distinct. | If the piece never arrives, reassess the game and its consequence. A witness who knows Bam’s face may give a sincere but misleading report. |
+| [111 · E234–235](#s3-n) | A FUG vessel, Maria’s encounter at a 52F test and Adori’s strike against the Po Bidau mothership give separate groups separate knowledge. | Choose one location. Identify the sender and delay of any second report. A vessel’s destruction cannot settle every passenger’s fate. Further play is continuation beyond this source endpoint. |
+
+## Three ways to resume after a gap
+
+- **The UCC first crosses during [S2 E114](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-114/viewer?episode_no=194&title_no=95).** The reader might know Alumik’s explanation. The newcomer on 1F has no audience with him. Track the period before Train City as opportunity, without guaranteeing an unprecedented rate of ascent.
+- **The UCC was already a climber when 2F ended.** Establish the last cleared floor, team, important promises and any unresolved injuries. If a later contact is requested, use the shortest agreed account that explains access. Leave consequential choices for play.
+- **A rescue on 2F succeeded.** Discard only dependencies that require the loss. Revisit the report to the surviving team, leverage over Bam, the Viole identity and incentives for the Workshop rescue. Wangnan can still face debt, the Workshop can still run a tournament and other parties can still pursue their interests. [Branch examples](TOG_04_Tests_and_Interactive_Scenes.md#src-outside-life) show how to record this.
+
+All day estimates use the [interval ledger](#src-history-intervals), including its disagreements. Episode labels and English listing dates are in [S1](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-evidence-season-1), [S2](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-evidence-season-2) and [S3](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-evidence-season-3).
+<!-- END TowerOfGod/Canon/outside/timeline.md -->
+
+---
+
+[Contents](#volume-contents) · `TowerOfGod/Canon/outside/disclosures.md`
+
+<a id="src-outside-disclosures"></a>
+
+<!-- BEGIN TowerOfGod/Canon/outside/disclosures.md -->
+# Who could say this, and when?
+
+[Entry guide](TOG_04_Tests_and_Interactive_Scenes.md#src-outside-index) · [Query by character](TOG_04_Tests_and_Interactive_Scenes.md#src-graph-outsider-readme) · [Broader disclosure history](TOG_03_Characters_and_Relationships.md#src-relationships-knowledge) · [Evidence and limits](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-outside-sources)
+
+**Author ledger.** The original webtoon controls. Each numbered block opens **after** its stated action. The episode link is one locator in the printed range. Related reading supplies the context and the limits of the claim. For an earlier action within that range, stop at the preceding block. The numbers at right refer to the separate scenes graph. Several disclosures may occur within one of its windows.
+
+Read the records as events in a person’s information history. “Knows” can describe hearing an accusation. Its truth still depends on the speaker. A suspicion or first impression is dated to the event, even when later evidence changes the picture. These rows support the unaltered story. No one in them has seen an additional entrant by default.
+
+The ordering follows reader disclosure. In particular, a hidden witness at the entrance only appears as such in the retrospective. An author staging a private earlier encounter can consult [the two accounts](#src-outside-threshold) without using the later record in the opening viewpoint.
+
+## 01 · Headon answers
+
+[S1 E1](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-1-1fheadons-floor/viewer?episode_no=2&title_no=95) · [Context](#src-outside-threshold) · Scene 1
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Headon | Bam | knows | The newcomer is asking after Rachel. | Headon hears the request himself. |
+| Bam | Headon | knows | Headon points upward for answers and links advancement to a test. | Bam can follow this exchange before a Pocket is supplied. |
+
+## 02 · The visitors intervene
+
+[S1 E2–3](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-2/viewer?episode_no=3&title_no=95) · [Context](#src-outside-threshold) · Scene 2
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Yuri | Bam | believes | The challenge is excessive for this newcomer. | Yuri sees the entrant and the test and objects. |
+| Evan | Bam | knows | Bam received a Pocket from Evan. | Evan is the person who provided it. |
+| Bam | Yuri | knows | Yuri let him use Black March for the test. | Bam received the weapon personally. |
+
+## 03 · The Ball breaks
+
+[S1 E4](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-4/viewer?episode_no=5&title_no=95) · [Context](#src-outside-threshold) · Scene 2
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Yuri | Bam | knows | The boy passed and left with the borrowed weapon. | Yuri witnessed the outcome and has a reason to recover her loan. |
+| Evan | Bam | knows | The weapon responded and the test ended. | Evan could observe the result from outside the enclosure. |
+| Bam | Bam | knows | He sought help from the weapon and got a response. | Bam experienced the appeal and its effect directly. |
+
+## 04 · After the barrier
+
+[S1 E9–10](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-10/viewer?episode_no=11&title_no=95) · [Context](TOG_03_Characters_and_Relationships.md#src-outside-witnesses) · Scene 5
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Lero-Ro | Bam | knows | The incoming wall left the boy in place. | Lero-Ro administered the test. |
+| Lero-Ro | Bam | suspects | The performance may signal an exceptionally dangerous entrant. | This is a first impression from the anomalous result. |
+| Bam | Lero-Ro | knows | The examiner distinguishes people who came in outside ordinary selection and describes their reputation. | Bam has heard the explanation. He did not see those incidents. |
+
+## 05 · The briefing ends
+
+[S1 E14](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-14/viewer?episode_no=15&title_no=95) · [Context](TOG_04_Tests_and_Interactive_Scenes.md#src-outside-second-floor) · Scene 7
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Khun | Lero-Ro | knows | The briefing gives ten minutes per round and a separate early throne condition before five. | Khun can hear the rules before committing his team. |
+
+## 06 · The attack at the throne
+
+[S1 E24–25](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-25/viewer?episode_no=26&title_no=95) · [Context](TOG_03_Characters_and_Relationships.md#src-outside-witnesses) · Scene 10
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Bam | Rachel | believes | The girl in danger is Rachel. | Recognition during the attack prompts his intervention. |
+
+## 07 · Private request after the game
+
+[S1 E26–27](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-27/viewer?episode_no=28&title_no=95) · [Context](TOG_03_Characters_and_Relationships.md#src-outside-witnesses) · Scene 11
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Khun | Rachel | knows | Rachel asked him to keep her identity from Bam. | Khun received the request privately. |
+
+## 08 · The contract exchange
+
+[S1 E28–30](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-29/viewer?episode_no=30&title_no=95) · [Context](TOG_01_World_Laws_and_Sources.md#src-outside-contracts) · Scene 12
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Bam | Bam | knows | The Administrator described this contract as a restraint for him. | Bam heard the warning in his own exchange. |
+
+## 09 · The direct petition
+
+[S1 E57–59](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-58/viewer?episode_no=59&title_no=95) · [Context](TOG_04_Tests_and_Interactive_Scenes.md#src-outside-second-floor) · Scene 18
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Khun | Bam | knows | Bam identified himself as an Irregular when seeking the exceptional test. | Khun was present for the announcement. |
+| Rak | Bam | knows | Bam publicly claimed Irregular status to make the request. | Rak heard the declaration with the candidates. |
+| Bam | Bam | knows | His status allowed the request to go before the Administrator. | He made the request himself. |
+
+## 10 · At the edge of the bubble
+
+[S1 E74](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-74/viewer?episode_no=75&title_no=95) · [Context](TOG_03_Characters_and_Relationships.md#src-outside-witnesses) · Scene 22
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Bam | Rachel | knows | Rachel stood up and pushed him. | Bam was in the bubble. |
+| Rachel | Bam | knows | She pushed Bam out during the hunt. | Rachel performed the act. |
+
+## 11 · The account given to survivors
+
+[S1 E75–78](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-75/viewer?episode_no=76&title_no=95) · [Context](TOG_03_Characters_and_Relationships.md#src-outside-witnesses) · Scene 23
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Khun | Bam | knows | His companions received a report of Bam’s death. | The report reaches the survivors without a view inside the bubble. |
+| Rak | Bam | knows | The team has been told Bam was lost. | Rak receives the outcome with the group. |
+
+## 12 · Rachel’s earlier viewpoint and the survivor below
+
+[S1 E75–78](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-77/viewer?episode_no=78&title_no=95) · [Context](#src-outside-threshold) · Scene 24
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Rachel | Headon | knows | Headon disputed that she was the one chosen. | Her earlier interview is disclosed retrospectively. |
+| Rachel | Bam | knows | Bam received outside help for the challenge. | She watched the attempt from concealment. This is an earlier memory. |
+| Headon | Rachel | knows | He offered Rachel another way forward. | Headon took part in the earlier meeting. |
+| Hwaryun | Bam | knows | Bam survived the fall. | Hwaryun found him below the hunt. |
+
+## 13 · Khun shares his doubts
+
+[S2 E23–25](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-25/viewer?episode_no=105&title_no=95) · [Context](TOG_03_Characters_and_Relationships.md#src-outside-witnesses) · Scene 29
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Khun | Rachel | suspects | The account of the injury and the loss is unreliable. | Khun has compared her conduct with the report. |
+| Shibisu | Khun | knows | Khun doubts Rachel’s account. | Khun shared suspicions with him. |
+
+## 14 · The terms of coercion
+
+[S2 E26–28](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-28/viewer?episode_no=108&title_no=95) · [Context](TOG_03_Characters_and_Relationships.md#src-outside-factions) · Scene 30
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Wangnan | Hwaryun | knows | Companions can become leverage against Viole. | Hwaryun explains the danger. |
+| Bam | Hansung Yu | knows | His friends were used to pressure him. | A flashback reveals the earlier pressure on Bam. |
+
+## 15 · After the Zygaena encounter
+
+[S2 E29–37](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-33/viewer?episode_no=113&title_no=95) · [Context](TOG_03_Characters_and_Relationships.md#src-outside-factions) · Scene 31
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Urek | Viole | knows | A young fighter confronted him inside the Zygaena. | Urek encountered the fighter personally. |
+
+## 16 · Private confirmation after the Hand
+
+[S2 E52–55](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-53/viewer?episode_no=133&title_no=95) · [Context](TOG_03_Characters_and_Relationships.md#src-outside-factions) · Scene 34
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Khun | Viole | knows | Viole is Bam. | Hwaryun confirmed the identity to Khun. |
+
+## 17 · News reaches Rak
+
+[S2 E66–68](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-67/viewer?episode_no=147&title_no=95) · [Context](TOG_03_Characters_and_Relationships.md#src-outside-factions) · Scene 37
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Rak | Viole | knows | Viole is Bam. | Hwaryun told Rak separately. |
+
+## 18 · The reunion
+
+[S2 E77–80](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-79/viewer?episode_no=159&title_no=95) · [Context](TOG_03_Characters_and_Relationships.md#src-outside-factions) · Scene 39
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Rak | Bam | knows | He reached Bam in person at the Workshop. | Rak embraced him. |
+
+## 19 · The chamber
+
+[S2 E81–84](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-83/viewer?episode_no=163&title_no=95) · [Context](TOG_03_Characters_and_Relationships.md#src-outside-factions) · Scene 40
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Bam | Bam | knows | A faction intends to turn him into a weapon. | The plan was disclosed to him after he was trapped. |
+
+## 20 · Hwaryun’s assessment
+
+[S2 E110](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-110/viewer?episode_no=190&title_no=95) · [Context](TOG_01_World_Laws_and_Sources.md#src-outside-precedents) · Scene 44
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Hwaryun | Rachel | believes | Rachel can upset a path in a way comparable to Bam. | The Guide assesses what can be predicted about her. |
+
+## 21 · Alumik speaks to Evan
+
+[S2 E114](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-114/viewer?episode_no=194&title_no=95) · [Context](TOG_01_World_Laws_and_Sources.md#src-outside-precedents) · Scene 46
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Alumik | Alumik | believes | The Tower admits people who bring something it needs. | Alumik gives his interpretation to Evan. |
+| Evan | Alumik | knows | Alumik attributes purpose to the Tower’s admissions. | Evan heard the explanation. It does not identify a newcomer’s mission. |
+
+## 22 · First Rice Pot interval
+
+[S2 E166–171](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-170/viewer?episode_no=251&title_no=95) · [Context](TOG_01_World_Laws_and_Sources.md#src-outside-abilities) · Scene 50
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Bam | God of Guardians | knows | The guardian’s exercise takes him into an encounter with himself. | Bam experienced the training inside the Rice Pot. |
+
+## 23 · The divided team’s losses
+
+[S2 E226–231](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-230/viewer?episode_no=311&title_no=95) · [Context](#src-outside-timeline) · Scene 56
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Miseng | Prince | knows | Prince sacrificed himself for her. | Miseng was present when White took him. |
+| Wangnan | Arkraptor | knows | Arkraptor went onto the weapon Rachel held. | Wangnan was there. |
+
+## 24 · Garam speaks
+
+[S2 E240–241](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-240/viewer?episode_no=321&title_no=95) · [Context](TOG_01_World_Laws_and_Sources.md#src-outside-precedents) · Scene 57
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Bam | Garam | knows | Garam linked his origin to Arlen, V, a murdered child and the Outside. | He heard her account on 43F. This is testimony. |
+| Garam | Bam | knows | She gave Bam a partial account of the old history. | Garam chose what to disclose. |
+
+## 25 · The struggle with Joe
+
+[S2 E242–259](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-253/viewer?episode_no=334&title_no=95) · [Context](TOG_01_World_Laws_and_Sources.md#src-outside-abilities) · Scene 58
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Urek | Hell Joe | knows | He needed to reach Joe under hostile local Shinsu conditions. | Urek participated in the intervention. |
+| Bam | Urek | knows | He helped Urek approach Joe. | Bam was involved in overcoming the local restriction. |
+
+## 26 · The retrieval arrangement
+
+[S2 E260–263](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-261/viewer?episode_no=342&title_no=95) · [Context](TOG_03_Characters_and_Relationships.md#src-outside-factions) · Scene 59
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Bam | Gustang | knows | Gustang proposed a retrieval tied to the second Thorn fragment. | Bam received the terms. |
+| Gustang | Bam | knows | He entrusted a retrieval task to Bam. | Gustang made the arrangement himself. |
+
+## 27 · Training in the data world
+
+[S2 E288–297](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-295/viewer?episode_no=376&title_no=95) · [Context](TOG_01_World_Laws_and_Sources.md#src-outside-abilities) · Scene 62
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Bam | Data Eduan | knows | Data Eduan trained the group for the rematch. | Bam participated in the training. |
+
+## 28 · Intervention at the collapse
+
+[S2 E306–308](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-307/viewer?episode_no=388&title_no=95) · [Context](TOG_01_World_Laws_and_Sources.md#src-outside-abilities) · Scene 64
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Bam | Bam | knows | The second fragment responded under immediate threat. | Bam experienced its response during the escape. |
+
+## 29 · The confrontation after Beta’s evidence
+
+[S2 E309–315](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-314/viewer?episode_no=395&title_no=95) · [Context](TOG_01_World_Laws_and_Sources.md#src-outside-precedents) · Scene 65
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Bam | Rachel | knows | Rachel claimed that Arlen had called him a monster. | Bam heard Rachel’s statement during the break between them. |
+| Bam | Khun | knows | Beta provided evidence linking Rachel to Khun’s injury. | Bam received the evidence before confronting her. |
+
+## 30 · Separate outcomes at evacuation
+
+[S2 E336–337](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-337/viewer?episode_no=418&title_no=95) · [Context](TOG_03_Characters_and_Relationships.md#src-outside-factions) · Scene 69
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Maschenny | Jinsung | knows | Jinsung survived and became a prisoner. | Maschenny had access to the surviving captive. |
+| Rachel | Gustang | knows | Gustang offered three wishes. | Rachel was the direct recipient of his offer. |
+
+## 31 · Return on 52F
+
+[S3 E1–3](https://www.webtoons.com/en/fantasy/tower-of-god/season-3-ep-1/viewer?episode_no=419&title_no=95) · [Context](#src-outside-timeline) · Scene 70
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Bam | Jinsung | knows | His teacher is a prisoner and he is seeking help. | His actions after the training interval are directed toward rescue. |
+
+## 32 · The technique in the Cage
+
+[S3 E10–16](https://www.webtoons.com/en/fantasy/tower-of-god/season-3-ep-15/viewer?episode_no=433&title_no=95) · [Context](TOG_01_World_Laws_and_Sources.md#src-outside-abilities) · Scene 73
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Bam | Ghost | knows | Ghost used a Shinsu Black Hole Sphere. | Bam recognized the technique during the encounter. |
+| Bam | Ghost | suspects | The technique raises a question about Ghost’s origin. | Bam compares the feat with his training. He did not witness Ghost entering. |
+
+## 33 · White’s provocation
+
+[S3 E74–88](https://www.webtoons.com/en/fantasy/tower-of-god/season-3-ep-87/viewer?episode_no=505&title_no=95) · [Context](#src-outside-timeline) · Scene 86
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Bam | White | knows | White invoked the deaths of Prince and Arkraptor to provoke him. | Bam heard White’s version long after the events. |
+
+## 34 · The marriage proposal becomes a contest
+
+[S3 E129–133](https://www.webtoons.com/en/fantasy/tower-of-god/season-3-ep-131/viewer?episode_no=549&title_no=95) · [Context](TOG_03_Characters_and_Relationships.md#src-outside-factions) · Scene 92
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Lilial | Bam | knows | Her father proposed tying Bam to the Family through marriage. | She was drawn directly into the arrangement. |
+| Bam | Traumerei | knows | Traumerei intends to bind him to the Family. | Bam personally contested the terms. |
+
+## 35 · An empty book reaches Gustang
+
+[S3 E170–178](https://www.webtoons.com/en/fantasy/tower-of-god/season-3-ep-177/viewer?episode_no=595&title_no=95) · [Context](TOG_03_Characters_and_Relationships.md#src-outside-factions) · Scene 101
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Gustang | Bam | suspects | Bam is the route to recovering the missing contents. | The book arrived empty and Gustang began pursuing recovery. |
+
+## 36 · A different will intervenes
+
+[S3 E230–231](https://www.webtoons.com/en/fantasy/tower-of-god/season-3-ep-230/viewer?episode_no=648&title_no=95) · [Context](TOG_01_World_Laws_and_Sources.md#src-outside-precedents) · Scene 109
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Gustang | Bam | knows | The person acting through Bam’s body changed during the encounter. | Gustang witnessed the intervention and responded to it. |
+| Luslec | V | knows | He aided V’s escape in Bam’s body. | Luslec intervened personally. |
+
+## 37 · The final board
+
+[S3 E232–233](https://www.webtoons.com/en/fantasy/tower-of-god/season-3-ep-233/viewer?episode_no=651&title_no=95) · [Context](TOG_04_Tests_and_Interactive_Scenes.md#src-outside-later-tests) · Scene 110
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Gustang | Traumerei | knows | The game ended in his favor and Traumerei lost protection. | Gustang was a player at the board. |
+
+## 38 · The ship and the 52F encounter
+
+[S3 E234–235](https://www.webtoons.com/en/fantasy/tower-of-god/season-3-ep-234/viewer?episode_no=652&title_no=95) · [Context](#src-outside-timeline) · Scene 111
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Jinsung | Bam | knows | The familiar body returned to the ship with a disturbing change. | Jinsung encountered the returning party. |
+| Anaak | Maria | knows | Maria confronted her group at the test. | Anaak was at the 52F encounter. |
+
+## 39 · The mothership strike
+
+[S3 E235](https://www.webtoons.com/en/fantasy/tower-of-god/season-3-ep-235-season-3-finale/viewer?episode_no=653&title_no=95) · [Context](#src-outside-timeline) · Scene 111
+
+| Listener or witness | Subject | Stance | What they can say | How it reached them |
+| --- | --- | --- | --- | --- |
+| Adori | Adori | knows | She struck the Po Bidau mothership and reported on the order. | Adori carried out the attack. |
+<!-- END TowerOfGod/Canon/outside/disclosures.md -->
 
 ---
 
@@ -295,7 +797,7 @@ Start a local Day 0 at the selected action. Assign a floor, a witness, the last 
 
 ## 2F · From the field to the dormitories
 
-[First examinations](#src-story-floor-of-tests) · [English chronology, S1 E5–27](https://togstuff.wordpress.com/tower-of-god-timeline-of-events/) · [Korean account](https://namu.moe/w/스물다섯번째%20밤/작중%20행적/1부)
+[Crown Game briefing](TOG_04_Tests_and_Interactive_Scenes.md#src-outside-second-floor) gives a ten-minute round and a separate early win before five. The first defense below is a reported event. [First examinations](#src-story-floor-of-tests) · [English chronology, S1 E5–27](https://togstuff.wordpress.com/tower-of-god-timeline-of-events/) · [Korean account](https://namu.moe/w/스물다섯번째%20밤/작중%20행적/1부)
 
 | Local anchor | Evidence | Available scene | Action that would move the next boundary |
 | --- | --- | --- | --- |

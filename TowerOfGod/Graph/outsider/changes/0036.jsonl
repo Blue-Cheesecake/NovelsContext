@@ -1,0 +1,5 @@
+{"lines":[316,318],"path":"TowerOfGod/Canon/outside/disclosures.md","project":"TowerOfGod","run":"outsider","save":36,"type":"save","v":1}
+{"basis":"Gustang witnessed the intervention and responded to it.","holder":"gustang","id":"o36_1","layer":"pov","lines":[322,322],"predicate":"change","stance":"knows","subject":"bam","type":"edge","value":"The person acting through Bam’s body changed during the encounter."}
+{"id":"luslec","kind":"character","lines":[323,323],"name":"Luslec","type":"node"}
+{"id":"v","kind":"character","lines":[323,323],"name":"V","type":"node"}
+{"basis":"Luslec intervened personally.","holder":"luslec","id":"o36_2","layer":"pov","lines":[323,323],"predicate":"escape","stance":"knows","subject":"v","type":"edge","value":"He aided V’s escape in Bam’s body."}

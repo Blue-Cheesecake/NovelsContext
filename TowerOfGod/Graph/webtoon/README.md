@@ -37,7 +37,7 @@ For a remote query append `--repo Blue-Cheesecake/NovelsContext --ref` and a rev
 
 - Every scene ID has `summary` and `knowledge_boundary` extracts plus `mentions` links. A mention may concern a missing person. It establishes neither attendance nor direct contact.
 - Relations such as `lent`, `uses_name`, `seeks` and `informed` record an occurrence at a pause. They stay searchable as history. Check the last handover, change of aim or separation before assuming current possession, identity in use or allegiance.
-- No player state or automatic character POV is indexed. Check the [knowledge guide](../../Canon/relationships/knowledge.md) and the active project's evidence. The graph covers selected facts from pauses, so an empty search can mean a detail is unindexed.
+- This run contains no player state or automatic character POV. Use [the separate outsider run](../outsider/README.md) for selected character disclosures at its own cutoffs. Check the [knowledge guide](../../Canon/relationships/knowledge.md) and the active project's evidence. The graph covers selected facts from pauses, so an empty search can mean a detail is unindexed.
 - Review [the changes](changes/) in numeric order. To reproduce the graph after correcting the Markdown or the changes, choose a fresh output path. The tool verifies the source excerpts. Review their meaning separately.
 
 ```sh

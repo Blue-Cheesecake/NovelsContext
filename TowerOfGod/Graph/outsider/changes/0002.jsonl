@@ -1,0 +1,6 @@
+{"lines":[20,22],"path":"TowerOfGod/Canon/outside/disclosures.md","project":"TowerOfGod","run":"outsider","save":2,"type":"save","v":1}
+{"id":"yuri","kind":"character","lines":[26,26],"name":"Yuri","type":"node"}
+{"basis":"Yuri sees the entrant and the test and objects.","holder":"yuri","id":"o02_1","layer":"pov","lines":[26,26],"predicate":"test_risk","stance":"believes","subject":"bam","type":"edge","value":"The challenge is excessive for this newcomer."}
+{"id":"evan","kind":"character","lines":[27,27],"name":"Evan","type":"node"}
+{"basis":"Evan is the person who provided it.","holder":"evan","id":"o02_2","layer":"pov","lines":[27,27],"predicate":"pocket","stance":"knows","subject":"bam","type":"edge","value":"Bam received a Pocket from Evan."}
+{"basis":"Bam received the weapon personally.","holder":"bam","id":"o02_3","layer":"pov","lines":[28,28],"predicate":"loan","stance":"knows","subject":"yuri","type":"edge","value":"Yuri let him use Black March for the test."}

@@ -1,0 +1,4 @@
+{"lines":[121,123],"path":"TowerOfGod/Canon/outside/disclosures.md","project":"TowerOfGod","run":"outsider","save":13,"type":"save","v":1}
+{"basis":"Khun has compared her conduct with the report.","holder":"khun","id":"o13_1","layer":"pov","lines":[127,127],"predicate":"account","stance":"suspects","subject":"rachel","type":"edge","value":"The account of the injury and the loss is unreliable."}
+{"id":"shibisu","kind":"character","lines":[128,128],"name":"Shibisu","type":"node"}
+{"basis":"Khun shared suspicions with him.","holder":"shibisu","id":"o13_2","layer":"pov","lines":[128,128],"predicate":"doubts","stance":"knows","subject":"khun","type":"edge","value":"Khun doubts Rachel’s account."}

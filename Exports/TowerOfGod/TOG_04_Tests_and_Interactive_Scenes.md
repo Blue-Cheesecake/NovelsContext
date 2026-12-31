@@ -2,15 +2,26 @@
 
 [01 World and laws](TOG_01_World_Laws_and_Sources.md) · [02 Story and timeline](TOG_02_Timeline_Story_and_Checkpoints.md) · [03 Characters](TOG_03_Characters_and_Relationships.md) · **04 Tests and scenes** · [05 Episodes, TV and Urek](TOG_05_Episode_Index_TV_and_Urek_Mazino.md)
 
+**Phase 3 · Irregular UCC** · [Spoiler-limited opening](#src-outside-opening) · [Narrator guide](#src-outside-index) · [Timeline](TOG_02_Timeline_Story_and_Checkpoints.md#src-outside-timeline) · [Witnesses](TOG_02_Timeline_Story_and_Checkpoints.md#src-outside-disclosures) · [Evidence](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-outside-sources)
+
 **For a live scene, select one sheet.** Start with [Bam and Headon](#src-checkpoints-s1-a) or find the last action already reached in the [directory](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-index). Use the sheet through its evidence line and stop at the divider. The surrounding sheets and tables contain spoilers.
 
 The 38 sheets use the graph run `webtoon`. The 111 finer pauses use `scenes`. Their numbers differ. Check the [crosswalk](#src-graph-scenes-readme) before choosing a cutoff. For a character away from the main party, use [independent routes](#src-play-independent) and the [branch record](#src-checkpoints-branch).
 
-Keep all five Markdown volumes in the same folder for cross-volume links. This volume includes 53 of the 122 documents in the [source snapshot](https://github.com/Blue-Cheesecake/NovelsContext/tree/2e9f5b2a0cae2b4117cd20f5930ae387aa221d67/TowerOfGod). Graph data and query tools remain in the repository.
+Keep all five Markdown volumes in the same folder for cross-volume links. This volume includes 59 of the 137 documents in the [source snapshot](https://github.com/Blue-Cheesecake/NovelsContext/tree/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/TowerOfGod). Graph data and query tools remain in the repository.
 
 <a id="volume-contents"></a>
 
 ## Contents
+
+### Phase 3 in this volume
+
+- [An Irregular arrives from Outside](#src-outside-opening)
+- [Phase 3 · An Irregular enters from Outside](#src-outside-index)
+- [Second Floor · A second outsider in Bam's intake](#src-outside-second-floor)
+- [Beyond the first intake · Contests that change the route](#src-outside-later-tests)
+- [Living in the Tower when nobody knows where you came from](#src-outside-life)
+- [Outside entry · point of view in the main webtoon](#src-graph-outsider-readme)
 
 ### Find a topic across volumes
 
@@ -98,12 +109,467 @@ Keep all five Markdown volumes in the same folder for cross-volume links. This v
 
 ---
 
+[Contents](#volume-contents) · `TowerOfGod/Canon/outside/opening.md`
+
+<a id="src-outside-opening"></a>
+
+<!-- BEGIN TowerOfGod/Canon/outside/opening.md -->
+# An Irregular arrives from Outside
+
+**Opening sheet for Interactive mode.** This page contains no later plot disclosures. Use the original Tower of God webtoon. The user controls the newcomer. Read only this page for a blind start. A collected volume contains spoilers elsewhere.
+
+## Before the first exchange
+
+**Given for this scenario** — the user-controlled character (UCC) comes from beyond the Tower and enters as an Irregular. Keep that fact in the private story record. They may have no word for it. An observer may have the word and no way to connect it to this person.
+
+Read any supplied profile and latest save first. Ask only for a choice that would change the opening. A useful first question is “Should the crossing happen before, during or after Bam’s arrival, or during a later event?” If the user has already named an arc, establish whether it dates the **crossing** or a **later encounter**. An unnamed person can play. An undisclosed ability can remain undisclosed.
+
+| The user fixes | What this permits | Leave with the user |
+| --- | --- | --- |
+| Entering independently | Start just inside, after the crossing. Preserve anything the user said about the door, witnesses and what crossed. | Why they came, whether they intended it, what they noticed outside, how they explain it. |
+| Arriving alongside someone | Place each person only where the declared timing permits. Check sight, hearing and translation separately. | Whether they know, trust, follow, help or even address that person. |
+| Being on a particular floor years later | Start there if already established. Ask for the minimum missing route, clearance or relationship if a decision depends on it. | Training, promises, debts, victories, friendships and secrets during the interval. |
+| An extraordinary ability or object | Preserve the described effect and its limits. Identify what would be visible if used. | Activation, force, intent, cost acceptance, public demonstration and explanation. |
+
+A lack of detail leaves a fact open. It neither deprives the character of their possessions nor supplies them with local equipment. In particular, there is no automatic translator, sponsor, team, family name, spending balance or knowledge of the Tower.
+
+## The first playable moment
+
+A conservative **optional scene** places the newcomer alone with the First Floor’s Administrator after a separate crossing. Use it when the user permits an independent entrance. This staging is original. A prior save or an agreed shared arrival takes priority.
+
+> A tap echoes across the stone. A long-eared figure rests both hands on a staff. He looks past the newcomer at the doorway, then back at the space between them.
+>
+> “What do you hope to find here?”
+
+Stop there if the question can be understood. If comprehension is unsettled, describe the sound, the look and the pause instead of presenting a translation as understood. If the user wants to play the crossing itself, begin on the side they specified and stop before the first unchosen movement. Do not assume a cave or any particular kind of world outside.
+
+## When the user answers
+
+- **A request for directions** gives the figure a subject to answer, evade or attach a condition to. It does not accept that condition.
+- **An attempt to communicate without shared words** can establish a gesture, object or repeated sound. Check what each side actually understood before adjudicating consent.
+- **An attempt to inspect the room** can reveal a barrier or a possible hazard. Give the user the observable result before introducing a test clock.
+- **A refusal or question about returning** deserves a response. Keep the way back uncertain until established. Avoid silently starting a climb.
+- **An attempted feat** has a target and a witness. Resolve its immediate effect only as far as established. A second person who arrives later can see the aftermath.
+
+Keep the next turn small. Let a character pursue one immediate interest. Stop before the UCC speaks again, agrees, attacks, follows, accepts an item, shares a secret or spends something. Preserve the user’s chosen language conventions. The language of the prose alone cannot create in-world comprehension.
+
+## The first save can be short
+
+Record the last completed user action, exact location relative to the crossing, who is present, language in each direction, visible possessions and owner, any offer in its actual words, any clock and its trigger, and the next unanswered question. Separately record the private origin and exactly what each observer could repeat. Keep this in the active story, outside the shared reference.
+
+**Author only** · [Entry options and research](#src-outside-index) · [Opening episode](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-1-1fheadons-floor/viewer?episode_no=2&title_no=95)
+<!-- END TowerOfGod/Canon/outside/opening.md -->
+
+---
+
+[Contents](#volume-contents) · `TowerOfGod/Canon/outside/index.md`
+
+<a id="src-outside-index"></a>
+
+<!-- BEGIN TowerOfGod/Canon/outside/index.md -->
+# Phase 3 · An Irregular enters from Outside
+
+**For a first turn with no later plot information, load [the opening sheet](#src-outside-opening) alone.** The rest of this guide is for the narrator. It follows SIU’s main webtoon through **Season 3 Episode 235**. The anime is a secondary reference for adaptation choices. The Urek Mazino prequel has its own chronology.
+
+[Collection](TOG_01_World_Laws_and_Sources.md#src-index) · [Phase 2 research map](TOG_01_World_Laws_and_Sources.md#src-phase-2) · [Episode evidence](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-outside-sources) · [Interactive play](TOG_01_World_Laws_and_Sources.md#src-00-start-here)
+
+## Choose the opening by what the user actually wants to play
+
+| Requested encounter | Read first | Establish before the next action |
+| --- | --- | --- |
+| A new Irregular crosses alone | [First turn](#src-outside-opening) and [what the door proves](TOG_01_World_Laws_and_Sources.md#src-outside-precedents) | Crossing relative to the canon timeline, what came through, immediate witnesses, and how speech works. A separate visit to 1F is the least disruptive proposed starting point. |
+| The newcomer overlaps Rachel or Bam | [Two readings of 1F](TOG_02_Timeline_Story_and_Checkpoints.md#src-outside-threshold) and [who is present](TOG_03_Characters_and_Relationships.md#src-outside-witnesses) | Exact interruption point, concealment and what each side could perceive. Keep later revelations out of the newcomer’s first impressions. |
+| The first encounter is in a test field | [2F exam sequence](#src-outside-second-floor) | Prior passage, assigned field, roster place, live instruction, clock and existing team. A person can be a stranger to Bam even after passing the same floor. |
+| A slower climb away from the main party | [Daily life and consequences](#src-outside-life) and [independent routes](#src-play-independent) | First obligation, current district, supplies, contacts and next plausible meeting. |
+| A meeting after the Workshop or during the war | [Two simultaneous timelines](TOG_02_Timeline_Story_and_Checkpoints.md#src-outside-timeline), [later contests](#src-outside-later-tests) and [faction responses](TOG_03_Characters_and_Relationships.md#src-outside-factions) | Crossing date versus meeting date, travel, status, who invited or intercepted whom, and which source of information arrived first. |
+| A contest involving an outside power | [Contract exceptions](TOG_01_World_Laws_and_Sources.md#src-outside-contracts) and [abilities under pressure](TOG_01_World_Laws_and_Sources.md#src-outside-abilities) | Demonstrated effect, actual target and governing condition. Test one inference at a time. Keep the user’s established powers and limitations. |
+| An NPC is about to identify the entrant | [Witness profiles](TOG_03_Characters_and_Relationships.md#src-outside-witnesses), [disclosure ledger](TOG_02_Timeline_Story_and_Checkpoints.md#src-outside-disclosures) and [POV queries](#src-graph-outsider-readme) | What that speaker perceived, who could have told them more, their reason to believe it, and what they would say in front of this audience. |
+
+## The facts to keep separate
+
+The premise supplies **origin outside the Tower and Irregular status**. It leaves identity, motivation, method, aptitude, visibility and destiny available for the user. The character can have crossed the threshold without understanding its significance. A proctor can test the newcomer as a participant without knowing the truth of their entry.
+
+| Record | Example of a legitimate entry | What cannot be inferred from that alone |
+| --- | --- | --- |
+| Private truth | Crossed from Outside. | Which side opened the way, whether the person wanted to cross or why the Tower admitted them. |
+| Direct observation | A particular person saw a door open and a figure emerge. | The figure’s home, ancestry, abilities, intended role or connection to another arrival. |
+| Report | A clerk heard a candidate call someone an Irregular. | That the speaker had proof, that the clerk believed it, or that a superior received it. |
+| Recognition | An examiner privately accepts the claim. | Public disclosure, a faction decision or government recognition. |
+| Standing | Admitted to a particular test at a particular stage. | A pass, a rank, permission to jump floors or a right to intervene elsewhere. |
+| Capability | Kept moving in a particular current. | Deliberate Shinsu control, knowledge of a technique, immunity to a law or ability to defeat a Ranker. |
+| Consequence | A witness requests a private meeting. | The UCC’s agreement, the witness’s loyalty, or a report reaching the capital. |
+
+## A repeatable scene procedure
+
+1. Read the active project’s UCC, latest continuity and mode rules. Recover the last completed action. If the profile arrives later, keep unsupplied facts open. Ask only about a missing fact that materially changes the current scene.
+2. Choose a webtoon window in [the timeline](TOG_02_Timeline_Story_and_Checkpoints.md#src-outside-timeline). Confirm the last action, location and participants. Use the [broad canon graph](#src-graph-webtoon-readme) for baseline events, [scene graph](#src-graph-scenes-readme) for finer stops, and the [outsider graph](#src-graph-outsider-readme) for the indexed speaker. Their numbers differ. Skip later evidence. Use the linked Markdown when a graph is unavailable.
+3. Apply the active story’s changes before using a canon outcome. Check the current relationship, goal and plausible vocabulary of each speaker. Separate what they know from what they would volunteer. A Guide’s uncertainty can prompt a question without revealing its answer.
+4. In Interactive mode, resolve the consequences of the supplied action and let the world respond. Pause before a meaningful UCC choice. In Hybrid mode, move other threads only as delegated. In Narrative mode, honor the project’s control boundaries. Never decide an undisclosed motive, power use, bargain, allegiance or sacrifice for the player.
+5. Record changed location, clock, witness, injury, custody, obligation, disclosure and any canon dependency lost. A local consequence can matter for years without rearranging the rest of the Tower. Preserve unaffected events. Rebuild an affected chain from surviving causes.
+
+## Reusable start request
+
+> Use the original Tower of God webtoon as the baseline and the anime as secondary. My UCC enters from Outside as an Irregular. Use my supplied profile and any existing story saves. The crossing takes place [when]. The first scene I want to play is [place and last completed action]. Limit character knowledge to [event or viewpoint]. If crossing time and scene access conflict, ask me which premise to adjust. Leave any unprovided powers, prior relationships, motives and knowledge open. Begin in Interactive mode with one observable situation and stop for my response.
+
+If no spoiler limit is provided, use the completed action as the ceiling for the scene. The outside character may have an independent history. Give that history to others only through evidence. Store actual outcomes in the active project. These shared files remain usable for a different entrant.
+
+**Limits.** This research covers one type of entry and its consequences across the main serial. The new test example, dialogue prompts, alternative days and institutional responses are story options. Uncertain passage mechanics, translations and exact counts remain flagged in [the evidence notes](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-outside-sources).
+<!-- END TowerOfGod/Canon/outside/index.md -->
+
+---
+
+[Contents](#volume-contents) · `TowerOfGod/Canon/outside/second_floor.md`
+
+<a id="src-outside-second-floor"></a>
+
+<!-- BEGIN TowerOfGod/Canon/outside/second_floor.md -->
+# Second Floor | A second outsider in Bam's intake
+
+[Outside entry](#src-outside-index) · [Season 1 scene order](TOG_02_Timeline_Story_and_Checkpoints.md#src-story-floor-of-tests) · [Later contests](#src-outside-later-tests)
+
+**Use after a transfer to 2F.** The user-controlled character (UCC) may have come from outside without ever meeting Bam. Record the receiving examiner, cohort, visible arrival, language access and witnessed equipment. Entering the Tower, being entered for a particular test and being publicly identified as an Irregular are three different events. A Pocket can carry a test announcement. It does not supply an eyewitness to Headon's chamber.
+
+Episode numbers follow the WEBTOON season titles. Links point to original scenes and secondary reconstructions of the rules. The suggested rulings are for interactive play. A second outsider sharing this intake is already a change to the story.
+
+## 1. Get a name onto a roster | S1 E5–13
+
+[Field, E5–8](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-5/viewer?episode_no=6&title_no=95) · [Barrier, E9–10](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-9/viewer?episode_no=10&title_no=95) · [Day chronology](https://togstuff.wordpress.com/tower-of-god-timeline-of-events/) · [Door account, E11–13](https://www.aaronngo.com/blogthread/2020/10/10/tower-of-god-volume-1-yu-han-sungs-examination-episodes-11-through-13-webtoon-review)
+
+| Announcement or observation | Decision to resolve before moving on |
+| --- | --- |
+| In Bam's field, reduce 400 entrants to 200. The test changes on the count. | If the UCC starts here, use one of the 400 places. Someone can survive by hiding, negotiating or being protected. No personal kill minimum follows from the collective target. A late transfer after the count requires an examiner to rule on admission. |
+| The second order gives survivors five minutes to form groups of three and be in physical contact. | Mark who is touching whom when time expires. Hunting a partner and agreeing to climb together can be separate moments. Two hundred cannot make complete trios. A survivor can lose solely for want of partners. |
+| Khun notices Black March, Rak wants prey and the new order gives Bam a reason to hold on. | If the player takes the third place, show who is outside the group and how much time remains. Let the displaced person seek another pair. A fourth hand on this circle has no established entitlement. |
+| Lero-Ro's wall drives most of the room back. Bam is still on the far side. The team's passage depends on getting its members through. | Track starting side, initial displacement and deliberate crossing separately. Remaining upright, tolerating pressure and moving a companion through it are different feats. Resolve a request for physical assistance with Lero-Ro if that would decide passage. |
+| Hansung gives each team a room with twelve doors and an apparent ten-minute allowance. Opening a door in the first five minutes is the key. | Start the team's own clock. Give it the door positions, timer, prior sounds and any warning it really received. Rak can act on impatience while Shibisu reasons his way to the same answer. Do not demand the right numbered door. |
+
+Lero-Ro can compare two unusual crossings if he sees both. A candidate facing the wall may see neither. If the UCC struggles, the examiner has evidence of that struggle. Bam's response supplies no minimum resistance for an outsider. If a borderline action depends on whether the five-minute signal had sounded, preserve the order of the hand, door and signal. The summaries leave exact equality unresolved.
+
+**Other cohort.** Quant's disastrous intake leaves Rachel, Endorsi and Ghost. The problem reaches Hansung before the special game brings the groups together. Putting a fourth survivor there changes the substance of Quant's report. Decide who survived, who can describe the violence and why the staff still want a joint event. A person first arriving in the audience cannot retroactively supply either trio's third member.
+
+## 2. Crown Game | S1 E14–27
+
+[Rules, E14](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-14/viewer?episode_no=15&title_no=95) · [First holders, E15](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-15/viewer?episode_no=16&title_no=95) · [Korean rules digest](https://www.namu.moe/w/신의%20탑/크라운%20게임) · [Sequence, E14–25](https://www.aaronngo.com/blogthread/2020/10/10/tower-of-god-volume-1-crown-game-episodes-14-through-25-webtoon-review)
+
+The offer is an optional shortcut through the floor. Winning a single round creates an obligation to defend. The final winning team gets the shortcut. Before soliciting a move, make clear whether the UCC can enter, can only observe or is already defending.
+
+| Check | Working rule and consequence |
+| --- | --- |
+| Registration | Five teams per round. After the opening round the previous winner takes one place, leaving four new openings. Use the red buzzer. First come, with simultaneous requests favoring the team with the most previous participation. If a tie still remains, get the desk's ruling before the gate opens. |
+| Clock | Five rounds, each scheduled for ten minutes. Wearing the crown on the throne before five minutes elapse ends the round early. Otherwise check possession at expiry. Possession at the end of the fifth wins the game. A roughly five-minute first round in the chronology is compatible with an early finish. |
+| Defense | The prior winner starts with the crown and must maintain a crowned teammate on the throne. Losing the crown costs the defense. A seated defender who leaves creates a different problem from a teammate who leaves to chase someone. |
+| Authentication | Track the original crown, visible copies, the actual wearer and what each attacker believes. A convincing decoy can draw an attack. Only the competition object can settle possession. |
+
+The round times, fifth-round condition, buzzer priority and defending slot were checked directly against the official English E14 panels. If a scene turns on sitting precisely at five minutes or an instantaneous handoff between defenders, let the referee announce the local interpretation before the player commits. Preserve that interpretation for all teams.
+
+- **E14–19.** Anaak, Hatz and Shibisu take the first defense. The response between Green April and Black March changes what Anaak wants badly enough to leave her position. If the UCC prevents contact between the weapons, establish a new reason before having Anaak abandon the throne. Her private wager has its own parties and terms.
+- **E20–23.** Khun has concealed people as well as objects. Helping someone survive the field can change who is available from the bag. Discovering the trick only helps someone who has time and a way to tell the attackers which target matters.
+- **E24–27.** Hwaryun threatens Rachel, Bam leaves his position, the crown is broken and the contest ends without the reward. If the UCC intercepts the strike, resolve Bam's perception and the crown independently. A victory could remove three students from the next classes. Check custody of Black March, Hwaryun's injury and whether Khun still gets a private conversation with Rachel.
+
+## 3. Class places and exemptions | S1 E28–34
+
+[Assignment, E28](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-28/viewer?episode_no=29&title_no=95) · [Class counts, E28–30](https://www.aaronngo.com/blogthread/2020/10/10/tower-of-god-volume-1-position-test-episodes-28-through-30-webtoon-review) · [Korean position notes](https://www.namu.moe/w/신의%20탑/포지션%20테스트) · [Reader comparison of scoring](https://www.reddit.com/r/TowerofGod/comments/1cvem6i)
+
+The figures reproduce a webtoon review's reading of the intake. The names are examples of classmates. Use the class totals as a cross-check when replacing an unnamed participant. They describe this administration of the test.
+
+| Class | Places / candidates | People and current pressure |
+| --- | --- | --- |
+| Fisherman | 4 / 15 | Anaak and Endorsi can carry a team's offense yet compete directly for places. The platform exercise in E31–34 exposes the danger of the name Anaak claims. |
+| Spear Bearer | 4 / 16 | Rak and Ghost earn early clearance in the throwing test. Paracule still has a reason to fight over the remaining chances. Keep cleared students on the class account when they sit out the later contest. |
+| Scout | 3 / 15 | Shibisu, Hatz and Serena need information and contacts. Asking for signatures is a legitimate approach even to a frightening stranger. A signed list establishes contact, with no duty to betray another team. |
+| Light Bearer | 2 / 10 | Khun and Michelle Light, the identity Rachel uses here, have access to information that other students lack. The student's registered name and what Khun suspects can diverge. |
+| Wave Controller | 2 / 6 | Laure's strong position leaves Bam, Hoh and their classmates under acute pressure. A new quick learner can change the target of Hoh's resentment, provided Hoh sees the performance. |
+
+Track class performance, attendance, Best Seed bonus where awarded, special clearance and later game marks separately. The Wave Controller instructor's three-day delay lets Bam recover without the ordinary cost of missed classes. A different injury in another class needs its own accommodation. During the contract lesson, only the party to the exchange hears the Administrator's warning about restraint. An outsider who declines a contract still has to demonstrate control in class.
+
+**A practical substitution.** Put a new Wave Controller in an unnamed seat and retain six candidates for two places. If staff explicitly add a seventh, record whether the quota changes. Neither surgery nor a student's decision to leave creates an automatic transfer of marks. Two cleared throwers missing from the next lineup do not create two extra graduation places. Record any replacement approved by the examiner by name and stage.
+
+## 4. Hide and Seek | S1 E35–56
+
+[Briefing, E35–36](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-35/viewer?episode_no=36&title_no=95) · [End of play, E51](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-51/viewer?episode_no=52&title_no=95) · [Webtoon sequence](https://www.aaronngo.com/blogthread/2020/10/10/tower-of-god-volume-1-hide-and-seek-episodes-35-through-51-webtoon-review) · [Adaptation discussion of the numerical rules](https://www.reddit.com/r/TowerofGod/comments/gizy0b)
+
+Two mixed teams of students face Quant in **separate attempts**. Identify each team's designated Fisherman, both badges, the exits and the examiner's stated limits. The designated runner can escape or take Quant's badge. Quant can catch that runner. A teammate who pins Quant creates an opportunity for the bearer. Merely surviving to the limit yields no escape.
+
+A secondary breakdown in the anime discussion reports three hours, 100,000 team points for escape and 200,000 for catching Quant. Treat these as provisional for webtoon play. They describe a team award. Do not credit every student that entire sum or infer a personal bonus, split formula or tie-break without the relevant score panel. A student on a losing team can still advance on individual work.
+
+| Attempt | Why the apparent best play can change |
+| --- | --- |
+| A, E35–44 | Anaak carries the objective. Shibisu scouts. Khun uses his Lighthouse, the bridge and Laure's aid to demonstrate real skill while giving Quant a route back. A convincing loss protects friends competing against A's students. If the UCC blocks Quant's return, finish Anaak's run and revisit the other classes' standings. |
+| B, E45–51 | Endorsi has the badge and a reason to thin the Fisherman field. Hatz buys time. Hoh uses Rachel to coerce Bam. Quant's demonstration of reverse flow gives Bam the means to help Endorsi seize the badge. Removing Hoh's opportunity also changes whether Bam sees the technique. |
+| Results, E52–56 | Record Rachel's wound, Hoh's fate, possession of the letter and who has grounds to investigate. A witness can challenge one event without knowing the author of the scheme. A team score cannot settle a medical finding. |
+
+## 5. The petition and the submerged hunt | S1 E57–78
+
+[Petition, E57–60](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-57/viewer?episode_no=58&title_no=95) · [Bubble, E73](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-73/viewer?episode_no=74&title_no=95) · [Hunt reconstruction](https://www.aaronngo.com/blogthread/2020/10/10/tower-of-god-volume-1-last-examination-episodes-57-through-74-webtoon-review) · [Bam's Season 1 record](https://namu.moe/w/스물다섯번째%20밤/작중%20행적/1부)
+
+Bam seeks a way for the injured Rachel to continue. Requesting an Administrator's test exposes his status. Khun helps turn the disclosure into a choice the others can make. Keep the request, the Administrator's acceptance and the volunteers' decisions distinct. If the UCC petitions first, ask what relief they seek and who heard them. Leave the terms to the Administrator. A second Irregular does not automatically share the first one's test or inherit a seat in the bubble.
+
+| Where the UCC acts | What changes immediately | What remains unresolved |
+| --- | --- | --- |
+| Hunting ground | The net dolphins must catch the bubble and bring it to the submerged queen to swallow. Diverting a predator or rival for the catch can open a route. | A Scout spotting the herd still needs a signal path to coordinate the defenders. |
+| Anaak's fight | The Bull and Ren's intervention split the defenders. Endorsi faces a choice about Anaak. Yuri's party has its own reason to intervene. | A rescue changes who saw royal interference, who holds the weapons and who can pass the Wing Tree message. |
+| Bubble | Fighting the Bull, reaching Bam and seeing Rachel push him require different sight lines and travel times. | The group can hear a success signal and accept Rachel's account without seeing the push. A witness who saw it may lack a means to recover Bam. |
+
+If Bam is recovered, follow the danger to his friends and the interests of the people waiting below. If only the report changes, let different survivors believe different accounts. Preserve the E75–78 look back at Rachel's earlier encounter as reader information. End with the actual list of climbers, missing people, evidence and witnesses before moving to the time skip.
+<!-- END TowerOfGod/Canon/outside/second_floor.md -->
+
+---
+
+[Contents](#volume-contents) · `TowerOfGod/Canon/outside/later_tests.md`
+
+<a id="src-outside-later-tests"></a>
+
+<!-- BEGIN TowerOfGod/Canon/outside/later_tests.md -->
+# Beyond the first intake | Contests that change the route
+
+[Outside entry](#src-outside-index) · [Second Floor](#src-outside-second-floor) · [Other exams and games](#src-tests-index)
+
+**Author reference through S3 E235.** Establish how the user-controlled character reached the floor, vehicle, battlefield or negotiating table. Learning that someone came from outside may change a host's price for cooperation. That still leaves the need to secure a room, a place on a team, a playable turn or an enforceable promise.
+
+The season numbers link to the official WEBTOON edition. The summaries use chapter reviews and Korean reference accounts for action and rules. Numerical details reported only in reader discussions are marked separately. Intervention examples describe possible branches.
+
+## 20F | A team, six rooms and a misleading connector
+
+[S2 E11–18, rooms](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-11/viewer?episode_no=91&title_no=95) · [E19–21, settlement](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-20/viewer?episode_no=100&title_no=95) · [Test account](https://www.aaronngo.com/blogthread/2020/10/17/tower-of-god-volume-2-the-prince-of-zahard-the-untrustworthy-room-episodes-11-through-18-webtoon-review) · [Viole's three attempts, §2](https://namu.moe/w/스물다섯번째%20밤/작중%20행적/2부) · [Problems with the counts, notes 1–8](https://namu.moe/w/신의%20탑/비판/스토리)
+
+**Before the room assignment.** Wangnan's debt gives a failed attempt a price. Prince has people he thinks he can depend on. Viole wins the strength comparison and refuses the companions the result would let him choose. Love has personal reasons to oppose FUG. An outsider who changes the result of the strength test can change who receives the offer. Revisit Love's reason for singling Viole out before offering the same exception to someone else. [E6–8, strength test](https://www.aaronngo.com/blogthread/2020/10/17/tower-of-god-volume-2-the-prince-of-zahard-the-strongest-regular-episodes-6-through-8-webtoon-review)
+
+### Two ways the contest could end
+
+| Track | What to keep on the page | What a player can change |
+| --- | --- | --- |
+| Room teams | Recruit seven companions around Viole and secure six rooms. Start from the assigned pairs. Record each room's occupant, who can operate its control and the connector actually registered. Keep someone behind to hold it. | Leaving to fight can expose the home room. A guard can buy time by concealing a control even after losing a fight, as Prince's encounter with Rapdevil illustrates. |
+| Love's exception | Viole has three pitches. Catch Love's connector once before the Mule Glove receives it and he can pass alone. Love can physically interfere. | Stopping a projectile only creates an interval in which someone might get hold of it. A third party taking the device raises a custody problem. Love remains present to dispute the result. |
+
+The first pitch gives Love a close look at Viole's reverse flow. Love closes the distance and kicks the stopped connector away. On the second Viole anticipates the approach. Love's shifting attack beats him. On the third Viole reproduces the movement and sequence he just saw, including Blue Oar. Love has reverse flow of his own. The offer to give up FUG and accept companions comes from a man who has just seen an extraordinary talent. A UCC who interrupts the second exchange can remove the demonstration Viole uses in the third.
+
+Wangnan's pepper bomb creates an opening and his reel gets the connector. He offers Viole a bargain involving Lurker after Nia's death. Viole intervenes while Yihwa is being controlled. Wangnan's earlier switch means the device Viole connects produces a team outcome. Carry the difference between the object he *believes* he has and its actual registration through the reveal. Seeing the reel catch only proves the catch. [Resolution, E19–21](https://www.aaronngo.com/blogthread/2020/10/17/tower-of-god-volume-2-the-prince-of-zahard-the-preys-episodes-19-through-21-webtoon-review)
+
+### Check the count before announcing the result
+
+A secondary reconstruction accounts for the six rooms as follows. Its author flags unresolved continuity questions. Treat the list as an audit of the ending rather than a complete account of every handoff.
+
+| Rooms | Basis for the claim |
+| --- | --- |
+| 1–2 | Goseng and Miseng's room, plus Prince's room |
+| 3–4 | Horyang and Arkraptor's room, plus Viole and Yihwa's room |
+| 5–6 | The room Wangnan takes from Bruce and Youngsook, plus the opposing group's room taken by Yihwa |
+
+The eight who pass together are Viole, Wangnan, Goseng, Miseng, Prince, Horyang, Arkraptor and Yihwa. Wangnan and Nia's original room is absent from that reconstruction. Do not add it a second time because Wangnan survived. The exact timing of Lurker's claimed five rooms and seven allies, the status of a temporarily lost room and the limits of using someone else's connector remain uncertain. Goseng entrusting a decision to Wangnan supports a specific handoff. It is weak evidence for unrestricted transfers.
+
+**Branch example.** Saving Nia can preserve an ally and remove the motive for Wangnan's bargain. Before asking Viole for help, establish what Wangnan now needs urgently enough to trade the device. If the UCC or Nia seeks a place on the final team, identify whose place is contested. Holding a seventh room adds bargaining power without creating a ninth graduation slot.
+
+**Adaptation boundary.** For a screen-led retelling check the [anime guide](https://namu.moe/w/신의%20탑/애니메이션/에피소드%20가이드) for its different division of roles. Keep the webtoon room count, connector history and ending together when writing the original continuity.
+
+## Hell Train | The Dallar Show
+
+[S2 E172, stage four](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-172/viewer?episode_no=253&title_no=95) · [E179, pipes](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-179/viewer?episode_no=260&title_no=95) · [E189, rescue contest](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-189/viewer?episode_no=270&title_no=95) · [E192, intervention](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-192/viewer?episode_no=273&title_no=95) · [Contemporary Korean announcement](https://www.ajunews.com/view/20151019065729039) · [E172–195 account](https://www.aaronngo.com/blogthread/2020/11/8/tower-of-god-volume-2-the-hell-train-the-dallar-show-episodes-172-through-195-webtoon-review) · [Bam's route, §10.1](https://namu.moe/w/스물다섯번째%20밤/작중%20행적/2부)
+
+Pedro's contest gives the teams work to do before their representatives face each other. The resources earned by people far from Bam and Hoaqin determine what rescues are affordable later. A stowaway has to reach a participant or the controls to affect any of those transactions.
+
+1. **Catch the sweetfish.** Khun takes the opening contest. Rachel can observe how much attention Bam still pays her. Record the winner and the balance awarded. The fish in this event supply no evidence that a participant possesses Khun's later healing ability.
+2. **Transport the sweetfish.** Separate pipe routes put Bam with Muntari and Hanul. A confrontation costs Muntari his life. Following the cargo, stopping an attack and locating the other party consume different opportunities. A UCC who gets a warning through may change who reaches the next junction, who sees Yihwa lose control and when Bam learns what Hoaqin is doing.
+3. **The confrontation before settlement.** Daniel supplies information about the mirror. By the time Bam tries to use it, the absorption he hopes to undo has already advanced. Keep the locations of Vicente and the other fragments apart from the team's currency. A faster delivery can matter without reversing a merger.
+4. **Go to Hell.** Bam and Hoaqin inherit their groups' Dallars. Track the submarines, hostage in danger, level of the dissolving liquid, controls paid for, rescue achieved and remaining balance. Changing the level and opening a door put different demands on the purse. Khun sees a substantial lead. Rachel understands that Bam's definition of the people to save includes his enemies.
+
+**Resolve one expenditure at a time.** Read the offered price before committing, deduct it from the correct side, resolve interference, then record the living person recovered and any award actually displayed. The accounts establish a large initial advantage for Bam and a budget that can still run short. A complete tariff for depth, opening and recovery is unresolved here. Without the panel, use an explicit scenario price agreed before the choice or leave the arithmetic open. Never salvage an impossible rescue by silently refreshing the balance.
+
+Bam saves Prince. Hoaqin's willingness to abandon his own fighter forces Bam to choose whether to spend effort across team lines. During Arkraptor's rescue the last clone intervenes and shares power with Bam. Raguel and Miseng are still in danger after that intervention. If the UCC takes care of an enemy hostage, adjust Bam's stamina, available time and the opportunity for Hoaqin to attack him. The clone's choice requires an encounter. The rescue does not transfer her power to the rescuer.
+
+## The Nest | Two places to lose a turn
+
+[S3 E67–70, bargain and board](https://www.webtoons.com/en/fantasy/tower-of-god/season-3-ep-68/viewer?episode_no=486&title_no=95) · [E73, early movement](https://www.webtoons.com/en/fantasy/tower-of-god/season-3-ep-73/viewer?episode_no=491&title_no=95) · [Yasratcha's intervention](https://www.namu.moe/w/로%20포%20비아%20야스라챠/작중%20행적) · [Aria's route](https://namu.moe/w/아리아%28신의%20탑%29) · [Reader discussion of the clocks](https://www.reddit.com/r/TowerofGod/comments/ntzwhr) · [Nest chronology](TOG_02_Timeline_Story_and_Checkpoints.md#src-story-nest)
+
+Yasratcha can make a field attractive by offering a route to something the opposing force already wants. Bam wants Jinsung before the seal closes, Yama wants the captives and Kallavan wants access to Lyborick. Joining this contest takes a side, a starting position and a means of entry. Being outside the board can leave a person exposed to the larger battle.
+
+| Location | Resolve locally | Pass to the other location |
+| --- | --- | --- |
+| Captain's field | Mark the runner, current space, turns left, obstacle, route choice and whether the next jump pad is ready. Fighting a prisoner's battle and waiting for a pad can consume the same escape margin. | Send the last confirmed position and time. Another character should be able to arrive too late to help. |
+| Cat Tower | Allies search for mice while enemies can impede or injure them. Securing a mouse opens a route onto a field. Name the intended field and check the transfer point. | Send the entrant to the authorized location. Catching a mouse gives no guarantee of materializing beside a moving friend. |
+| Destination | Record which objective is now within reach and the time available to act on it. | Report access, actual rescue and successful extraction separately. The political arrangements behind the battle can still change. |
+
+Contemporary readers reconstruct a **20-turn approach and a separate ten-minute objective window**. Their discussion disagrees on the reference to four turns or spaces and on joining a moving captain. Check the E67–70 instructions before resolving a disputed last move. Keep the visible field counter and the destination clock separate. Avoid imposing a universal four-turn loss or allowing a mouse to replenish someone else's turns.
+
+**Two interventions with different effects.** On Yama's route, Yasratcha exploits implanted fear. A distraction can give Doom time to reach his brother and explain the fang. It takes more to remove the source of the fear. On Bam's route, White has already killed Namo to gain access. Aria's spell gives her a reason to seek Bam's help. White's account of Prince and Arkraptor turns escape into a choice Bam refuses. If someone previously told Bam exactly what happened, play his response to that knowledge. He may still fight. Preserve the need for Khun's flame and Rak's spear to reach the struggle before assigning anyone a share in the reversal.
+
+## The Sprout | Three agreements and a final board
+
+[S3 E155–159, challenge and terms](https://webtoon-ranker.fr/review-tower-of-god-nouveau-scan-577/) · [E177–178, approach](https://www.webtoons.com/en/fantasy/tower-of-god/season-3-ep-177/viewer?episode_no=595&title_no=95) · [E184–186, preliminary game](https://webtoon-ranker.fr/review-tower-of-god-nouveau-scan-604/) · [Venue and conditions](https://m.namu.moe/w/대국장) · [E232](https://www.webtoons.com/en/fantasy/tower-of-god/season-3-ep-232/viewer?episode_no=650&title_no=95) · [E233](https://www.webtoons.com/en/fantasy/tower-of-god/season-3-ep-233/viewer?episode_no=651&title_no=95) · [Full chronology](TOG_02_Timeline_Story_and_Checkpoints.md#src-story-sprout)
+
+1. **Khun against Traumerei.** The earlier chess challenge buys time for the gate escape. A two-minute delay in the image makes the Head's information stale. A fresh live feed can spoil the escape despite leaving every chess move unchanged. [Gate account](https://webtoon-ranker.fr/review-tower-of-god-nouveau-scan-573/)
+2. **A proposal between Heads.** Khun offers a contest, Gustang names the venue and Bam's group has a chance to reach it before play without capture by either side. Record which companions the agreement covers. A new outsider traveling alongside them can be a separate prize. The race continues while Family forces pursue them.
+3. **The preliminary hunt.** Bellerir's game links people to pieces. Bam's side supplies Gustang's pieces and Lo Po Bia branch leaders supply Traumerei's. Participants are dispersed, then receive pieces. Bam draws the shark representing the queen. The reported rules allow elimination by taking a piece or killing its bearer. Losses affect the later board. The Heads have a special restriction to targeting kings in the hunt. Dumas's orders to capture Bam prompt an adjustment to his participation. Track who actually heard it.
+4. **The final game.** A discarded piece, a stolen king and an eliminated player are different claims. Record bearer, current physical holder, declared status and who can bargain with the object. Khun obtains the Lo Po Bia king. Endorsi prevents Bellerir taking it. Finding Bam and obtaining a promise for his freedom are now worth more to the friends than completing the original race. [Negotiation](https://webtoon-ranker.fr/review-tower-of-god-nouveau-scan-650/)
+
+The preliminary rules threaten immediate loss for an eliminated king. The later negotiation shows why merely holding one in a corridor does not authorize the narrator to declare the war over. If the UCC intercepts that piece, give the player the choice to surrender, hide or bargain with it. Resolve who can enforce the offer and which pieces reach the table before declaring the result.
+
+**E230–235.** The attack through Bam's body, the Heads' eventual chess match and the withdrawal of protection occur in sequence. Traumerei is left with only a king. Checkmate precedes the loss of protection and his decision to end his life. The event supplies no general power for another Irregular to revoke a contract. Carry the promise to Khun and Endorsi, the body recovered for burial, the FUG ship and Adori's attack on the Po Bidau mothership as separate reports. A spectator at the board cannot certify the fate of everyone on a distant ship. [E234–235 aftermath](https://webtoon-ranker.fr/review-tower-of-god-nouveau-scan-652/)
+<!-- END TowerOfGod/Canon/outside/later_tests.md -->
+
+---
+
+[Contents](#volume-contents) · `TowerOfGod/Canon/outside/life.md`
+
+<a id="src-outside-life"></a>
+
+<!-- BEGIN TowerOfGod/Canon/outside/life.md -->
+# Living in the Tower when nobody knows where you came from
+
+[Entry guide](#src-outside-index) · [First tests](#src-outside-second-floor) · [Everyday life](TOG_01_World_Laws_and_Sources.md#src-daily-life-index) · [Money and residence](TOG_01_World_Laws_and_Sources.md#src-daily-life-residents) · [Faction contacts](TOG_03_Characters_and_Relationships.md#src-outside-factions)
+
+**Author guidance.** These are possible consequences for an original run, based on the linked settings. The sample days, bystanders, lines and offers are inventions. They are deliberately ordinary enough to play without a battle or a meeting with the protagonist.
+
+## The first week is local to the entrant
+
+Use this as a menu of scenes. Some applicants are still on their first challenge when others are already resting. Leave the day counter unchanged until the story gives a reason to advance it. If joining a canon cohort, use [its actual deadlines](TOG_02_Timeline_Story_and_Checkpoints.md#src-outside-timeline).
+
+| Opportunity | What someone needs now | One playable complication | What changes afterward |
+| --- | --- | --- | --- |
+| Day 0, after the crossing | Establish what can be understood. | Headon understands a question. A new arrival hears only an unfamiliar sound. They exchange glances before either answers. | Record language per pair. Translation of an utterance says little about literacy or an unfamiliar title. |
+| First transfer | Work out who handles the next instruction. | A participant can see a team gathering but cannot hear a translated order. Another points to a number without explaining whether it is a time or a count. | Decide what arrived through sound, device, demonstration or guesswork. Preserve the real deadline. |
+| First safe pause | Water, food, a place to put belongings, access to treatment. | A worker asks for the account to charge. Someone offers to cover a meal in return for an introduction. | Save the payer and the exact favor if accepted. A worker learns the name used for the transaction. |
+| Next rest or class | Learn how classmates use their equipment. | A borrowed Pocket works in invisible mode. Its owner wants it back before the next call. | Translation, a contact method and the ability to receive new orders can disappear together. A person may have memorized a name even after surrendering the device. |
+| First few training days | Choose whom to ask for help. | A student notices unfamiliar footwork. A second student notices only the teacher ending the exercise early. | A request to spar, a concern about safety and a rumor of favoritism can have the same source. None requires recognition of an Irregular. |
+| By the next shared meal | Decide whether a small incident has traveled. | Someone offers an embellished version to a rival for a place on a team. A third person recognizes an ordinary technique resembling the report. | Date both versions, including who has an interest in discrediting whom. A later correction needs its own route. |
+
+**Grounding.** Compare [Bam’s communication and equipment](TOG_02_Timeline_Story_and_Checkpoints.md#src-outside-threshold), [the Pocket functions account][src-outside-life-pocket], [classes after the Crown Game](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-28/viewer?episode_no=29&title_no=95) and [early social pressure](https://www.webtoons.com/en/fantasy/tower-of-god/season-1-ep-32/viewer?episode_no=33&title_no=95). No fixed food ration, document inspection, automatic confiscation, body scan, issue of a free A-grade Pocket or universal first-week timetable has been established for a new outsider.
+
+## A practical inventory for a stranger
+
+**Speech and names.** Keep the user’s name, the local pronunciation, an alias volunteered in play and the name a witness remembers in separate fields. A surname resembling a Great Family’s name can prompt someone to ask about a branch. It cannot settle kinship. A story narrated in Thai with dialogue in English can still contain a misunderstanding. Render only the meaning available to the viewpoint.
+
+**Pocket, Lighthouse, weapon, foreign device.** Check who owns each, who has physical control, usable functions, recipient and whether power or service is available. A Pocket can be invisible while active. A Lighthouse operator can investigate something within reach. An object from Outside might retain a stored image while lacking a local service. Access to the image, understanding its significance and proving where it was taken are three questions. A device left for repairs creates a witness with access to the exterior and to whatever the repair actually exposes.
+
+**Money and dependence.** Establish the accepted medium before assigning prices. A score in a class, spending power, a stake in a game, and a promise to a creditor can coexist. At [20F](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-1/viewer?episode_no=81&title_no=95), Wangnan’s obligations and Nia’s delivery work make a meal, an address and a deadline consequential. If a stranger pays an entry fee, check whether earlier debt, interest, housing and threats to others survive. If the sum is unknown, agree on its burden relative to a meal, a night or the next application. Save the estimate as local.
+
+**Injury and unfamiliar physiology.** Let a caregiver report what they can examine. A wound closing is visible. Its cause, future reliability and compatibility with a local treatment remain open. Do not prescribe a weakness to Shinsu or effortless adaptation without the character premise or an observation. Separate ability to move, endure pressure, speak and concentrate. A temporary disability may affect a test even if recovery will be complete later.
+
+**Home and movement.** Being in a testing area provides a location. Longer residence in the Middle Area, access for family members, permission to trade and passing the next test are separate questions. The [residence account](TOG_01_World_Laws_and_Sources.md#src-daily-life-residents) treats 20F as an important boundary. On a carrier or inside the Cage the decisive question may be who controls departure. Establish a berth and a manifest only when someone has provided them.
+
+## When a rumor is the whole plot
+
+**Original example.** At an unnamed dormitory, a trainee hears someone ask where the visible sky ends. A roommate notices an unfamiliar object on a bench. A clerk sees a payment from a third party. Only the trainee heard the question. A reasonable first answer might be “Which district did you grow up in?” Let the player answer or decline.
+
+1. A roommate may connect the object to the question only if told. They could propose a remote district, a rich patron or a practical joke. Choose a guess compatible with the person’s experience.
+2. A clerk seeing a disputed charge can approach the payer. A test director needs some reason to receive a report. A routine dispute may close with repayment.
+3. If a named witness later reports a genuine crossing to the same director, the earlier story acquires new weight. Record how the witness recognized the person and what advantage a lie would offer.
+4. A sponsor asking for a private interview creates a choice. Preserve the user’s power to decline, negotiate, bring a witness, offer evidence or say nothing. A refusal may change the terms without confirming the rumor.
+5. An intercepted message can create two incompatible versions. A recipient who saw only the forwarded text cannot identify the original speaker by intuition.
+
+## Four changes at different scales
+
+| Intervention already played | Keep from the original story | Recalculate before advancing |
+| --- | --- | --- |
+| The UCC shared a meal with a minor candidate. | Test rules, orders elsewhere and other teams’ goals. | Favor, recognition and any information actually shared. Let that candidate remember the kindness at the next relevant choice. |
+| The UCC took a place on a trio. | The deadline and need to pass. | Identify the displaced applicant and any new trio. Carry that difference to the next room, role counts and witnesses. Preserve Bam’s trio if its formation still makes sense. |
+| The UCC prevented a private push, or made a rescue clearly visible. | A desire to climb, old debts and FUG’s interest in unusual entrants can survive. | Who saw what, whether there was a disappearance, what Rachel can report, whether companions leave with her, what leverage remains and where Bam actually spends the gap. Do not narrate a false death behind witnesses’ backs without a credible deception. |
+| A recognized outsider provided evidence of a possible exit to Urek. | He has his own priorities, ties and reasons to investigate. Other factions lack the evidence until it travels. | Credibility, corroboration, secrecy, resources diverted, who notices the diversion and who is still present at the next intervention. An untested lead may die quietly. An independently proven route is a major branch. |
+
+At the next canon milestone ask which prerequisites still exist. Preserve the milestone if its causes survive. Otherwise continue the changed events and carry forward unaffected threads. A later reunion with canon needs a plausible meeting place, motive and timing. Never take a useful victory away merely to restore a planned scene.
+
+## Minimum handoff between sessions
+
+Save one line for each changed fact in the active project. A usable example is “After the briefing, the clerk recognizes the alias from the paid meal. She has never seen the doorway. The roommate has the borrowed device until the announced collection time. The interview is offered and unanswered.” In the private notes keep any true origin, concealed ability, actual custody and known witness inconsistencies. The next narrator should be able to begin with the unanswered offer without choosing the reply.
+
+[src-outside-life-pocket]: https://namu.moe/w/포켓%28신의%20탑%29
+<!-- END TowerOfGod/Canon/outside/life.md -->
+
+---
+
+[Contents](#volume-contents) · `TowerOfGod/Graph/outsider/README.md`
+
+<a id="src-graph-outsider-readme"></a>
+
+<!-- BEGIN TowerOfGod/Graph/outsider/README.md -->
+# Outside entry · point of view in the main webtoon
+
+[Start a scene](#src-outside-opening) · [Evidence rows](TOG_02_Timeline_Story_and_Checkpoints.md#src-outside-disclosures) · [Main canon parent](#src-graph-webtoon-readme) · [Scene lookup](#src-graph-scenes-readme)
+
+This optional **outsider** run indexes 66 dated observations, statements and interpretations for 22 point-of-view holders, across 39 disclosures in the original serial. Query it separately. The [graph](https://github.com/Blue-Cheesecake/NovelsContext/blob/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/TowerOfGod/Graph/outsider/graph.jsonl) uses POV edges. The existing webtoon run remains the canon parent for project inheritance. The shared data contains no UCC, proposed encounters, anime events or prequel additions.
+
+## What can Khun tell the group?
+
+From the repository root, compare the same holder and subject before and after the declaration.
+
+```sh
+python3 -B Utilities/KnowledgeGraph/kg.py query TowerOfGod/Graph/outsider/graph.jsonl --project TowerOfGod --run outsider --at 8 --pov khun --entity bam --predicate disclosure
+python3 -B Utilities/KnowledgeGraph/kg.py query TowerOfGod/Graph/outsider/graph.jsonl --project TowerOfGod --run outsider --at 9 --pov khun --entity bam --predicate disclosure
+```
+
+Only the second query should return the announcement. Neither returns Bam’s private warning about the contract. That warning belongs to Bam at 8. For another check, try `--pov rak --predicate identity` at 16 and 17. Khun’s earlier confirmation cannot be used for Rak’s dialogue. At 38 Anaak’s test encounter is available while Adori’s report is still outside the cutoff.
+
+Use the last **completed** action in the table. These are disclosure numbers, distinct from the 38 broad sheets and the 111 scenes. Check each holder separately. A character ID may be unavailable before first mention. Missing results provide no evidence of ignorance. Values describe what was said, believed or observed at the time, including superseded impressions. Read forward to the selected stop to see any later evidence. A report of a death and knowledge of later survival can both be true as dated experiences.
+
+For an alternate story, compare the actual witnesses, route of communication and survival of the triggering event. Copy only a supported conclusion into the project’s own POV records. If a UCC prevented the declaration, the shared query remains an account of the original story. Its hit cannot establish knowledge in the changed run.
+
+## Disclosure numbers and first available testimony
+
+| At | Episode window | Scene | Completed action | Holders added to the record at this step |
+| ---: | --- | ---: | --- | --- |
+| 1 | S1 E1 | 1 | Headon answers | `headon`, `bam` |
+| 2 | S1 E2–3 | 2 | The visitors intervene | `yuri`, `evan`, `bam` |
+| 3 | S1 E4 | 2 | The Ball breaks | `yuri`, `evan`, `bam` |
+| 4 | S1 E9–10 | 5 | After the barrier | `lero_ro`, `bam` |
+| 5 | S1 E14 | 7 | The briefing ends | `khun` |
+| 6 | S1 E24–25 | 10 | The attack at the throne | `bam` |
+| 7 | S1 E26–27 | 11 | Private request after the game | `khun` |
+| 8 | S1 E28–30 | 12 | The contract exchange | `bam` |
+| 9 | S1 E57–59 | 18 | The direct petition | `khun`, `rak`, `bam` |
+| 10 | S1 E74 | 22 | At the edge of the bubble | `bam`, `rachel` |
+| 11 | S1 E75–78 | 23 | The account given to survivors | `khun`, `rak` |
+| 12 | S1 E75–78 | 24 | Rachel’s earlier viewpoint and the survivor below | `rachel`, `headon`, `hwaryun` |
+| 13 | S2 E23–25 | 29 | Khun shares his doubts | `khun`, `shibisu` |
+| 14 | S2 E26–28 | 30 | The terms of coercion | `wangnan`, `bam` |
+| 15 | S2 E29–37 | 31 | After the Zygaena encounter | `urek` |
+| 16 | S2 E52–55 | 34 | Private confirmation after the Hand | `khun` |
+| 17 | S2 E66–68 | 37 | News reaches Rak | `rak` |
+| 18 | S2 E77–80 | 39 | The reunion | `rak` |
+| 19 | S2 E81–84 | 40 | The chamber | `bam` |
+| 20 | S2 E110 | 44 | Hwaryun’s assessment | `hwaryun` |
+| 21 | S2 E114 | 46 | Alumik speaks to Evan | `alumik`, `evan` |
+| 22 | S2 E166–171 | 50 | First Rice Pot interval | `bam` |
+| 23 | S2 E226–231 | 56 | The divided team’s losses | `miseng`, `wangnan` |
+| 24 | S2 E240–241 | 57 | Garam speaks | `bam`, `garam` |
+| 25 | S2 E242–259 | 58 | The struggle with Joe | `urek`, `bam` |
+| 26 | S2 E260–263 | 59 | The retrieval arrangement | `bam`, `gustang` |
+| 27 | S2 E288–297 | 62 | Training in the data world | `bam` |
+| 28 | S2 E306–308 | 64 | Intervention at the collapse | `bam` |
+| 29 | S2 E309–315 | 65 | The confrontation after Beta’s evidence | `bam` |
+| 30 | S2 E336–337 | 69 | Separate outcomes at evacuation | `maschenny`, `rachel` |
+| 31 | S3 E1–3 | 70 | Return on 52F | `bam` |
+| 32 | S3 E10–16 | 73 | The technique in the Cage | `bam` |
+| 33 | S3 E74–88 | 86 | White’s provocation | `bam` |
+| 34 | S3 E129–133 | 92 | The marriage proposal becomes a contest | `lilial`, `bam` |
+| 35 | S3 E170–178 | 101 | An empty book reaches Gustang | `gustang` |
+| 36 | S3 E230–231 | 109 | A different will intervenes | `gustang`, `luslec` |
+| 37 | S3 E232–233 | 110 | The final board | `gustang` |
+| 38 | S3 E234–235 | 111 | The ship and the 52F encounter | `jinsung`, `anaak` |
+| 39 | S3 E235 | 111 | The mothership strike | `adori` |
+
+## Verification
+
+The [reviewed changes](https://github.com/Blue-Cheesecake/NovelsContext/tree/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/TowerOfGod/Graph/outsider/changes) cite the Markdown ledger by line. To check the evidence and rebuild a copy without touching a live graph, use an empty temporary directory.
+
+```sh
+python3 -B Utilities/KnowledgeGraph/kg.py check TowerOfGod/Graph/outsider/graph.jsonl
+workdir="$(mktemp -d)"
+python3 -B Utilities/KnowledgeGraph/kg.py update "$workdir/graph.jsonl" TowerOfGod/Graph/outsider/changes/*.jsonl
+cmp "$workdir/graph.jsonl" TowerOfGod/Graph/outsider/graph.jsonl
+```
+
+Review the new excerpt locations and rebuild when changing the ledger. The compact JSONL uses the repository’s sorted keys and passage digests. See the [graph specification](https://github.com/Blue-Cheesecake/NovelsContext/blob/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/Utilities/KnowledgeGraph/SPEC.md).
+<!-- END TowerOfGod/Graph/outsider/README.md -->
+
+---
+
 [Contents](#volume-contents) · `TowerOfGod/Canon/play/independent.md`
 
 <a id="src-play-independent"></a>
 
 <!-- BEGIN TowerOfGod/Canon/play/independent.md -->
 # A story that starts away from Bam
+
+For an Irregular UCC, begin with [the crossing](#src-outside-opening). Choose a [contact window](TOG_02_Timeline_Story_and_Checkpoints.md#src-outside-timeline) separately and carry [daily consequences](#src-outside-life) into the next scene.
 
 [Start and modes](TOG_01_World_Laws_and_Sources.md#src-00-start-here) · [Atlas](TOG_01_World_Laws_and_Sources.md#src-floors-index) · [Tests](#src-tests-index) · [Work, money and papers](TOG_01_World_Laws_and_Sources.md#src-daily-life-residents) · [Branch decisions](#src-play-branches)
 
@@ -363,7 +829,7 @@ Headon selects residents for the climb. His **1F** encounter with the outsider B
 | Field, [S1 E5–8](https://togstuff.wordpress.com/tower-of-god-timeline-of-events/) | A field of 400 is to shrink to 200. Then survivors have to get into teams of three under immediate pressure. The first objective concerns the field count, with no personal kill quota. | An earlier target can become the only available partner. People who survived in concealment can reappear later. Restrict a spectator's knowledge to their patch of the field. |
 | Barrier, [S1 E9–10](https://www.aaronngo.com/blogthread/2020/10/10/tower-of-god-volume-1-lero-ros-test-episodes-9-and-10-webtoon-review) | Cross Lero-Ro's Shinsu wall. Bam stays on the passing side when others are pushed back. Individual tolerance and a team's fate are separate questions. | Witnesses now have a visible anomaly. Lero-Ro has reason to investigate where talent, luck and the test's assumptions fail to line up. |
 | Doors, [S1 E11–13](https://www.aaronngo.com/blogthread/2020/10/10/tower-of-god-volume-1-yu-han-sungs-examination-episodes-11-through-13-webtoon-review) | The apparent puzzle asks for the correct door among twelve. The effective constraint is committing within the early window, about five minutes. Waiting for complete information is itself a risk. | Khun's distrust and Rak's impatience become consequential. A team that learns how timing works still needs a way to pass that information to the next group. |
-| Crown Game, [S1 E14–25](https://www.aaronngo.com/blogthread/2020/10/10/tower-of-god-volume-1-crown-game-episodes-14-through-25-webtoon-review) and [aftermath](https://www.aaronngo.com/blogthread/2020/10/10/tower-of-god-volume-1-rest-episodes-26-and-27-webtoon-review) | Optional accelerated advancement. Teams of three can enter during the [five rounds](https://www.namu.moe/w/%EC%8B%A0%EC%9D%98%20%ED%83%91/%EA%B2%8C%EC%9E%84). The crowned contestant must stay on the throne while allies defend it. Anaak's wager over two weapons adds a separate commitment. | Bam leaves the throne to shield Rachel. The staff's effort to move a dangerous group on fails. Wounds, recognition, a wager and custody of weapons can persist with no tournament winner. |
+| Crown Game, [S1 E14–25](https://www.aaronngo.com/blogthread/2020/10/10/tower-of-god-volume-1-crown-game-episodes-14-through-25-webtoon-review) and [aftermath](https://www.aaronngo.com/blogthread/2020/10/10/tower-of-god-volume-1-rest-episodes-26-and-27-webtoon-review) | Optional accelerated advancement. Teams of three can enter during the [five rounds](https://www.namu.moe/w/%EC%8B%A0%EC%9D%98%20%ED%83%91/%EA%B2%8C%EC%9E%84). [S1 E14](#src-outside-second-floor) gives ten minutes per round and a separate early win for taking the throne with the crown before five minutes. The crowned contestant must stay on the throne while allies defend it. Anaak's wager over two weapons adds a separate commitment. | Bam leaves the throne to shield Rachel. The staff's effort to move a dangerous group on fails. Wounds, recognition, a wager and custody of weapons can persist with no tournament winner. |
 | Position classes, [S1 E28–30](https://www.aaronngo.com/blogthread/2020/10/10/tower-of-god-volume-1-position-test-episodes-28-through-30-webtoon-review) | Instructors allocate roles. Students accumulate points through attendance, training and assignments. Even a list of friends can force contact outside the original trio. | Rivals have practical reasons to help one another. Prior points change how much danger each student needs to accept. |
 | Hide-and-Seek, [S1 E35–51](https://www.aaronngo.com/blogthread/2020/10/10/tower-of-god-volume-1-hide-and-seek-episodes-35-through-51-webtoon-review) and [assessment](https://www.aaronngo.com/blogthread/2020/10/10/tower-of-god-volume-1-submerged-fish-episodes-52-through-56-webtoon-review) | Two teams play against Quant in sequence. Protect the designated runner, reach the exit or secure the opposing badge. The Ranker works under game restrictions. | Khun can advance his longer-term aims by manipulating the first team's performance. Hoh's coercion endangers Rachel outside the scoring logic. Quant's intervention and Bam's response matter after the test. |
 | Last Examination, [S1 E57–74](https://www.aaronngo.com/blogthread/2020/10/10/tower-of-god-volume-1-last-examination-episodes-57-through-74-webtoon-review) | The submerged pair in the bubble depend on the team outside. The net and the creatures involved in the hunt must line up for the catch. The Bull and Ren create distinct dangers. | The escort can perform its job while remaining unable to see what happens inside the bubble. Separate the participants' reports, Ren's pursuit of Anaak and the actual cause of Bam's fall. |
@@ -1691,7 +2157,7 @@ This is the main-series boundary. No next move, complete casualty list, stable d
 
 [Finer scene cutoffs](#src-graph-scenes-readme) · [Full subject lookup](#src-graph-reference-readme)
 
-[Collection](TOG_01_World_Laws_and_Sources.md#src-index) · [All 38 numbered pauses](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-index) · [Graph utility](https://github.com/Blue-Cheesecake/NovelsContext/blob/2e9f5b2a0cae2b4117cd20f5930ae387aa221d67/Utilities/KnowledgeGraph/README.md) · [Compiled graph](https://github.com/Blue-Cheesecake/NovelsContext/blob/2e9f5b2a0cae2b4117cd20f5930ae387aa221d67/TowerOfGod/Graph/webtoon/graph.jsonl)
+[Collection](TOG_01_World_Laws_and_Sources.md#src-index) · [All 38 numbered pauses](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-index) · [Graph utility](https://github.com/Blue-Cheesecake/NovelsContext/blob/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/Utilities/KnowledgeGraph/README.md) · [Compiled graph](https://github.com/Blue-Cheesecake/NovelsContext/blob/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/TowerOfGod/Graph/webtoon/graph.jsonl)
 
 Use project `TowerOfGod`, run `webtoon`, layer `canon`. This graph is an author’s index of events. Each number includes the preceding pauses and the named action on its own sheet. A pause can be **inside** its reading range. Select the last pause already reached. Before the first encounter, omit the graph.
 
@@ -1716,7 +2182,7 @@ python3 -B "$kg" query "$graph" --project TowerOfGod --run webtoon --layer canon
 
 The first query returns the witness limit for the bubble. The second returns no match. The third finds the push. The fourth identifies the name in use for the author. Wangnan cannot use the result as a personal introduction. An entity absent at an earlier cutoff can produce an unknown-entity error. Drop the entity filter and inspect the predicate if checking for its first appearance.
 
-For a remote query append `--repo Blue-Cheesecake/NovelsContext --ref` and a revision containing the graph. For a project that [inherits canon](https://github.com/Blue-Cheesecake/NovelsContext/blob/2e9f5b2a0cae2b4117cd20f5930ae387aa221d67/Utilities/KnowledgeGraph/README.md#share-canon-across-stories), insert an entry like this into the save's `inherits` array. Adjust the cutoff to the last compatible pause.
+For a remote query append `--repo Blue-Cheesecake/NovelsContext --ref` and a revision containing the graph. For a project that [inherits canon](https://github.com/Blue-Cheesecake/NovelsContext/blob/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/Utilities/KnowledgeGraph/README.md#share-canon-across-stories), insert an entry like this into the save's `inherits` array. Adjust the cutoff to the last compatible pause.
 
 ```json
 {"as":"tog","path":"TowerOfGod/Graph/webtoon/graph.jsonl","project":"TowerOfGod","run":"webtoon","at":8}
@@ -1726,8 +2192,8 @@ For a remote query append `--repo Blue-Cheesecake/NovelsContext --ref` and a rev
 
 - Every scene ID has `summary` and `knowledge_boundary` extracts plus `mentions` links. A mention may concern a missing person. It establishes neither attendance nor direct contact.
 - Relations such as `lent`, `uses_name`, `seeks` and `informed` record an occurrence at a pause. They stay searchable as history. Check the last handover, change of aim or separation before assuming current possession, identity in use or allegiance.
-- No player state or automatic character POV is indexed. Check the [knowledge guide](TOG_03_Characters_and_Relationships.md#src-relationships-knowledge) and the active project's evidence. The graph covers selected facts from pauses, so an empty search can mean a detail is unindexed.
-- Review [the changes](https://github.com/Blue-Cheesecake/NovelsContext/tree/2e9f5b2a0cae2b4117cd20f5930ae387aa221d67/TowerOfGod/Graph/webtoon/changes) in numeric order. To reproduce the graph after correcting the Markdown or the changes, choose a fresh output path. The tool verifies the source excerpts. Review their meaning separately.
+- This run contains no player state or automatic character POV. Use [the separate outsider run](#src-graph-outsider-readme) for selected character disclosures at its own cutoffs. Check the [knowledge guide](TOG_03_Characters_and_Relationships.md#src-relationships-knowledge) and the active project's evidence. The graph covers selected facts from pauses, so an empty search can mean a detail is unindexed.
+- Review [the changes](https://github.com/Blue-Cheesecake/NovelsContext/tree/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/TowerOfGod/Graph/webtoon/changes) in numeric order. To reproduce the graph after correcting the Markdown or the changes, choose a fresh output path. The tool verifies the source excerpts. Review their meaning separately.
 
 ```sh
 python3 -B "$kg" check "$graph"
@@ -1746,7 +2212,7 @@ cmp "$graph" "$scratch/rebuilt.jsonl"
 <!-- BEGIN TowerOfGod/Graph/scenes/README.md -->
 # Tower of God · 111 scene cutoffs
 
-[Collection](TOG_01_World_Laws_and_Sources.md#src-index) · [Original 38 pauses](#src-graph-webtoon-readme) · [Full subject index](#src-graph-reference-readme) · [Compiled scenes](https://github.com/Blue-Cheesecake/NovelsContext/blob/2e9f5b2a0cae2b4117cd20f5930ae387aa221d67/TowerOfGod/Graph/scenes/graph.jsonl) · [Changes](https://github.com/Blue-Cheesecake/NovelsContext/tree/2e9f5b2a0cae2b4117cd20f5930ae387aa221d67/TowerOfGod/Graph/scenes/changes)
+[Collection](TOG_01_World_Laws_and_Sources.md#src-index) · [Original 38 pauses](#src-graph-webtoon-readme) · [Full subject index](#src-graph-reference-readme) · [Compiled scenes](https://github.com/Blue-Cheesecake/NovelsContext/blob/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/TowerOfGod/Graph/scenes/graph.jsonl) · [Changes](https://github.com/Blue-Cheesecake/NovelsContext/tree/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/TowerOfGod/Graph/scenes/changes)
 
 Use project `TowerOfGod`, run `scenes`. [Season 1](#src-checkpoints-detail-s1) covers 1–24, [Season 2](#src-checkpoints-detail-s2) covers 25–69 and [Season 3](#src-checkpoints-detail-s3) covers 70–111. The tables contain later spoilers. To retrieve one moment without loading later rows, query its ID in this run. Use the last action reached, even when the next action shares its episode range. Before the opening action omit the run.
 
@@ -1821,7 +2287,7 @@ python3 -B "$kg" update "$scratch/scenes.jsonl" TowerOfGod/Graph/scenes/changes/
 cmp "$graph" "$scratch/scenes.jsonl"
 ```
 
-An integrity check verifies that each excerpt still matches its source. Episode evidence and attribution require editorial review. The [utility guide](https://github.com/Blue-Cheesecake/NovelsContext/blob/2e9f5b2a0cae2b4117cd20f5930ae387aa221d67/Utilities/KnowledgeGraph/README.md) covers remote lookups, project saves and inheritance.
+An integrity check verifies that each excerpt still matches its source. Episode evidence and attribution require editorial review. The [utility guide](https://github.com/Blue-Cheesecake/NovelsContext/blob/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/Utilities/KnowledgeGraph/README.md) covers remote lookups, project saves and inheritance.
 <!-- END TowerOfGod/Graph/scenes/README.md -->
 
 ---
@@ -1848,7 +2314,7 @@ python3 -B "$kg" query "$graph" --project TowerOfGod --run reference --layer nar
 python3 -B "$kg" check "$graph"
 ```
 
-[Compiled lookup](https://github.com/Blue-Cheesecake/NovelsContext/blob/2e9f5b2a0cae2b4117cd20f5930ae387aa221d67/TowerOfGod/Graph/reference/graph.jsonl) · [Reviewed input](https://github.com/Blue-Cheesecake/NovelsContext/blob/2e9f5b2a0cae2b4117cd20f5930ae387aa221d67/TowerOfGod/Graph/reference/changes/0001.jsonl) · [Research map](TOG_01_World_Laws_and_Sources.md#src-phase-2) · [Graph utility](https://github.com/Blue-Cheesecake/NovelsContext/blob/2e9f5b2a0cae2b4117cd20f5930ae387aa221d67/Utilities/KnowledgeGraph/README.md)
+[Compiled lookup](https://github.com/Blue-Cheesecake/NovelsContext/blob/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/TowerOfGod/Graph/reference/graph.jsonl) · [Reviewed input](https://github.com/Blue-Cheesecake/NovelsContext/blob/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/TowerOfGod/Graph/reference/changes/0001.jsonl) · [Research map](TOG_01_World_Laws_and_Sources.md#src-phase-2) · [Graph utility](https://github.com/Blue-Cheesecake/NovelsContext/blob/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/Utilities/KnowledgeGraph/README.md)
 
 Rebuild from the repository root into a new file with the utility's update command and the change file above. If a paragraph moves, check its meaning again and correct the source lines before rebuilding.
 <!-- END TowerOfGod/Graph/reference/README.md -->

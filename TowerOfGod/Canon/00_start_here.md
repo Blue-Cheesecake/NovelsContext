@@ -1,6 +1,6 @@
 # Start a scene in the Tower
 
-[Research by topic](phase_2.md) · [Fine scene cutoffs](../Graph/scenes/README.md) · [Starting away from Bam](play/independent.md)
+[Outside entry and play](outside/index.md) · [Witness queries](../Graph/outsider/README.md) · [Research by topic](phase_2.md) · [Fine scene cutoffs](../Graph/scenes/README.md) · [Starting away from Bam](play/independent.md)
 
 [Collection](../INDEX.md) · [First scene](checkpoints/s1-a.md) · [Choose another pause](checkpoints/index.md) · [How numbers work](evidence/webtoon.md)
 
@@ -36,7 +36,7 @@ In **S2 E141**, “S2” means the second season of the webtoon. The [English in
 | Narrative | A requested stretch of travel, training, debate or a parallel party's activity. Give each viewpoint its own information. Mark any change of place or time. | At the requested boundary or the first consequential choice the user retained. |
 | Hybrid | Compress routine work the user authorized. Return to the scene when a condition changes, an offer arrives or a concealed risk becomes visible. | At that decision with enough information to act. Do not spend an unchosen resource or reveal a secret during the transition. |
 
-Follow the project's language, voice, user-controlled character (UCC) profile and delegation rules. A missing UCC profile leaves an ordinary canon reference. It gives no basis to create an Irregular, invent a family tie or decide what the staff know. Ask for a specific clarification when it changes the result, such as whether a newcomer was selected inside the Tower or opened the door from outside.
+Follow the project's language, voice, user-controlled character (UCC) profile and delegation rules. If the premise already specifies an Irregular entering from Outside, use [the UCC opening](outside/opening.md) and leave the remaining profile open. Otherwise keep the ordinary canon reference until the user establishes a newcomer. Ask for clarification only if an unresolved fact changes the next action. Never infer a family tie, power or staff briefing from origin.
 
 ## Evidence and continuity
 

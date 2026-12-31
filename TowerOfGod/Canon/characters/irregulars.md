@@ -1,5 +1,7 @@
 # Outside entrants and their reputations
 
+[How the door and selection differ](../outside/precedents.md) · [UCC opening](../outside/opening.md) · [Witness reactions](../outside/witnesses.md) · [What an exception permits](../outside/contracts.md)
+
 [Cast](roster.md) · [Origins of the kingdom](../02_base_timeline.md) · [Contracts](../laws/index.md) · [Institutions](../institutions/index.md)
 
 **Author reference through S3 E235.** Early in the climb the word *Irregular* is often a warning. In the deeper history it can describe the people who built the current order. Keep three questions separate. How did the person enter? What status do officials recognize? Which specific exception have they demonstrated?

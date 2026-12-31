@@ -1,0 +1,5 @@
+{"lines":[299,301],"path":"TowerOfGod/Canon/outside/disclosures.md","project":"TowerOfGod","run":"outsider","save":34,"type":"save","v":1}
+{"id":"lilial","kind":"character","lines":[305,305],"name":"Lilial","type":"node"}
+{"basis":"She was drawn directly into the arrangement.","holder":"lilial","id":"o34_1","layer":"pov","lines":[305,305],"predicate":"proposed_match","stance":"knows","subject":"bam","type":"edge","value":"Her father proposed tying Bam to the Family through marriage."}
+{"id":"traumerei","kind":"character","lines":[306,306],"name":"Traumerei","type":"node"}
+{"basis":"Bam personally contested the terms.","holder":"bam","id":"o34_2","layer":"pov","lines":[306,306],"predicate":"proposal","stance":"knows","subject":"traumerei","type":"edge","value":"Traumerei intends to bind him to the Family."}

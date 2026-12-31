@@ -6,7 +6,7 @@
 
 ## 2F · From the field to the dormitories
 
-[First examinations](../story/floor_of_tests.md) · [English chronology, S1 E5–27](https://togstuff.wordpress.com/tower-of-god-timeline-of-events/) · [Korean account](https://namu.moe/w/스물다섯번째%20밤/작중%20행적/1부)
+[Crown Game briefing](../outside/second_floor.md) gives a ten-minute round and a separate early win before five. The first defense below is a reported event. [First examinations](../story/floor_of_tests.md) · [English chronology, S1 E5–27](https://togstuff.wordpress.com/tower-of-god-timeline-of-events/) · [Korean account](https://namu.moe/w/스물다섯번째%20밤/작중%20행적/1부)
 
 | Local anchor | Evidence | Available scene | Action that would move the next boundary |
 | --- | --- | --- | --- |

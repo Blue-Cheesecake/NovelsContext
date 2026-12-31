@@ -1,0 +1,4 @@
+{"lines":[222,224],"path":"TowerOfGod/Canon/outside/disclosures.md","project":"TowerOfGod","run":"outsider","save":25,"type":"save","v":1}
+{"id":"hell_joe","kind":"character","lines":[228,228],"name":"Hell Joe","type":"node"}
+{"basis":"Urek participated in the intervention.","holder":"urek","id":"o25_1","layer":"pov","lines":[228,228],"predicate":"intervention","stance":"knows","subject":"hell_joe","type":"edge","value":"He needed to reach Joe under hostile local Shinsu conditions."}
+{"basis":"Bam was involved in overcoming the local restriction.","holder":"bam","id":"o25_2","layer":"pov","lines":[229,229],"predicate":"cooperation","stance":"knows","subject":"urek","type":"edge","value":"He helped Urek approach Joe."}

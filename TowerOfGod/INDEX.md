@@ -1,10 +1,12 @@
 # Tower of God · 신의 탑
 
+**[Phase 3 · Entering from Outside as an Irregular](Canon/outside/index.md)** · [Blind opening for a UCC](Canon/outside/opening.md) · [Timeline through S3 E235](Canon/outside/timeline.md) · [Who knows what](Graph/outsider/README.md)
+
 **[Phase 2 research map](Canon/phase_2.md)** · [111 scene cutoffs](Graph/scenes/README.md) · [Subject lookup](Graph/reference/README.md) · [Independent story routes](Canon/play/independent.md)
 
 **Original webtoon by SIU** · English reference · Through Season 3 E235 · Checked 31 December 2026
 
-For a first scene, open [Bam and Headon](Canon/checkpoints/s1-a.md) alone. For a later starting point, choose one of [38 scenes](Canon/checkpoints/index.md) by floor and action. The rest of this collection is for the author and discusses later revelations.
+For a first scene following Bam, open [Bam and Headon](Canon/checkpoints/s1-a.md) alone. For a later starting point, choose one of [38 scenes](Canon/checkpoints/index.md) by floor and action. The rest of this collection is for the author and discusses later revelations.
 
 | I need to… | Open |
 | --- | --- |
@@ -20,6 +22,6 @@ For a first scene, open [Bam and Headon](Canon/checkpoints/s1-a.md) alone. For a
 | Compare another source | [Television episodes](Canon/screen/index.md) · [Urek Mazino prequel](Canon/side_story/urek_mazino.md) |
 | Check the evidence | [Sources](Canon/sources.md) · [Coverage and limits](Canon/coverage.md) · [Open questions](Canon/open_questions.md) |
 
-**Evidence.** The English episode finder covers 652 catalogue positions. The story guides reconstruct events from linked secondary accounts, with publisher metadata and selected print descriptions for cross-checking. Confirm wording and staging in the original episode when they determine an outcome.
+**Evidence.** The English episode finder covers 652 catalogue positions. The story guides combine linked secondary accounts with publisher metadata, selected print descriptions and [selected original panel checks](Canon/outside/sources.md). Confirm wording and staging in the original episode when they determine an outcome.
 
 **Scope.** Keep played decisions, user-controlled characters and project-specific dates in the active project. The shared graph follows the main webtoon only.

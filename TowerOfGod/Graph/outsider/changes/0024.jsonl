@@ -1,0 +1,4 @@
+{"lines":[213,215],"path":"TowerOfGod/Canon/outside/disclosures.md","project":"TowerOfGod","run":"outsider","save":24,"type":"save","v":1}
+{"id":"garam","kind":"character","lines":[219,219],"name":"Garam","type":"node"}
+{"basis":"He heard her account on 43F. This is testimony.","holder":"bam","id":"o24_1","layer":"pov","lines":[219,219],"predicate":"account","stance":"knows","subject":"garam","type":"edge","value":"Garam linked his origin to Arlen, V, a murdered child and the Outside."}
+{"basis":"Garam chose what to disclose.","holder":"garam","id":"o24_2","layer":"pov","lines":[220,220],"predicate":"disclosure","stance":"knows","subject":"bam","type":"edge","value":"She gave Bam a partial account of the old history."}

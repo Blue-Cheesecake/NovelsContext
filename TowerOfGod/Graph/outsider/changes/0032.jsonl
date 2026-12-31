@@ -1,0 +1,4 @@
+{"lines":[282,284],"path":"TowerOfGod/Canon/outside/disclosures.md","project":"TowerOfGod","run":"outsider","save":32,"type":"save","v":1}
+{"id":"ghost","kind":"character","lines":[288,288],"name":"Ghost","type":"node"}
+{"basis":"Bam recognized the technique during the encounter.","holder":"bam","id":"o32_1","layer":"pov","lines":[288,288],"predicate":"technique","stance":"knows","subject":"ghost","type":"edge","value":"Ghost used a Shinsu Black Hole Sphere."}
+{"basis":"Bam compares the feat with his training. He did not witness Ghost entering.","holder":"bam","id":"o32_2","layer":"pov","lines":[289,289],"predicate":"origin","stance":"suspects","subject":"ghost","type":"edge","value":"The technique raises a question about Ghost’s origin."}

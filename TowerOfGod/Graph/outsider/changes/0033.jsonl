@@ -1,0 +1,3 @@
+{"lines":[291,293],"path":"TowerOfGod/Canon/outside/disclosures.md","project":"TowerOfGod","run":"outsider","save":33,"type":"save","v":1}
+{"id":"white","kind":"character","lines":[297,297],"name":"White","type":"node"}
+{"basis":"Bam heard White’s version long after the events.","holder":"bam","id":"o33_1","layer":"pov","lines":[297,297],"predicate":"report","stance":"knows","subject":"white","type":"edge","value":"White invoked the deaths of Prince and Arkraptor to provoke him."}

@@ -1,5 +1,7 @@
 # Sources and how to check a claim
 
+[Phase 3 evidence by episode](outside/sources.md) records selected English panel checks, attributed accounts, adaptation boundaries and outstanding access limits for an Irregular story.
+
 [Collection](../INDEX.md) · [Episode finder](evidence/webtoon.md) · [Coverage](coverage.md) · [Open questions](open_questions.md)
 
 **Checked 31 December 2026.** Source links beside an event describe the evidence for that passage. Use the most specific source available. The original episode in the chosen continuity takes precedence when a summary or translation disagrees.

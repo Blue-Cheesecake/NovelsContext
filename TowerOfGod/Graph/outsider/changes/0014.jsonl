@@ -1,0 +1,5 @@
+{"lines":[130,132],"path":"TowerOfGod/Canon/outside/disclosures.md","project":"TowerOfGod","run":"outsider","save":14,"type":"save","v":1}
+{"id":"wangnan","kind":"character","lines":[136,136],"name":"Wangnan","type":"node"}
+{"basis":"Hwaryun explains the danger.","holder":"wangnan","id":"o14_1","layer":"pov","lines":[136,136],"predicate":"warning","stance":"knows","subject":"hwaryun","type":"edge","value":"Companions can become leverage against Viole."}
+{"id":"hansung","kind":"character","lines":[137,137],"name":"Hansung Yu","type":"node"}
+{"basis":"A flashback reveals the earlier pressure on Bam.","holder":"bam","id":"o14_2","layer":"pov","lines":[137,137],"predicate":"threat","stance":"knows","subject":"hansung","type":"edge","value":"His friends were used to pressure him."}

@@ -1,0 +1,6 @@
+{"lines":[204,206],"path":"TowerOfGod/Canon/outside/disclosures.md","project":"TowerOfGod","run":"outsider","save":23,"type":"save","v":1}
+{"id":"miseng","kind":"character","lines":[210,210],"name":"Miseng","type":"node"}
+{"id":"prince","kind":"character","lines":[210,210],"name":"Prince","type":"node"}
+{"basis":"Miseng was present when White took him.","holder":"miseng","id":"o23_1","layer":"pov","lines":[210,210],"predicate":"sacrifice","stance":"knows","subject":"prince","type":"edge","value":"Prince sacrificed himself for her."}
+{"id":"arkraptor","kind":"character","lines":[211,211],"name":"Arkraptor","type":"node"}
+{"basis":"Wangnan was there.","holder":"wangnan","id":"o23_2","layer":"pov","lines":[211,211],"predicate":"death","stance":"knows","subject":"arkraptor","type":"edge","value":"Arkraptor went onto the weapon Rachel held."}

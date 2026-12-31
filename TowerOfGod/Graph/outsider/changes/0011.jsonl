@@ -1,0 +1,3 @@
+{"lines":[101,103],"path":"TowerOfGod/Canon/outside/disclosures.md","project":"TowerOfGod","run":"outsider","save":11,"type":"save","v":1}
+{"basis":"The report reaches the survivors without a view inside the bubble.","holder":"khun","id":"o11_1","layer":"pov","lines":[107,107],"predicate":"loss_report","stance":"knows","subject":"bam","type":"edge","value":"His companions received a report of Bam’s death."}
+{"basis":"Rak receives the outcome with the group.","holder":"rak","id":"o11_2","layer":"pov","lines":[108,108],"predicate":"loss_report","stance":"knows","subject":"bam","type":"edge","value":"The team has been told Bam was lost."}

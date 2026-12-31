@@ -1,0 +1,5 @@
+{"lines":[40,42],"path":"TowerOfGod/Canon/outside/disclosures.md","project":"TowerOfGod","run":"outsider","save":4,"type":"save","v":1}
+{"id":"lero_ro","kind":"character","lines":[46,46],"name":"Lero-Ro","type":"node"}
+{"basis":"Lero-Ro administered the test.","holder":"lero_ro","id":"o04_1","layer":"pov","lines":[46,46],"predicate":"barrier","stance":"knows","subject":"bam","type":"edge","value":"The incoming wall left the boy in place."}
+{"basis":"This is a first impression from the anomalous result.","holder":"lero_ro","id":"o04_2","layer":"pov","lines":[47,47],"predicate":"first_impression","stance":"suspects","subject":"bam","type":"edge","value":"The performance may signal an exceptionally dangerous entrant."}
+{"basis":"Bam has heard the explanation. He did not see those incidents.","holder":"bam","id":"o04_3","layer":"pov","lines":[48,48],"predicate":"explanation","stance":"knows","subject":"lero_ro","type":"edge","value":"The examiner distinguishes people who came in outside ordinary selection and describes their reputation."}
