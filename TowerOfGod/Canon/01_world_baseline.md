@@ -1,5 +1,7 @@
 # The Tower as a lived world
 
+[Floor atlas](floors/index.md) · [Contracts](laws/contracts.md) · [Creatures](species/index.md) · [Equipment](artifacts/index.md) · [Residents and commerce](daily_life/residents.md)
+
 [Collection](../INDEX.md) · [Research guide](00_start_here.md) · [Episode finder](evidence/webtoon.md) · [Glossary](glossary.md)
 
 **Author reference · main WEBTOON · S1–S3 spoilers.** A floor number identifies only part of a scene. Record the district, who has authority, which test is running, and how the viewpoint reached it.

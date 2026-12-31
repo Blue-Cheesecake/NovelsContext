@@ -1,5 +1,7 @@
 # Dialogue under pressure
 
+[Changes of voice across periods](relationships/voices.md) · [Turning points](relationships/turning_points.md)
+
 [Cast](characters/roster.md) · [Reveals](relationships/knowledge.md) · [Relationships](relationships/index.md) · [Scene directory](checkpoints/index.md)
 
 **Author exercise.** The exchanges below are original examples for hypothetical conversations. They illustrate a possible voice within the linked circumstances. None is a quotation or an additional event in the serial.

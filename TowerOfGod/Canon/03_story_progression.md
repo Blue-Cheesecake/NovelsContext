@@ -1,5 +1,7 @@
 # Where the published route can change
 
+[Independent story routes](play/independent.md) · [Changing a cause](play/branches.md) · [Story sections by window](phase_2.md)
+
 [Historical order](02_base_timeline.md) · [Timing](history/intervals.md) · [Scene sheets](checkpoints/index.md) · [Worked changes](branch_effects.md) · [Episode numbers](evidence/webtoon.md)
 
 **Full spoilers.** Follow each named event into the season guide for its actions, dialogue, witnesses and linked evidence. The dependency column is a writing inference. Preserve plans that still have a cause and enough time to happen. Recheck a plan if its participants, information, means or motive change.

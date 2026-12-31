@@ -1,5 +1,7 @@
 # Shinsu, contracts and exceptional powers
 
+[Contracts and spells](contracts.md) · [Ranking](standing.md) · [Techniques](../techniques/index.md) · [Equipment](../artifacts/index.md) · [Peoples and hosts](../species/ancients.md)
+
 [Collection](../../INDEX.md) · [World baseline](../01_world_baseline.md) · [Episode finder](../evidence/webtoon.md) · [Glossary](../glossary.md)
 
 **Author reference · spoilers through S3 E235.** For a 2F scene use the first two sections and [positions](tests.md) only as taught so far. Episode windows identify where to check the story. Reviews and Korean community indexes are indirect evidence. [Early notes](https://sleepingscan.wordpress.com/infotog/) have a different status and remain supplemental.

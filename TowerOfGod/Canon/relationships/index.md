@@ -1,5 +1,7 @@
 # Relationships under pressure
 
+[Turning points](turning_points.md) · [Voice exercises](voices.md)
+
 [Cast](../characters/roster.md) · [Central climbers](../characters/dossiers.md) · [Companions](../characters/allies.md) · [Rivals](../characters/rivals.md) · [Who knows what](knowledge.md)
 
 **Author reference through S3 E235.** Read the relevant encounter before adopting the interpretation. Links are secondary reconstructions of the original comic. The last column and writing exercises suggest how to continue a scene. They do not predict a fixed response.

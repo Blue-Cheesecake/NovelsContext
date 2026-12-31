@@ -1,5 +1,7 @@
 # Examinations and team positions
 
+[Advancement and special games](../tests/index.md) · [Full position guide](../positions/index.md) · [Rail](../floors/rail.md)
+
 [Collection](../../INDEX.md) · [World baseline](../01_world_baseline.md) · [Episode finder](../evidence/webtoon.md) · [Glossary](../glossary.md)
 
 **Main WEBTOON · spoilers throughout.** S1 E28–30 means Season 1, episodes 28–30. Episode links here are reader reviews of the webtoon, supplemented by the [early event log](https://togstuff.wordpress.com/tower-of-god-timeline-of-events/). The scene implications are inferences for writing. Reopen the named installment for an exact timer, score or tie-break.

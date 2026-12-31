@@ -1,5 +1,7 @@
 # Television continuity · episode finder
 
+[Continuity when switching editions](continuity.md)
+
 [Return to webtoon research](../../INDEX.md) · [Official first series](https://tog-anime.com/1st/story/) · [Official second series](https://tog-anime.com/story/)
 
 The episode numbers link to the production's own story pages. These are short paraphrases of the Japanese synopses for 2020 and the Japanese/English synopses for 2024. They identify the episode to check. They cannot establish a complete order of shots, exact lines or every omission. No full episode viewing is claimed.

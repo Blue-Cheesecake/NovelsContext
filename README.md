@@ -23,7 +23,7 @@ To add a research collection, link its index in the project’s research table a
 | --- | --- |
 | [Demon Slayer](DemonSlayer/INDEX.md) | Scene checkpoints, chapter and episode guides, character knowledge, world rules and daily life |
 | [One Piece](OnePiece/INDEX.md) | Manga history, 199 scene checkpoints, cast and affiliations, government, island routes, daily life, trade, abilities and Marine duties |
-| [Tower of God](TowerOfGod/INDEX.md) | Main webtoon through Season 3, episode finder, scene checkpoints, Tower laws, factions, character knowledge and a separate TV guide |
+| [Tower of God](TowerOfGod/INDEX.md) | [Research map](TowerOfGod/Canon/phase_2.md) · Main webtoon through S3, 111 scene cutoffs, world and cast guides, Urek prequel and TV continuity |
 | [Weak Hero](WeakHero/INDEX.md) | Webtoon chronology, characters, scene checkpoints, Korean school life and a separate screen guide |
 
 Edit research under each collection’s `Canon/` directory. Record what happened during play in the active project. Canon checkpoints and blank forms are reference material.

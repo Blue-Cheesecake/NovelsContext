@@ -1,5 +1,7 @@
 # Start a scene in the Tower
 
+[Research by topic](phase_2.md) · [Fine scene cutoffs](../Graph/scenes/README.md) · [Starting away from Bam](play/independent.md)
+
 [Collection](../INDEX.md) · [First scene](checkpoints/s1-a.md) · [Choose another pause](checkpoints/index.md) · [How numbers work](evidence/webtoon.md)
 
 This is shared research for SIU's original Korean serial **신의 탑**, referenced by its official English WEBTOON episode labels. Use the selected edition for exact words and staging. The [TV series](screen/index.md) and [Urek Mazino](side_story/urek_mazino.md) have their own guides. The wider collection contains spoilers through Season 3 E235.

@@ -2,6 +2,8 @@
 
 [Collection](../INDEX.md) · [Evidence directory](sources.md) · [Unsettled details](open_questions.md)
 
+[Phase 2 map](phase_2.md) · [Scene cutoffs](../Graph/scenes/README.md) · [Subject lookup](../Graph/reference/README.md)
+
 **Snapshot checked 31 December 2026.** Full main-series spoilers. This collection supports scene preparation, continuity checks and original dialogue.
 
 | Material | Extent | Granularity |
@@ -13,8 +15,14 @@
 | [History](02_base_timeline.md) and [intervals](history/intervals.md) | Earlier climb and selected past conflicts, local clocks, training, deadlines and major skips | Relative sequence and reported durations. Dates inserted by a project belong to that project. |
 | [Cast](characters/roster.md) and [knowledge](relationships/knowledge.md) | Five extended profiles plus companions, staff, rivals, patrons, army figures and historical actors | Focused on decisions, speech, relationships and access to information. Minor participants can have group entries only. |
 | [World](01_world_baseline.md) | Climbing, power, travel, institutions, material life, encounter constraints and terminology | Examples from relevant floors. Many floors remain undescribed in the story or unexamined here. |
-| [Scenes](checkpoints/index.md) and [graph](../Graph/webtoon/README.md) | 38 matched pauses | One selected action per section. Indexed events and selected relationships provide a way back to the text. |
-| [TV](screen/index.md) and [Urek](side_story/urek_mazino.md) | 13 plus 26 production summaries and a separate finder covering 70 Korean prequel titles | The TV page has one row per episode. The prequel guide groups titles by subject. Neither contributes to the webtoon graph. |
+| [Scenes](checkpoints/index.md) and [graph](../Graph/webtoon/README.md) | 38 original sheets plus a separate 111-cutoff run | The detailed run has 24, 45 and 42 pauses by season. The subject lookup uses the narrator layer and contains spoilers. |
+| [TV](screen/index.md) and [Urek](side_story/urek_mazino.md) | 13 plus 26 production summaries and a separate finder covering 70 Korean prequel titles | The TV page has one row per episode. The prequel has a dated register, a grouped title finder and an account of events with varying confidence. Neither contributes to the webtoon graph. |
+
+## What the expanded research can support
+
+The [research map](phase_2.md) links the deeper scene reconstructions, named specialists, family branches, government, combat, ecology, equipment, routes and independent character scenarios. The [Lo Po Bia register](families/lo_po_bia.md) addresses all 38 names in the audited Ranker sample. The [Month register](artifacts/months.md) has all 13 names. Those are bounded checks on particular lists. They cannot establish a percentage of the whole fictional world.
+
+**What remains selective.** The timelines are organized around witnessed actions. A window can cover several episodes and a row can stop inside an episode. Most upper floors have little published geography. Many minor fighters lack enough scenes to support a full personality or an inventory of techniques. Older rankings, unseen weapons and founder profiles can rely on supplemental accounts. The prequel's later events include provisional reader reports. The screen comparison covers selected changes. Check the original whenever a disputed rule, relationship, exact quote, time or survival determines a branch.
 
 ## What was verified
 

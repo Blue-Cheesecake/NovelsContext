@@ -1,0 +1,44 @@
+# Thirteen Months · the royal awards and the hands they pass through
+
+[Equipment](index.md) · [Ignition and the Thorn](ignition.md) · [Spells](../laws/contracts.md) · [Government](../institutions/index.md) · [Episode finder](../evidence/webtoon.md)
+
+**Through S3 E235.** A Princess can have an award, a person carrying it can have custody and the spirit can favor a third person. Keep all three on the scene sheet. The roster includes supplementary lore so an author can recognize a name without populating an early scene with later knowledge.
+
+## The roster
+
+The [Korean inventory, §§5.1–5.13](https://namu.moe/w/13월의%20무기) mixes serialized incidents with older profiles. The [English community roster](https://towerofgod.fandom.com/wiki/13_Month_Series) is an additional lookup lead. The working names below follow common English usage, with Zahard rendered Jahad. **Story** means there is an action or disclosure to look up in the main serial, reconstructed from the linked secondary accounts. **Background** means the directory supplies the association and these notes have no secure episode for it. Keep background details provisional. Unknown ownership does not mean unguarded.
+
+| Month | Associated custodian and basis | Form or limitation to preserve |
+| --- | --- | --- |
+| Silver January · 은빛 일월 | **Background.** An Jahad. | No reliable combat demonstration here. The name gives no material specification. |
+| White February · 하얀 이월 | **Background.** Associated with Eurasia Enne Jahad by seizure. Previous custodian and subsequent location unclear. | Do not place it in Enne’s hands in every period or assume it shares December’s seal. |
+| Black March · 검은 삼월 | **Story.** Ha Yuri Jahad’s royal award. Bam and the younger Anaak carry it at different times. S1 E1–27, E57–74 and S2 E328. | Needle with a distinct will. Acknowledging Bam, releasing power and being taken into him are different actions. |
+| Green April · 초록 사월 | **Story.** From Anaak Jahad to her daughter, then held by Yuri. S1 E14–34 and E71. | Hook capable of extending across the arena and threatening several directions. A powerful opponent can still stop the younger user. |
+| Yellow May · 노란 오월 | **Story lead.** Khun Maschenny Jahad proposes stakes involving May and April in her dealings with Yuri. See [Maschenny](https://namu.moe/w/쿤%20마스체니%20자하드) and the roster §5.5. | A proposed bet leaves custody unchanged. Her use of spears elsewhere cannot identify the shape of this weapon. |
+| Luminous June · 휘광의 유월 | **Background.** Alphid Jahad is reported to have disappeared after receiving it. | Listed as a sword. Disappearance supplies no present location or verdict of death. |
+| Indigo July · 쪽빛 칠월 | **Story.** Yuram Jahad had it before Garam. Garam’s history on 43F explains the transfer. S2 E240–248. | A sister’s death and retrieval of the item are relevant. Different accounts can call Garam owner and Yuram former holder. |
+| Blue August · 푸른 팔월 | **Story.** Garam Jahad’s own Month. The spirits perceive the other pair nearby on 43F. | Possessing two has no automatic visible effect. Simultaneous ignition is the special hazard. |
+| Dark September · 암흑의 구월 | **Background.** No secure recipient here. | No usable form, grade, location or special power established. |
+| Red October · 붉은 시월 | **Background.** Arie Hagipherione Jahad. | Listed as a sword. Her family’s sword tradition cannot reconstruct its release. |
+| Golden November · 금빛 십일월 | **Background.** Adori Jahad. An S-grade award in the profile tradition. | The appearance of its recipient in S3 E235 gives no license to attribute every attack to this item. |
+| Colorless December · 무색 십이월 | **Story and background.** Enne Jahad’s history is discussed on 43F. Directory accounts associate her and the weapon with confinement. | Keep the incident, the seal and later accounts separate. An English color word is insufficient evidence for transparency or invisibility. |
+| Rainbow Undecimber · 무지개빛 십삼월 | **Background.** The roster lists Jahad as owner and reports no award to a Princess. | Listed as an Inventory. Its distinctive form does not establish a method for combining the other pieces. |
+
+## Track the two early weapons
+
+1. **1F, S1 E1–4.** Yuri objects to the test and lends Black March. The spirit’s willingness to help the boy matters after he reaches the ball. A witness can report an ignition without knowing what the two said. [First encounter](https://www.aaronngo.com/blogthread/2020/10/10/tower-of-god-volume-1-headons-floor-episodes-1-through-4-webtoon-review)
+2. **2F field and Crown Game, S1 E5–25.** A distinctive weapon draws attention before anyone can establish its provenance. Green April’s display changes the scale of the arena fight. The younger Anaak recognizes the other Month and stakes weapons on the outcome. The moment Bam abandons the throne matters to custody. [Early sequence and wager](https://togstuff.wordpress.com/tower-of-god-timeline-of-events/) · [Crown Game](https://www.aaronngo.com/blogthread/2020/10/10/tower-of-god-volume-1-crown-game-episodes-14-through-25-webtoon-review)
+3. **After the game, S1 E26–34.** Anaak has a second royal weapon and cannot count on its cooperation. The discrepancy between her living presence and a dead Princess’s record exposes her to a very different danger. Endorsi’s knowledge and the palace pursuer’s mandate are separate. [Princess confrontation](https://www.aaronngo.com/blogthread/2020/10/10/tower-of-god-volume-1-zahards-princess-episodes-31-through-34-webtoon-review)
+4. **Final examination, S1 E57–74.** During the attempt on Anaak, the weapons pass back into Yuri’s keeping. Endorsi’s part in handling Black March during the confrontation is not a new royal award. Green April has its own claim through the mother and daughter. [Final examination](https://www.aaronngo.com/blogthread/2020/10/10/tower-of-god-volume-1-last-examination-episodes-57-through-74-webtoon-review) · [Yuri’s gear, §5.2](https://namu.moe/w/하%20유리%20자하드) · [Series notes, especially E71](https://namu.moe/w/13월의%20무기)
+5. **43F, S2 E242–248.** Yuri attempts a joint release under pressure. Treat the warning from the two spirits and the takeover by another presence as different voices. A companion can be forced to restrain Yuri while still trying to protect her. [Garam and the incident](https://www.aaronngo.com/blogthread/2020/11/8/tower-of-god-volume-2-the-hell-train-the-floor-of-death-episodes-232-through-259-webtoon-review) · [Spell directory](https://namu.moe/w/주술%28신의%20탑%29)
+6. **Last Station, S2 E327–335.** Yuri gets March to Bam in an emergency. Its spirit recognizes him. He draws on the weapon internally as well as externally. A report that a boy used a royal needle can spread well before anyone learns what became of it. Check subsequent access, including his training restrictions, before letting him draw it again. [Last Station](https://www.aaronngo.com/blogthread/2020/11/15/tower-of-god-volume-2-the-last-station-kallavan-episodes-327-through-335-webtoon-review) · [Bam’s equipment, §6.2](https://namu.moe/w/스물다섯번째%20밤/능력)
+
+## Why the palace and the traveler tell different stories
+
+**Public distinction.** The award signals exceptional standing among Princesses. A palace officer can investigate an unauthorized bearer on those grounds alone. A resident who has never seen one may know the name and still miss the object in a crowd. The traditional maker’s name, Ashul Edwaru, is background lore. [Series directory, §§1–2](https://namu.moe/w/13월의%20무기)
+
+**The key.** Rachel’s information about the ring in S2 E229 and Garam’s account around E240 place the Months within the divided key to the way above 134F. Garam relates their number to the original company. The calendar explanation alone conceals the political choice. A witness to March’s first ignition has heard none of this by default. [History](../02_base_timeline.md) · [Series directory, §3](https://namu.moe/w/13월의%20무기)
+
+**The trap.** The account at E248 concerns a rejected candidate whose resentment can be used to possess Princesses. It makes an accusation of madness politically useful. Garam’s memory of Yuram gives her a personal reason to act quickly. The reported upper limit of a week for possession is testimony about this curse. Neither waiting safely for a week nor curing someone by taking away a weapon is assured. [Curse and testimony](https://namu.moe/w/13월의%20무기) · [Companion spell entries](https://namu.moe/w/주술%28신의%20탑%29)
+
+**A changed wager.** Suppose an outsider wins legal custody of a Month in a local game. Record the judge’s ruling, actual handover, spirit’s response and names of witnesses. An examiner can enforce the ruling inside the game. A royal investigator can still contest the item outside it. A new holder who cannot ignite it may have acquired an expensive political problem before gaining any combat benefit.

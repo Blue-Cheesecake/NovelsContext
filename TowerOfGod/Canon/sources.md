@@ -29,3 +29,15 @@
 ## A reproducible check
 
 For “Khun saw what happened inside the bubble,” open [S1-H](checkpoints/s1-h.md) and [S1-I](checkpoints/s1-i.md). Find the end of the test in the [episode list](evidence/season_1.md) and compare [what each participant could know](relationships/knowledge.md). Identify a line of sight, a recording or a report. If all you have is his later suspicion, retain suspicion. If a panel changes that conclusion, cite the edition, episode, action and recipient beside the correction. Update the affected graph evidence whenever a scene sheet changes.
+
+## How to trace the expanded research
+
+Use the [topic map](phase_2.md) for article-level references. Follow the story window to the [episode directory](evidence/webtoon.md) to identify the serial installment, then compare the account with the chosen edition. Many source links are specialist community pages in Korean or English. Pages on the same wiki or reviews based on the same translation may share an error.
+
+| Claim | Evidence and limit |
+| --- | --- |
+| Episode numbers and release dates | [WEBTOON](https://www.webtoons.com/en/fantasy/tower-of-god/list?title_no=95) and the [prequel register](side_story/episodes.md). Catalogue metadata cannot authenticate a line of dialogue. |
+| Action, timing and witness access | [Detailed scenes](../Graph/scenes/README.md) link back to the season accounts. Use the [scene clocks](history/scene_clocks.md) for elapsed-time evidence. The new narrative chapters link range reviews and specialist accounts adjacent to the event. |
+| Names, translations and classification | The [Rankers directory](https://towerofgod.fandom.com/wiki/Category:Rankers), [family articles](families/index.md) and [equipment inventory](artifacts/index.md) provide search terms. A category is a research lead. A serial appearance needs its own evidence. |
+| Ordinary Tower life | The [institutions](institutions/index.md), [resident account](daily_life/residents.md) and [atlas](floors/index.md) qualify regional and supplementary practices. The examples of invented fees and local officials belong to projects. |
+| Contested claims | [Questions register](open_questions.md). Keep distinct attributions where sources disagree. A separate [screen comparison](screen/continuity.md) and [prequel account](side_story/climb.md) prevent accidental transfer into the main timeline. |
