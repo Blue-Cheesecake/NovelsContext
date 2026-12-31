@@ -1,0 +1,10 @@
+{"type":"save","v":1,"project":"TowerOfGod","run":"webtoon","save":6,"path":"TowerOfGod/Canon/checkpoints/s1-f.md","lines":[1,3]}
+{"type":"node","id":"s1-f","kind":"event","name":"The hostage","lines":[1,3]}
+{"type":"node","id":"quant","kind":"character","name":"Quant","lines":[5,9]}
+{"type":"edge","id":"s1-f_summary","subject":"s1-f","predicate":"summary","layer":"canon","lines":[5,5],"extract":true}
+{"type":"edge","id":"s1-f_witness","subject":"s1-f","predicate":"knowledge_boundary","layer":"canon","lines":[9,9],"extract":true}
+{"type":"edge","id":"s1-f_hoh","subject":"s1-f","predicate":"mentions","layer":"canon","lines":[5,9],"object":"hoh"}
+{"type":"edge","id":"s1-f_rachel","subject":"s1-f","predicate":"mentions","layer":"canon","lines":[5,9],"object":"rachel"}
+{"type":"edge","id":"s1-f_bam","subject":"s1-f","predicate":"mentions","layer":"canon","lines":[5,9],"object":"bam"}
+{"type":"edge","id":"s1-f_quant","subject":"s1-f","predicate":"mentions","layer":"canon","lines":[5,9],"object":"quant"}
+{"type":"edge","id":"s1-f_hoh_threatened_rachel","subject":"hoh","predicate":"threatened","layer":"canon","lines":[5,9],"object":"rachel"}

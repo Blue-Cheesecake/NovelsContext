@@ -1,0 +1,23 @@
+{"type":"save","v":1,"project":"TowerOfGod","run":"webtoon","save":11,"path":"TowerOfGod/Canon/checkpoints/s2-b.md","lines":[1,3]}
+{"type":"node","id":"s2-b","kind":"event","name":"A team by result","lines":[1,3]}
+{"type":"node","id":"yihwa","kind":"character","name":"Yihwa","lines":[5,9]}
+{"type":"node","id":"horyang","kind":"character","name":"Horyang","lines":[5,9]}
+{"type":"node","id":"arkraptor","kind":"character","name":"Arkraptor","lines":[5,9]}
+{"type":"node","id":"prince","kind":"character","name":"Prince","lines":[5,9]}
+{"type":"node","id":"miseng","kind":"character","name":"Miseng","lines":[5,9]}
+{"type":"node","id":"goseng","kind":"character","name":"Goseng","lines":[5,9]}
+{"type":"node","id":"nia","kind":"character","name":"Nia","lines":[5,9]}
+{"type":"node","id":"lurker","kind":"character","name":"Lurker","lines":[5,9]}
+{"type":"edge","id":"s2-b_summary","subject":"s2-b","predicate":"summary","layer":"canon","lines":[5,5],"extract":true}
+{"type":"edge","id":"s2-b_witness","subject":"s2-b","predicate":"knowledge_boundary","layer":"canon","lines":[9,9],"extract":true}
+{"type":"edge","id":"s2-b_wangnan","subject":"s2-b","predicate":"mentions","layer":"canon","lines":[5,9],"object":"wangnan"}
+{"type":"edge","id":"s2-b_viole","subject":"s2-b","predicate":"mentions","layer":"canon","lines":[5,9],"object":"viole"}
+{"type":"edge","id":"s2-b_yihwa","subject":"s2-b","predicate":"mentions","layer":"canon","lines":[5,9],"object":"yihwa"}
+{"type":"edge","id":"s2-b_horyang","subject":"s2-b","predicate":"mentions","layer":"canon","lines":[5,9],"object":"horyang"}
+{"type":"edge","id":"s2-b_arkraptor","subject":"s2-b","predicate":"mentions","layer":"canon","lines":[5,9],"object":"arkraptor"}
+{"type":"edge","id":"s2-b_prince","subject":"s2-b","predicate":"mentions","layer":"canon","lines":[5,9],"object":"prince"}
+{"type":"edge","id":"s2-b_miseng","subject":"s2-b","predicate":"mentions","layer":"canon","lines":[5,9],"object":"miseng"}
+{"type":"edge","id":"s2-b_goseng","subject":"s2-b","predicate":"mentions","layer":"canon","lines":[5,9],"object":"goseng"}
+{"type":"edge","id":"s2-b_nia","subject":"s2-b","predicate":"mentions","layer":"canon","lines":[5,9],"object":"nia"}
+{"type":"edge","id":"s2-b_lurker","subject":"s2-b","predicate":"mentions","layer":"canon","lines":[5,9],"object":"lurker"}
+{"type":"edge","id":"s2-b_wangnan_spared_lurker","subject":"wangnan","predicate":"spared","layer":"canon","lines":[5,9],"object":"lurker"}

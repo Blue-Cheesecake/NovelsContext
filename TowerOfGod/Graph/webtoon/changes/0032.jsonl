@@ -1,0 +1,9 @@
+{"type":"save","v":1,"project":"TowerOfGod","run":"webtoon","save":32,"path":"TowerOfGod/Canon/checkpoints/s3-h.md","lines":[1,3]}
+{"type":"node","id":"s3-h","kind":"event","name":"Two clocks at the gate","lines":[1,3]}
+{"type":"node","id":"lighthouse","kind":"artifact","name":"Lighthouse","lines":[5,9]}
+{"type":"edge","id":"s3-h_summary","subject":"s3-h","predicate":"summary","layer":"canon","lines":[5,5],"extract":true}
+{"type":"edge","id":"s3-h_witness","subject":"s3-h","predicate":"knowledge_boundary","layer":"canon","lines":[9,9],"extract":true}
+{"type":"edge","id":"s3-h_khun","subject":"s3-h","predicate":"mentions","layer":"canon","lines":[5,9],"object":"khun"}
+{"type":"edge","id":"s3-h_traumerei","subject":"s3-h","predicate":"mentions","layer":"canon","lines":[5,9],"object":"traumerei"}
+{"type":"edge","id":"s3-h_lighthouse","subject":"s3-h","predicate":"mentions","layer":"canon","lines":[5,9],"object":"lighthouse"}
+{"type":"edge","id":"s3-h_traumerei_beat_at_chess_khun","subject":"traumerei","predicate":"beat_at_chess","layer":"canon","lines":[5,9],"object":"khun"}

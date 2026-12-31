@@ -1,0 +1,12 @@
+{"type":"save","v":1,"project":"TowerOfGod","run":"webtoon","save":22,"path":"TowerOfGod/Canon/checkpoints/s2-m.md","lines":[1,3]}
+{"type":"node","id":"s2-m","kind":"event","name":"A wager in the data world","lines":[1,3]}
+{"type":"node","id":"data_eduan","kind":"data","name":"Data Eduan","lines":[5,9]}
+{"type":"node","id":"data_jahad","kind":"data","name":"Data Jahad","lines":[5,9]}
+{"type":"edge","id":"s2-m_summary","subject":"s2-m","predicate":"summary","layer":"canon","lines":[5,5],"extract":true}
+{"type":"edge","id":"s2-m_witness","subject":"s2-m","predicate":"knowledge_boundary","layer":"canon","lines":[9,9],"extract":true}
+{"type":"edge","id":"s2-m_data_eduan","subject":"s2-m","predicate":"mentions","layer":"canon","lines":[5,9],"object":"data_eduan"}
+{"type":"edge","id":"s2-m_bam","subject":"s2-m","predicate":"mentions","layer":"canon","lines":[5,9],"object":"bam"}
+{"type":"edge","id":"s2-m_data_jahad","subject":"s2-m","predicate":"mentions","layer":"canon","lines":[5,9],"object":"data_jahad"}
+{"type":"edge","id":"s2-m_khun","subject":"s2-m","predicate":"mentions","layer":"canon","lines":[5,9],"object":"khun"}
+{"type":"edge","id":"s2-m_rak","subject":"s2-m","predicate":"mentions","layer":"canon","lines":[5,9],"object":"rak"}
+{"type":"edge","id":"s2-m_data_eduan_mentors_bam","subject":"data_eduan","predicate":"mentors","layer":"canon","lines":[5,9],"object":"bam"}

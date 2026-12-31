@@ -1,0 +1,13 @@
+{"type":"save","v":1,"project":"TowerOfGod","run":"webtoon","save":13,"path":"TowerOfGod/Canon/checkpoints/s2-d.md","lines":[1,3]}
+{"type":"node","id":"s2-d","kind":"event","name":"Survivors of the Hand","lines":[1,3]}
+{"type":"node","id":"dan","kind":"character","name":"Dan","lines":[5,9]}
+{"type":"edge","id":"s2-d_summary","subject":"s2-d","predicate":"summary","layer":"canon","lines":[5,5],"extract":true}
+{"type":"edge","id":"s2-d_witness","subject":"s2-d","predicate":"knowledge_boundary","layer":"canon","lines":[9,9],"extract":true}
+{"type":"edge","id":"s2-d_khun","subject":"s2-d","predicate":"mentions","layer":"canon","lines":[5,9],"object":"khun"}
+{"type":"edge","id":"s2-d_hwaryun","subject":"s2-d","predicate":"mentions","layer":"canon","lines":[5,9],"object":"hwaryun"}
+{"type":"edge","id":"s2-d_viole","subject":"s2-d","predicate":"mentions","layer":"canon","lines":[5,9],"object":"viole"}
+{"type":"edge","id":"s2-d_bam","subject":"s2-d","predicate":"mentions","layer":"canon","lines":[5,9],"object":"bam"}
+{"type":"edge","id":"s2-d_wangnan","subject":"s2-d","predicate":"mentions","layer":"canon","lines":[5,9],"object":"wangnan"}
+{"type":"edge","id":"s2-d_dan","subject":"s2-d","predicate":"mentions","layer":"canon","lines":[5,9],"object":"dan"}
+{"type":"edge","id":"s2-d_fug","subject":"s2-d","predicate":"mentions","layer":"canon","lines":[5,9],"object":"fug"}
+{"type":"edge","id":"s2-d_hwaryun_informed_khun","subject":"hwaryun","predicate":"informed","layer":"canon","lines":[5,9],"object":"khun"}

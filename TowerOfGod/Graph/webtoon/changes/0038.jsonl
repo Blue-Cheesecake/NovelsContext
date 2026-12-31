@@ -1,0 +1,20 @@
+{"type":"save","v":1,"project":"TowerOfGod","run":"webtoon","save":38,"path":"TowerOfGod/Canon/checkpoints/s3-n.md","lines":[1,3]}
+{"type":"node","id":"s3-n","kind":"event","name":"Three reports after the match","lines":[1,3]}
+{"type":"node","id":"maria","kind":"character","name":"Maria","lines":[5,9]}
+{"type":"node","id":"adori","kind":"character","name":"Adori","lines":[5,9]}
+{"type":"edge","id":"s3-n_summary","subject":"s3-n","predicate":"summary","layer":"canon","lines":[5,5],"extract":true}
+{"type":"edge","id":"s3-n_witness","subject":"s3-n","predicate":"knowledge_boundary","layer":"canon","lines":[9,9],"extract":true}
+{"type":"edge","id":"s3-n_gustang","subject":"s3-n","predicate":"mentions","layer":"canon","lines":[5,9],"object":"gustang"}
+{"type":"edge","id":"s3-n_traumerei","subject":"s3-n","predicate":"mentions","layer":"canon","lines":[5,9],"object":"traumerei"}
+{"type":"edge","id":"s3-n_khun","subject":"s3-n","predicate":"mentions","layer":"canon","lines":[5,9],"object":"khun"}
+{"type":"edge","id":"s3-n_endorsi","subject":"s3-n","predicate":"mentions","layer":"canon","lines":[5,9],"object":"endorsi"}
+{"type":"edge","id":"s3-n_bam","subject":"s3-n","predicate":"mentions","layer":"canon","lines":[5,9],"object":"bam"}
+{"type":"edge","id":"s3-n_fug","subject":"s3-n","predicate":"mentions","layer":"canon","lines":[5,9],"object":"fug"}
+{"type":"edge","id":"s3-n_v","subject":"s3-n","predicate":"mentions","layer":"canon","lines":[5,9],"object":"v"}
+{"type":"edge","id":"s3-n_maria","subject":"s3-n","predicate":"mentions","layer":"canon","lines":[5,9],"object":"maria"}
+{"type":"edge","id":"s3-n_adori","subject":"s3-n","predicate":"mentions","layer":"canon","lines":[5,9],"object":"adori"}
+{"type":"edge","id":"s3-n_po_bidau","subject":"s3-n","predicate":"mentions","layer":"canon","lines":[5,9],"object":"po_bidau"}
+{"type":"edge","id":"s3-n_jinsung","subject":"s3-n","predicate":"mentions","layer":"canon","lines":[5,9],"object":"jinsung"}
+{"type":"edge","id":"s3-n_gustang_won_against_traumerei","subject":"gustang","predicate":"won_against","layer":"canon","lines":[5,9],"object":"traumerei"}
+{"type":"edge","id":"s3-n_traumerei_fate","subject":"traumerei","predicate":"fate","layer":"canon","lines":[5,9],"value":"dead after the game"}
+{"type":"edge","id":"s3-n_adori_attacked","subject":"adori","predicate":"attacked","layer":"canon","lines":[5,9],"value":"Po Bidau mothership"}

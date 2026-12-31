@@ -1,0 +1,13 @@
+{"type":"save","v":1,"project":"TowerOfGod","run":"webtoon","save":14,"path":"TowerOfGod/Canon/checkpoints/s2-e.md","lines":[1,3]}
+{"type":"node","id":"s2-e","kind":"event","name":"Recognition aboard ship","lines":[1,3]}
+{"type":"node","id":"endorsi","kind":"character","name":"Endorsi","lines":[5,9],"aliases":["Androssi"]}
+{"type":"node","id":"archimedes","kind":"place","name":"Archimedes","lines":[5,9]}
+{"type":"edge","id":"s2-e_summary","subject":"s2-e","predicate":"summary","layer":"canon","lines":[5,5],"extract":true}
+{"type":"edge","id":"s2-e_witness","subject":"s2-e","predicate":"knowledge_boundary","layer":"canon","lines":[9,9],"extract":true}
+{"type":"edge","id":"s2-e_rak","subject":"s2-e","predicate":"mentions","layer":"canon","lines":[5,9],"object":"rak"}
+{"type":"edge","id":"s2-e_viole","subject":"s2-e","predicate":"mentions","layer":"canon","lines":[5,9],"object":"viole"}
+{"type":"edge","id":"s2-e_endorsi","subject":"s2-e","predicate":"mentions","layer":"canon","lines":[5,9],"object":"endorsi"}
+{"type":"edge","id":"s2-e_archimedes","subject":"s2-e","predicate":"mentions","layer":"canon","lines":[5,9],"object":"archimedes"}
+{"type":"edge","id":"s2-e_fug","subject":"s2-e","predicate":"mentions","layer":"canon","lines":[5,9],"object":"fug"}
+{"type":"edge","id":"s2-e_rak_recognized_viole","subject":"rak","predicate":"recognized","layer":"canon","lines":[5,9],"object":"viole"}
+{"type":"edge","id":"s2-e_endorsi_recognized_viole","subject":"endorsi","predicate":"recognized","layer":"canon","lines":[5,9],"object":"viole"}

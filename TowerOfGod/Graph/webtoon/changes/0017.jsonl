@@ -1,0 +1,18 @@
+{"type":"save","v":1,"project":"TowerOfGod","run":"webtoon","save":17,"path":"TowerOfGod/Canon/checkpoints/s2-h.md","lines":[1,3]}
+{"type":"node","id":"s2-h","kind":"event","name":"A month to prepare","lines":[1,3]}
+{"type":"node","id":"pedro","kind":"character","name":"Pedro","lines":[5,9]}
+{"type":"node","id":"hoaqin","kind":"character","name":"Hoaqin","lines":[5,9]}
+{"type":"node","id":"white","kind":"character","name":"White","lines":[5,9]}
+{"type":"node","id":"boro","kind":"character","name":"Boro","lines":[5,9]}
+{"type":"node","id":"daniel","kind":"character","name":"Daniel","lines":[5,9]}
+{"type":"node","id":"roen","kind":"character","name":"Roen","lines":[5,9]}
+{"type":"edge","id":"s2-h_summary","subject":"s2-h","predicate":"summary","layer":"canon","lines":[5,5],"extract":true}
+{"type":"edge","id":"s2-h_witness","subject":"s2-h","predicate":"knowledge_boundary","layer":"canon","lines":[9,9],"extract":true}
+{"type":"edge","id":"s2-h_pedro","subject":"s2-h","predicate":"mentions","layer":"canon","lines":[5,9],"object":"pedro"}
+{"type":"edge","id":"s2-h_hoaqin","subject":"s2-h","predicate":"mentions","layer":"canon","lines":[5,9],"object":"hoaqin"}
+{"type":"edge","id":"s2-h_white","subject":"s2-h","predicate":"mentions","layer":"canon","lines":[5,9],"object":"white"}
+{"type":"edge","id":"s2-h_bam","subject":"s2-h","predicate":"mentions","layer":"canon","lines":[5,9],"object":"bam"}
+{"type":"edge","id":"s2-h_boro","subject":"s2-h","predicate":"mentions","layer":"canon","lines":[5,9],"object":"boro"}
+{"type":"edge","id":"s2-h_daniel","subject":"s2-h","predicate":"mentions","layer":"canon","lines":[5,9],"object":"daniel"}
+{"type":"edge","id":"s2-h_roen","subject":"s2-h","predicate":"mentions","layer":"canon","lines":[5,9],"object":"roen"}
+{"type":"edge","id":"s2-h_hoaqin_seeks_to_restore_white","subject":"hoaqin","predicate":"seeks_to_restore","layer":"canon","lines":[5,9],"object":"white"}

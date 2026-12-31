@@ -1,0 +1,15 @@
+{"type":"save","v":1,"project":"TowerOfGod","run":"webtoon","save":30,"path":"TowerOfGod/Canon/checkpoints/s3-f.md","lines":[1,3]}
+{"type":"node","id":"s3-f","kind":"event","name":"Leviathan inside","lines":[1,3]}
+{"type":"node","id":"maschenny","kind":"character","name":"Maschenny","lines":[5,9]}
+{"type":"node","id":"leviathan","kind":"creature","name":"Leviathan","lines":[5,9]}
+{"type":"node","id":"suspendium","kind":"place","name":"Suspendium","lines":[5,9]}
+{"type":"node","id":"traumerei","kind":"character","name":"Traumerei","lines":[5,9]}
+{"type":"edge","id":"s3-f_summary","subject":"s3-f","predicate":"summary","layer":"canon","lines":[5,5],"extract":true}
+{"type":"edge","id":"s3-f_witness","subject":"s3-f","predicate":"knowledge_boundary","layer":"canon","lines":[9,9],"extract":true}
+{"type":"edge","id":"s3-f_maschenny","subject":"s3-f","predicate":"mentions","layer":"canon","lines":[5,9],"object":"maschenny"}
+{"type":"edge","id":"s3-f_jinsung","subject":"s3-f","predicate":"mentions","layer":"canon","lines":[5,9],"object":"jinsung"}
+{"type":"edge","id":"s3-f_bam","subject":"s3-f","predicate":"mentions","layer":"canon","lines":[5,9],"object":"bam"}
+{"type":"edge","id":"s3-f_leviathan","subject":"s3-f","predicate":"mentions","layer":"canon","lines":[5,9],"object":"leviathan"}
+{"type":"edge","id":"s3-f_suspendium","subject":"s3-f","predicate":"mentions","layer":"canon","lines":[5,9],"object":"suspendium"}
+{"type":"edge","id":"s3-f_traumerei","subject":"s3-f","predicate":"mentions","layer":"canon","lines":[5,9],"object":"traumerei"}
+{"type":"edge","id":"s3-f_bam_took_in_leviathan","subject":"bam","predicate":"took_in","layer":"canon","lines":[5,9],"object":"leviathan"}

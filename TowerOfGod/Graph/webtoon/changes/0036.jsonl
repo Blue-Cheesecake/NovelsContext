@@ -1,0 +1,9 @@
+{"type":"save","v":1,"project":"TowerOfGod","run":"webtoon","save":36,"path":"TowerOfGod/Canon/checkpoints/s3-l.md","lines":[1,3]}
+{"type":"node","id":"s3-l","kind":"event","name":"What a loss can cost","lines":[1,3]}
+{"type":"edge","id":"s3-l_summary","subject":"s3-l","predicate":"summary","layer":"canon","lines":[5,5],"extract":true}
+{"type":"edge","id":"s3-l_witness","subject":"s3-l","predicate":"knowledge_boundary","layer":"canon","lines":[9,9],"extract":true}
+{"type":"edge","id":"s3-l_gustang","subject":"s3-l","predicate":"mentions","layer":"canon","lines":[5,9],"object":"gustang"}
+{"type":"edge","id":"s3-l_traumerei","subject":"s3-l","predicate":"mentions","layer":"canon","lines":[5,9],"object":"traumerei"}
+{"type":"edge","id":"s3-l_bam","subject":"s3-l","predicate":"mentions","layer":"canon","lines":[5,9],"object":"bam"}
+{"type":"edge","id":"s3-l_sprout","subject":"s3-l","predicate":"mentions","layer":"canon","lines":[5,9],"object":"sprout"}
+{"type":"edge","id":"s3-l_gustang_contested_stakes_with_traumerei","subject":"gustang","predicate":"contested_stakes_with","layer":"canon","lines":[5,9],"object":"traumerei"}

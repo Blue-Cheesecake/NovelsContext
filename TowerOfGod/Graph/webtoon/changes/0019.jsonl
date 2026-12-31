@@ -1,0 +1,12 @@
+{"type":"save","v":1,"project":"TowerOfGod","run":"webtoon","save":19,"path":"TowerOfGod/Canon/checkpoints/s2-j.md","lines":[1,3]}
+{"type":"node","id":"s2-j","kind":"event","name":"Two claims to a name","lines":[1,3]}
+{"type":"node","id":"kaiser","kind":"character","name":"Kaiser","lines":[5,9]}
+{"type":"node","id":"name_hunt","kind":"place","name":"Name Hunt Station","lines":[5,9]}
+{"type":"edge","id":"s2-j_summary","subject":"s2-j","predicate":"summary","layer":"canon","lines":[5,5],"extract":true}
+{"type":"edge","id":"s2-j_witness","subject":"s2-j","predicate":"knowledge_boundary","layer":"canon","lines":[9,9],"extract":true}
+{"type":"edge","id":"s2-j_kaiser","subject":"s2-j","predicate":"mentions","layer":"canon","lines":[5,9],"object":"kaiser"}
+{"type":"edge","id":"s2-j_endorsi","subject":"s2-j","predicate":"mentions","layer":"canon","lines":[5,9],"object":"endorsi"}
+{"type":"edge","id":"s2-j_bam","subject":"s2-j","predicate":"mentions","layer":"canon","lines":[5,9],"object":"bam"}
+{"type":"edge","id":"s2-j_yuri","subject":"s2-j","predicate":"mentions","layer":"canon","lines":[5,9],"object":"yuri"}
+{"type":"edge","id":"s2-j_name_hunt","subject":"s2-j","predicate":"mentions","layer":"canon","lines":[5,9],"object":"name_hunt"}
+{"type":"edge","id":"s2-j_bam_seeks_name_kaiser","subject":"bam","predicate":"seeks_name","layer":"canon","lines":[5,9],"object":"kaiser"}

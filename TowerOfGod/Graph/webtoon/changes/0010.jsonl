@@ -1,0 +1,15 @@
+{"type":"save","v":1,"project":"TowerOfGod","run":"webtoon","save":10,"path":"TowerOfGod/Canon/checkpoints/s2-a.md","lines":[1,3]}
+{"type":"node","id":"s2-a","kind":"event","name":"A high score and a refusal","lines":[1,3]}
+{"type":"node","id":"wangnan","kind":"character","name":"Ja Wangnan","lines":[5,9],"aliases":["Wangnan"]}
+{"type":"node","id":"viole","kind":"identity","name":"Jue Viole Grace","lines":[5,9],"aliases":["Viole","Jyu Viole Grace"]}
+{"type":"node","id":"fug","kind":"organization","name":"FUG","lines":[5,9]}
+{"type":"node","id":"love","kind":"character","name":"Mule Love","lines":[5,9]}
+{"type":"edge","id":"s2-a_summary","subject":"s2-a","predicate":"summary","layer":"canon","lines":[5,5],"extract":true}
+{"type":"edge","id":"s2-a_witness","subject":"s2-a","predicate":"knowledge_boundary","layer":"canon","lines":[9,9],"extract":true}
+{"type":"edge","id":"s2-a_wangnan","subject":"s2-a","predicate":"mentions","layer":"canon","lines":[5,9],"object":"wangnan"}
+{"type":"edge","id":"s2-a_viole","subject":"s2-a","predicate":"mentions","layer":"canon","lines":[5,9],"object":"viole"}
+{"type":"edge","id":"s2-a_fug","subject":"s2-a","predicate":"mentions","layer":"canon","lines":[5,9],"object":"fug"}
+{"type":"edge","id":"s2-a_love","subject":"s2-a","predicate":"mentions","layer":"canon","lines":[5,9],"object":"love"}
+{"type":"edge","id":"s2-a_bam","subject":"s2-a","predicate":"mentions","layer":"canon","lines":[5,9],"object":"bam"}
+{"type":"edge","id":"s2-a_bam_uses_name_viole","subject":"bam","predicate":"uses_name","layer":"canon","lines":[5,9],"object":"viole"}
+{"type":"edge","id":"s2-a_viole_candidate_for_fug","subject":"viole","predicate":"candidate_for","layer":"canon","lines":[5,9],"object":"fug"}

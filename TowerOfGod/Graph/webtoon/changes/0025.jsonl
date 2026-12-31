@@ -1,0 +1,18 @@
+{"type":"save","v":1,"project":"TowerOfGod","run":"webtoon","save":25,"path":"TowerOfGod/Canon/checkpoints/s3-a.md","lines":[1,3]}
+{"type":"node","id":"s3-a","kind":"event","name":"A rescue inside a rescue","lines":[1,3]}
+{"type":"node","id":"yama","kind":"character","name":"Baylord Yama","lines":[5,9],"aliases":["Yama"]}
+{"type":"node","id":"louie","kind":"character","name":"Louie","lines":[5,9]}
+{"type":"node","id":"deng_deng","kind":"character","name":"Deng Deng","lines":[5,9]}
+{"type":"node","id":"karaka","kind":"character","name":"Karaka","lines":[5,9]}
+{"type":"node","id":"cage","kind":"place","name":"Cage","lines":[5,9]}
+{"type":"edge","id":"s3-a_summary","subject":"s3-a","predicate":"summary","layer":"canon","lines":[5,5],"extract":true}
+{"type":"edge","id":"s3-a_witness","subject":"s3-a","predicate":"knowledge_boundary","layer":"canon","lines":[9,9],"extract":true}
+{"type":"edge","id":"s3-a_bam","subject":"s3-a","predicate":"mentions","layer":"canon","lines":[5,9],"object":"bam"}
+{"type":"edge","id":"s3-a_yama","subject":"s3-a","predicate":"mentions","layer":"canon","lines":[5,9],"object":"yama"}
+{"type":"edge","id":"s3-a_jinsung","subject":"s3-a","predicate":"mentions","layer":"canon","lines":[5,9],"object":"jinsung"}
+{"type":"edge","id":"s3-a_louie","subject":"s3-a","predicate":"mentions","layer":"canon","lines":[5,9],"object":"louie"}
+{"type":"edge","id":"s3-a_deng_deng","subject":"s3-a","predicate":"mentions","layer":"canon","lines":[5,9],"object":"deng_deng"}
+{"type":"edge","id":"s3-a_karaka","subject":"s3-a","predicate":"mentions","layer":"canon","lines":[5,9],"object":"karaka"}
+{"type":"edge","id":"s3-a_cage","subject":"s3-a","predicate":"mentions","layer":"canon","lines":[5,9],"object":"cage"}
+{"type":"edge","id":"s3-a_bam_seeks_aid_from_yama","subject":"bam","predicate":"seeks_aid_from","layer":"canon","lines":[5,9],"object":"yama"}
+{"type":"edge","id":"s3-a_karaka_student_of_jinsung","subject":"karaka","predicate":"student_of","layer":"canon","lines":[5,9],"object":"jinsung"}

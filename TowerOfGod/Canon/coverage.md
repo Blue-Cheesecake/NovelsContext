@@ -1,0 +1,27 @@
+# Coverage and limits
+
+[Collection](../INDEX.md) · [Evidence directory](sources.md) · [Unsettled details](open_questions.md)
+
+**Snapshot checked 31 December 2026.** Full main-series spoilers. This collection supports scene preparation, continuity checks and original dialogue.
+
+| Material | Extent | Granularity |
+| --- | --- | --- |
+| [English serial](evidence/webtoon.md) | All 652 positions across the three seasons, including both zero episodes | One row per instalment with a date and links. Viewer addresses are calculated with sample checks. |
+| [Season 1](story/season_1.md) | E0–78, W001–079 | Nine sections from the threshold through the account of the fall. Particular attention to test rules, covert motives, scoring and who saw the last exchange. |
+| [Season 2](story/season_2.md) | E0–337, W080–417 | Fifteen sections from the separated teams through the Last Station. Particular attention to identity, leverage, travel, the Workshop, White, the Train and historical revelations. |
+| [Season 3](story/season_3.md) | E1–235, W418–652 | Fourteen sections from the Cage through the aftermath of the match. Particular attention to parallel fronts, shifting alliances, memories, orders and separate news routes. |
+| [History](02_base_timeline.md) and [intervals](history/intervals.md) | Earlier climb and selected past conflicts, local clocks, training, deadlines and major skips | Relative sequence and reported durations. Dates inserted by a project belong to that project. |
+| [Cast](characters/roster.md) and [knowledge](relationships/knowledge.md) | Five extended profiles plus companions, staff, rivals, patrons, army figures and historical actors | Focused on decisions, speech, relationships and access to information. Minor participants can have group entries only. |
+| [World](01_world_baseline.md) | Climbing, power, travel, institutions, material life, encounter constraints and terminology | Examples from relevant floors. Many floors remain undescribed in the story or unexamined here. |
+| [Scenes](checkpoints/index.md) and [graph](../Graph/webtoon/README.md) | 38 matched pauses | One selected action per section. Indexed events and selected relationships provide a way back to the text. |
+| [TV](screen/index.md) and [Urek](side_story/urek_mazino.md) | 13 plus 26 production summaries and a separate finder covering 70 Korean prequel titles | The TV page has one row per episode. The prequel guide groups titles by subject. Neither contributes to the webtoon graph. |
+
+## What was verified
+
+The English list pages furnished the episode metadata. In the accessible text view the original viewer pages exposed controls and image placeholders. Most event sequences therefore come from the linked reviews, chronologies and community articles. The prose reconstructs the important causes and exchanges across consecutive ranges. A range covering an episode does not mean every event or panel in it has been transcribed or independently verified.
+
+The Korean catalogue establishes a series boundary. The print descriptions give selected early cross-checks. Neither authenticates later dialogue. Voice notes, judgments about likely behavior, and the consequences of invented interventions are writing guidance. A graph evidence check verifies the cited local lines and their integrity. It cannot adjudicate canon.
+
+## When to go back to the episode
+
+Verify the panel directly when an outcome depends on a verbatim condition, a pronoun, an exact count, a sight line, the order of two blows, the identity of a speaker in a shared body, or the survival of a person missing from a scene. If access is unavailable, leave the uncertain part open or request the relevant excerpt. The [questions register](open_questions.md) proposes workable boundaries in the meantime.

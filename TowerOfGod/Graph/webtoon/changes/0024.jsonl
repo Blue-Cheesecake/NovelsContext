@@ -1,0 +1,16 @@
+{"type":"save","v":1,"project":"TowerOfGod","run":"webtoon","save":24,"path":"TowerOfGod/Canon/checkpoints/s2-o.md","lines":[1,3]}
+{"type":"node","id":"s2-o","kind":"event","name":"Two exits from the Last Station","lines":[1,3]}
+{"type":"node","id":"evankhell","kind":"character","name":"Evankhell","lines":[5,9]}
+{"type":"node","id":"jinsung","kind":"character","name":"Ha Jinsung","lines":[5,9],"aliases":["Jinsung"]}
+{"type":"node","id":"kallavan","kind":"character","name":"Kallavan","lines":[5,9]}
+{"type":"node","id":"gustang","kind":"character","name":"Gustang","lines":[5,9]}
+{"type":"edge","id":"s2-o_summary","subject":"s2-o","predicate":"summary","layer":"canon","lines":[5,5],"extract":true}
+{"type":"edge","id":"s2-o_witness","subject":"s2-o","predicate":"knowledge_boundary","layer":"canon","lines":[9,9],"extract":true}
+{"type":"edge","id":"s2-o_bam","subject":"s2-o","predicate":"mentions","layer":"canon","lines":[5,9],"object":"bam"}
+{"type":"edge","id":"s2-o_evankhell","subject":"s2-o","predicate":"mentions","layer":"canon","lines":[5,9],"object":"evankhell"}
+{"type":"edge","id":"s2-o_jinsung","subject":"s2-o","predicate":"mentions","layer":"canon","lines":[5,9],"object":"jinsung"}
+{"type":"edge","id":"s2-o_kallavan","subject":"s2-o","predicate":"mentions","layer":"canon","lines":[5,9],"object":"kallavan"}
+{"type":"edge","id":"s2-o_gustang","subject":"s2-o","predicate":"mentions","layer":"canon","lines":[5,9],"object":"gustang"}
+{"type":"edge","id":"s2-o_rachel","subject":"s2-o","predicate":"mentions","layer":"canon","lines":[5,9],"object":"rachel"}
+{"type":"edge","id":"s2-o_evankhell_undertook_training_bam","subject":"evankhell","predicate":"undertook_training","layer":"canon","lines":[5,9],"object":"bam"}
+{"type":"edge","id":"s2-o_gustang_made_offer_rachel","subject":"gustang","predicate":"made_offer","layer":"canon","lines":[5,9],"object":"rachel"}

@@ -23,6 +23,7 @@ To add a research collection, link its index in the project’s research table a
 | --- | --- |
 | [Demon Slayer](DemonSlayer/INDEX.md) | Scene checkpoints, chapter and episode guides, character knowledge, world rules and daily life |
 | [One Piece](OnePiece/INDEX.md) | World chronology and laws, the early Marine setting, ranks and duties |
+| [Tower of God](TowerOfGod/INDEX.md) | Main webtoon through Season 3, episode finder, scene checkpoints, Tower laws, factions, character knowledge and a separate TV guide |
 | [Weak Hero](WeakHero/INDEX.md) | Webtoon chronology, characters, scene checkpoints, Korean school life and a separate screen guide |
 
 Edit research under each collection’s `Canon/` directory. Record what happened during play in the active project. Canon checkpoints and blank forms are reference material.
@@ -45,3 +46,4 @@ Keep each set of three Markdown files together for the links between volumes. Th
 | --- | --- | --- | --- |
 | Demon Slayer | [World, laws and sources](Exports/DemonSlayer/DS_01_World_Laws_and_Sources.md) | [Timeline, adaptations and checkpoints](Exports/DemonSlayer/DS_02_Timeline_Adaptations_and_Checkpoints.md) | [Characters and relationships](Exports/DemonSlayer/DS_03_Characters_and_Relationships.md) |
 | One Piece | [World laws and timeline](Exports/OnePiece/OP_01_World_Laws_and_Timeline.md) | [Marines and World Government](Exports/OnePiece/OP_02_Marines_and_World_Government.md) | [Marine ranks and duties](Exports/OnePiece/OP_03_Marine_Ranks_and_Duties.md) |
+| Tower of God | [World, laws and sources](Exports/TowerOfGod/TOG_01_World_Laws_and_Sources.md) | [Timeline, story and checkpoints](Exports/TowerOfGod/TOG_02_Timeline_Story_and_Checkpoints.md) | [Characters and relationships](Exports/TowerOfGod/TOG_03_Characters_and_Relationships.md) |

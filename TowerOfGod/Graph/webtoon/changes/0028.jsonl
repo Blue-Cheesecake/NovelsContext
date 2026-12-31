@@ -1,0 +1,11 @@
+{"type":"save","v":1,"project":"TowerOfGod","run":"webtoon","save":28,"path":"TowerOfGod/Canon/checkpoints/s3-d.md","lines":[1,3]}
+{"type":"node","id":"s3-d","kind":"event","name":"A result the office can repeat","lines":[1,3]}
+{"type":"node","id":"pan","kind":"character","name":"Pan","lines":[5,9]}
+{"type":"node","id":"nest","kind":"place","name":"Nest","lines":[5,9]}
+{"type":"edge","id":"s3-d_summary","subject":"s3-d","predicate":"summary","layer":"canon","lines":[5,5],"extract":true}
+{"type":"edge","id":"s3-d_witness","subject":"s3-d","predicate":"knowledge_boundary","layer":"canon","lines":[9,9],"extract":true}
+{"type":"edge","id":"s3-d_bam","subject":"s3-d","predicate":"mentions","layer":"canon","lines":[5,9],"object":"bam"}
+{"type":"edge","id":"s3-d_pan","subject":"s3-d","predicate":"mentions","layer":"canon","lines":[5,9],"object":"pan"}
+{"type":"edge","id":"s3-d_nest","subject":"s3-d","predicate":"mentions","layer":"canon","lines":[5,9],"object":"nest"}
+{"type":"edge","id":"s3-d_jinsung","subject":"s3-d","predicate":"mentions","layer":"canon","lines":[5,9],"object":"jinsung"}
+{"type":"edge","id":"s3-d_bam_defeated_pan","subject":"bam","predicate":"defeated","layer":"canon","lines":[5,9],"object":"pan"}

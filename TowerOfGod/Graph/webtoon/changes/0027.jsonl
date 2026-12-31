@@ -1,0 +1,13 @@
+{"type":"save","v":1,"project":"TowerOfGod","run":"webtoon","save":27,"path":"TowerOfGod/Canon/checkpoints/s3-c.md","lines":[1,3]}
+{"type":"node","id":"s3-c","kind":"event","name":"Awakening into a different war","lines":[1,3]}
+{"type":"node","id":"yasratcha","kind":"character","name":"Yasratcha","lines":[5,9]}
+{"type":"node","id":"dowon","kind":"character","name":"Dowon","lines":[5,9]}
+{"type":"node","id":"cha","kind":"character","name":"Cha","lines":[5,9]}
+{"type":"edge","id":"s3-c_summary","subject":"s3-c","predicate":"summary","layer":"canon","lines":[5,5],"extract":true}
+{"type":"edge","id":"s3-c_witness","subject":"s3-c","predicate":"knowledge_boundary","layer":"canon","lines":[9,9],"extract":true}
+{"type":"edge","id":"s3-c_yasratcha","subject":"s3-c","predicate":"mentions","layer":"canon","lines":[5,9],"object":"yasratcha"}
+{"type":"edge","id":"s3-c_dowon","subject":"s3-c","predicate":"mentions","layer":"canon","lines":[5,9],"object":"dowon"}
+{"type":"edge","id":"s3-c_cha","subject":"s3-c","predicate":"mentions","layer":"canon","lines":[5,9],"object":"cha"}
+{"type":"edge","id":"s3-c_bam","subject":"s3-c","predicate":"mentions","layer":"canon","lines":[5,9],"object":"bam"}
+{"type":"edge","id":"s3-c_yama","subject":"s3-c","predicate":"mentions","layer":"canon","lines":[5,9],"object":"yama"}
+{"type":"edge","id":"s3-c_yasratcha_controlled","subject":"yasratcha","predicate":"controlled","layer":"canon","lines":[5,9],"value":"canine fighters at the Wall"}

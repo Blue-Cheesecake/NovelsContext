@@ -1,0 +1,9 @@
+{"type":"save","v":1,"project":"TowerOfGod","run":"webtoon","save":12,"path":"TowerOfGod/Canon/checkpoints/s2-c.md","lines":[1,3]}
+{"type":"node","id":"s2-c","kind":"event","name":"Inside Zygaena","lines":[1,3]}
+{"type":"node","id":"zygaena","kind":"creature","name":"Zygaena","lines":[5,9]}
+{"type":"edge","id":"s2-c_summary","subject":"s2-c","predicate":"summary","layer":"canon","lines":[5,5],"extract":true}
+{"type":"edge","id":"s2-c_witness","subject":"s2-c","predicate":"knowledge_boundary","layer":"canon","lines":[9,9],"extract":true}
+{"type":"edge","id":"s2-c_wangnan","subject":"s2-c","predicate":"mentions","layer":"canon","lines":[5,9],"object":"wangnan"}
+{"type":"edge","id":"s2-c_zygaena","subject":"s2-c","predicate":"mentions","layer":"canon","lines":[5,9],"object":"zygaena"}
+{"type":"edge","id":"s2-c_viole","subject":"s2-c","predicate":"mentions","layer":"canon","lines":[5,9],"object":"viole"}
+{"type":"edge","id":"s2-c_wangnan_entered_zygaena","subject":"wangnan","predicate":"entered","layer":"canon","lines":[5,9],"object":"zygaena"}
