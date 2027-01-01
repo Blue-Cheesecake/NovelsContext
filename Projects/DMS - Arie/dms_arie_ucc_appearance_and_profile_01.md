@@ -8,9 +8,9 @@
 
 ## 1. Authority and use
 
-Use this profile for **DMS – Arie**. The player establishes Arie’s current rank, appearance and equipment. The portrait guides his facial features and the photograph shows the cut of his dress. For an earlier scene, use the clothing, office, possessions and relationships of that moment. Keep other versions of Arie separate.
+Use this profile for **DMS – Arie**. The player defines Arie’s appearance and equipment. The portrait guides his facial features and the photograph shows the cut of his dress. For an earlier scene, use the clothing, office, possessions and relationships of that moment. Keep other versions of Arie separate.
 
-At the [SP33 stopping point](Saves/dms_arie_save_point_33.md#sp33-stop) Arie was still a civilian applicant. His present rank reflects later player direction. Preserve the interview and apply subsequent play in order. Someone introduced to “Arie” still has to learn “Arisaka.” A pirate may know the White Reaper’s history without ever having seen his face.
+Arie was a civilian applicant at the [SP33 stopping point](Saves/dms_arie_save_point_33.md#sp33-stop). In [SP34 §2.645](Saves/dms_arie_save_point_34.md#e645), Sakazuki signed his commission as **Vice Admiral of Marine Headquarters**, effective that day. The new rank precedes the [change of appearance](#43-scene-continuity). Someone introduced to “Arie” still has to learn “Arisaka.” A pirate may know the White Reaper’s history without ever having seen his face.
 
 <a id="identity"></a>
 
@@ -28,7 +28,7 @@ At the [SP33 stopping point](Saves/dms_arie_save_point_33.md#sp33-stop) Arie was
 | Birthplace | Dressrosa, in the New World. |
 | Overseas reputation | He earned the name **White Reaper** (ยมทูตขาว) hunting pirates alone for their bounties. |
 | Devil Fruit | **Arie is not a Devil Fruit user.** He can swim and dive. |
-| Current occupation and affiliation | Officer in the **Marines**. His current rank is **Vice Admiral**. |
+| Current occupation and affiliation | Officer in the **Marines**. His current rank is **Vice Admiral** at Marine Headquarters. He has [his own command](#first-command) under Vice Admiral Tsuru’s initial supervision. |
 | Former occupation | Solo bounty hunter. His reputation as the White Reaper survives his change of career. |
 | Life in Japan | Independent ally of the Demon Slayer Corps until its dissolution. Muichiro Tokito is his chosen younger brother. |
 | Current weapon | Tecchin Tecchikawahara’s pearl-white Nichirin ōdachi. Arie always carries it **by hand**. |
@@ -161,6 +161,10 @@ The copying ability belonged to the pirate. The original Yoru remained Mihawk’
 
 Carry forward changes of clothing, damaged fabric, wetness, dirt, injuries and the location of each possession. A witness at the Swordsmith Village can describe the gold crossguard on Arie’s back. At Marineford he already carried the sheathed ōdachi by hand. At the [SP33 interview](Saves/dms_arie_save_point_33.md#e633) he brought it into Sakazuki’s office as a civilian. Keep the Justice coat out of those scenes.
 
+Arie left Sakazuki’s office as a Vice Admiral, still in his white Hanfu and carrying the ōdachi. At noon he told Tsuru he gets cold easily and wants a well-made coat. She suggested winter fabric and a second, lighter coat. His choice of material and whether he orders another coat remain open.
+
+**When to use the new appearance.** In [SP34 §2.649](Saves/dms_arie_save_point_34.md#e649), the scene cuts away just as two members of the quartermaster’s staff arrive in Tsuru’s office. Keep Arie’s earlier appearance through their arrival. For later scenes, use the player’s updated look by default, including the ponytail, navy bow and Justice coat. Leave the timing of the fitting, delivery and first wear open. SP34 identifies no witnesses to the change.
+
 <a id="justice-coat"></a>
 
 ### 4.4. Marine Justice coat
@@ -211,6 +215,8 @@ An informed Marine on duty might address him as **“Vice Admiral Arisaka”** o
 
 Peers, superiors and friends may use **“Arisaka”**, **“Arie”** or a familiar form of address as the occasion warrants. Muichiro still calls him **“Big Brother”**. Let the speaker’s knowledge, relationship and setting guide the choice.
 
+The escort began with “Mr. Arisaka” until Sakazuki corrected him in [§2.646](Saves/dms_arie_save_point_34.md#e646). The officer then saluted and said, “Congratulations on your appointment, Vice Admiral Arisaka, sir!” Arie was still in his Hanfu without the coat. In [§2.647](Saves/dms_arie_save_point_34.md#e647) Tsuru greeted him as “Vice Admiral Arisaka” and called him “Arie” when she asked what he wanted for lunch.
+
 <a id="impressions"></a>
 
 ## 6. Possible first impressions
@@ -256,20 +262,34 @@ A newspaper reported the White Reaper’s survival. An old description of the go
 
 Use the office each person held on the scene date. At Marineford, Sengoku was Fleet Admiral. Sakazuki and Kuzan were Admirals. By Arie’s interview at New Marineford, Sakazuki had succeeded Sengoku and Kuzan had left the service. Keep firsthand encounters and private reports with their actual witnesses. For two officers of equal rank, look to the orders for that operation to see who commands.
 
-| Observer or situation | Plausible initial impression | What must remain uncertain |
+| Observer or situation | What the observer knows or might notice | Limits and open questions |
 | --- | --- | --- |
 | Marine on harbor duty seeing the coat | The guard can make room for an officer and ask for a name or destination. From the front the guard may see the gold fringe before getting a look at the lettering. | Arie’s exact rank, identity, orders and authority over this particular post. |
 | Subordinate briefed on Arie’s name and rank | “Vice Admiral Arisaka” is natural on duty, even if the sailor expected someone older or still takes him for a woman. A sailor who recognizes him can use the same address without the coat. | Any private detail omitted from the briefing, including his history as the White Reaper and what his sword can do. |
 | Marine who handled a previous bounty claim | The voice or face may bring back a particular prisoner handover. A familiar officer could recognize Arie in his Hanfu before anyone mentions his new rank. | One handover establishes only what that Marine saw or verified. It confers no knowledge of later orders. |
 | Fellow Vice Admiral commanding a local force | A peer might use “Arisaka” and ask which ships are involved or who has overall command before coordinating a response. | Whether their orders overlap, who answers to whom for this operation and whether Arie has any ships assigned. |
 | Vice Admiral Gion | At Tsuru’s door she noticed the unusually long grip, then studied the guard, scabbard and Arie’s hand. She might recognize the sword again without the coat. | She saw Garp’s guest with a sheathed sword. Its blade color, maker and the outcome of his interview require further evidence. |
-| Vice Admiral Tsuru | She recognized Arisaka at Marineford, checked accounts of his hunts and later recommended him. She and Arie have discussed his working under her. | Keep her discussions with Sakazuki distinct from what she told Arie. Check the actual orders for any deployment or transfer. |
-| Vice Admiral Garp | He handled Tecchin’s sword, sparred with Arie and recommended him. He remembers sensing Arie’s approach and still missing him twice. | Garp wondered whether Arie would notice when the last man in a formation needed to withdraw. He raised that concern with Tsuru and Sengoku. |
-| Koby and Helmeppo | Arie told them about the proposed rank on deck. Both saw the white blade when Garp examined it. A familiar greeting may survive a change in rank. | Hearing the proposal gave neither of them a posting. Check when each learned of the appointment. |
-| Fleet Admiral Sakazuki | He read both recommendations and interviewed Arie himself. He used “Arisaka” and pressed him on how he would answer for other people’s lives. | At SP33 he was testing an applicant. An address used in a hypothetical order did not confer the rank or settle the draft terms. |
+| Vice Admiral Tsuru | She recognized Arisaka at Marineford, checked accounts of his hunts and recommended him. Sakazuki confirmed the appointment by phone. Arie reported to her and told her he gets cold easily. | They hold equal rank. Sakazuki placed her in overall command of the relief operation, so she decides which part Arie’s unit will handle. |
+| Vice Admiral Garp | He handled Tecchin’s sword, sparred with Arie and recommended him. He remembers sensing Arie’s approach and still missing him twice. Sengoku confirmed the appointment and later described the relief assignment. | Garp told Tsuru and Sengoku he was unsure whether Arie would notice when the last man in a formation needed to withdraw. The relief assignment has yet to test that judgment. |
+| Koby and Helmeppo | Both saw the white blade when Garp examined it and heard Arie discuss the proposed rank. Sengoku confirmed the appointment and its effective date. Garp explained that Arie would welcome both trainees but wants them to stay with Garp for now. | Neither has transferred. They were running laps when Sengoku explained the relief assignment to Garp. |
+| Fleet Admiral Sakazuki | He read both recommendations, interviewed Arie, signed the commission and both amendments, and gave Arie his first orders. He corrected the escort’s form of address himself. | He told Kong that Arie weighs the cost of victory and might refuse an order, even his. How Arie will respond to a particular order remains the player’s choice. |
 | Kuzan, formerly an Admiral | At Marineford he saw Arie’s companions helping among the ruins and asked about them. He later favored giving the group time and guidance. | After leaving the Marines he needs a way to hear about later Headquarters decisions. |
-| Admiral Borsalino | He met Arie at Marineford, made the call to Vegapunk and later heard Sentomaru’s account of the Kraken. He knows who Muichiro means by “Big Brother.” | He heard about the Kraken secondhand. His role in the call gives him no automatic access to medical findings or later interviews. |
-| Sengoku, former Fleet Admiral | He knew the White Reaper’s record at Marineford. He later heard Garp’s recommendation and asked how many people Arie had commanded. | He heard Garp describe the spar. He was absent from Sakazuki’s private interview with Arie. |
+| Admiral Borsalino | He met Arie at Marineford, made the call to Vegapunk and heard Sentomaru’s account of the Kraken. Sakazuki confirmed Arie’s rank and showed him Garp’s assessment. Borsalino recognized Muichiro as the boy who calls Arie “Big Brother.” | Sakazuki removed the terms and private interview before sharing the file. The earlier call gave Borsalino no automatic access to medical findings. |
+| Sengoku, former Fleet Admiral | He knew the White Reaper’s record at Marineford. He later heard Garp’s account of the spar and his recommendation, and asked about Arie’s command experience. At the training grounds he confirmed the rank and effective date to Garp, Koby and Helmeppo. | He heard about the relief assignment and Arie’s praise of the trainees from Tsuru. He was absent from Sakazuki’s private interview with Arie. |
+
+<a id="first-command"></a>
+
+#### Arie’s first command
+
+**First orders.** Two warships left their base to escort a civilian convoy. [Sakazuki ordered Arie and Tsuru](Saves/dms_arie_save_point_34.md#e646) to cover the waters those ships left exposed. Tsuru commands the operation. Sakazuki asked her to recommend an experienced executive officer for Arie’s ship. Arie’s commission restricts operations that could start a war with an Emperor. Tsuru expressly included Kaidou.
+
+**Readiness.** Arie has reported to Tsuru. His orders are to meet his executive officer that day, then board, meet his officers and check crew numbers, ship condition, stores and time to sail. Tsuru must give Sakazuki deployment options by day’s end, including readiness and travel time. If Arie’s ship cannot arrive in time, he must warn Sakazuki early enough to send a substitute.
+
+**Recruits.** [Arie’s promise](Saves/dms_arie_save_point_33.md#e639) now applies. He must tell the recruits he personally selects what he told Sakazuki and give each a chance to decline. Sakazuki wants Tsuru present. Arie may arrange a visit to the training grounds through her without delaying departure.
+
+**Permanent transfers.** Sakazuki signed [Tsuru’s amendment](Saves/dms_arie_save_point_33.md#e632) and [the appeal provision](Saves/dms_arie_save_point_34.md#e644). These safeguards apply only to those of Arie’s twelve companions who volunteer for Marine service and are accepted into his unit. Ordinary Headquarters assignments fall outside the agreement. Whether Headquarters or the companion requests the transfer, it requires Arie’s prior explicit consent and Headquarters authorization.
+
+If Arie refuses a companion’s own request, that person may appeal directly to Sakazuki. Reassignment is barred during the independent investigation pending his ruling. As of SP34, Sakazuki knew of no application or enlistment among the twelve.
 
 ### 6.4. The Seven Warlords of the Sea
 
@@ -306,7 +326,7 @@ Use the relationships formed in Japan and carry later discoveries forward for th
 
 | Person | What they learned and how | What to preserve |
 | --- | --- | --- |
-| Muichiro Tokito | Arie told his chosen younger brother about losing his family, having no Devil Fruit, the bounty raid, exhaustion and escape by swimming and diving. Muichiro heard only part of the first breakfast account. He saw the copy break and heard Arie approve the new sword. | “Big Brother” carries their shared life and promises. He later heard Kid call Arie the White Reaper and was present when Tsuru discussed the proposed rank. He still makes his own choices about travel and service. |
+| Muichiro Tokito | Arie told his chosen younger brother about losing his family, having no Devil Fruit, the bounty raid, exhaustion and escape by swimming and diving. Muichiro heard only part of the first breakfast account. He saw the copy break and heard Arie approve the new sword. | “Big Brother” carries their shared life and promises. He later heard Kid call Arie the White Reaper and was present when Tsuru discussed the proposed rank. Tsuru intends to tell him of the appointment when they next speak. SP34 leaves that conversation open. He still makes his own choices about travel and service. |
 | Mitsuri Kanroji and the three smiths at breakfast | Arie corrected his claim that the sword was a gift. They heard about taking it from a pirate by force, the object-copying power, the Supreme Grade original and the title “World’s Strongest Swordsman.” | The title was the clue they received. Their conversation gave them neither Mihawk’s name nor the word Yoru. Mitsuri separately heard about Arie’s family and handled the old blade. |
 | Tecchin Tecchikawahara | He examined the old sword, forged its successor and heard what happened to both. Muichiro explained how the black blade protected him. Arie confirmed his satisfaction with the fit. | The chief knows his craft and his own joke. He missed the breakfast explanation and has yet to hear how the ōdachi fares in combat. |
 | Sanemi and Genya Shinazugawa | They heard Arie’s account in the castle of the stronghold, dangerous opponents and the gamble for bounty money. Genya lent the short sword. Sanemi later questioned the prospect of another raid. | Sanemi’s trust in a man who protected him can coexist with objections to his choice of quarry. Neither brother attended Muichiro’s private conversation with Arie. |
@@ -347,11 +367,11 @@ The player decides how Arie answers a salute, responds to an order, treats a sub
 
 - **Personal history.** Birthday, precise age at the attack, relatives’ names, the attackers’ identities, how Arie survived, his upbringing afterward and the origins of his training.
 - **Bounty hunting.** Preserve the captures, reports and witnesses already established. Leave unrecorded hunts, individual payments, savings and the reach of any particular description open.
-- **Marine service.** Arie holds the rank of **Vice Admiral**. Leave the appointment date, any ceremony or public announcement, station, ship, staff and missions open unless established in play. Use the orders in force for the scene. In SP33 Sakazuki discussed initial operations under Tsuru’s supervision. Check separate decisions on individual postings and the proposed transfer clause before applying them.
+- **Marine service.** The commission took effect on the day of the interview. The exact calendar date, any ceremony or public announcement, the ship’s identity and the officers’ names remain open. At the [SP34 handoff](Saves/dms_arie_save_point_34.md#sp34-stop), the meeting with the executive officer, inspection, readiness report, departure and outcome of the relief operation are still unconfirmed.
 - **Appearance.** The exact lengths of his hair and ribbon tails remain open. The navy satin bow, gold-fringed epaulettes and black **正義** lettering are established. Leave other personal accessories and any additional insignia to the player.
 - **Onigashima.** Which other opponents he faced, the full extent of his injuries, which weapons he used, what each witness saw and how far the reports traveled.
 - **Weapons.** The copier’s identity and limits, access to the original Yoru, the copy’s finite life, any personal name for the new sword and its performance under sustained use.
-- **Future choices.** New missions, alliances, routes and personal commitments. Preserve promises already made, including Arie’s agreement to address recruits he personally selects and give each the opportunity to decline.
+- **Future choices.** SP34 shows no recruit selection or briefing. Keep later postings, missions, alliances, routes and personal commitments open.
 
 Leave these details open until they matter. Use actual events and the player’s decisions to resolve them.
 
@@ -384,6 +404,7 @@ Use only details the viewpoint permits. An informed narrator can identify the Ma
 - **`dms_arie_tecchin_nichirin_odachi.md`** supplies the accepted design, measurements, handling, commission and engraving. The player settled the blade color and method of carry for this profile.
 - **Japan and the voyage.** [SP01–10](Saves/dms_arie_save_points_01_to_10.md#e062) covers the breakfast account (§§2.62–63), commission and price (§§2.134–137, 2.141–145) and the raid account (§§2.184–187). The brothers share a home and train together in SP10–13. [SP11–20](Saves/dms_arie_save_points_11_to_20.md#e303) covers the loss of the copy, [choice of the ōdachi](Saves/dms_arie_save_points_11_to_20.md#e331), [identification of Yoru](Saves/dms_arie_save_points_11_to_20.md#e366), [recognition at Marineford](Saves/dms_arie_save_points_11_to_20.md#e387) and [news of his survival](Saves/dms_arie_save_points_11_to_20.md#e423).
 - **Encounters and service.** [Reports at sea](Saves/dms_arie_save_points_21_to_30.md#e439), [the spar](Saves/dms_arie_save_points_21_to_30.md#e528) and [the Dressrosa conversation](Saves/dms_arie_save_points_21_to_30.md#e586) establish who learned what. Compare [Garp’s recommendation](Saves/dms_arie_save_point_31.md#e597), [Gion’s encounter](Saves/dms_arie_save_point_32.md#e622), [Tsuru’s draft amendment](Saves/dms_arie_save_point_32.md#e628), [the officers’ private meeting](Saves/dms_arie_save_point_33.md#e632) and [Arie’s agreement about recruits](Saves/dms_arie_save_point_33.md#e639). The [SP33 interview](Saves/dms_arie_save_point_33.md#e640) records the proposal as it stood then.
+- **[SP34](Saves/dms_arie_save_point_34.md#sp34).** The [offer](Saves/dms_arie_save_point_34.md#e644), [signed commission](Saves/dms_arie_save_point_34.md#e645) and [first orders](Saves/dms_arie_save_point_34.md#e646) establish the terms of service. [Reporting to Tsuru](Saves/dms_arie_save_point_34.md#e647), [the sizing discussion](Saves/dms_arie_save_point_34.md#e648) and [the arrival of the quartermaster’s staff and later reports](Saves/dms_arie_save_point_34.md#e649) establish what each person saw or heard. The player supplied the new look separately.
 - **Project world references.** Follow the [project index](INDEX.md#research) for the Demon Slayer and One Piece collections. The [Vice Admiral reference](../../OnePiece/Canon/Marines/op_marines_roles_and_duties.md#4-vice-admiral) describes the range of appointments. Use the [graph guide](Graph/main/README.md#canon-cutoffs) and the applicable saves for the offices and individual knowledge in a given scene.
 - The original portrait [tog_arie.png](https://chatgpt.com/library?file_id=libfile_fde3_f-37ef896cf60081919bdf1040fbb5f0a3_444ebd51ac5c8191887ebf24628d9c06&account_id=personal) guides his facial features and documents the earlier loose hairstyle. Use the player’s current styling in §3.
 - The dress photograph [outfit_white_hanfu_dress.jpg](https://chatgpt.com/library?file_id=libfile_fde3_f-eaacfb10d828819196bc08982a594cfa_444ebd51ac5c8191887ebf24628d9c06&account_id=personal) supplies the collar, sleeves, sash, pleats, and layered drape. The white shoes and back loops come from the user’s description.
