@@ -2,15 +2,15 @@
 
 *DMS – Arie · Profile 01 · Demon Slayer × One Piece*
 
-**Arie Arisaka** is the user-controlled character (UCC). Pirates who know him as the **White Reaper (ยมทูตขาว)** may still look for a black blade with a golden crossguard. That sword is gone. Arie now carries Tecchin’s pearl-white Nichirin ōdachi by hand.
+**Arie Arisaka** is the user-controlled character (UCC) and a **Vice Admiral in the Marines**. He earned the name **White Reaper (ยมทูตขาว)** as a solo bounty hunter. He wears his white hair in a mid-height ponytail tied with a dark navy-blue satin butterfly bow. An exceptionally oversized white Justice coat hangs from his shoulders over his plain white Hanfu dress. Both empty cuffs trail beside the broad hem. The black sword with the golden crossguard is gone. He carries Tecchin’s pearl-white Nichirin ōdachi **by hand**, usually sheathed.
 
-[Identity and history](#identity) · [Clothing and swords](#swords) · [First impressions](#impressions) · [What his companions know](#companions) · [Abilities](#abilities) · [Descriptions](#descriptions)
+[Identity and history](#identity) · [Clothing and swords](#swords) · [Justice coat](#justice-coat) · [Forms of address](#address) · [First impressions](#impressions) · [What his companions know](#companions) · [Abilities](#abilities) · [Descriptions](#descriptions)
 
 ## 1. Authority and use
 
-Use this profile for **DMS – Arie**. The player’s specifications establish Arie’s identity, history and equipment. The portrait and clothing photograph guide visible details. The active save and subsequent play establish where everyone is, what has happened and what each person knows. Keep other versions of Arie separate.
+Use this profile for **DMS – Arie**. The player defines Arie’s appearance and equipment. The portrait guides his facial features and the photograph shows the cut of his dress. For an earlier scene, use the clothing, office, possessions and relationships of that moment. Keep other versions of Arie separate.
 
-A fact in this profile can be true long before anyone in a scene learns it. Preserve the words people actually heard. Someone introduced to “Arie” still has to learn “Arisaka.” Someone familiar with the White Reaper by reputation may never have seen his face.
+Arie was a civilian applicant at the [SP33 stopping point](Saves/dms_arie_save_point_33.md#sp33-stop). In [SP34 §2.645](Saves/dms_arie_save_point_34.md#e645), Sakazuki signed his commission as **Vice Admiral of Marine Headquarters**, effective that day. The new rank precedes the [change of appearance](#43-scene-continuity). Someone introduced to “Arie” still has to learn “Arisaka.” A pirate may know the White Reaper’s history without ever having seen his face.
 
 <a id="identity"></a>
 
@@ -28,6 +28,8 @@ A fact in this profile can be true long before anyone in a scene learns it. Pres
 | Birthplace | Dressrosa, in the New World. |
 | Overseas reputation | He earned the name **White Reaper** (ยมทูตขาว) hunting pirates alone for their bounties. |
 | Devil Fruit | **Arie is not a Devil Fruit user.** He can swim and dive. |
+| Current occupation and affiliation | Officer in the **Marines**. His current rank is **Vice Admiral** at Marine Headquarters. He has [his own command](#first-command) under Vice Admiral Tsuru’s initial supervision. |
+| Former occupation | Solo bounty hunter. His reputation as the White Reaper survives his change of career. |
 | Life in Japan | Independent ally of the Demon Slayer Corps until its dissolution. Muichiro Tokito is his chosen younger brother. |
 | Current weapon | Tecchin Tecchikawahara’s pearl-white Nichirin ōdachi. Arie always carries it **by hand**. |
 
@@ -41,9 +43,7 @@ The invading crew has yet to be identified. Leave any connection to a named even
 
 ### 2.2. Bounty hunting and the White Reaper
 
-As a **solo bounty hunter**, Arie defeated many wanted pirates, sometimes taking down entire crews on his own. He turned in his quarry and collected the rewards. The posted bounties on pirates he successfully hunted ranged from **100 million to approximately 900 million berries**. The upper end approached one billion.
-
-Those figures belong to his targets. They say nothing definite about his current savings, the total value of a crew, or a bounty on Arie himself.
+Before entering Marine service, Arie worked as a **solo bounty hunter**. He defeated many wanted pirates, sometimes taking down entire crews on his own. He turned in his quarry and collected the rewards. Individual targets carried bounties of **100 million to approximately 900 million berries**. Those figures tell us nothing definite about his savings, the total value of a crew or a bounty on Arie himself.
 
 Many pirates came to call him **ยมทูตขาว** (*White Reaper*), and the name spread beyond pirate crews. Recognition varies by port and by source. A captain may know exactly which crew fell to the White Reaper and still have the wrong idea about his appearance. A Marine who once received a prisoner from him might recognize Arie without knowing the epithet.
 
@@ -59,15 +59,15 @@ Surviving the raid gives a well-informed observer reason to take him seriously. 
 
 Dressrosa is his birthplace. **North Blue** is where Arie said he set sail on the voyage that brought him to Japan. He described sailing without a fixed course, landing by chance and walking inland for about a week. How the coastline fits the maps he and Muichiro compared remains unresolved.
 
-He arrived at the Swordsmith Village during Muichiro’s fight with Gyokko. He later shared a home with Muichiro, trained with the Hashira and fought alongside the Corps as an independent ally. He held no Corps rank. After Muzan’s defeat, he proposed looking for Vegapunk to seek help for his companions and discussed bounty hunting as a way to earn money and protect people at sea. The group has yet to choose a target. Accepting the invitation to sail carries no obligation to fight.
+Arie arrived at the Swordsmith Village during Muichiro’s fight with Gyokko. He shared a home with Muichiro, trained with the Hashira and fought alongside the Corps as an independent ally. He held no Corps rank. After Muzan’s defeat, he proposed seeking Vegapunk’s help and discussed bounty hunting as a way to earn money and protect people at sea. His companions chose to sail with him. Each remains free to decide whether to fight or enter Marine service.
 
 ## 3. Visual interpretation of the portrait
 
 The portrait shows a fair, pale complexion, a finely tapered lower face, a small, neat nose, and softly outlined lips. Dark lash lines and eyebrows frame his large, expressive-looking eyes. These details support the description of a beautiful, delicate face.
 
-His white hair falls in loose, layered locks. Curving strands frame his cheeks, while a substantial, asymmetrical fringe sweeps across the forehead and partly obscures one eye in the pictured arrangement. Longer locks continue around his neck and beyond the close portrait’s crop. Preserve that flowing, layered silhouette without inventing an exact total hair length.
+Arie wears his white hair in a **mid-height ponytail** tied at the back of his head. A **dark navy-blue satin ribbon** forms a butterfly bow with two broad loops and two long trailing tails. Bangs fall over his forehead. Longer loose locks frame both sides of his face. The portrait shows an earlier style, with loose layers around his neck and an asymmetrical fringe partly covering one eye. Keep that arrangement for scenes where it applies.
 
-Gray or silver areas in the white hair can be rendered as shading. They do not establish dyed streaks or a separate hair color. The eyes must retain white irises and black pupils, even where the reference’s highlights make the pupil or iris look less distinct. Neither the unusual coloring nor the partially covered eye establishes blindness, impaired vision, a special ability, or a visible glow.
+Gray and silver in his white hair are shading. His irises remain white around distinct black pupils, even where the light softens the contrast. Neither the coloring nor the older sweep of hair over one eye implies impaired vision, a special ability or a visible glow.
 
 The portrait captures one expression and one arrangement of the hair. It does not establish permanent surprise, shyness, innocence, flirtation, passivity, or any other personality trait. It also does not determine how Arie stands, walks, smiles, or reacts in a new scene.
 
@@ -77,13 +77,13 @@ The portrait captures one expression and one arrangement of the hair. It does no
 
 ### White Hanfu dress and shoes
 
-Arie usually wears a plain white Hanfu dress and white shoes. The overlapping collar forms a V at the base of his throat. The loose bodice gathers into a broad, smooth white sash at his narrow waist. Long, slightly sheer sleeves flare into deep, wide openings edged with narrow bands of white.
+Under his [Justice coat](#justice-coat), Arie wears his usual plain white Hanfu dress and white shoes. The overlapping collar forms a V at the base of his throat. The loose bodice gathers into a broad, smooth white sash at his narrow waist. His hands emerge from the long, slightly sheer Hanfu sleeves, which flare into deep, wide openings edged with narrow bands of white.
 
 Soft pleats fall from the sash into a full, floor-length skirt. Two sheer outer panels part down the front, revealing the more opaque white skirt beneath. There is no visible pattern or contrasting trim.
 
-The exact fabric of the dress, its fastenings and the style of the white shoes remain open. Underwear, socks, hosiery, jewelry, cosmetics, insignia and other accessories remain unspecified.
+The exact fabric and fastenings of the dress, the style of the white shoes, underwear, socks, hosiery, jewelry and cosmetics remain open. The Hanfu alone says little about his social position or ancestry. It gives no reason to assume a disguise or a wish to conceal his sex.
 
-The dress has two simple loops sewn into the back for the former black sword. They remain part of the garment. **The new ōdachi travels in Arie’s hand.** The term “Hanfu” describes the garment. His clothes establish no disguise, social position, ancestry or wish to conceal his sex.
+The two simple loops sewn into the back of the Hanfu once held the black sword. They remain **unused** beneath the coat. Arie carries the sheathed ōdachi in his hand, with both arms outside the coat sleeves.
 
 ### 4.1. Current weapon — Tecchin’s Nichirin ōdachi (大太刀)
 
@@ -139,7 +139,7 @@ When Muichiro suggested they might get a little more out of the chief, Arie expl
 
 The ōdachi arrived at Muichiro’s residence before the brothers’ last patrol. Arie left it there and took the familiar black blade. After the battle he told Tecchin that the new sword was still as good as new, chose it as his main weapon and sincerely confirmed that its weight, balance and grip needed no adjustment. Tecchin offered to maintain his work for as long as he could wield a hammer.
 
-From here on, Arie carries the sword by hand. The last confirmed storage location in Save 16 was Muichiro’s residence. No retrieval, first draw or combat trial needs to be inserted into an earlier scene. A bright red blade, Haki coating or unusual effect would require its own event. The new sword’s durability in combat remains untested.
+In Save 16 the ōdachi was still at Muichiro’s residence. It was aboard by Save 17. [Garp later examined the blade](Saves/dms_arie_save_points_21_to_30.md#e511) and learned the goose joke. During their spar Arie fought with the scabbard, then switched to the blade for [Divine Departure](Saves/dms_arie_save_points_21_to_30.md#e530). Garp ended the bout with both men still able to fight. Leave the sword’s durability under prolonged use open.
 
 ### 4.2. Former weapon — the lost copy of Yoru
 
@@ -159,15 +159,41 @@ The copying ability belonged to the pirate. The original Yoru remained Mihawk’
 
 ### 4.3. Scene continuity
 
-Carry forward changes of clothing, damaged fabric, wetness, dirt, injuries and the actual location of each possession. A flashback to the village can show the gold crossguard. Someone who met him then might still describe it. Neither places the destroyed sword on Arie’s back in a present-day scene.
+Carry forward changes of clothing, damaged fabric, wetness, dirt, injuries and the location of each possession. A witness at the Swordsmith Village can describe the gold crossguard on Arie’s back. At Marineford he already carried the sheathed ōdachi by hand. At the [SP33 interview](Saves/dms_arie_save_point_33.md#e633) he brought it into Sakazuki’s office as a civilian. Keep the Justice coat out of those scenes.
+
+Arie left Sakazuki’s office as a Vice Admiral, still in his white Hanfu and carrying the ōdachi. At noon he told Tsuru he gets cold easily and wants a well-made coat. She suggested winter fabric and a second, lighter coat. His choice of material and whether he orders another coat remain open.
+
+**When to use the new appearance.** In [SP34 §2.649](Saves/dms_arie_save_point_34.md#e649), the scene cuts away just as two members of the quartermaster’s staff arrive in Tsuru’s office. Keep Arie’s earlier appearance through their arrival. For later scenes, use the player’s updated look by default, including the ponytail, navy bow and Justice coat. Leave the timing of the fitting, delivery and first wear open. SP34 identifies no witnesses to the change.
+
+<a id="justice-coat"></a>
+
+### 4.4. Marine Justice coat
+
+Arie wears an exceptionally oversized white Marine officer’s coat draped like a cape over both shoulders. Gold-fringed epaulettes sit far apart on the coat’s broad shoulders. Large black **正義** (“Justice”) characters run down the upper back. The coat sleeves hang empty on either side of him. His arms stay in the wide sleeves of his Hanfu.
+
+**Three separate trails of fabric** give the coat its shape. At rest the broad back hem fans out behind his white shoes. Each empty sleeve reaches the ground and gathers in folds on its own side. As he walks, the cuffs drag independently beside the train. On a turn, one cuff may bunch at his heel while the other sweeps wide. Wind or a quick turn can lift the cloth. When he sits, it can pool around the chair.
+
+| Measurement | Specification |
+| --- | --- |
+| Arie’s height | 169 cm |
+| Shoulder height above the floor | Approximately 138–142 cm |
+| Coat length from shoulder to back hem | **200 cm** |
+| Each empty sleeve, shoulder seam to cuff | **190 cm** |
+| Coat width across shoulders | 70–85 cm |
+| Cuff opening diameter | 25–35 cm |
+| Lower hem width when spread flat | 180–230 cm |
+| Back hem trailing on the ground | Approximately 50–70 cm |
+| Each sleeve trailing on the ground | Approximately 35–60 cm |
+
+These measurements describe Arie’s coat alone. The amount of fabric on the ground varies with posture and motion. The Hanfu’s skirt reaches his feet and its sleeves move with his hands. The coat has no supernatural support or automatic Haki protection. How Arie handles it in a fight is the player’s choice.
 
 ## 5. Voice, sex, and what other people perceive
 
 ### Default first reading
 
-Most ordinary people meeting Arie for the first time initially take him for a young woman. His delicate face, slight feminine build, white hair, and high-pitched voice combine to create that impression. His plain white Hanfu dress can reinforce it. Depending on personality and local speech, an uninformed NPC might address him as “miss” or refer to him as a woman.
+Arie is an adult. Most strangers initially take him for a young woman because of his delicate face, slight feminine build, white hair and high, boyish voice. The bow and Hanfu can reinforce that impression. The broad shoulders of the coat conceal how narrow his own shoulders are. His build gives little indication of his strength or endurance.
 
-His boyish voice is not an automatic reveal. An observer can hear it and continue to assume that he is female. Nor must every stranger explicitly comment on his appearance or classify him aloud. Many will simply carry on with the immediate interaction.
+An observer may recognize a Marine officer by the coat and still think the officer is a woman. The epaulettes and **正義** alone give a stranger no precise rank, name, sex, service history or measure of ability. Without the coat, someone who already knows him can still recognize him. A stranger might simply see a traveler with an unusually long sword.
 
 ### Uncertainty and discovery
 
@@ -179,22 +205,32 @@ Knowing Arie’s name does not automatically establish his sex. Even an experien
 
 Track knowledge per observer. One person learning that Arie is male does not inform the entire room, town, or organization unless that information is actually communicated. Once someone learns that Arie is male, preserve that knowledge in later scenes. Only revisit the misunderstanding if there is a reason for it.
 
-The neutral narrator knows Arie is male and normally uses he/him. NPC speech or limited viewpoint can reflect that NPC’s mistaken assumption without changing the profile’s facts. Whether Arie corrects, ignores, welcomes, dislikes, or exploits the assumption belongs entirely to the user.
+Use **he/him** in neutral narration. A limited viewpoint or a speaker’s words can reflect a mistaken assumption. Whether Arie corrects, ignores, welcomes, dislikes or makes use of that assumption belongs to the player.
+
+<a id="address"></a>
+
+### Forms of address
+
+An informed Marine on duty might address him as **“Vice Admiral Arisaka”** or simply **“Vice Admiral”**. A formal introduction might use **“Vice Admiral Arie Arisaka”**. A sailor who heard only the rank can address him correctly while still taking him for a young woman. Someone who knows neither name nor rank might use “miss” or simply ask whom he has come to see.
+
+Peers, superiors and friends may use **“Arisaka”**, **“Arie”** or a familiar form of address as the occasion warrants. Muichiro still calls him **“Big Brother”**. Let the speaker’s knowledge, relationship and setting guide the choice.
+
+The escort began with “Mr. Arisaka” until Sakazuki corrected him in [§2.646](Saves/dms_arie_save_point_34.md#e646). The officer then saluted and said, “Congratulations on your appointment, Vice Admiral Arisaka, sir!” Arie was still in his Hanfu without the coat. In [§2.647](Saves/dms_arie_save_point_34.md#e647) Tsuru greeted him as “Vice Admiral Arisaka” and called him “Arie” when she asked what he wanted for lunch.
 
 <a id="impressions"></a>
 
 ## 6. Possible first impressions
 
-Choose a reaction that fits the observer’s circumstances. **Recognizing the face, knowing the name and believing a story about him are separate judgments.** Beauty need not lead to attraction, kindness, suspicion or an audible comment. A busy person may care only about getting past the sword in a narrow doorway.
+Arie is now a Marine Vice Admiral. His former bounty work made the White Reaper famous in some ports long before his appointment. **Recognizing his face, knowing his rank and connecting him to the epithet are separate judgments.** Beauty need not lead to attraction, suspicion or an audible comment. A busy person may care only about getting past the sword in a narrow doorway.
 
 ### 6.1. Civilians and people in Japan
 
-Use the weapon present at the time. During Arie’s first visit to the village, the black blade was exposed on his back. In a new encounter, the sheathed ōdachi is the usual sight. The rows involving active Slayers and demons apply to encounters when they were still present.
+For a first encounter in Japan, use the outfit and weapon of that time. At the village Arie wore the white Hanfu and carried the exposed black blade on his back. Leave the later Marine coat and navy bow out of that encounter. The rows involving active Slayers and demons apply while they were still present.
 
 | Observer or situation | Plausible initial impression | What must remain uncertain |
 | --- | --- | --- |
-| Ordinary civilian | A striking young woman in white. The long blue-black scabbard may catch the eye before the white irises do. | His sex, exact age, origins, occupation and reason for going armed. |
-| Rural or superstitious villager | In falling snow, the white hair and trailing sleeves might recall a *yuki-onna*. In another setting the same figure might suggest a celestial maiden (*tennyo*). | What the villager actually believes. Folklore supplies an association, never evidence of supernatural identity. |
+| Civilian meeting Arie in Japan | A striking young woman in white. The golden crossguard might catch the eye before the white irises do. | His sex, exact age, origins, occupation at the time and reason for going armed. |
+| Rural or superstitious villager | In falling snow, the white hair and wide Hanfu sleeves might recall a *yuki-onna*. Another villager might think of a celestial maiden (*tennyo*). | What the villager believes. Folklore supplies an association, never evidence of supernatural identity. |
 | Resident of Asakusa or a theater district | Someone dressed for a performance, perhaps carrying a stage sword. The old gold crossguard and red stones would have made that guess especially tempting. | Whether he performs, where he comes from and whether the weapon is functional. |
 | Police officer or railway official | A sword long enough to obstruct a carriage door is an immediate practical concern. An exposed edge in a crowd would draw a different response. | His authority to carry it, intentions and the action the official can take under the circumstances. |
 | Courteous or protective traveler | A slight young woman struggling with oversized luggage might deserve an offer of help. Seeing how easily the load is handled could change the offer to holding a door. | Whether he needs or wants help. An offer leaves him free to answer. |
@@ -208,69 +244,89 @@ Use the weapon present at the time. During Arie’s first visit to the village, 
 
 ### 6.2. One Piece — ports, bounty hunters and pirates
 
-A description from before Japan might be accurate down to the last red stone and still lead someone astray today. Give each observer a route to the information, such as a previous handover, a firsthand encounter, a crew’s warning, or a report that actually reached them.
+A newspaper reported the White Reaper’s survival. An old description of the golden crossguard could still send a reader looking for the wrong person. Keep the news of his return separate from any later news of his appointment. Give each observer a source, such as a previous handover, an introduction or a warning from a crewmate.
 
 | Observer or situation | Plausible initial impression | What must remain uncertain |
 | --- | --- | --- |
-| Port resident, merchant or innkeeper | The long scabbard might draw a second glance in a crowded inn. A host who has heard tales of a gold crossguard might direct someone searching for the White Reaper to the wrong guest. | Whether the name means anything locally and whether the person before them is the hunter. |
-| Another bounty hunter | If the face is familiar, the first question may be which wanted captain is in town and whether the reward is still available. | Arie’s present quarry, any willingness to cooperate and how he handles competing claims. |
-| Pirate unfamiliar with him | A lone traveler with an expensive-looking weapon might seem easy to rob. A veteran might wonder why anyone would risk carrying it through a pirate port alone. | His occupation, skill and whether the pirate has even caught his attention. |
-| Pirate who knows only the White Reaper stories | White hair and white clothes fit. The long dark scabbard looks wrong. A lookout might let him pass while a crewmate quietly fetches the captain. | The accuracy of the old description, which hunts were real and whether Arie knows the crew. |
-| Captain with a bounty in Arie’s usual range | A captain who knows what happened to a rival with a similar bounty may ask whether the stranger came alone. Finding no backup could make the story more convincing. | Whether Arie has seen the captain’s poster or has any interest in collecting that particular reward. |
-| Pirate who has lost comrades to him | A familiar face or voice may be enough to recognize him despite the change of sword. Getting the captain out of sight may matter more than warning the whole tavern. | Only the encounters this pirate witnessed or heard about. Fear, anger, disbelief and a wish for revenge are all possible. |
+| Civilian at a port, shop or inn | From behind, a civilian might notice the navy butterfly bow at the base of his white ponytail before spotting **正義** on the coat. An innkeeper might move a chair clear of the trailing cuffs. | What the civilian knows of Marine ranks, why Arie is there and whether anyone has introduced him. |
+| Civilian seeing him without the coat | A young woman in a white Hanfu, perhaps. In a crowded doorway the long blue-black scabbard in his hand might be the first thing anyone notices. | His occupation, rank and sex. Only a witness who has seen the blade or heard about it has grounds to call it white. |
+| Former bounty contact or another hunter | A familiar voice might prompt a question about an old claim. Seeing the coat could make a former rival wonder whether to bring him news of a wanted captain. | Whether the contact has heard of the appointment, knows his rank or can expect his help. |
+| Pirate unfamiliar with him | The coat might send a lookout searching the quay for more Marines. Without it, the same lookout might take him for an easy mark carrying an expensive sword. | Whether he has support nearby, what he can do and whether he has even noticed the crew. |
+| Pirate who knows only the White Reaper stories | White hair and white clothes fit the story. Where is the golden crossguard? A lookout might report a Marine officer and keep watching for the hunter. | Whether the two descriptions fit the same person, how accurate the tales are and how much the crew knows of his career. |
+| Captain with a bounty in the range Arie once pursued | A captain who lost a rival to the White Reaper may want to know whether the officer came alone. A single figure on the quay might be the more alarming answer. | Whether Arie has seen the poster or has orders concerning this captain. |
+| Pirate who has lost comrades to him | A familiar face or voice may be enough despite the new sword and coat. Getting the captain out of sight may matter more than warning the whole tavern. | Which parts of the encounter the survivor witnessed, and whether the survivor knows his present rank. |
 | A Beast Pirates survivor from Onigashima | A guard may remember the intruder’s face without ever hearing the name White Reaper. Someone knocked out early might have believed Arie died farther inside. | Who saw the duel, the wounds or the escape, and what each survivor learned afterward. |
 | A swordsman familiar with Yoru | An old picture of the crossguard might make a second Yoru seem impossible. The present ōdachi would invite a different question about the balance of so long a blade. | Authenticity, provenance, copying powers, a connection to Mihawk and the performance of the new weapon. |
 
 ### 6.3. Marines and senior command
 
-Use the office a character holds on the scene’s date. These examples establish no meeting, circulating file, official position on Arie or decision to send forces after him.
+Use the office each person held on the scene date. At Marineford, Sengoku was Fleet Admiral. Sakazuki and Kuzan were Admirals. By Arie’s interview at New Marineford, Sakazuki had succeeded Sengoku and Kuzan had left the service. Keep firsthand encounters and private reports with their actual witnesses. For two officers of equal rank, look to the orders for that operation to see who commands.
 
-| Observer or situation | Plausible initial impression | What must remain uncertain |
+| Observer or situation | What the observer knows or might notice | Limits and open questions |
 | --- | --- | --- |
-| Marine on harbor duty | An armed civilian, perhaps a bounty hunter. If a prisoner is present, the guard may recognize the prisoner from a wanted poster before recognizing the person bringing them in. | Whether Arie is making a claim, the captive’s identity and whether this branch has ever dealt with him. |
-| Marine who handled a previous claim | The face or voice may be familiar even if the weapon has changed. A high-value handover could make a second arrival a good reason to prepare secure custody. | Whether past success was single-handed unless verified, and what he wants today. |
-| Vice Admiral commanding a local force | A hunter capable of breaking up an entire crew might disrupt an operation already under way. If the hunter has reached the same island as a patrol, the officer may want to know who will reach the crew first. | Arie’s intentions, any coordination with the Marines and the reliability of the reported results. |
-| Vice Admiral Tsuru | A report that he fought Kaidou invites a precise question about who saw him reach Kaidou and who actually saw him leave. Those may be different witnesses. | How far the accounts overlap, whether the witnesses spoke independently and how the report reached her. |
-| Vice Admiral Garp | The sheer nerve of going in alone might amuse him. How the hunter managed to get back out could interest him more than the advertised reward. | Whether he believes the whole story, wants a meeting or would offer training or recruitment. |
-| Admiral Sakazuki | Results against wanted crews could be useful. He might be less impressed if pursuing the highest reward let other dangerous pirates escape a cordon. | Whether Arie has ever interfered, broken a law or given cause for action. |
-| Admiral Kuzan | He might let the rumor pass with little visible interest, then ask the people at the harbor what happened to the civilians when the fighting started. | Arie’s motives and conduct on other hunts, or Kuzan’s eventual judgment. |
-| Admiral Borsalino | A mild remark about the hunter’s extraordinary luck could precede a very practical inquiry about how recent the sighting was and which way he went. | Whether the sighting is reliable or he has any assignment concerning Arie. |
-| Fleet Admiral Sengoku | If the raid is credibly reported, the prospect of retaliation against a port thought to have helped Arie could matter more to him than the duel. | Whether Kaidou intends retaliation, whether any port assisted, and whether Headquarters has reason to intervene. |
+| Marine on harbor duty seeing the coat | The guard can make room for an officer and ask for a name or destination. From the front the guard may see the gold fringe before getting a look at the lettering. | Arie’s exact rank, identity, orders and authority over this particular post. |
+| Subordinate briefed on Arie’s name and rank | “Vice Admiral Arisaka” is natural on duty, even if the sailor expected someone older or still takes him for a woman. A sailor who recognizes him can use the same address without the coat. | Any private detail omitted from the briefing, including his history as the White Reaper and what his sword can do. |
+| Marine who handled a previous bounty claim | The voice or face may bring back a particular prisoner handover. A familiar officer could recognize Arie in his Hanfu before anyone mentions his new rank. | One handover establishes only what that Marine saw or verified. It confers no knowledge of later orders. |
+| Fellow Vice Admiral commanding a local force | A peer might use “Arisaka” and ask which ships are involved or who has overall command before coordinating a response. | Whether their orders overlap, who answers to whom for this operation and whether Arie has any ships assigned. |
+| Vice Admiral Gion | At Tsuru’s door she noticed the unusually long grip, then studied the guard, scabbard and Arie’s hand. She might recognize the sword again without the coat. | She saw Garp’s guest with a sheathed sword. Its blade color, maker and the outcome of his interview require further evidence. |
+| Vice Admiral Tsuru | She recognized Arisaka at Marineford, checked accounts of his hunts and recommended him. Sakazuki confirmed the appointment by phone. Arie reported to her and told her he gets cold easily. | They hold equal rank. Sakazuki placed her in overall command of the relief operation, so she decides which part Arie’s unit will handle. |
+| Vice Admiral Garp | He handled Tecchin’s sword, sparred with Arie and recommended him. He remembers sensing Arie’s approach and still missing him twice. Sengoku confirmed the appointment and later described the relief assignment. | Garp told Tsuru and Sengoku he was unsure whether Arie would notice when the last man in a formation needed to withdraw. The relief assignment has yet to test that judgment. |
+| Koby and Helmeppo | Both saw the white blade when Garp examined it and heard Arie discuss the proposed rank. Sengoku confirmed the appointment and its effective date. Garp explained that Arie would welcome both trainees but wants them to stay with Garp for now. | Neither has transferred. They were running laps when Sengoku explained the relief assignment to Garp. |
+| Fleet Admiral Sakazuki | He read both recommendations, interviewed Arie, signed the commission and both amendments, and gave Arie his first orders. He corrected the escort’s form of address himself. | He told Kong that Arie weighs the cost of victory and might refuse an order, even his. How Arie will respond to a particular order remains the player’s choice. |
+| Kuzan, formerly an Admiral | At Marineford he saw Arie’s companions helping among the ruins and asked about them. He later favored giving the group time and guidance. | After leaving the Marines he needs a way to hear about later Headquarters decisions. |
+| Admiral Borsalino | He met Arie at Marineford, made the call to Vegapunk and heard Sentomaru’s account of the Kraken. Sakazuki confirmed Arie’s rank and showed him Garp’s assessment. Borsalino recognized Muichiro as the boy who calls Arie “Big Brother.” | Sakazuki removed the terms and private interview before sharing the file. The earlier call gave Borsalino no automatic access to medical findings. |
+| Sengoku, former Fleet Admiral | He knew the White Reaper’s record at Marineford. He later heard Garp’s account of the spar and his recommendation, and asked about Arie’s command experience. At the training grounds he confirmed the rank and effective date to Garp, Koby and Helmeppo. | He heard about the relief assignment and Arie’s praise of the trainees from Tsuru. He was absent from Sakazuki’s private interview with Arie. |
+
+<a id="first-command"></a>
+
+#### Arie’s first command
+
+**First orders.** Two warships left their base to escort a civilian convoy. [Sakazuki ordered Arie and Tsuru](Saves/dms_arie_save_point_34.md#e646) to cover the waters those ships left exposed. Tsuru commands the operation. Sakazuki asked her to recommend an experienced executive officer for Arie’s ship. Arie’s commission restricts operations that could start a war with an Emperor. Tsuru expressly included Kaidou.
+
+**Readiness.** Arie has reported to Tsuru. His orders are to meet his executive officer that day, then board, meet his officers and check crew numbers, ship condition, stores and time to sail. Tsuru must give Sakazuki deployment options by day’s end, including readiness and travel time. If Arie’s ship cannot arrive in time, he must warn Sakazuki early enough to send a substitute.
+
+**Recruits.** [Arie’s promise](Saves/dms_arie_save_point_33.md#e639) now applies. He must tell the recruits he personally selects what he told Sakazuki and give each a chance to decline. Sakazuki wants Tsuru present. Arie may arrange a visit to the training grounds through her without delaying departure.
+
+**Permanent transfers.** Sakazuki signed [Tsuru’s amendment](Saves/dms_arie_save_point_33.md#e632) and [the appeal provision](Saves/dms_arie_save_point_34.md#e644). These safeguards apply only to those of Arie’s twelve companions who volunteer for Marine service and are accepted into his unit. Ordinary Headquarters assignments fall outside the agreement. Whether Headquarters or the companion requests the transfer, it requires Arie’s prior explicit consent and Headquarters authorization.
+
+If Arie refuses a companion’s own request, that person may appeal directly to Sakazuki. Reassignment is barred during the independent investigation pending his ruling. As of SP34, Sakazuki knew of no application or enlistment among the twelve.
 
 ### 6.4. The Seven Warlords of the Sea
 
-The Warlords have different interests. Where the system is in force, a frozen bounty gives a hunter no ordinary basis to expect payment for bringing in its holder. Apply the status of each person at the time. These examples do not fix the crossover’s date or roster.
+Use each person’s status on the scene date, including any departure from the Warlords. During Arie’s bounty-hunting days, he had little reason to expect payment for turning in someone whose bounty was frozen. In Marine service, establish his orders before assuming an encounter is an arrest attempt.
 
 | Observer or situation | Plausible initial impression | What must remain uncertain |
 | --- | --- | --- |
 | Dracule Mihawk | He knows his own sword. A credible image of its twin might make him look closely at the blade and the wielder’s grip. Meeting Arie with Tecchin’s ōdachi supplies no such visual clue. | Whether he has heard of the copy, knows its origin, has met Arie or considers him worth challenging. |
-| Donquixote Doflamingo | If he learns the hunter was born in Dressrosa, he might be curious about which part of the country Arie remembers and whom he knew there. | Any personal connection, knowledge of the Arisaka family or involvement in their deaths. |
-| Crocodile | A hunter who follows large rewards across several ports could expose a valuable subordinate simply by following the money. | Whether Arie knows anything about his interests or is pursuing an associate. |
-| Boa Hancock | The hunter’s fame might matter very little beside a single practical concern, how close this armed stranger has come to her people. | Whether she recognizes him, what she believes about him and what response the circumstances warrant. |
-| Bartholomew Kuma | If guarding someone, Kuma might quietly put himself between that person and a hunter known to have fought his way through a stronghold. | Kuma’s orders, freedom to act, knowledge and priorities at that point in time. |
-| Gecko Moria | The name Kaidou might cut short his amusement at the hunter’s appearance. He has personal reasons to be interested in what it cost Arie to escape. | Whether he believes the account or sees any reason to approach the survivor. |
+| Donquixote Doflamingo | He received Trebol’s report of the escorted ship and asked whether the White Reaper could be hired. If he learns of Arie’s appointment, he might ask who in the Marines recruited him. | Whether word of the appointment reached him, whether he knows Arie was born in Dressrosa and whether the inquiry ever reached Arie. |
+| Crocodile | An officer who once tracked lucrative targets across several ports might recognize an intermediary Crocodile would prefer to keep out of sight. | Whether Arie knows the intermediary, has orders to investigate or even recognizes the connection. |
+| Boa Hancock | The sight of a Marine coat near her people might matter more to her than any tale about the White Reaper. | Whether she recognizes him, what she believes about him and what response the circumstances warrant. |
+| Bartholomew Kuma | If he knows about the raid and is guarding someone, Kuma might quietly step between that person and Arie. | Kuma’s orders, freedom to act, knowledge and priorities at that point in time. |
+| Gecko Moria | The name Kaidou might cut short his amusement at Arie’s appearance. He has personal reasons to be interested in what it cost Arie to escape. | Whether he believes the account or sees any reason to approach the survivor. |
 | Jinbe | If told of the escape, he may ask about the water, the pursuit and the point at which witnesses lost sight of Arie. | Swimming ability beyond that incident, what happened underwater and whether anyone actually saw him surface. |
 
 ### 6.5. The Four Emperors
 
-Kaidou has already faced Arie. For him and any other direct witness, use recognition and memory in place of a second first meeting. For the others, start with the information that reaches them.
+Use the roster at the time of the encounter. Kaidou fought Arie and Shanks spoke with him at Marineford. Whitebeard’s knowledge belongs to the period before his death. A later change of clothing or rank leaves those encounters intact.
 
 | Observer or situation | Plausible initial impression | What must remain uncertain |
 | --- | --- | --- |
-| Kaidou | He has his own memory of the hunter who fought through his men to reach him. If he recognizes Arie with a new sword in hand, he might wonder whether the hunter has finally come back to finish the fight. | Recognition by name, knowledge of the swimming escape, how he judged Arie’s strength and whether he would pursue a rematch. |
-| Whitebeard | A rumor about a solitary hunter might become important the moment one of his sons or an allied crew appears in the account. | Whether anyone under his protection was involved or whether he considers Arie a threat. |
+| Kaidou | He remembers the solitary bounty hunter who fought through his men to reach him. A new sword and a Marine coat might make him wonder who else came this time. | Whether he recognizes the name, knows how Arie escaped or would pursue a rematch. |
+| Whitebeard, before his death | Marco remembered reading the news with him aboard the *Moby Dick*. Whitebeard wondered whether Arie had survived. | Marco saw Arie alive after Whitebeard died. Keep that confirmation and the later appointment out of Whitebeard’s knowledge. |
 | Big Mom | Someone willing to invade an Emperor’s home for money might come after one of her children. She might want to know how he got past the guards at Onigashima. | Any intelligence she possesses, whether the story reached her accurately and whether Arie has designs on her territory. |
-| Shanks | The tale of the escape might amuse him over a drink. A friend’s name among the hunter’s possible targets could change the conversation at once. | Whether he has heard the story, has any history with Arie or knows anything about Divine Departure. |
+| Shanks | From his ship he first took Arie for a pretty girl. At Marineford he heard Arie confirm the solo raid and thanked him for sparing the men who had already lost so much. | What he has since heard about Marine service or Arie’s version of Divine Departure. A coat cannot tell him why Arie joined. |
 
 <a id="companions"></a>
 
-### 6.6. People in Japan who already know Arie
+<a id="66-people-in-japan-who-already-know-arie"></a>
 
-Use the relationships they have earned. **White Hair**, used by Sanemi and Inosuke, arose independently of **White Reaper**. Hearing one gives nobody a reason to know the other.
+### 6.6. People Arie met in Japan
+
+Use the relationships formed in Japan and carry later discoveries forward for those who sailed. **White Hair**, used by Sanemi and Inosuke, arose independently of **White Reaper**. News of Arie’s rank needs a route to his companions, just as news of his hunts did.
 
 | Person | What they learned and how | What to preserve |
 | --- | --- | --- |
-| Muichiro Tokito | Arie told his chosen younger brother about losing his family, having no Devil Fruit, the bounty raid, exhaustion and escape by swimming and diving. Muichiro saw the copy break and heard Arie approve the new sword. | “Big Brother” carries their shared life and promises. Muichiro can trust him and still want a say in choosing a much safer target. He heard only part of the first breakfast account. |
+| Muichiro Tokito | Arie told his chosen younger brother about losing his family, having no Devil Fruit, the bounty raid, exhaustion and escape by swimming and diving. Muichiro heard only part of the first breakfast account. He saw the copy break and heard Arie approve the new sword. | “Big Brother” carries their shared life and promises. He later heard Kid call Arie the White Reaper and was present when Tsuru discussed the proposed rank. Tsuru intends to tell him of the appointment when they next speak. SP34 leaves that conversation open. He still makes his own choices about travel and service. |
 | Mitsuri Kanroji and the three smiths at breakfast | Arie corrected his claim that the sword was a gift. They heard about taking it from a pirate by force, the object-copying power, the Supreme Grade original and the title “World’s Strongest Swordsman.” | The title was the clue they received. Their conversation gave them neither Mihawk’s name nor the word Yoru. Mitsuri separately heard about Arie’s family and handled the old blade. |
 | Tecchin Tecchikawahara | He examined the old sword, forged its successor and heard what happened to both. Muichiro explained how the black blade protected him. Arie confirmed his satisfaction with the fit. | The chief knows his craft and his own joke. He missed the breakfast explanation and has yet to hear how the ōdachi fares in combat. |
 | Sanemi and Genya Shinazugawa | They heard Arie’s account in the castle of the stronghold, dangerous opponents and the gamble for bounty money. Genya lent the short sword. Sanemi later questioned the prospect of another raid. | Sanemi’s trust in a man who protected him can coexist with objections to his choice of quarry. Neither brother attended Muichiro’s private conversation with Arie. |
@@ -278,7 +334,7 @@ Use the relationships they have earned. **White Hair**, used by Sanemi and Inosu
 | Mitsuri Kanroji and Obanai Iguro | Arie discussed bounty work and Devil Fruits with them. Muichiro mentioned the swimming limitation and an escape from an Emperor. Both saw Arie fight and secured his agreement to teach them Armament. | Hearing a brief reference to the escape left much of the incident untold. Their interest in learning does not establish mastery. |
 | Nezuko Kamado | She once called him “Big Sister.” Arie answered her directly after the battle. She now understands that he is male and calls him “Big Brother Arie.” | Keep the correction. Her earlier mistake can be remembered without repeating it in every encounter. |
 
-No earlier conversation in Japan automatically gives its listeners **Arisaka**, **Dressrosa**, **White Reaper**, the bounty range, **Onigashima**, **Yoru** or **Mihawk**. If a pirate calls out “White Reaper” in front of Muichiro, he can hear a new name for someone he already knows very well.
+The early conversations in Japan alone did not disclose **Arisaka**, **Dressrosa**, **White Reaper**, the bounty range, **Onigashima**, **Yoru** or **Mihawk**. At sea Mitsuri and Muichiro independently identified the original sword. Mitsuri later explained it to Obanai. Hearing Arie describe Dressrosa over breakfast still left his companions without confirmation that he was born there.
 
 <a id="abilities"></a>
 
@@ -291,7 +347,7 @@ Arie’s strength, his Haki and the copier’s Devil Fruit are distinct. His eye
 | Physique and strength | Kokushibo’s Transparent World revealed largely ordinary human anatomy with unusually dense muscles and bones. Arie controlled the old sword one-handed and felled a large tree with a punch he described as raw strength. | The density was a private observation. Its cause, numerical ratio and contribution to his strength are unknown. There is no established physiological link to Mitsuri. |
 | Observation Haki | Arie has sensed intent, including a change of target in practice and Muzan’s intent toward Tanjiro. He helped Muichiro and Gyomei practice. | He could sense a door opening in the castle yet failed to locate the operator. His own ability to see several seconds ahead remains unconfirmed. |
 | Armament Haki | Temporary black markings move and concentrate over threatened areas. Arie credited prior coating when Gyokko’s touch failed. He used Emission to strike Muzan across a gap. | Sustained defense costs stamina. Blunt force still hurt him. The coating does not guarantee protection for his clothing or immunity to every ability. |
-| Supreme King’s Haki | Arie linked it to delayed recovery in the fight with Zohakuten. In the castle he infused the Yoru copy for **Arie’s Style… Divine Departure!** A narrow air slash severely delayed repair where it struck Kokushibo. | Other wounds healed differently. The observed delay was local. No fixed duration, universal counter, training lineage or result with the new ōdachi follows. |
+| Supreme King’s Haki | Arie linked it to delayed recovery against Zohakuten. In the castle he infused the Yoru copy for **Arie’s Style… Divine Departure!** A narrow air slash severely delayed repair where it struck Kokushibo. In the spar with Garp he used Tecchin’s ōdachi to send out a cutting crescent. | The delay in regeneration was local. Garp dodged the slash, which clipped his shirttail. Neither encounter establishes a fixed duration, universal counter, training lineage or the limits of the new sword. |
 | Swordsmanship and Breathing | He practiced Wind, Water, Serpent and Mist techniques, learned rapidly from demonstrations and corrected his movements under instruction. He used several forms in combat, including Water Breathing with Genya’s short sword. | His quick learning differs from the pirate’s ability to duplicate objects. Individual forms do not establish mastery of every style. |
 | Swimming and endurance | He escaped Onigashima wounded and exhausted by swimming and diving. He later fought through the night against demons and was still active at sunrise. | No measured underwater duration, swimming speed, limitless reserve or automatic recovery. |
 
@@ -305,15 +361,17 @@ The user controls Arie’s voluntary actions, dialogue, decisions, private thoug
 
 Appearance does not supply personality. Arie is not automatically shy, gentle, submissive, seductive, vain, cheerful, cold, innocent, or deceptive. His clothing and others' assumptions do not establish sexual orientation, romantic preferences, motives, or a preferred response to being mistaken for a woman.
 
-Do not write Arie correcting someone, explaining or demonstrating an ability, accepting help, joining a group, or reacting emotionally unless the user has chosen or delegated that behavior. NPCs may ask, speculate, misunderstand, or respond naturally. Pause at the next meaningful unresolved UCC choice according to the active story mode.
+The player decides how Arie answers a salute, responds to an order, treats a subordinate or handles his coat and sword. Leave corrections, demonstrations, offers of help, commitments and emotional reactions to the player unless delegated. NPCs may ask, speculate, misunderstand or act on what they know. Pause at the next meaningful unresolved UCC choice according to the active story mode.
 
 ## 9. Remaining open context
 
 - **Personal history.** Birthday, precise age at the attack, relatives’ names, the attackers’ identities, how Arie survived, his upbringing afterward and the origins of his training.
-- **Overseas career.** Named captures, dates, claim amounts paid, savings, official records, distribution of his likeness and which particular people recognize him. Bounty work alone establishes no Marine service, Government commission, pirate allegiance or wanted status.
-- **Onigashima.** Which subordinates fought, what each witnessed, the precise injuries and weapons involved, and how far news of the raid traveled.
+- **Bounty hunting.** Preserve the captures, reports and witnesses already established. Leave unrecorded hunts, individual payments, savings and the reach of any particular description open.
+- **Marine service.** The commission took effect on the day of the interview. The exact calendar date, any ceremony or public announcement, the ship’s identity and the officers’ names remain open. At the [SP34 handoff](Saves/dms_arie_save_point_34.md#sp34-stop), the meeting with the executive officer, inspection, readiness report, departure and outcome of the relief operation are still unconfirmed.
+- **Appearance.** The exact lengths of his hair and ribbon tails remain open. The navy satin bow, gold-fringed epaulettes and black **正義** lettering are established. Leave other personal accessories and any additional insignia to the player.
+- **Onigashima.** Which other opponents he faced, the full extent of his injuries, which weapons he used, what each witness saw and how far the reports traveled.
 - **Weapons.** The copier’s identity and limits, access to the original Yoru, the copy’s finite life, any personal name for the new sword and its performance under sustained use.
-- **Future choices.** Any permanent occupation, new hunt, alliance, route or eventual encounter with a named overseas character. Preserve the promises and relationships already made in play.
+- **Future choices.** SP34 shows no recruit selection or briefing. Keep later postings, missions, alliances, routes and personal commitments open.
 
 Leave these details open until they matter. Use actual events and the player’s decisions to resolve them.
 
@@ -323,9 +381,11 @@ Leave these details open until they matter. Use actual events and the player’s
 
 ### Present appearance
 
-> Arie Arisaka is a twenty-four-year-old human man, 169 centimeters tall. His narrow shoulders, flat chest, small waist and slender limbs give him a distinctly feminine silhouette. Loose white hair frames a delicate face, a sweep of fringe partly covering one eye. His irises are white around black pupils. Even after hearing his high, boyish voice, most strangers take him for a young woman.
+> The gold fringe on Vice Admiral Arie Arisaka’s epaulettes hangs well beyond his narrow shoulders. His white Marine coat falls like a cape, with **正義** in bold black strokes down the back. The hem fans out behind him in a broad train. As he walks, the empty cuffs drag on either side of it, one folding under as the other slips free.
 >
-> His plain white Hanfu crosses at the throat. Wide sleeves fall loose below his wrists, and sheer panels part over a long, pleated skirt that reaches his white shoes. In one hand he carries a sword longer than he is tall. Blue-black lacquer runs from the dark iron tip of the scabbard to an oval guard. Beyond it, narrow diamonds of black rayskin show through ivory-white braid.
+> His white hair is tied in a mid-height ponytail. Two broad loops of dark navy-blue satin form a butterfly bow at the back of his head, its long tails falling against the white coat. Bangs lie across his forehead, with longer strands loose on either side of his delicate face. Beneath dark lashes, his pupils stand out black against white irises.
+>
+> His hands emerge from the wide sleeves of his plain white Hanfu dress. In one hand he carries a sword longer than he is tall. Light runs along the blue-black lacquer of its scabbard, up to the oval guard. The pleated skirt brushes the tops of his white shoes. Even someone who knows to call him “Vice Admiral” might hear his high, boyish voice and take him for a young woman.
 
 ### If the blade is visible
 
@@ -335,16 +395,18 @@ Leave these details open until they matter. Use actual events and the player’s
 
 > Two loops sewn into the back of his white Hanfu hold an enormous sword upside down. The golden crossguard reaches well past his shoulders. Red stones stud its forked arms, and a long, curved blade gleams black against the white folds.
 
-Select only the details the viewpoint permits. Keep names, measurements and history out of a stranger’s viewpoint unless they have a source for them.
+Use only details the viewpoint permits. An informed narrator can identify the Marine officer as the former solo bounty hunter **White Reaper** and the sword as Tecchin’s pearl-white Nichirin ōdachi. A stranger may see only the coat, bow and long scabbard. Keep measurements for reference.
 
 ## 11. Sources and continuity maintenance
 
-- **Player specifications for DMS – Arie.** Full name, Dressrosa history, bounty hunting, epithet, Devil Fruit status, Onigashima, Yoru’s provenance, acceptance of Tecchin’s design and carrying the new sword by hand.
+- **Player direction for DMS – Arie.** The player established Arie’s service as a Marine Vice Admiral, his ponytail, bangs, face-framing locks and satin butterfly bow, and the measurements and drape of his Justice coat. Earlier specifications establish Arie’s full name, Dressrosa history, solo bounty work, epithet, lack of a Devil Fruit, raid on Onigashima, Yoru copy and choice to carry Tecchin’s sword by hand.
 - **`base_arie_ucc_appearance_and_profile.md`** supplies the visual baseline, original weapon appearance, perception rules and player control.
 - **`dms_arie_tecchin_nichirin_odachi.md`** supplies the accepted design, measurements, handling, commission and engraving. The player settled the blade color and method of carry for this profile.
-- **DMS – Arie save points.** The consolidated records for 01–06, especially §§2.62–2.63, cover the breakfast account. Saves 07–08 §§2.134–2.137 and 2.141–2.145 cover the commission and price. Save 09 §§2.184–2.187 records the raid and Devil Fruit conversation. Saves 10–13 cover the brothers’ life at home and training. Save 14 §§2.289–2.290 and 2.303, Save 15’s weapon inventory and Save 16 §§2.330–2.333 and §§3–6 establish the change of weapons and who knows what.
-- **Project world references.** `DS_03_Characters_and_Relationships.md`, `OP_01_World_Laws_and_Timeline.md`, `OP_02_Marines_and_World_Government.md` and `OP_03_Marine_Ranks_and_Duties.md` inform the conditional examples in §6. Individual meetings and reactions require story evidence.
-- The original portrait [tog_arie.png](https://chatgpt.com/library?file_id=libfile_fde3_f-37ef896cf60081919bdf1040fbb5f0a3_444ebd51ac5c8191887ebf24628d9c06&account_id=personal) supplies visible facial and hair details only. It does not establish identity, personality, powers, or an unseen full-body outfit.
+- **Japan and the voyage.** [SP01–10](Saves/dms_arie_save_points_01_to_10.md#e062) covers the breakfast account (§§2.62–63), commission and price (§§2.134–137, 2.141–145) and the raid account (§§2.184–187). The brothers share a home and train together in SP10–13. [SP11–20](Saves/dms_arie_save_points_11_to_20.md#e303) covers the loss of the copy, [choice of the ōdachi](Saves/dms_arie_save_points_11_to_20.md#e331), [identification of Yoru](Saves/dms_arie_save_points_11_to_20.md#e366), [recognition at Marineford](Saves/dms_arie_save_points_11_to_20.md#e387) and [news of his survival](Saves/dms_arie_save_points_11_to_20.md#e423).
+- **Encounters and service.** [Reports at sea](Saves/dms_arie_save_points_21_to_30.md#e439), [the spar](Saves/dms_arie_save_points_21_to_30.md#e528) and [the Dressrosa conversation](Saves/dms_arie_save_points_21_to_30.md#e586) establish who learned what. Compare [Garp’s recommendation](Saves/dms_arie_save_point_31.md#e597), [Gion’s encounter](Saves/dms_arie_save_point_32.md#e622), [Tsuru’s draft amendment](Saves/dms_arie_save_point_32.md#e628), [the officers’ private meeting](Saves/dms_arie_save_point_33.md#e632) and [Arie’s agreement about recruits](Saves/dms_arie_save_point_33.md#e639). The [SP33 interview](Saves/dms_arie_save_point_33.md#e640) records the proposal as it stood then.
+- **[SP34](Saves/dms_arie_save_point_34.md#sp34).** The [offer](Saves/dms_arie_save_point_34.md#e644), [signed commission](Saves/dms_arie_save_point_34.md#e645) and [first orders](Saves/dms_arie_save_point_34.md#e646) establish the terms of service. [Reporting to Tsuru](Saves/dms_arie_save_point_34.md#e647), [the sizing discussion](Saves/dms_arie_save_point_34.md#e648) and [the arrival of the quartermaster’s staff and later reports](Saves/dms_arie_save_point_34.md#e649) establish what each person saw or heard. The player supplied the new look separately.
+- **Project world references.** Follow the [project index](INDEX.md#research) for the Demon Slayer and One Piece collections. The [Vice Admiral reference](../../OnePiece/Canon/Marines/op_marines_roles_and_duties.md#4-vice-admiral) describes the range of appointments. Use the [graph guide](Graph/main/README.md#canon-cutoffs) and the applicable saves for the offices and individual knowledge in a given scene.
+- The original portrait [tog_arie.png](https://chatgpt.com/library?file_id=libfile_fde3_f-37ef896cf60081919bdf1040fbb5f0a3_444ebd51ac5c8191887ebf24628d9c06&account_id=personal) guides his facial features and documents the earlier loose hairstyle. Use the player’s current styling in §3.
 - The dress photograph [outfit_white_hanfu_dress.jpg](https://chatgpt.com/library?file_id=libfile_fde3_f-eaacfb10d828819196bc08982a594cfa_444ebd51ac5c8191887ebf24628d9c06&account_id=personal) supplies the collar, sleeves, sash, pleats, and layered drape. The white shoes and back loops come from the user’s description.
 
-Record later disclosures with their audiences. Update the active save when equipment, relationships, injuries, abilities or promises change. Keep prior scenes consistent with what was true and visible at the time.
+Record later disclosures with their audiences when a save is requested. Keep earlier scenes consistent with what was true and visible at the time.
