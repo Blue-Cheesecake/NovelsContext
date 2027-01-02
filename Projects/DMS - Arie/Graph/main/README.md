@@ -102,7 +102,7 @@ Use the save number with `--at` for every view. Follow the returned path and inc
 
 The [SP33 changes](changes/0033.jsonl) cover 14 exchanges from [§2.630](../../Saves/dms_arie_save_point_33.md#e630) through [§2.643](../../Saves/dms_arie_save_point_33.md#e643). The [SP34 changes](changes/0034.jsonl) cover six exchanges from [§2.644](../../Saves/dms_arie_save_point_34.md#e644) through [§2.649](../../Saves/dms_arie_save_point_34.md#e649). Earlier handoff quotations retain their original wording, including historical link text. Use the table above for current navigation. The [originals](../../Archive/PreIncremental/README.md) are for source recovery only.
 
-The [profile](../../dms_arie_ucc_appearance_and_profile_01.md) supplies identity and equipment details. The [crew reference](../../Saves/dms_arie_x_op_crew_01.md) fixes the departure roster and selected knowledge at 17. The blank project templates supply no facts.
+The [profile](../../dms_arie_ucc_appearance_and_profile_02.md) supplies identity and equipment details. The [crew reference](../../Saves/dms_arie_x_op_crew_01.md) fixes the departure roster and selected knowledge at 17. The blank project templates supply no facts.
 
 - `e001` through `e649` index the first occurrence of each numbered story section. The `follows` links give reading order, including flashbacks and parallel scenes. A link’s citation spans the passage. For example, `story --at 30 --entity e583 --predicate follows` links Arie’s acceptance to Zenitsu’s request in `e582`.
 - `story --at 34 --layer narrator --entity e649` retrieves the section heading and the link from the active scene. Compare `story --at 33 --layer narrator --entity e643` for the prior stop. A heading mention alone establishes neither attendance nor knowledge.

@@ -16,7 +16,7 @@ After SP30 the [save prompt](Utilities/dms_arie_incremental_save_point_prompt.md
 
 ## Project references
 
-- [Arie Arisaka’s profile](dms_arie_ucc_appearance_and_profile_01.md) covers identity, appearance, history, equipment and disclosure limits.
+- [Arie Arisaka’s profile](dms_arie_ucc_appearance_and_profile_02.md) covers identity, appearance, history, equipment and disclosure limits.
 - The [Save 17 crew reference](Saves/dms_arie_x_op_crew_01.md) describes the party at departure. Later saves take precedence.
 - [Shared narration instructions](../../Shared/base_narration_instructions.md) govern play. Keep Arie’s choices with the player.
 
