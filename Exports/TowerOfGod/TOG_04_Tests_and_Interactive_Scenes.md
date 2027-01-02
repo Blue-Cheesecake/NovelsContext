@@ -2,17 +2,26 @@
 
 [01 World and laws](TOG_01_World_Laws_and_Sources.md) · [02 Story and timeline](TOG_02_Timeline_Story_and_Checkpoints.md) · [03 Characters](TOG_03_Characters_and_Relationships.md) · **04 Tests and scenes** · [05 Episodes, TV and Urek](TOG_05_Episode_Index_TV_and_Urek_Mazino.md)
 
+**Phase 4 · Urek Mazino** · [Blind opening](#src-side-story-opening) · [Narrator guide](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-index) · [UM01–70](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-episodes) · [42 stops](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-windows) · [Cast](TOG_03_Characters_and_Relationships.md#src-side-story-people) · [Two eras](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-bridge) · [Evidence](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-sources)
+
 **Phase 3 · Irregular UCC** · [Spoiler-limited opening](#src-outside-opening) · [Narrator guide](#src-outside-index) · [Timeline](TOG_02_Timeline_Story_and_Checkpoints.md#src-outside-timeline) · [Witnesses](TOG_02_Timeline_Story_and_Checkpoints.md#src-outside-disclosures) · [Evidence](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-outside-sources)
 
 **For a live scene, select one sheet.** Start with [Bam and Headon](#src-checkpoints-s1-a) or find the last action already reached in the [directory](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-index). Use the sheet through its evidence line and stop at the divider. The surrounding sheets and tables contain spoilers.
 
 The 38 sheets use the graph run `webtoon`. The 111 finer pauses use `scenes`. Their numbers differ. Check the [crosswalk](#src-graph-scenes-readme) before choosing a cutoff. For a character away from the main party, use [independent routes](#src-play-independent) and the [branch record](#src-checkpoints-branch).
 
-Keep all five Markdown volumes in the same folder for cross-volume links. This volume includes 59 of the 137 documents in the [source snapshot](https://github.com/Blue-Cheesecake/NovelsContext/tree/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/TowerOfGod). Graph data and query tools remain in the repository.
+Keep all five Markdown volumes in the same folder for cross-volume links. This volume includes 63 of the 153 documents in the [source snapshot](https://github.com/Blue-Cheesecake/NovelsContext/tree/4422529d7fb361b5c2d4bb63eb43f2bcadea389a/TowerOfGod). Graph data and query tools remain in the repository.
 
 <a id="volume-contents"></a>
 
 ## Contents
+
+### Phase 4 in this volume
+
+- [At the threshold · Urek’s era](#src-side-story-opening)
+- [Playing an independent climb during Urek’s era](#src-side-story-play)
+- [Urek Mazino · canon and witness queries](#src-graph-urek-readme)
+- [Urek Mazino · witness index](#src-graph-urek-pov-readme)
 
 ### Phase 3 in this volume
 
@@ -109,6 +118,169 @@ Keep all five Markdown volumes in the same folder for cross-volume links. This v
 
 ---
 
+[Contents](#volume-contents) · `TowerOfGod/Canon/side_story/opening.md`
+
+<a id="src-side-story-opening"></a>
+
+<!-- BEGIN TowerOfGod/Canon/side_story/opening.md -->
+# At the threshold · Urek’s era
+
+**Interactive opening.** This sheet can be read alone. It gives no outcomes of later tests. The user controls the newcomer. A collected volume or a linked page may reveal future events.
+
+**If the user is entering from Outside**, keep their status private until there is a reason to know it. Check the supplied profile and save. Leave their name, abilities, possessions, memories, motives and prior contact with other people as supplied or open. Another outsider can have a different route here. Nothing about this premise assigns a shared homeland.
+
+Pin one moment. If the user already chose a later encounter, start at that encounter. If they said only “I come in with Urek,” clarify whether they intend to be beside him at the threshold or to reach the same group later. A separate arrival nearby is the least intrusive starting point when no meeting is specified.
+
+## What can be shown
+
+- A figure with long ears carries a staff tipped with a blue sphere. Use a name once introduced or recognized. Check the line of sight and whether conversation is intelligible before giving private information. A gesture or an unanswered question can precede a translation device.
+- If simultaneous arrival is established, a short-haired man in a light hooded top has his own urgent business. Let him attend to it. A new witness hears only the part of the exchange that overlaps. If the user arrives separately, leave him offstage.
+- Treat the response to this particular newcomer as a new encounter. Leave any equipment, examination, onward passage, companion or promise undecided until established in play.
+
+## One possible opening
+
+*Original scene for an independent arrival with a common language established.*
+
+The blue sphere at the end of the staff moves a little to the left. Its light reaches the ground on either side of the doorway.
+
+The figure holding it looks past you for a moment.
+
+“Should I wait for someone else?”
+
+**Stop here.** The question gives the user room to speak, observe, act or stay silent. If the player says nothing, let the figure react to the silence. Do not supply what the newcomer meant by it.
+
+For a handoff keep the relative moment, who was present, any words actually understood, what the newcomer showed, any agreement reached and the next unanswered action. No assumed conversation offstage.
+<!-- END TowerOfGod/Canon/side_story/opening.md -->
+
+---
+
+[Contents](#volume-contents) · `TowerOfGod/Canon/side_story/play.md`
+
+<a id="src-side-story-play"></a>
+
+<!-- BEGIN TowerOfGod/Canon/side_story/play.md -->
+# Playing an independent climb during Urek’s era
+
+[Phase 4](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-index) · [Scene order](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-windows) · [People](TOG_03_Characters_and_Relationships.md#src-side-story-people) · [Change record](#src-checkpoints-branch)
+
+These are **worked alternatives** around the published story. Each intervention belongs to the active project. None is a missing episode. The user's character can pass through a scene without joining Urek. A hostile, curious or absent Urek can all be reasonable depending on the evidence.
+
+## Bringing in a second outsider
+
+| Situation | What to establish | Consequence to resist assuming |
+| --- | --- | --- |
+| Headon speaks with both entrants | Pin the start and end of the overlap. Who heard the warning, who could translate, and whom did Headon address? | Urek's determination to enter decides his own action. It provides no answer on the newcomer's behalf. |
+| The second entrant reaches 2F separately | Preserve who granted passage, arrival point and eligibility. A person seen falling from the sky might be mistaken for a transported candidate. | The proctor learns the conversation at the entrance only by a report, record or direct witness. |
+| The user sees something familiar in Light | Ask for the relevant part of the user's prior experience if recognition matters. A description of color is weaker evidence than predicting an effect or knowing an order. | No automatic kinship with Urek, recognition by Mago, immunity, jewel or knowledge of Phantaminum. |
+| The player wants to join the official cohort | Count seats at the chosen stop. Agree whether they occupy an untracked place, cause a displacement or take a parallel test. Log who loses an opportunity. | A fourth teammate in a triple or a sixth signature on a five-person entry changes the terms. |
+| The user arrives on 3F or 5F during these events | Date the encounter independently of the crossing. Record a viable pass, residence, job, transport or invitation and the reason the two paths intersect. | An unexplained gate on a higher floor is a new premise. No fabricated past victories or acquaintance. |
+
+**Power checks.** Start from what the user has established. Separate sensing a medium, moving it, surviving local conditions, understanding a rule and having legal access. At the first sign of exceptional strength a witness can step back, change an offer, call a superior or misidentify a family talent. A credible label needs a better source. [Outside precedents](TOG_01_World_Laws_and_Sources.md#src-outside-precedents) and [abilities](TOG_01_World_Laws_and_Sources.md#src-outside-abilities) are narrator references spanning both journeys. Use only the underlying distinctions in early dialogue.
+
+## Where a small action becomes a large change
+
+| Opening and canon pressure | Local intervention | Follow the consequence until the route is viable again |
+| --- | --- | --- |
+| [UM03–04](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-first-tests) · a candidate needs a partner | The UCC translates a rule and steps aside. | If the same picks stand, keep the teams and record who owes a favor. If a selector changes their pick, rebuild all affected triples, then recheck the secret entrants and their targets. |
+| [UM05–07](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-first-tests) · a teacher presses Evelyn | The UCC offers to handle the animal. | If the offer is refused the lesson can continue. If the animal never touches her, this class lacks its most alarming evidence. Preserve Evelyn's own knowledge. A later rumor needs a source. |
+| [UM16–25](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-crown-crisis) · simultaneous attacks | The UCC diverts the Bull or gives a precise warning to Baskerville. | Determine travel time and who receives it. A saved proctor can challenge the announcement and identify an attacker. A diverted Bull may never supply Urek with the same information. Revisit his target, the succession and losses individually. |
+| [UM35 and UM48](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-wishes) · two collective decisions | The UCC argues publicly for one wish. | Verify whether they are eligible and whether they can change another voter's incentives. Public assent leaves a private wish open. If the first outcome changes, reconsider Jeanne's presence and the later request before using the second scene. |
+| [UM49–53](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-city) · residents weigh their future | The UCC duplicates the tally before it changes. | A dated copy with witnesses gives a different challenge from Baek's perception. The mayor can dispute custody. Even a proven result leaves the test deadline, the sick and the residents' attachment to home. If Urek never plays the villain, find out whether Baek has another reason to follow. |
+| [UM59–60](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-city) · scarce passes | A climber offers to trade or carry someone through. | Verify the actual owner, validity, number of seats and conditions. A favor can change who needs the 5F test. It cannot silently change the examiner's jurisdiction. |
+| [UM64–67](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-moon) · two apparent destinations | The UCC keeps the pendant in view while someone follows the groom. | Write two reports with separate send times. A reliable early warning might reroute a party. If Baek is removed from danger, reconsider Urek's restraint and whether the conditions for the later intervention survive. |
+| [UM70](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-moon) · the group has a pass | The player offers to accompany Baek. | Baek still chooses. The offer can affect his support and the next departure. It gives the player no knowledge of the Heads' private terms. Record which terms, if any, anyone accepts. |
+
+## Run a turn in each mode
+
+These examples use a **fictional shop counter on 3F** during the dispute. The player has put down an envelope. A clerk and a sick resident are present. Only the player knows the contents. The public count has yet to be read.
+
+- **Interactive.** The clerk wipes both palms on his apron and slides the envelope away from a wet patch. “Who do you want me to give this to?” A cough comes from behind the flour sacks. Pause for the user. Keep both the contents and the recipient open.
+- **Narrative.** Across the lane a shopkeeper closes one shutter, leaving the other open so a late voter can find the place. Inside, the sick resident asks the clerk to fetch water. The clerk must choose between leaving the counter and calling a neighbor. Advance the background to the next established deadline. Keep the player's envelope where the handoff left it unless someone acts on it.
+- **Hybrid.** The clerk calls for his neighbor. By the time she gets there the line outside has doubled. He holds the envelope by a dry corner. “She can take it over with the others. Is that all right?” Return control before permission, disclosure or refusal.
+
+A short NPC thought should reflect an immediate concern such as the wet paper or who saw a delivery. A clerk has no privileged access to the mayor's count. Preserve the user's language preference and chosen thought style. Dialogue here is original writing.
+
+## Handoff across years
+
+Record the episode and last action, floor, legal status, pass holder, injuries, debts, objects, messages sent and received, surviving witnesses and which published causes still hold. Follow the project's incremental save policy. A later era requires its own endpoint. A witness may have died, changed allegiance or kept a promise of silence. Ask for any consequential choice during the gap before making it part of the player's history. The [bridge](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-bridge) gives examples for a mixed-era campaign.
+<!-- END TowerOfGod/Canon/side_story/play.md -->
+
+---
+
+[Contents](#volume-contents) · `TowerOfGod/Graph/urek/README.md`
+
+<a id="src-graph-urek-readme"></a>
+
+<!-- BEGIN TowerOfGod/Graph/urek/README.md -->
+# Urek Mazino · canon and witness queries
+
+[Phase 4](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-index) · [42 stops](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-windows) · [Episode finder](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-episodes) · [Graph tool](https://github.com/Blue-Cheesecake/NovelsContext/blob/4422529d7fb361b5c2d4bb63eb43f2bcadea389a/Utilities/KnowledgeGraph/README.md)
+
+Use project `TowerOfGod`. Both lookups below use the **same U01–U42 counter** for this earlier era. Take the last completed action, drop the U and use the integer for `--at`. Before U01 start with [the opening](#src-side-story-opening) alone. None of these numbers correspond to an episode, floor, day, player save or the main webtoon graph.
+
+| Run | What is indexed | Use |
+| --- | --- | --- |
+| [urek](https://github.com/Blue-Cheesecake/NovelsContext/blob/4422529d7fb361b5c2d4bb63eb43f2bcadea389a/TowerOfGod/Graph/urek/graph.jsonl) · [changes](https://github.com/Blue-Cheesecake/NovelsContext/tree/4422529d7fb361b5c2d4bb63eb43f2bcadea389a/TowerOfGod/Graph/urek/changes) | Canon event summaries, witness limits, mentions and selected relationships | Can be inherited as shared canon. Mentions can concern an absent person. A historical action does not set permanent ownership or allegiance. |
+| [urek_pov](https://github.com/Blue-Cheesecake/NovelsContext/blob/4422529d7fb361b5c2d4bb63eb43f2bcadea389a/TowerOfGod/Graph/urek_pov/graph.jsonl) · [changes](https://github.com/Blue-Cheesecake/NovelsContext/tree/4422529d7fb361b5c2d4bb63eb43f2bcadea389a/TowerOfGod/Graph/urek_pov/changes) | 64 dated observations for 19 holders | Query directly with `--pov`. Private knowledge stays separate from an inherited world history. |
+
+## Check what someone could say
+
+From the repository root, compare U08 (duel authorization) with U09 (conversation after the fight).
+
+```sh
+kg=Utilities/KnowledgeGraph/kg.py
+world=TowerOfGod/Graph/urek/graph.jsonl
+voices=TowerOfGod/Graph/urek_pov/graph.jsonl
+python3 -B "$kg" query "$world" --project TowerOfGod --run urek --layer canon --at 8 --entity u08 --predicate knowledge_boundary
+python3 -B "$kg" query "$voices" --project TowerOfGod --run urek_pov --at 8 --pov administrator --entity urek --predicate origin
+python3 -B "$kg" query "$voices" --project TowerOfGod --run urek_pov --at 8 --pov danjon --entity urek --predicate origin
+python3 -B "$kg" query "$voices" --project TowerOfGod --run urek_pov --at 9 --pov danjon --entity urek --predicate origin
+```
+
+The Administrator has an entry at U08. Danjon has no indexed origin statement there, then has Urek's disclosure at U09. For the moon conversation use `--pov urek --entity baek --predicate birthplace` at 34 and 35. For the Princess use `--pov princess --predicate name` at 38 and 39. The alias list deliberately omits the late name.
+
+An empty result means unindexed at this cutoff. Asking for a person before their first record can yield an unknown-entity error. Use the latest testimony, its stance, the speaker’s source and evidence in the active project. The observations describe what was learned or believed at a particular point. They do not certify a present belief, an accurate accusation or that the user was there. A flashback is indexed when disclosed. The witness may have known earlier.
+
+## Use as a project baseline
+
+Supply only the canon reference in a story save's `inherits` array. For example, just after the duel conversation use the following entry.
+
+```json
+{"as":"um","path":"TowerOfGod/Graph/urek/graph.jsonl","project":"TowerOfGod","run":"urek","at":9}
+```
+
+Use qualified IDs such as `um:urek`. Write player changes in the story project. Advance the parent only through compatible actions. If a branch saves a casualty, record an explicit exception before the published death could enter the project. For stories starting in Bam’s time use the [main graph](#src-graph-webtoon-readme) and [bridge](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-bridge) to select the specific past fact that actually reached the speaker. Matching names across runs do not automatically merge entities.
+
+For remote queries append `--repo Blue-Cheesecake/NovelsContext --ref` and a revision that contains both graphs. For a local rebuild use a fresh output path.
+
+```sh
+scratch=$(mktemp -d)
+for run in urek urek_pov
+do
+  folder="TowerOfGod/Graph/$run"
+  python3 -B Utilities/KnowledgeGraph/kg.py check "$folder/graph.jsonl"
+  python3 -B Utilities/KnowledgeGraph/kg.py update "$scratch/$run.jsonl" "$folder"/changes/*.jsonl
+  cmp "$folder/graph.jsonl" "$scratch/$run.jsonl"
+done
+```
+<!-- END TowerOfGod/Graph/urek/README.md -->
+
+---
+
+[Contents](#volume-contents) · `TowerOfGod/Graph/urek_pov/README.md`
+
+<a id="src-graph-urek-pov-readme"></a>
+
+<!-- BEGIN TowerOfGod/Graph/urek_pov/README.md -->
+# Urek Mazino · witness index
+
+[Query examples, interpretation and rebuild](#src-graph-urek-readme) · [Witness passages](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-windows) · [Compiled records](https://github.com/Blue-Cheesecake/NovelsContext/blob/4422529d7fb361b5c2d4bb63eb43f2bcadea389a/TowerOfGod/Graph/urek_pov/graph.jsonl) · [Changes](https://github.com/Blue-Cheesecake/NovelsContext/tree/4422529d7fb361b5c2d4bb63eb43f2bcadea389a/TowerOfGod/Graph/urek_pov/changes)
+
+Use `--project TowerOfGod --run urek_pov --pov HOLDER --at NUMBER`. The holder is the person whose knowledge is being checked. Use `--entity` for the subject of the observation. Cutoffs U01–U42 match the [earlier canon run](#src-graph-urek-readme). Query this witness run directly. It contains private statements and beliefs and is ineligible as a shared canon parent.
+<!-- END TowerOfGod/Graph/urek_pov/README.md -->
+
+---
+
 [Contents](#volume-contents) · `TowerOfGod/Canon/outside/opening.md`
 
 <a id="src-outside-opening"></a>
@@ -169,7 +341,7 @@ Record the last completed user action, exact location relative to the crossing, 
 <!-- BEGIN TowerOfGod/Canon/outside/index.md -->
 # Phase 3 · An Irregular enters from Outside
 
-**For a first turn with no later plot information, load [the opening sheet](#src-outside-opening) alone.** The rest of this guide is for the narrator. It follows SIU’s main webtoon through **Season 3 Episode 235**. The anime is a secondary reference for adaptation choices. The Urek Mazino prequel has its own chronology.
+**For a first turn with no later plot information, load [the opening sheet](#src-outside-opening) alone.** The rest of this guide is for the narrator. It follows SIU’s main webtoon through **Season 3 Episode 235**. The anime is a secondary reference for adaptation choices. For an Irregular entering during Urek’s climb use [its own opening](#src-side-story-opening), [UM chronology](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-windows) and [witness records](#src-graph-urek-readme).
 
 [Collection](TOG_01_World_Laws_and_Sources.md#src-index) · [Phase 2 research map](TOG_01_World_Laws_and_Sources.md#src-phase-2) · [Episode evidence](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-outside-sources) · [Interactive play](TOG_01_World_Laws_and_Sources.md#src-00-start-here)
 
@@ -485,7 +657,7 @@ Save one line for each changed fact in the active project. A usable example is �
 
 [Start a scene](#src-outside-opening) · [Evidence rows](TOG_02_Timeline_Story_and_Checkpoints.md#src-outside-disclosures) · [Main canon parent](#src-graph-webtoon-readme) · [Scene lookup](#src-graph-scenes-readme)
 
-This optional **outsider** run indexes 66 dated observations, statements and interpretations for 22 point-of-view holders, across 39 disclosures in the original serial. Query it separately. The [graph](https://github.com/Blue-Cheesecake/NovelsContext/blob/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/TowerOfGod/Graph/outsider/graph.jsonl) uses POV edges. The existing webtoon run remains the canon parent for project inheritance. The shared data contains no UCC, proposed encounters, anime events or prequel additions.
+This optional **outsider** run indexes 66 dated observations, statements and interpretations for 22 point-of-view holders, across 39 disclosures in the original serial. Query it separately. The [graph](https://github.com/Blue-Cheesecake/NovelsContext/blob/4422529d7fb361b5c2d4bb63eb43f2bcadea389a/TowerOfGod/Graph/outsider/graph.jsonl) uses POV edges. The existing webtoon run remains the canon parent for project inheritance. The shared data contains no UCC, proposed encounters, anime events or prequel additions.
 
 ## What can Khun tell the group?
 
@@ -548,7 +720,7 @@ For an alternate story, compare the actual witnesses, route of communication and
 
 ## Verification
 
-The [reviewed changes](https://github.com/Blue-Cheesecake/NovelsContext/tree/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/TowerOfGod/Graph/outsider/changes) cite the Markdown ledger by line. To check the evidence and rebuild a copy without touching a live graph, use an empty temporary directory.
+The [reviewed changes](https://github.com/Blue-Cheesecake/NovelsContext/tree/4422529d7fb361b5c2d4bb63eb43f2bcadea389a/TowerOfGod/Graph/outsider/changes) cite the Markdown ledger by line. To check the evidence and rebuild a copy without touching a live graph, use an empty temporary directory.
 
 ```sh
 python3 -B Utilities/KnowledgeGraph/kg.py check TowerOfGod/Graph/outsider/graph.jsonl
@@ -557,7 +729,7 @@ python3 -B Utilities/KnowledgeGraph/kg.py update "$workdir/graph.jsonl" TowerOfG
 cmp "$workdir/graph.jsonl" TowerOfGod/Graph/outsider/graph.jsonl
 ```
 
-Review the new excerpt locations and rebuild when changing the ledger. The compact JSONL uses the repository’s sorted keys and passage digests. See the [graph specification](https://github.com/Blue-Cheesecake/NovelsContext/blob/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/Utilities/KnowledgeGraph/SPEC.md).
+Review the new excerpt locations and rebuild when changing the ledger. The compact JSONL uses the repository’s sorted keys and passage digests. See the [graph specification](https://github.com/Blue-Cheesecake/NovelsContext/blob/4422529d7fb361b5c2d4bb63eb43f2bcadea389a/Utilities/KnowledgeGraph/SPEC.md).
 <!-- END TowerOfGod/Graph/outsider/README.md -->
 
 ---
@@ -2157,7 +2329,7 @@ This is the main-series boundary. No next move, complete casualty list, stable d
 
 [Finer scene cutoffs](#src-graph-scenes-readme) · [Full subject lookup](#src-graph-reference-readme)
 
-[Collection](TOG_01_World_Laws_and_Sources.md#src-index) · [All 38 numbered pauses](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-index) · [Graph utility](https://github.com/Blue-Cheesecake/NovelsContext/blob/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/Utilities/KnowledgeGraph/README.md) · [Compiled graph](https://github.com/Blue-Cheesecake/NovelsContext/blob/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/TowerOfGod/Graph/webtoon/graph.jsonl)
+[Collection](TOG_01_World_Laws_and_Sources.md#src-index) · [All 38 numbered pauses](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-index) · [Graph utility](https://github.com/Blue-Cheesecake/NovelsContext/blob/4422529d7fb361b5c2d4bb63eb43f2bcadea389a/Utilities/KnowledgeGraph/README.md) · [Compiled graph](https://github.com/Blue-Cheesecake/NovelsContext/blob/4422529d7fb361b5c2d4bb63eb43f2bcadea389a/TowerOfGod/Graph/webtoon/graph.jsonl)
 
 Use project `TowerOfGod`, run `webtoon`, layer `canon`. This graph is an author’s index of events. Each number includes the preceding pauses and the named action on its own sheet. A pause can be **inside** its reading range. Select the last pause already reached. Before the first encounter, omit the graph.
 
@@ -2182,7 +2354,7 @@ python3 -B "$kg" query "$graph" --project TowerOfGod --run webtoon --layer canon
 
 The first query returns the witness limit for the bubble. The second returns no match. The third finds the push. The fourth identifies the name in use for the author. Wangnan cannot use the result as a personal introduction. An entity absent at an earlier cutoff can produce an unknown-entity error. Drop the entity filter and inspect the predicate if checking for its first appearance.
 
-For a remote query append `--repo Blue-Cheesecake/NovelsContext --ref` and a revision containing the graph. For a project that [inherits canon](https://github.com/Blue-Cheesecake/NovelsContext/blob/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/Utilities/KnowledgeGraph/README.md#share-canon-across-stories), insert an entry like this into the save's `inherits` array. Adjust the cutoff to the last compatible pause.
+For a remote query append `--repo Blue-Cheesecake/NovelsContext --ref` and a revision containing the graph. For a project that [inherits canon](https://github.com/Blue-Cheesecake/NovelsContext/blob/4422529d7fb361b5c2d4bb63eb43f2bcadea389a/Utilities/KnowledgeGraph/README.md#share-canon-across-stories), insert an entry like this into the save's `inherits` array. Adjust the cutoff to the last compatible pause.
 
 ```json
 {"as":"tog","path":"TowerOfGod/Graph/webtoon/graph.jsonl","project":"TowerOfGod","run":"webtoon","at":8}
@@ -2193,7 +2365,7 @@ For a remote query append `--repo Blue-Cheesecake/NovelsContext --ref` and a rev
 - Every scene ID has `summary` and `knowledge_boundary` extracts plus `mentions` links. A mention may concern a missing person. It establishes neither attendance nor direct contact.
 - Relations such as `lent`, `uses_name`, `seeks` and `informed` record an occurrence at a pause. They stay searchable as history. Check the last handover, change of aim or separation before assuming current possession, identity in use or allegiance.
 - This run contains no player state or automatic character POV. Use [the separate outsider run](#src-graph-outsider-readme) for selected character disclosures at its own cutoffs. Check the [knowledge guide](TOG_03_Characters_and_Relationships.md#src-relationships-knowledge) and the active project's evidence. The graph covers selected facts from pauses, so an empty search can mean a detail is unindexed.
-- Review [the changes](https://github.com/Blue-Cheesecake/NovelsContext/tree/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/TowerOfGod/Graph/webtoon/changes) in numeric order. To reproduce the graph after correcting the Markdown or the changes, choose a fresh output path. The tool verifies the source excerpts. Review their meaning separately.
+- Review [the changes](https://github.com/Blue-Cheesecake/NovelsContext/tree/4422529d7fb361b5c2d4bb63eb43f2bcadea389a/TowerOfGod/Graph/webtoon/changes) in numeric order. To reproduce the graph after correcting the Markdown or the changes, choose a fresh output path. The tool verifies the source excerpts. Review their meaning separately.
 
 ```sh
 python3 -B "$kg" check "$graph"
@@ -2212,7 +2384,7 @@ cmp "$graph" "$scratch/rebuilt.jsonl"
 <!-- BEGIN TowerOfGod/Graph/scenes/README.md -->
 # Tower of God · 111 scene cutoffs
 
-[Collection](TOG_01_World_Laws_and_Sources.md#src-index) · [Original 38 pauses](#src-graph-webtoon-readme) · [Full subject index](#src-graph-reference-readme) · [Compiled scenes](https://github.com/Blue-Cheesecake/NovelsContext/blob/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/TowerOfGod/Graph/scenes/graph.jsonl) · [Changes](https://github.com/Blue-Cheesecake/NovelsContext/tree/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/TowerOfGod/Graph/scenes/changes)
+[Collection](TOG_01_World_Laws_and_Sources.md#src-index) · [Original 38 pauses](#src-graph-webtoon-readme) · [Full subject index](#src-graph-reference-readme) · [Compiled scenes](https://github.com/Blue-Cheesecake/NovelsContext/blob/4422529d7fb361b5c2d4bb63eb43f2bcadea389a/TowerOfGod/Graph/scenes/graph.jsonl) · [Changes](https://github.com/Blue-Cheesecake/NovelsContext/tree/4422529d7fb361b5c2d4bb63eb43f2bcadea389a/TowerOfGod/Graph/scenes/changes)
 
 Use project `TowerOfGod`, run `scenes`. [Season 1](#src-checkpoints-detail-s1) covers 1–24, [Season 2](#src-checkpoints-detail-s2) covers 25–69 and [Season 3](#src-checkpoints-detail-s3) covers 70–111. The tables contain later spoilers. To retrieve one moment without loading later rows, query its ID in this run. Use the last action reached, even when the next action shares its episode range. Before the opening action omit the run.
 
@@ -2287,7 +2459,7 @@ python3 -B "$kg" update "$scratch/scenes.jsonl" TowerOfGod/Graph/scenes/changes/
 cmp "$graph" "$scratch/scenes.jsonl"
 ```
 
-An integrity check verifies that each excerpt still matches its source. Episode evidence and attribution require editorial review. The [utility guide](https://github.com/Blue-Cheesecake/NovelsContext/blob/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/Utilities/KnowledgeGraph/README.md) covers remote lookups, project saves and inheritance.
+An integrity check verifies that each excerpt still matches its source. Episode evidence and attribution require editorial review. The [utility guide](https://github.com/Blue-Cheesecake/NovelsContext/blob/4422529d7fb361b5c2d4bb63eb43f2bcadea389a/Utilities/KnowledgeGraph/README.md) covers remote lookups, project saves and inheritance.
 <!-- END TowerOfGod/Graph/scenes/README.md -->
 
 ---
@@ -2314,7 +2486,7 @@ python3 -B "$kg" query "$graph" --project TowerOfGod --run reference --layer nar
 python3 -B "$kg" check "$graph"
 ```
 
-[Compiled lookup](https://github.com/Blue-Cheesecake/NovelsContext/blob/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/TowerOfGod/Graph/reference/graph.jsonl) · [Reviewed input](https://github.com/Blue-Cheesecake/NovelsContext/blob/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/TowerOfGod/Graph/reference/changes/0001.jsonl) · [Research map](TOG_01_World_Laws_and_Sources.md#src-phase-2) · [Graph utility](https://github.com/Blue-Cheesecake/NovelsContext/blob/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/Utilities/KnowledgeGraph/README.md)
+[Compiled lookup](https://github.com/Blue-Cheesecake/NovelsContext/blob/4422529d7fb361b5c2d4bb63eb43f2bcadea389a/TowerOfGod/Graph/reference/graph.jsonl) · [Reviewed input](https://github.com/Blue-Cheesecake/NovelsContext/blob/4422529d7fb361b5c2d4bb63eb43f2bcadea389a/TowerOfGod/Graph/reference/changes/0001.jsonl) · [Research map](TOG_01_World_Laws_and_Sources.md#src-phase-2) · [Graph utility](https://github.com/Blue-Cheesecake/NovelsContext/blob/4422529d7fb361b5c2d4bb63eb43f2bcadea389a/Utilities/KnowledgeGraph/README.md)
 
 Rebuild from the repository root into a new file with the utility's update command and the change file above. If a paragraph moves, check its meaning again and correct the source lines before rebuilding.
 <!-- END TowerOfGod/Graph/reference/README.md -->

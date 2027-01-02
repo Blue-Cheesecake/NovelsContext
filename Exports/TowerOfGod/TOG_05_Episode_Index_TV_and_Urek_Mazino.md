@@ -2,17 +2,29 @@
 
 [01 World and laws](TOG_01_World_Laws_and_Sources.md) · [02 Story and timeline](TOG_02_Timeline_Story_and_Checkpoints.md) · [03 Characters](TOG_03_Characters_and_Relationships.md) · [04 Tests and scenes](TOG_04_Tests_and_Interactive_Scenes.md) · **05 Episodes, TV and Urek**
 
+**Phase 4 · Urek Mazino** · [Blind opening](TOG_04_Tests_and_Interactive_Scenes.md#src-side-story-opening) · [Narrator guide](#src-side-story-index) · [UM01–70](#src-side-story-episodes) · [42 stops](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-windows) · [Cast](TOG_03_Characters_and_Relationships.md#src-side-story-people) · [Two eras](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-bridge) · [Evidence](#src-side-story-sources)
+
 **Phase 3 · Irregular UCC** · [Spoiler-limited opening](TOG_04_Tests_and_Interactive_Scenes.md#src-outside-opening) · [Narrator guide](TOG_04_Tests_and_Interactive_Scenes.md#src-outside-index) · [Timeline](TOG_02_Timeline_Story_and_Checkpoints.md#src-outside-timeline) · [Witnesses](TOG_02_Timeline_Story_and_Checkpoints.md#src-outside-disclosures) · [Evidence](#src-outside-sources)
 
 **Choose the edition first.** For the main webtoon, use [the numbering guide](#src-evidence-webtoon) and the season tables below. Each row links to an episode and its English listing page. Publication dates do not measure elapsed story time.
 
 The [television guide](#src-screen-index) and [Urek Mazino register](#src-side-story-episodes) have separate numbering and spoiler boundaries. The [edition comparison](#src-screen-continuity) helps when switching between the comic and TV.
 
-Keep all five Markdown volumes in the same folder for cross-volume links. This volume includes 10 of the 137 documents in the [source snapshot](https://github.com/Blue-Cheesecake/NovelsContext/tree/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/TowerOfGod). Graph data and query tools remain in the repository.
+Keep all five Markdown volumes in the same folder for cross-volume links. This volume includes 17 of the 153 documents in the [source snapshot](https://github.com/Blue-Cheesecake/NovelsContext/tree/4422529d7fb361b5c2d4bb63eb43f2bcadea389a/TowerOfGod). Graph data and query tools remain in the repository.
 
 <a id="volume-contents"></a>
 
 ## Contents
+
+### Phase 4 in this volume
+
+- [Phase 4 · Tower of God — Urek Mazino](#src-side-story-index)
+- [Urek’s first tests · UM01–10](#src-side-story-first-tests)
+- [The Crown Game on the island · UM11–25](#src-side-story-crown-crisis)
+- [The Floor of Tests · who gets a second chance?](#src-side-story-wishes)
+- [Urek Mazino · leaving Lesters City and the fourth floor](#src-side-story-city)
+- [Urek Mazino · the groom, the wells and the rising moon](#src-side-story-moon)
+- [Urek Mazino · evidence guide and unresolved questions](#src-side-story-sources)
 
 ### Phase 3 in this volume
 
@@ -45,6 +57,592 @@ Keep all five Markdown volumes in the same folder for cross-volume links. This v
 - [Tower of God · Urek Mazino](#src-side-story-urek-mazino)
 - [Urek Mazino · Korean episode register](#src-side-story-episodes)
 - [Urek’s early climb · scenes, factions and testimony](#src-side-story-climb)
+
+---
+
+[Contents](#volume-contents) · `TowerOfGod/Canon/side_story/index.md`
+
+<a id="src-side-story-index"></a>
+
+<!-- BEGIN TowerOfGod/Canon/side_story/index.md -->
+# Phase 4 · Tower of God — Urek Mazino
+
+**For a blind start, give the player only [At the threshold](TOG_04_Tests_and_Interactive_Scenes.md#src-side-story-opening).** This directory follows Urek’s climb in the same Tower as [Bam’s story](TOG_01_World_Laws_and_Sources.md#src-index). Everything below is for the narrator and contains spoilers through UM70.
+
+Use **UM** for the Korean prequel episode, **S** and **E** for the main webtoon, and **U** for a completed scene in the [play timeline](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-windows). Record the floor and the last action as well as the number. A scene can stop inside an episode. The prequel runs from the pursuit of Phantaminum to a decision to climb on. The remaining climb, the formation of Wolhaiksong and the interval before Bam's arrival have gaps. [How the two eras connect](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-bridge)
+
+## Choose one starting point
+
+| Moment | Load first | What drives the next exchange |
+| --- | --- | --- |
+| An independent Irregular arrives near Urek’s crossing | [Opening](TOG_04_Tests_and_Interactive_Scenes.md#src-side-story-opening) · [Headon and entry](#src-side-story-first-tests) | Who can hear the newcomer, and what they ask for. Meeting Urek requires an overlap. |
+| One applicant in a field of many | [First tests, UM01–10](#src-side-story-first-tests) · [People](TOG_03_Characters_and_Relationships.md#src-side-story-people) | A place on a team, a rule someone else received in private, a shortfall in technique. |
+| The throne and the attack on the exam | [Crown crisis, UM11–25](#src-side-story-crown-crisis) | Score, predators and the danger to the staff operate at once. Locate the observer before describing either fight. |
+| The handover, the wishes and the last test | [UM26–48](#src-side-story-wishes) · [Light and the Outside](TOG_01_World_Laws_and_Sources.md#src-side-story-light) | A private offer can change a collective result. Check the distinction between a speaker's account and a demonstrated effect. |
+| Leaving 2F, Garam, the city and the canyon | [UM49–60](#src-side-story-city) · [Urek and his companions](TOG_03_Characters_and_Relationships.md#src-side-story-friendship) | What the survivors can say, what residents stand to lose, who heard the result and who has a pass. |
+| The ship, the well or the aftermath | [UM61–70](#src-side-story-moon) · [Carry the consequences forward](TOG_04_Tests_and_Interactive_Scenes.md#src-side-story-play) | A Pocket notice, physical access, grief and a private offer give different parties different choices. |
+| A scene in Bam's era | [Main chronology](TOG_02_Timeline_Story_and_Checkpoints.md#src-02-base-timeline) · [Cross-era checks](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-bridge) | Who lived through the earlier event, what they retained, and why they might tell it now. |
+
+## Prepare a turn
+
+1. Load the active project, its user-controlled character (UCC), existing decisions and applicable saves. Keep this shared collection free of invented entrants. If “with Urek” is ambiguous, ask whether the user means **crossing near him, climbing alongside him or meeting him as a Ranker**.
+2. Find the last completed [scene](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-windows). Query the [Urek graph and the relevant witness](TOG_04_Tests_and_Interactive_Scenes.md#src-graph-urek-readme) at that point. Before the threshold use no retrospective facts. Keep the rest of the episode available to the narrator only. For a scene inside a range, add just the actions already witnessed.
+3. Use [Tower laws](TOG_01_World_Laws_and_Sources.md#src-laws-index), [positions](TOG_04_Tests_and_Interactive_Scenes.md#src-positions-index) and [terms](TOG_01_World_Laws_and_Sources.md#src-glossary) as shared background. Take the examiner, test, permissions and danger from the episode in this era. A rule posted in Bam’s test room can be absent in Urek’s field.
+4. Choose a speaker's immediate need, relationship and source of information. Use the [cast directory](TOG_03_Characters_and_Relationships.md#src-side-story-people) and [dialogue notes](TOG_03_Characters_and_Relationships.md#src-side-story-friendship). Apply [Interactive, Narrative or Hybrid](TOG_01_World_Laws_and_Sources.md#src-00-start-here) and the [worked branches](TOG_04_Tests_and_Interactive_Scenes.md#src-side-story-play). Stop before supplying an unresolved choice for the user.
+5. Record exactly what changed. Allow unaffected events to advance. When the change removes a cause, reconsider its dependents before rejoining the published route. Never repair the route by quietly restoring a missing victim, object, vote or permission.
+
+For a fact check, use the [70 publisher links](#src-side-story-episodes), [edition and title guide](#src-side-story-urek-mazino), [evidence notes](#src-side-story-sources) and [short account of the climb](#src-side-story-climb). Korean panels govern the earlier period. The anime can illustrate an adaptation of a later scene. It supplies no missing installment of this climb.
+<!-- END TowerOfGod/Canon/side_story/index.md -->
+
+---
+
+[Contents](#volume-contents) · `TowerOfGod/Canon/side_story/first_tests.md`
+
+<a id="src-side-story-first-tests"></a>
+
+<!-- BEGIN TowerOfGod/Canon/side_story/first_tests.md -->
+# Urek’s first tests · UM01–10
+
+[Urek era guide](#src-side-story-index) · [Episode register](#src-side-story-episodes) · [Next · the Crown Game](#src-side-story-crown-crisis)
+
+**Start on 2F during Urek’s own climb.** Urek came after Phantaminum. Other candidates meet a man who needs the local rules explained to him and can put an examiner on the defensive. Let the two impressions coexist. A second outsider in this cohort would need a separate account of entry, registration and what each official saw. [Series premise](https://www.webtoons.com/en/fantasy/tower-of-god-urek-mazino/list?title_no=8136) · [UM01][src-side-story-first-tests-um1]
+
+Episode links below open the Korean original. Selected panels were checked directly, especially the announcements, bargains and ticket inspection. The linked chapter accounts and [Korean character notes, §3][src-side-story-first-tests-cast] supply additional sequence and names. Use Rue for 루, also rendered Lu or Lou. The unnamed Princess stays unnamed in the early scenes. Advice for a new branch is an inference.
+
+## UM01 · Before the field
+
+**Direct check of [the threshold][src-side-story-first-tests-um1].** There are two kinds of invitation here. Headon describes the opportunity of entering the Inner Tower as a selected Regular. His own judgment of the particular person standing in front of him is very different. He asks Urek to stay out and warns against his involvement. Urek interrupts to test the claim about finding everything, reasons from the direction Phantaminum went and the absence of a known exit, and insists on entering. Headon acknowledges the choice of someone who opened the door and uses the staff. The blue opening leads into this climb.
+
+**Reader and witness.** The opening history of [Light and the King of Jewels](TOG_01_World_Laws_and_Sources.md#src-side-story-light) is a reader introduction. Headon's private reaction and the words he actually speaks are different evidence. A second entrant who misses the beginning might see only the staff move. Urek can know his quarry without knowing the Tower's term for his own status. That conversation comes [later, with Danjon](#src-side-story-crown-crisis).
+
+For a second outsider, decide whose crossing happened first, what was audible and whether a common language exists. Do not recycle another entrant's test, weapon, sponsor, threat or welcome. The [opening sheet](TOG_04_Tests_and_Interactive_Scenes.md#src-side-story-opening) gives one independent start.
+
+## UM01–02 · Who counts as a target?
+
+**The announcement.** There are 400 people on the field. The game ends when the count reaches 200. If it has failed to reach 200 within an hour, everyone fails. A candidate lying unconscious can still matter to that count. Rohan survives waking a sleeping Urek, despite losing consciousness. Avoid treating every fallen figure as one of the required deaths. [UM01, loudspeaker and field][src-side-story-first-tests-um1] · [Rohan’s entry][src-side-story-first-tests-cast]
+
+**Three ways to read the same order.** Evelyn protects Rue while hunting strong opponents who might endanger her later. Rue can thank her and still feel diminished by her explanation. The Princess presses the issue of the last elimination. Urek disputes their need to choose between themselves and turns his attention on Danjon. His challenge to an official does not settle whether an official could count toward the quota. [UM01][src-side-story-first-tests-um1] · [Opening recap, chapters 1–2][src-side-story-first-tests-opening]
+
+**Who sees the consequences.** Danjon invokes the examiner’s authority to discipline rule breakers. Urek gets Danjon’s hand off him. Chief examiner Rahab intervenes and the first test closes. A survivor can report the confrontation. Rahab reprimands Danjon and examines Urek’s record away from those witnesses. A candidate hoping for a rematch will instead meet Gisli at the next venue. Keep Rahab distinct from the floor’s Administrator. [UM02, field and office][src-side-story-first-tests-um2] · [Staff, §3.2][src-side-story-first-tests-cast]
+
+**If the user-controlled character changes the last elimination**, establish whether the announcement has already ended the test. A timely intervention could spare someone and still leave another death necessary. An early end could deprive the Princess of a close look at Urek’s strength or deny Danjon a public reason to resent him.
+
+## UM03–04 · Flip or Flop
+
+| Moment | What the candidates learn | Why the timing matters |
+| --- | --- | --- |
+| [UM03, demonstration][src-side-story-first-tests-um3] | Gisli makes candidates reproduce the Goat’s fast sequence of palm and hand positions. **24** copy it correctly. They earn the right to nominate someone who missed it. | These are selectors. The result is still a long way from a final roster. The [recap][src-side-story-first-tests-opening] gives 27 here. The Korean announcement gives 24 twice. |
+| [UM03, first nomination][src-side-story-first-tests-um3] | Evelyn picks someone she noticed in the field and plays too fast for him. Only after this failure does the price become plain. The Goat swallows the unsuccessful candidate. | Someone who volunteers after this demonstration takes a different risk from the first volunteer. Evelyn’s speed and her willingness to slow down later both convey judgment. |
+| [UM03, first pairs][src-side-story-first-tests-um3] | Urek trusts Rohan to follow. Rohan treats that as a rare vote of confidence. Gisli reports seven successful pairings. One representative now plays for a pair. | Rohan’s extravagant deference has a cause beyond fear. A teammate can tease him about it without knowing what the invitation meant. |
+| [UM03–04, next choice][src-side-story-first-tests-um4] | Urek deliberately misses a round. A skilled player who misses may escape a compulsory match because others fear challenging them. The Princess challenges him anyway and ends up inside the Goat. | Urek has read the incentives. The Princess is willing to pay for the chance to recruit him. Everyone outside sees the apparent loss. |
+| [UM04, two offers][src-side-story-first-tests-um4] | Urek and Evelyn both want Rue. Gisli lets Rue decide. He chooses Evelyn. Neo approaches Urek and warns him about his own reliability. Urek accepts the challenge. | Rue’s choice gives Evelyn a reason to trust him. Neo’s similarity to Rue interests Urek, who notices a faint smell of salt. The smell alone cannot establish a family connection. [Candidates, §3.1][src-side-story-first-tests-cast] |
+
+**Two versions of the result.** Ten teams of three advance in the public count of 30. Urek, Rohan and Neo form one team. Evelyn, Rue and the older Sancho form another. In private Gisli tells the three swallowed candidates, including the Princess, that each has a route back by personally eliminating one of the official qualifiers before the next test. She calls them Cuckoos. Gisli also recognizes the Princess’s capacity for possession. An onlooker outside the Goat has no access to this conversation. [UM04, private briefing and final announcement][src-side-story-first-tests-um4]
+
+**If another candidate wants Rue**, give Rue a reason to answer. Joining Urek in his place could leave Neo outside the team and change who explains Shinsu that night. Taking a place on Evelyn’s team would affect who later looks for Rue in dangerous territory. Record the third person in each group before moving to the ship.
+
+## UM05–06 · The classroom and the deal
+
+Position training runs aboard the cruise ship alongside the other tests. Each instructor assesses their own class. High marks earn benefits and an unsatisfactory assessment can eliminate someone who passed the other tests. Track the assessment separately from team membership and possession of a boarding ticket. [UM05, Danjon’s briefing][src-side-story-first-tests-um5]
+
+| Class | What to play | What a classmate can miss |
+| --- | --- | --- |
+| Fishermen under Danjon | Urek can lift his instructor in grappling. Danjon offers to pass everyone present if Urek puts him down, falls and acknowledges defeat. Urek takes the bargain and performs the loss. | A late arrival hears Danjon explain away his own earlier fall and praise Urek. An eyewitness has grounds to challenge that version. The deal covers this exercise. [UM06, end of the bout][src-side-story-first-tests-um6] |
+| Spear Bearers under Heidi | Rohan can explain how to put strength behind a throw. Rue struggles even to balance the spear. When he finally hits a target, Heidi has a concrete improvement to praise. | A useful instructor can be a nervous teammate in another room. Rohan backs Urek’s judgment of Rue even when Rue doubts himself. [UM06][src-side-story-first-tests-um6] · [UM10][src-side-story-first-tests-um10] |
+| Wave Controllers under Baskerville | Neo gets a result within a day. He takes pride in it and interprets Urek’s ignorance as a product of an isolated upbringing. Urek later seeks instruction from Baskerville despite his Fisherman assignment. | Asking for a lesson neither changes a candidate’s assessed position nor proves inability. [UM07][src-side-story-first-tests-um7] · [UM10 account][src-side-story-first-tests-r10] |
+| Scouts under Gisli | Lo Po Bia Evelyn resists pressure to use her family’s Anima talent. She has already told friends that touching things can ruin them. In UM10 Gisli presses her to touch a dog. It attacks its handler and is killed. | The instructor sees unused talent where Evelyn anticipates injury. The class has seen one animal react. It cannot predict what the Queen will choose. [UM07][src-side-story-first-tests-um7] · [UM10][src-side-story-first-tests-um10] · [Evelyn’s record][src-side-story-first-tests-cast] |
+| Light Bearers under Poudre | This role coordinates the field from the rear. Po Bidau Berber is a peer to watch as the next game approaches. | A candidate trained to coordinate still needs a view, a report or a working instrument. [UM05][src-side-story-first-tests-um5] · [Positions and roster][src-side-story-first-tests-cast] |
+
+## UM07–10 · The boarding tickets
+
+1. **Before the disturbance.** Rue tries a canned drink in company. Evelyn’s hesitation about touch and Neo’s reaction to Rue’s shirt are small clues in a social scene. Roughly four hours later the group separates. Rohan goes with Rue and Evelyn. Neo stays with Urek. That separation determines who can see each emergency. [UM07][src-side-story-first-tests-um7] · [Evening account][src-side-story-first-tests-r7]
+2. **Two views of one attempt.** Neo demonstrates forming a bang and filling it with Shinsu. Urek sees little useful effect near his hands. Outside the ship, staff see an enormous mass growing. A second attempt makes the problem worse. Inside, a ticket thief targets Rue and Rohan intervenes. The Princess goes after Urek. [UM07][src-side-story-first-tests-um7] · [UM07 discussion][src-side-story-first-tests-r7]
+3. **What a ticket buys.** The Princess wants Urek’s ticket. A different ticket falls within his reach. The announcement gives a ten-minute inspection window. The ghost conductor requires the correct pass, so a person holding a ticket can still be in danger. In their exchange the Princess also explains the king’s adoptive role and the right of a Princess awarded a Month weapon to seek an audience. Urek now has a reason to stay on speaking terms with her. [UM08, corridor and inspection][src-side-story-first-tests-um8] · [UM08 discussion][src-side-story-first-tests-r8]
+4. **What the conductor knows.** Attacking the regenerating conductor fails to settle ownership. It knows about the special assignment and says an exchange can qualify them both. The [UM09 reader account][src-side-story-first-tests-r9] identifies the relevant ticket as the first one the Princess stole, now held by Urek. Her desire to make him fail survives the offer. Keep the initial inspection window separate from any extra time allowed to fix the mismatch. [UM09, conductor’s ruling][src-side-story-first-tests-um9]
+5. **What changes the fight.** Urek attempts finer control. Rahab’s dark Shinsu interrupts the confrontation and suppresses the surge. Urek recognizes a resemblance to the power of those who swallow Light and wonders about Phantaminum. That association is his. The Princess and Urek return the tickets to each other. Neo advises caution around Rahab and gives a commonplace reason for knowing the chief examiner. The next day brings renewed training. [UM09][src-side-story-first-tests-um9] · [UM10][src-side-story-first-tests-um10] · [Exchange and warning][src-side-story-first-tests-r10]
+
+**A useful decision for a new participant.** Someone who picks up the dropped ticket can hand it over, offer it in trade or keep moving. Pause before deciding for the player. Record whose ticket it originally was, who took it first, who holds it now, and who heard the conductor. If the Princess gets what she needs early, her reason to fight Urek can outlast the inspection. If Neo is elsewhere, explain how Urek attempts the technique and who first notices a disturbance.
+
+**Carry forward to [UM11](#src-side-story-crown-crisis).** Confirm the two trios, any missing candidate, the result of the ticket check, Rue’s progress and the witnesses to the dog incident. Rue still wears his own cap. A stranger who notices the shirt has a question to ask. Its connection to the Ascetics and the cost of their pilgrimage unfold later.
+
+[src-side-story-first-tests-um1]: https://m.comic.naver.com/webtoon/detail?listPage=3&listSortOrder=DESC&no=1&titleId=838432&week=tue
+[src-side-story-first-tests-um2]: https://m.comic.naver.com/webtoon/detail?listPage=3&listSortOrder=DESC&no=2&titleId=838432&week=tue
+[src-side-story-first-tests-um3]: https://m.comic.naver.com/webtoon/detail?listPage=3&listSortOrder=DESC&no=3&titleId=838432&week=tue
+[src-side-story-first-tests-um4]: https://m.comic.naver.com/webtoon/detail?listPage=3&listSortOrder=DESC&no=4&titleId=838432&week=tue
+[src-side-story-first-tests-um5]: https://m.comic.naver.com/webtoon/detail?listPage=3&listSortOrder=DESC&no=5&titleId=838432&week=tue
+[src-side-story-first-tests-um6]: https://m.comic.naver.com/webtoon/detail?listPage=3&listSortOrder=DESC&no=6&titleId=838432&week=tue
+[src-side-story-first-tests-um7]: https://m.comic.naver.com/webtoon/detail?listPage=3&listSortOrder=DESC&no=7&titleId=838432&week=tue
+[src-side-story-first-tests-um8]: https://m.comic.naver.com/webtoon/detail?listPage=3&listSortOrder=DESC&no=8&titleId=838432&week=tue
+[src-side-story-first-tests-um9]: https://m.comic.naver.com/webtoon/detail?listPage=3&listSortOrder=DESC&no=9&titleId=838432&week=tue
+[src-side-story-first-tests-um10]: https://m.comic.naver.com/webtoon/detail?listPage=3&listSortOrder=DESC&no=10&titleId=838432&week=tue
+[src-side-story-first-tests-cast]: https://www.namu.moe/w/우렉%20마지노%28웹툰%29/등장인물
+[src-side-story-first-tests-opening]: https://animemangatoon.com/urek-mazino-chapter-1-4-story-of-a-regular-in-tower-of-god/
+[src-side-story-first-tests-r7]: https://www.reddit.com/r/TowerofGod/comments/1kfc37r
+[src-side-story-first-tests-r8]: https://www.reddit.com/r/TowerofGod/comments/1kkt7rm
+[src-side-story-first-tests-r9]: https://www.reddit.com/r/TowerofGod/comments/1kqcj0r
+[src-side-story-first-tests-r10]: https://www.reddit.com/r/TowerofGod/comments/1kvvm7p
+<!-- END TowerOfGod/Canon/side_story/first_tests.md -->
+
+---
+
+[Contents](#volume-contents) · `TowerOfGod/Canon/side_story/crown_crisis.md`
+
+<a id="src-side-story-crown-crisis"></a>
+
+<!-- BEGIN TowerOfGod/Canon/side_story/crown_crisis.md -->
+# The Crown Game on the island · UM11–25
+
+[Urek era guide](#src-side-story-index) · [First tests](#src-side-story-first-tests) · [Episode register](#src-side-story-episodes)
+
+**Pick a place to stand.** A candidate by the throne can count time. Someone riding with Evelyn can see what happens to the crown. Neo knows who wounded Rohan. Urek has to ask. These scenes overlap within one outdoor test on the Second Floor. Each change of viewpoint reveals something the other groups can still get wrong.
+
+The episode links open the Korean original. Key passages checked directly include the scoring announcement, the Administrator’s ruling, Urek’s conversation with Danjon and the terms of the second duel. The linked reader accounts supplement the action between those passages. The [Korean cast guide][src-side-story-crown-crisis-cast] helps match names across translations. Cheon-geum and Lapis refer to the same man. Use whichever name the speaker has learned. The branch suggestions are writing guidance.
+
+## UM11 · What the announcement actually changes
+
+On his morning run Urek is easy to flatter. Aru, a fellow Fisherman, has planned the encounter and brought a drink. She wants his help getting through the next test. Her teammate Gojung watches jealously. His miniature Observer on Aru gives him a private way to follow her. Check its location and what it can pick up before giving him information. [UM11][src-side-story-crown-crisis-um11] · [Morning account][src-side-story-crown-crisis-r11] · [Aru and Gojung, §3.1][src-side-story-crown-crisis-cast]
+
+Bichon, the penguin with a squid, has as much right to be here as anyone. Urek’s astonishment interrupts her sunbathing. Po Bidau Berber, a Light Bearer, shares Urek’s enthusiasm for a comic. The call to assemble interrupts a conversation about his family. Either encounter gives a new participant an opening that has little to do with fighting. [UM11][src-side-story-crown-crisis-um11] · [Bichon and Berber, §3.1][src-side-story-crown-crisis-cast]
+
+| What to track | What the players can act on |
+| --- | --- |
+| Clock and terrain | Baskerville briefs the candidates. The game starts at 10 a.m. on an island. Pockets supply information about the animals. The [chapter account][src-side-story-crown-crisis-r11] gives a nine-hour limit ending at 7 p.m. [UM11, arrival and start][src-side-story-crown-crisis-um11] |
+| Crown and throne | Find the crown. Wear it while seated on the central throne to accumulate time. Losing both to another team ends that interval. Compare team totals. The top five advance and equal times qualify together. [UM11, throne demonstration][src-side-story-crown-crisis-um11] |
+| Last possession | The team holding both at the end wins regardless of elapsed time, per the [chapter account][src-side-story-crown-crisis-r11]. Rue wants to sit promptly. Evelyn sees the attraction of hiding the crown until the finish. Sancho dotes on them both. |
+| Violence | The start signal permits killing among contestants. A Spear Bearer who just exchanged good wishes with Rohan attacks him. Urek intercepts the throw, Neo seizes the attacker and the opposing team retreats. [UM11][src-side-story-crown-crisis-um11] · [Opening exchange][src-side-story-crown-crisis-r11] |
+
+**What the instructors know.** Gisli sees danger in moving the game outdoors. Heidi expects the chief examiner to have taken precautions. Poudre discovers that the crown is actually in the Dolphin Queen’s territory. A player who has read the animal file still has to locate the crown. [UM11][src-side-story-crown-crisis-um11] · [Staff discussion][src-side-story-crown-crisis-r11]
+
+**Two teams without Light Bearers.** Neo proposes waiting by the throne for another team to deliver the crown. Urek leaves to meet Danjon. Sancho suggests following a good Light Bearer instead. The Scouts split up when Berber’s team does. Berber lures Evelyn into a cave, gets away and leaves her without a working Observer. A Bull takes her to its nest, where the man in the X shirt lies. Sending a new Light Bearer along could remove the reason to follow Berber in the first place. [UM11, separation][src-side-story-crown-crisis-um11] · [Cave account][src-side-story-crown-crisis-r11] · [UM13, nest][src-side-story-crown-crisis-um13] · [Rescue setup][src-side-story-crown-crisis-r13]
+
+## UM12–13 · A duel during the test
+
+1. **Danjon supplies the procedure.** Urek makes his Pocket visible and requests a fight with a Ranker. The function normally serves ranking contests between Rankers. Some Regulars have used it. This is a separate authorization from the permission to kill during the game. [UM12, Pocket menu][src-side-story-crown-crisis-um12]
+2. **The Administrator makes a decision.** It recognizes Urek’s origin Outside in its own thoughts, permits this duel and holds both participants responsible for what follows. Danjon is surprised at how easily permission comes. When Urek asks how to fight the Administrator itself, it invites a challenge to the Tower’s laws without prior permission. Keep that answer specific to the question he asked. [UM12, Administrator exchange][src-side-story-crown-crisis-um12]
+3. **A reasonable tactic fails.** Danjon sees Urek’s inaccuracy with Shinsu and closes to grapple. Even with reinforcement he cannot budge him. At this stage Urek finds himself stronger when he stops trying to use Shinsu. [UM12 account][src-side-story-crown-crisis-r12] · [UM13][src-side-story-crown-crisis-um13] · [Duel account][src-side-story-crown-crisis-r13]
+4. **Two people learn different things.** Urek tells Danjon he came from Outside. He then needs Danjon to explain what an Irregular is. Danjon cites Jahad and the heads of the Ten Great Families. Urek immediately wants to know whether any of them got out again. Danjon now has a first-person claim to weigh. Neither this exchange nor the Administrator’s thoughts constitute a public announcement. [UM13, conversation after the fight][src-side-story-crown-crisis-um13]
+5. **Danjon gives away an island.** His account of the despair the first climbers left behind jars with Urek’s experience Outside. Leave the discrepancy open. Urek then asks about a place on this floor that smells of salt. Danjon supplies the word *island* while pleading ignorance. Urek bluffs that he has seen it, catches Danjon in the lie and uses his beloved toy rabbit as leverage. Urek hears details that readers get later in UM20. [UM13, salt question][src-side-story-crown-crisis-um13] · [Danjon, §3.2][src-side-story-crown-crisis-cast] · [Conversation][src-side-story-crown-crisis-r13]
+
+**For a second outsider**, separate a rival’s suspicion, a candidate’s admission, the Administrator’s recognition and a ruling on a particular fight. A witness to Urek’s victory could testify to his strength while missing every word about his origin. A user-controlled character asking for a duel still needs an answer to their own request.
+
+## UM14–16 · Why the Queen matters to three different people
+
+- **Urek needs the crown.** He wants to confront Rahab over what he just learned but fears losing the chance to meet the family heads and find a way out. The Queen attacks and he strikes back. Danjon warns that her death could destroy the island’s ecological balance. Urek follows her by air, looking for a way to get the crown without defeating her. His ability to fly this early in the climb shocks Danjon. [UM14][src-side-story-crown-crisis-um14] · [Warning][src-side-story-crown-crisis-r14] · [UM15][src-side-story-crown-crisis-um15] · [Pursuit][src-side-story-crown-crisis-r15]
+- **Evelyn wants an answer for Rue.** Her touch turns a Bull against the herd. The stranger escaping with her wears an X like Rue’s and has no idea what a Regular is. He connects the clothes to the cursed people in his village and describes a failed pilgrimage. Evelyn offers to hold off the Bulls and wants him to tell her later how to lift the curse. Her delight at the prospect of rescuing Rue is loud enough for the Queen to hear. [UM15][src-side-story-crown-crisis-um15] · [Conversation][src-side-story-crown-crisis-r15]
+- **Sancho wants his team alive.** The stranger draws away Bulls. The alpha avoids Evelyn’s hand despite her use of Observers. Rue reaches her. Sancho tries a family wand whose stone lets even an ordinary person use Shinsu. He misses. The alpha kills him before the Queen knocks it down and approaches Evelyn. [UM16][src-side-story-crown-crisis-um16] · [Rescue account][src-side-story-crown-crisis-r16] · [Sancho, §3.1][src-side-story-crown-crisis-cast]
+
+**A choice with a short window.** A Scout could warn Sancho about the alpha’s movement before he fires. If the warning saves him, keep the old man present for the next decision about the crown. Reconsider how the Queen and Evelyn make first contact if Rue has no reason to cry for help over Sancho’s body.
+
+## UM17–19 · What an alliance costs
+
+| Scene | What changes hands or becomes known |
+| --- | --- |
+| [UM17, rival teams][src-side-story-crown-crisis-um17] | Two teams consider swapping one member each as insurance against betrayal. Elsewhere the Princess blocks a spear aimed at Bichon. The attacker offers his team’s support. She kills him and challenges the others in hiding to come out. Her contempt for opportunism can make an apparently helpful intervention dangerous. [UM17 account][src-side-story-crown-crisis-r17] |
+| [UM17][src-side-story-crown-crisis-um17]–[18, examiner’s intervention][src-side-story-crown-crisis-um18] | Lapis sees potential in the Princess as a vessel for Mago. Baskerville confronts him. Lapis overwhelms the instructor with numerous bangs and kills him, anxious to avoid Rahab’s attention. Urek misses this encounter. Keep the identity of Baskerville’s killer from him until he has evidence. [Confrontation][src-side-story-crown-crisis-r17] · [Death][src-side-story-crown-crisis-r18] · [Later discovery, UM29][src-side-story-crown-crisis-r29] |
+| [UM18, by Sancho][src-side-story-crown-crisis-um18] | The Queen reaches toward Evelyn first. Evelyn touches her without provoking a frenzy. The Queen lets her and Rue ride but refuses to surrender the crown. They consider having the Queen sit with them aboard. No examiner has agreed to count that. [Queen’s response][src-side-story-crown-crisis-r18] |
+| [UM18, two proposals][src-side-story-crown-crisis-um18] | The Princess tries force and then invokes her status. The Queen refuses her too. Urek proposes keeping everyone off the throne until time expires so all teams tie at zero. Elsewhere Lapis gives the alpha Bull power. It turns on him and he forces it to submit. [Competing plans][src-side-story-crown-crisis-r18] |
+| [UM19, searching for the stranger][src-side-story-crown-crisis-um19] | Evelyn tells Rue she saw someone dressed like him and denies having spoken to him. She asks Urek to find him. Urek wants agreement on the crown plan in exchange. He enlists two Light Bearers and Aru volunteers. Heidi privately questions Rahab’s earlier assessment of these candidates. [UM19 account][src-side-story-crown-crisis-r18] |
+
+**Play Evelyn’s omission.** Rue can ask where the stranger went. A witness could correct her, wait to speak to her alone or help look for him. If Rue learns why she asked about the curse, allow him to decide what he is willing to explain. Nothing about an X on a shirt settles a blood relationship.
+
+## UM20–22 · Two emergencies compete for Urek’s time
+
+**What the reader learns in retrospect.** Danjon’s account places the Ascetics on an island smelling of salt. They leave to reach a flower in a castle guarded by Angels. The Rankers called Angels kill the pilgrims. In Danjon’s telling, they expect the blood to turn the flower red and gain power and a wish for themselves. Keep their expectation distinct from a witnessed result. The flashback gives Urek context for the clothes. Rue and Evelyn did not hear that conversation. [UM20][src-side-story-crown-crisis-um20] · [Danjon’s account][src-side-story-crown-crisis-r20]
+
+**Near the decoy.** Urek intercepts Lapis trying to leave before Rahab notices. Neo’s Pocket distress signal diverts him. Neo and Rohan have concealed a rock to look like the crown. Neo moves the bait beyond an enemy Spear Bearer’s support and sets Rohan up for a hidden throw. The Princess gets behind Rohan first and wounds him with her needle. Her teammate Pax checks the fake. Neo forms an Orb. [UM20][src-side-story-crown-crisis-um20] · [Ambush][src-side-story-crown-crisis-r20]
+
+**What the Princess reads correctly.** She recognizes the Orb from a book and sees one beam splitting into three. She thinks Neo is buying time and closes in. He has concealed a second line of fire. Her durability lets her survive his better tactic and stab him. Her arm hurts afterward. Neo privately doubts he can keep borrowing power from the jewel. The empowered Bull kills Pax. Urek arrives with Aru, sees Rohan down and blames the Bull. [UM21][src-side-story-crown-crisis-um21] · [Fight account][src-side-story-crown-crisis-r21]
+
+**Near the smaller dolphins.** Rue and Evelyn follow the stranger with the Queen. Lapis expects her to tread carefully around the Net Dolphins. Instead she can absorb them to rebuild a damaged foot and shape them into a weapon. She can consume or repel his Shinsu. Dark interference obscures the instructors’ Lighthouse view. Poudre suspects Rahab. His spear pierces the Queen and the real crown falls. Record its location separately from the decoy. [UM22][src-side-story-crown-crisis-um22] · [Witnesses and attack][src-side-story-crown-crisis-r22]
+
+## UM23–25 · The cost of a mistaken accusation
+
+**UM23.** The Princess is prepared to correct Urek about Rohan. Neo wants him focused on the immediate threat. The Bull goes down, mutates under the jewel’s influence and scratches Urek. He breaks the jewel and demands its source. A player who tells him the truth early risks redirecting his anger while the Bull can still get up. [UM23][src-side-story-crown-crisis-um23] · [Neo’s intervention][src-side-story-crown-crisis-r23]
+
+**UM24.** The Bull points out Lapis. Urek kills it and leaves Rohan in the care of Neo and the Princess. Evelyn and Rue go to the fallen Queen. Staff watching Rahab confront an intruder have a ready explanation for the fight, though Heidi wonders. Urek interrupts both men and demands responsibility for the wound. Rahab owns the strike. [UM24][src-side-story-crown-crisis-um24] · [Confrontation][src-side-story-crown-crisis-r23]
+
+**UM25.** Rahab wants to know how Urek recognizes the jewel. Urek wants to know how these men acquired it. Rahab calls for a Pocket duel. Urek asks for two concessions if he wins. Rahab agrees, confident Urek will lose. The system approves a duel between a Regular and High Ranker Rahab. [UM25, jewel exchange and closing Pocket panels][src-side-story-crown-crisis-um25]
+
+1. Defeating Rahab must not get Urek disqualified from the test.
+2. If the test ends without any candidate wearing the crown, everyone passes on a tie. Urek undertakes to prevent anyone from wearing it.
+
+**Pause here for a player holding the crown.** Carrying it, putting it on and scoring time on the throne are three different actions. The wording of Urek’s bargain makes wearing it a risk even before the clock registers a point. Someone who only heard Baskerville’s announcement could miss that distinction. Track whether word of the bargain has reached them. The duel and the game still have to play out. Continue with [UM26 and the fate of the crown](#src-side-story-wishes).
+
+[src-side-story-crown-crisis-um11]: https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=11&titleId=838432&week=tue
+[src-side-story-crown-crisis-um12]: https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=12&titleId=838432&week=tue
+[src-side-story-crown-crisis-um13]: https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=13&titleId=838432&week=tue
+[src-side-story-crown-crisis-um14]: https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=14&titleId=838432&week=tue
+[src-side-story-crown-crisis-um15]: https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=15&titleId=838432&week=tue
+[src-side-story-crown-crisis-um16]: https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=16&titleId=838432&week=tue
+[src-side-story-crown-crisis-um17]: https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=17&titleId=838432&week=tue
+[src-side-story-crown-crisis-um18]: https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=18&titleId=838432&week=tue
+[src-side-story-crown-crisis-um19]: https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=19&titleId=838432&week=tue
+[src-side-story-crown-crisis-um20]: https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=20&titleId=838432&week=tue
+[src-side-story-crown-crisis-um21]: https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=21&titleId=838432&week=tue
+[src-side-story-crown-crisis-um22]: https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=22&titleId=838432&week=tue
+[src-side-story-crown-crisis-um23]: https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=23&titleId=838432&week=tue
+[src-side-story-crown-crisis-um24]: https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=24&titleId=838432&week=tue
+[src-side-story-crown-crisis-um25]: https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=25&titleId=838432&week=tue
+[src-side-story-crown-crisis-cast]: https://www.namu.moe/w/우렉%20마지노%28웹툰%29/등장인물
+[src-side-story-crown-crisis-r11]: https://www.reddit.com/r/TowerofGod/comments/1l1k9g5
+[src-side-story-crown-crisis-r12]: https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-12-spoilers-discussion.3034831/
+[src-side-story-crown-crisis-r13]: https://www.reddit.com/r/TowerofGod/comments/1lcwopi
+[src-side-story-crown-crisis-r14]: https://www.reddit.com/r/TowerofGod/comments/1lii7w8
+[src-side-story-crown-crisis-r15]: https://www.reddit.com/r/TowerofGod/comments/1lo8uga
+[src-side-story-crown-crisis-r16]: https://www.reddit.com/r/TowerofGod/comments/1ltve7m
+[src-side-story-crown-crisis-r17]: https://www.reddit.com/r/TowerofGod/comments/1lzo6es
+[src-side-story-crown-crisis-r18]: https://www.reddit.com/r/TowerofGod/comments/1m5m53y
+[src-side-story-crown-crisis-r20]: https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-20-spoilers-discussion.3035620/
+[src-side-story-crown-crisis-r21]: https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-21-spoilers-discussion.3036560/
+[src-side-story-crown-crisis-r22]: https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-22-spoilers-discussion.3036624/
+[src-side-story-crown-crisis-r23]: https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-23-24-spoilers-discussion.3036667/
+[src-side-story-crown-crisis-r29]: https://www.reddit.com/r/TowerofGod/comments/1nnonxm
+<!-- END TowerOfGod/Canon/side_story/crown_crisis.md -->
+
+---
+
+[Contents](#volume-contents) · `TowerOfGod/Canon/side_story/wishes.md`
+
+<a id="src-side-story-wishes"></a>
+
+<!-- BEGIN TowerOfGod/Canon/side_story/wishes.md -->
+# The Floor of Tests · who gets a second chance?
+
+[Urek Mazino index](#src-side-story-index) · [Episode locator](#src-side-story-episodes) · [Early climb](#src-side-story-climb) · [Light, the jewels and the two battles](TOG_01_World_Laws_and_Sources.md#src-side-story-light)
+
+**UM26–48 spoilers.** During Urek’s climb there are three different reasons to enter the castle. The candidates need a result that counts for promotion. The Ascetics want release from a cycle of deaths. Neo wants another chance at a decision he made before Urek came. A single character can have a stake in all three.
+
+UM links open the Korean serial. The scene order below draws on those episodes and the linked reader accounts. Selected original panels were checked for Leo’s account of two timelines, the revised test sequence, the Scout exit, Rue’s appeal, the altar rules and Jeanne’s release. The English discussion threads often relay the same reader’s work. Treat names, reconstructions of private thoughts and fine timing within a fight with care. The [Korean cast guide][src-side-story-wishes-cast] helps track offices and aliases. Rue also appears as Lu or Lou, Gojung as Gogojung, Lapis as Cheongeum and Obrion as Aubrion.
+
+## Where the Crown Game leaves everyone
+
+| When | What changes | What a witness can use |
+| --- | --- | --- |
+| [UM26](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=26&titleId=838432&week=tue) · [UM27](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=27&titleId=838432&week=tue) | Urek’s fight with Rahab draws attention to the jewel on the supervisor’s mask. The disturbance spreads beyond the arena. Mago’s appearance means something personal to Urek. The Khun party has its own reason to investigate the castle. | A survivor can describe the interruption, a loss of control over the battlefield or a change in Urek’s manner. Recognizing the visitor as an old acquaintance takes more evidence. [Encounter discussion](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-27-spoilers-discussion.3036893/page-4) |
+| [UM28](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=28&titleId=838432&week=tue) | The occupied throne frustrates Urek’s attempt to get the others through together. Leo offers another examination at considerable risk. Urek accepts. Elsewhere, Lapis addresses Neo as Leo within earshot of the unnamed Princess. Asa senses intruders in the castle. | Heidi turns on her fellow instructors. The unnamed Princess has reason to question Neo before she knows anything about the flower. Urek hears Leo’s justification for intervening. Those who hear only the closing announcement have neither conversation. [Account of the offer](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-28-spoilers-discussion.3036974/page-2) |
+| [UM29](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=29&titleId=838432&week=tue) | Aboard the vessel, Rahab recognizes Gojung’s team with Aru and their blond teammate as Crown winners and exempts them from the next hurdle. Leo takes over and ends position training. One position test and a final examination remain. He promises that everyone who clears them can ascend. Lapis and Mano join the staff. | The announcement reports Baskerville, Gisli and Poudre dead. Keep that report intact for ordinary listeners. Prisoners will be able to contradict two names. The exemption is limited. Gojung’s team still appears in the final exam. [Shipboard account](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-29-spoilers-discussion.3037034/) |
+
+**What Leo claims about time.** In [UM28, near the end of the confrontation](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=28&titleId=838432&week=tue), he describes two times on this floor and identifies his office with the one that stopped. He calls their presence an error that even the Administrator must overlook and mentions the danger of attracting notice from above. Let the admission complicate his credentials. It gives an outsider no general right to evade the Administrator. This is a local anomaly within Urek’s past in the same Tower. It supplies no date conversion, general method for time travel or alternate history for Bam’s climb.
+
+## Why Rue remembers
+
+In the [UM29 cabin conversation](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=29&titleId=838432&week=tue), Urek and Evelyn hear Rue’s account after the loss of the Dolphin Queen. Evelyn is grieving an animal she could touch without killing it. A detached question about the island can sound cruel to her just then. Neo listens from outside. [Reader account of the crossing and Headon](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-29-spoilers-discussion.3037034/)
+
+1. **What Rue experienced.** A path opens across the water from the salt island toward the castle. People marked with an X take it in hope of salvation. The Angels turn the crossing into a lethal ordeal. Rue recalls dying, returning among others he saw killed and watching people undertake the same walk again. Their failure to remember makes him an isolated witness.
+2. **What Rue was told.** He attributes to Headon the explanation that the island represents outside interference and that the Tower produced an antibody in response. Passing under the Tower’s own rules is supposed to help Rue break the curse. A listener can believe Rue’s distress while doubting the explanation.
+3. **What later becomes testable.** Rue can leave a looping corridor and help someone else through by physical contact. That gives his friends a practical reason to follow him even if they missed the conversation. It does little to settle his origin. [UM37](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=37&titleId=838432&week=tue) · [UM39](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=39&titleId=838432&week=tue)
+4. **What the reader learns late.** Obrion’s account in [UM44](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=44&titleId=838432&week=tue) puts Rue in an earlier castle ordeal with Neo and Jeanne. Keep the two stories and their speakers. Neither gives an ordinary examiner a complete biography of Rue.
+
+The Angels’ promise of salvation, Leo’s expectation that Mago will open heaven as queen, and Mago’s interest in repeated disappointed hope give three different motives for sustaining the crossing. An Ascetic may be sincere about making the walk. An Angel can sincerely defend it while killing the walkers. [Leo’s defense](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=28&titleId=838432&week=tue) · [Mago and the island](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=35&titleId=838432&week=tue)
+
+## The replacement tests and the Khun investigation
+
+- **[UM30](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=30&titleId=838432&week=tue) · The ruler’s castle.** In Leo’s recollection, Asa wants candidates to finish a difficult approach in awe of the ruler. Leo finds a jewel below the castle. Its beauty wins over the man who wanted to be admired. Leo’s private question for Mago concerns his own younger double. Mago supplies a yellow crystal and wants Urek brought under her control. [Leo’s recollection](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-30-spoilers-discussion.3037085/page-2)
+- **[UM31](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=31&titleId=838432&week=tue) · Scout route.** The island has a designated exit. Leaving by another route disqualifies a candidate even if they evade the animals. Evelyn moves first with Rue and the little creature in tow. Urek challenges Lapis. A rescuer who carries a Scout straight off the island can save a life and jeopardize a pass.
+- **[UM32](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=32&titleId=838432&week=tue) · A target the candidates overlooked.** Shine has reached the Scout exit ahead of them. At the Light Bearer exam, Po Bidau Berber eliminates his rivals by aerial photography. Mano counts herself among those he must catch. Urek uses the candidate’s Lighthouse to get the shot before attending his own Fisherman test. Danjon’s wait and the Princess’s willingness to wait matter. The person in one examination room has no continuous view of the others. [Test account](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-32-spoilers-discussion.3037226/)
+- **[UM33](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=33&titleId=838432&week=tue) · A failed ambush.** Asensio occupies Leo. Maschenny takes the risk of fighting Asa partly because success against such a ruler could advance her career. A concealed Khun supports her attack. Mago reverses their apparent advantage. Elsewhere, Urek and the unnamed Princess pass. Urek warns the candidates about Mago and asks them to leave the fight to him. Keep the two Princesses distinct. [Separate engagements](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-33-spoilers-discussion.3037295/page-3)
+- **[UM34](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=34&titleId=838432&week=tue) · Two kinds of evidence.** The castle corridor keeps bringing prisoners back. Gisli and Poudre are alive there. Heidi cites her connection to Asa. At the spear test, Rue persists despite poor results and tells Heidi he can lift the floor’s curse. She has heard this from him before her later opportunity to stop him. [Prison account](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-34-spoilers-discussion.3037355/page-2) · [Staff identities][src-side-story-wishes-cast]
+
+## The first five minutes that Urek’s cohort sees
+
+In [UM35](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=35&titleId=838432&week=tue) Mago gives the candidates reason to believe a private wish can have visible results. A demonstration of strength precedes the five minutes allowed for wishing. Jeanne wants her scar removed and the strength to forgive those who persecuted her. She connects her wound to the suffering of her village. The watching candidates can see her. She has to appeal to people she cannot see. [Prologue and team report](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-35-spoilers-discussion.3037435/)
+
+Mago requires everyone to relinquish a competing wish for Jeanne’s sake. Jeanne burns. The candidates have seen the consequence of a failed collective choice. They have no public roll call of dissenters. Mago separately approaches **Evelyn, Neo and Gojung** and characterizes them as especially attached to their own wishes. This is her sales pitch to each. They cannot infer from hearing it that they are the only person approached.
+
+Jeanne appears again with the Princess’s group. The burning belongs to the prologue. Applying the subsequent death condition retroactively would end the game before it starts.
+
+### Follow the objects and the orders
+
+| Object or person | Announced use | What someone else wants |
+| --- | --- | --- |
+| Three surviving Ascetics | Urek, Neo, Rohan and Berber meet the man from the Dolphin Queen encounter. Evelyn, Shine and the little creature are with Rue. The unnamed Princess and Gojung’s group are with Jeanne. | Urek wants to protect the others by concentrating the danger on himself. The people he leaves behind still have independent reasons to move. |
+| Red, green and blue crystals | Reach the central altar and have an Ascetic insert the stones to open the way to Mago. Killing Mago wins the test as announced. Losing even one Ascetic or breaking a stone is announced as failure. | Mago’s private offer directs the recipients to protect her and break the stones at the flower below the castle. A promise of a wish is the inducement to sabotage the exam. |
+| Yellow crystal | No public assignment. Leo gave this to Neo privately the previous night. | Its purpose involves taking Urek’s Light. Counting the altar stones will never establish whether Neo still has this one. See [the transfer](TOG_01_World_Laws_and_Sources.md#src-side-story-light). |
+
+The [Korean instructions in UM35](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=35&titleId=838432&week=tue) show three teams and the three colors, then state the loss conditions. The candidates use a Pocket to regroup. One Ascetic places the pooled stones for Urek. **The announced rule, what the altar actually accepts and what the staff will certify later are separate questions.**
+
+## Inside the castle
+
+| Episode | Decision and consequence |
+| --- | --- |
+| [UM36](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=36&titleId=838432&week=tue) | Jeanne knows a hiding place from living in the castle. Neo gives it away to Lapis in exchange for protection for the prisoners. Neo and Lapis remove the altar stones, ejecting Urek from Mago’s chamber. The stones still exist. Someone guarding only the flower could miss the entire interruption. [Hideout and altar](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-36-spoilers-discussion.3037481/page-2) |
+| [UM37](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=37&titleId=838432&week=tue) | Leo keeps returning after Urek strikes him down. He tells Urek of an outsider’s comparison to a cat in a closed box. He fears discovering which of the pair can exist, yet wants a world where both can. He finally disperses after Urek addresses him as a child of light. Rue discovers a way out of confinement. Eduan reaches the vicinity. [Leo’s testimony](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-37-spoilers-discussion.3037537/page-2) |
+| [UM38](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=38&titleId=838432&week=tue) | Mano delays Urek with photographs and doubles. Neo appears to stab Urek with the yellow crystal in front of Lapis. A companion arriving here has grounds to fear betrayal. [Encounter report](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-38-spoilers-discussion.3037601/page-3) |
+| [UM39](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=39&titleId=838432&week=tue) | Rue demonstrates the escape with Rohan. Gojung alerts Heidi. She lets the attempt proceed but warns that more than two companions would draw attention. Rue takes Maschenny, who can bring help, and Evelyn, whom he needs with him. This is a limit on discretion. The scene supplies no fixed magical passenger capacity. [Prison and barrier](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-39-spoilers-discussion.3037666/page-4) |
+| [UM39](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=39&titleId=838432&week=tue) · [UM40](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=40&titleId=838432&week=tue) | Shine can receive a Pocket message from outside while unable to make herself seen or heard in return. Rue and Maschenny breach the barrier. The Khuns can now intervene. Neo puts the altar stones back and reaches Mago with Lapis. Urek’s recollection has already changed the reader’s understanding of the apparent stabbing. [Re-entry and bargain](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-40-spoilers-discussion.3037742/page-3) |
+
+## The history to withhold until UM44
+
+**Leo’s question in UM30** concerns a Ranker who yearned for youth and an apparent younger self who wanted to be a Ranker. Familiar clothes, knowledge of tests and unusually practiced Shinsu use make the resemblance hard to dismiss. The visitor’s box analogy later gives Leo a reason to dread investigation. It describes his fear. It establishes no physical law.
+
+**Obrion’s account in [UM44](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=44&titleId=838432&week=tue)** changes the question. He claims he helped Mago reverse Leo’s wish. He describes Neo as a floor-bound likeness carrying Leo’s memories, aware of his predicament. This testimony comes from someone who exploited it. The most revealing part of Neo’s story is a memory Leo could never have supplied. [Origin and first meeting](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-44-spoilers-discussion.3037995/page-2)
+
+1. On an earlier test, Rue asks Neo to save Jeanne. Neo doubts she is real. Rue still wants to help. An unfamiliar adventure and an offer of friendship make climbing desirable to Neo for a new reason.
+2. At the circle, Ark gives them five minutes to put Jeanne first. Neo wants to travel with Rue. Jeanne burns, the competing wish goes unfulfilled and a wound marks Neo. An offer to grant another wish can itself be part of a test.
+3. Directed to the flower by Obrion, Neo asks that Rue ascend and forget him. Rue wants to remember. Obrion strikes Rue and describes the flower as reversing wishes. Neo’s subsequent attempts to reach the same opportunity fail. The current test brings him together with Rue again. [Earlier choice, flower and retries](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-44-spoilers-discussion.3037995/page-3)
+
+A character who learns that Neo exposed the hiding place can rightly feel betrayed. Learning why he wanted Mago alive need not restore trust. A useful first question for Neo concerns what happened to Rue on the last attempt. Accusing him of wanting a Ranker’s privileges misses what changed.
+
+## Returning to Jeanne
+
+[UM45](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=45&titleId=838432&week=tue) brings the companions to Jeanne again. In [UM46](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=46&titleId=838432&week=tue), Obrion wants Urek to believe his companions are beyond saving. [UM47](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=47&titleId=838432&week=tue) reveals Bell’s captives alive. Danjon interrupts her and gets the location to Urek despite being wounded. Urek frees the group. Neo can return to the choice while Urek fights elsewhere. [Rescue account](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-47-48-spoilers-discussion.3038122/page-5)
+
+In [UM48](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=48&titleId=838432&week=tue), Jeanne prays at the circle. Ark gives the group another five minutes. Evelyn is tempted to seek Rue’s release instead. Rue tells her he is all right. They agree on Jeanne. Ark grants her wish and the wound clears. The account extends the release to the island community. The survivors’ condition and the ruling on who may advance belong to the aftermath. [Second prayer and battle](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-47-48-spoilers-discussion.3038122/page-8) · [UM49 and the fate of the survivors](#src-side-story-city)
+
+### If the user-controlled character intervenes
+
+- **At the first prayer**, establish whether the character was actually included. Pause for their wish if they were. A spoken promise by one candidate gives no access to another’s thoughts. If everyone genuinely agrees, record the change before assigning Jeanne to a team.
+- **At the altar**, guarding the stones can keep Urek in the chamber. Reconsider Leo’s interception, Neo’s route to Urek and the later delivery of Light. The Khuns still have a rescue to attempt.
+- **In the prison**, substituting another escapee for Maschenny costs her recognition and authority at the barrier. Substituting for Evelyn changes who can hear Rue at the circle. Heidi’s warning leaves room to risk discovery.
+- **At Ark’s circle**, distinguish an effort to protect Rue from a wish for Jeanne. If the character makes a competing wish, resolve the consequences in this encounter. Neither another reset nor a special exemption for an Irregular is established.
+
+[src-side-story-wishes-cast]: https://www.namu.moe/w/우렉%20마지노%28웹툰%29/등장인물
+<!-- END TowerOfGod/Canon/side_story/wishes.md -->
+
+---
+
+[Contents](#volume-contents) · `TowerOfGod/Canon/side_story/city.md`
+
+<a id="src-side-story-city"></a>
+
+<!-- BEGIN TowerOfGod/Canon/side_story/city.md -->
+# Urek Mazino · leaving Lesters City and the fourth floor
+
+[Prequel index](#src-side-story-index) · [Episode dates and titles](#src-side-story-episodes) · [The island and the wish](#src-side-story-wishes) · [The fifth floor and the ending](#src-side-story-moon)
+
+**UM49–60 spoilers.** During Urek’s climb, Baek Ryun has to decide what to make of the man who drove an entire town from its homes. Play that disagreement before the friendship.
+
+Episode links lead to the Korean Naver original. **Panel checks** identify directly examined details. The linked reader accounts reconstruct the surrounding action and often rely on the same translator. Treat their timing, spellings and interpretations as provisional. The [Korean cast directory, §§2–4][src-side-story-city-cast] helps distinguish characters. “Rue” also appears as Lu or Lou (루), Gojung as Gogojung (고고중), Encho as Enzo (엔초), and Latur as Latour. Keep the unnamed Princess’s later name out of introductions.
+
+## UM49–50 · What survives the island
+
+| Where | What changes | Who could repeat it |
+| --- | --- | --- |
+| After the fighting | Urek doubts that destroying Obrion’s visible body finished the job. Eduan reports his own apparent victory over Mago, wants a bout with Urek and leaves an electrical trace on his earring. Removing the earring is an option. | The two men hear the challenge. Elsewhere, Obrion’s surviving jewel seeks Latur’s help. A bystander seeing a flash has neither account. [UM49](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=49&titleId=838432&week=tue) · [Encounter](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-49-spoilers-discussion.3038149/page-5) · [Jewel](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-49-spoilers-discussion.3038149/page-7) |
+| Island and departure | With Jeanne gone and the curse lifting, Neo and Rue disappear. Evelyn holds Rue as he fades. His cap remains. The surviving examinees pass under a threat of death for disclosure. Evelyn asks Urek to carry Rue’s chance to reach the top. He puts on the cap. | Evelyn can describe the loss. Rohan can report Urek’s resolve. A new arrival can describe the cap. Preserve the difference between disappearance, a witnessed death and a hope of breaking a curse. [UM49](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=49&titleId=838432&week=tue) · [Island](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-49-spoilers-discussion.3038149/page-5) · [Departure](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-49-spoilers-discussion.3038149/page-7) |
+| Lodgings after the transfer | The unnamed Princess leaves alone. Urek addresses the presence inside her. Garam arrives with orders against the Princess and the other survivors. Her attendant kills a blond candidate. Urek catches Garam’s shot, breaks off pursuit and stops a second attack in sleeping Rohan’s room. | Urek wants Mago separated from her host. Garam has a target description and no satisfactory explanation for the wider order. Rohan need not know what happened while he slept. [UM49](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=49&titleId=838432&week=tue) · [UM50](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=50&titleId=838432&week=tue) · [Attacks](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-50-spoilers-discussion.3038155/page-4) |
+| Garam’s quarters | Urek follows Garam home. He suspects a cover-up. She says she has waited about 150 years on 3F for the chance to climb. If her target goes up, following her means climbing. By morning Urek has revealed Garam’s status to the group despite her wish for discretion. | Cooperation costs Garam secrecy and gives her access to the next test. It leaves her mission intact. Let a threat to that mission reopen the quarrel. [Pursuit](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-50-spoilers-discussion.3038155/page-4) · [Agreement](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-50-spoilers-discussion.3038155/page-5) · [Garam][src-side-story-city-garam] |
+
+**Panel check, [UM49](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=49&titleId=838432&week=tue), secrecy warning and handoff.** Look for the line of survivors, then the white cap with the dark brim in Evelyn’s outstretched hand. Both eyes are visible. Her later eye injury belongs to the fifth-floor crisis. She can still be grieving, angry with Rue and protective of the hat at the same time. In [UM57](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=57&titleId=838432&week=tue) she worries about the cap during a fight Urek might survive. [Observer account](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-57-spoilers-discussion.3038237/page-3)
+
+## UM50–54 · One week to empty a city
+
+The people of Lesters City (레스터스 시티) include Regulars who stopped climbing after the Floor of Tests. Some recoiled from killing. Garam has spent years helping build the civic life they found here, including education and administration. Mayor Encho credits her with its development. The exam asks her to dismantle something she helped make habitable. [UM50](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=50&titleId=838432&week=tue) · [Residents](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-50-spoilers-discussion.3038155/page-5) · [UM51](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=51&titleId=838432&week=tue) · [Mayor’s account](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-51-spoilers-discussion.3038172/page-4)
+
+### Keep three clocks
+
+| Clock | Decision | Consequence |
+| --- | --- | --- |
+| **One week from the briefing** | Reduce the city’s population to zero. Forced removal and killing are permitted means. The proctor separately answers to someone concerned that a child in town remain unidentified. | The count determines the task. A plan for safe resettlement still needs a destination, transport and a way to reach holdouts. Keep the private conversation away from the candidates. [UM50](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=50&titleId=838432&week=tue) · [Briefing](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-50-spoilers-discussion.3038155/page-6) |
+| **Vote within three days** | Garam asks Encho for a peaceful solution. He proposes the vote. Urek agrees to wait for the result. A killing with a bloody warning stiffens resistance. Sickness spreads through the town and strikes the visitors too. | The mayor’s process can influence how people move. It cannot suspend the test. A resident can plausibly blame the newcomers when the shopkeeper falls ill. [UM51](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=51&titleId=838432&week=tue) · [Vote](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-51-spoilers-discussion.3038172/page-4) · [UM52](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=52&titleId=838432&week=tue) · [Outbreak](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-52-spoilers-discussion.3038183/page-3) |
+| **One hour after Urek’s ultimatum** | Once fraud is exposed, the crowd turns on Encho. Urek tells Garam he will play the villain. He demonstrates his destructive reach at sea and broadcasts that he is a Regular. Residents who counted on restrictions on Rankers flee. | The threat displaces people even though the blast misses them. A survivor can remember Urek as the man who took their home. The one-hour threat comes from him, independently of the official limit. [UM54](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=54&titleId=838432&week=tue) · [Evacuation](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-54-spoilers-discussion.3038209/page-2) |
+
+### The murder, the serpent and the illness
+
+1. **Follow the footprint.** Urek traces the killing to Garam’s crab-like attendant. The attendant describes orders to keep the Princess from passing, a connection to pond water and a serpent associated with raising Princesses. A snake comes out of him as he dies. Garam, wounded while confronting the Princess elsewhere, later blames her for the attendant’s death. Give Garam a chance to be wrong. [UM51](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=51&titleId=838432&week=tue) · [Separate confrontations](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-51-spoilers-discussion.3038172/page-4) · [UM52](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=52&titleId=838432&week=tue) · [Garam’s report](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-52-spoilers-discussion.3038183/page-3)
+2. **Ask the right witness.** Urek uses the earring to call Eduan and offers a future fight for information. Eduan’s private account connects the Months with the right to climb higher. He explicitly treats the story of women praying to a water serpent for a future Princess as hearsay. His warning that the serpent can be both one and many matters when Urek breaks a pursuer’s head and finds another snake within. Killing one manifestation cannot certify the end of the hunt. [UM52](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=52&titleId=838432&week=tue) · [Eduan’s account](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-52-spoilers-discussion.3038183/page-2) · [Alley](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-52-spoilers-discussion.3038183/page-4)
+3. **Separate suspicion from observation.** Evelyn suspects transmission through Shinsu. Garam suspects the Princess and tries to locate her using powder and a Lighthouse. The trace fails. Urek searches from the air. In the alley the Princess resists the snake’s plans and wants to kill Jahad by her own power. Garam overhears Urek invoke his promise about the king. No one in the market automatically hears this. [UM52](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=52&titleId=838432&week=tue) · [Search](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-52-spoilers-discussion.3038183/page-3) · [Interception](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-52-spoilers-discussion.3038183/page-4)
+4. **Follow the medicine.** Urek later tracks Encho to a meeting with the proctor and demands the cure. Their dealings explain why Urek suspects a scheme to appear as a savior. Receiving medicine, spreading the disease and knowing the full agreement are three different claims. Record what a witness actually saw. [UM54](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=54&titleId=838432&week=tue) · [Confrontation](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-54-spoilers-discussion.3038209/page-2) · [Encho, §4.2][src-side-story-city-cast]
+
+### The ballot and the forest
+
+**[UM53](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=53&titleId=838432&week=tue) · [Count, surveillance and public challenge](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-53-spoilers-discussion.3038197/page-2).** Gojung hands out leaflets while his companions are sick. His contempt for the residents has a personal edge. He fears he could end up here himself. Urek reminds him that the vote belongs to the residents.
+
+| Information | Initial audience | How it can travel |
+| --- | --- | --- |
+| The private board shows 157 for evacuation, 232 against. Encho offers to reverse it. | Encho, Garam and Urek | A leak before the announcement changes what Encho can plausibly claim. |
+| Encho wants to climb with Garam. Urek marks him and follows his movements that night. | The mayor and Garam have the conversation. Urek observes. | Someone who detects the tracking powder can warn Encho without knowing why he is being followed. |
+| The announcement favors leaving, 232 to 157. Encho offers hope of returning as a Ranker to rebuild. | The assembled residents | A late arrival may know only the announced tally and the cheering. |
+| Baek hears a reason to distrust Encho in the Shinsu, then makes the repeated fingerprints on the ballots visible. | Baek has the perception. The crowd gets evidence it can inspect. Urek watches through a Lighthouse. | The display challenges the ballot’s authenticity. It cannot reconstruct each resident’s choice or prove how the epidemic began. |
+
+The fruit seller glimpsed on his way to work in [UM50](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=50&titleId=838432&week=tue) refuses to run. Urek carries him out of town by force. In the forest Baek challenges what Urek has done to people who needed a home. Urek insists a home needs defending. When Baek asks where he came from, Urek answers. Later Baek tells his employer he may have found someone worth following. Encho gets permission to join the climb. Baek’s pursuit is a separate decision. [Stall](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-50-spoilers-discussion.3038155/page-6) · [Forest and departures](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-54-spoilers-discussion.3038209/page-2) · [Baek Ryun, §3.3][src-side-story-city-baek]
+
+**Panel check, [UM54](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=54&titleId=838432&week=tue), ultimatum and forest.** Urek tells Garam he will play the villain before making the public threat. The starry crescent behind Baek precedes Urek’s answer identifying the Outside. The exchange has a small audience. Avoid importing the older story of a famous Ranker visiting a forest recluse as their first meeting here.
+
+## UM54–58 · Three routes through the canyon
+
+| Route | Sequence | What the other groups miss |
+| --- | --- | --- |
+| Latur and the Princess | Latur strikes the path calling for Mago. Urek orders the party away. Eduan arrives through the earring connection, eager for his own match. Mago persuades Latur to carry the Princess away. Urek stops an attack that would also hit the host. | Protecting the host can look like protecting an enemy. Garam is still trying to reach her target. [UM54](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=54&titleId=838432&week=tue) · [UM55](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=55&titleId=838432&week=tue) · [Arrival](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-55-spoilers-discussion.3038217/) · [UM56](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=56&titleId=838432&week=tue) · [Withdrawal](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-56-spoilers-discussion.3038225/page-4) |
+| Urek, Garam and Eduan | Urek turns toward falling Garam during a spear attack. Eduan diverts it, yet Urek’s head bleeds. They propose one exchange with collateral damage limited and the loser serving the winner. The replay shows Eduan distracted by an approach and worried the Ari might involve the Administrator. He calls for a pause. Urek strikes. | Urek claims the wager and calls Eduan “Edumon.” An interrupted contest with limits and a weapon left elsewhere cannot settle their maximum strength. [UM57](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=57&titleId=838432&week=tue) · [Terms](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-57-spoilers-discussion.3038237/page-3) · [UM58](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=58&titleId=838432&week=tue) · [Replay](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-58-spoilers-discussion.3038275/page-3) |
+| Underground shelter | A host offers beds to Encho, Aru and Gojung. The centipede-like Onis attacks Aru. Encho bargains for himself and draws Gojung to his door. Eduan freezes Onis. The host admits supplying victims and pleads for her. Urek rejects his excuse. After the group leaves, Onis consumes him. | Gojung’s earlier assumption that Aru went to bed is poor evidence of safety. The people who leave cannot report the host’s final moments firsthand. Garam’s Pocket fails elsewhere. Baek hears her and finds her. [UM55](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=55&titleId=838432&week=tue) · [Shelter](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-55-spoilers-discussion.3038217/) · [UM56](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=56&titleId=838432&week=tue) · [Aru](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-56-spoilers-discussion.3038225/page-4) · [UM58](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=58&titleId=838432&week=tue) · [Onis](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-58-spoilers-discussion.3038275/page-3) |
+
+**Panel check, [UM58](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=58&titleId=838432&week=tue), the replay.** Eduan thinks about an Ari request for the Administrator’s intervention before he calls for a pause. The concern belongs to him. Someone below ground might hear the impact without knowing either the rules or the reason for his hesitation.
+
+## UM59–60 · The Ari test and the moon
+
+**Panel check, [UM59](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=59&titleId=838432&week=tue), individual chamber.** A candidate places a hand on a central disc. Shinsu output opens water channels in the pillar and walls. The first candidate is Po Bidau Berber (베르베르, rendered inconsistently in reader accounts). His four openings earn passage, one short of a bonus. The [examiner’s inquiry](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-59-spoilers-discussion.3038304/page-2) and [remaining scores](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-59-spoilers-discussion.3038304/page-3) explain why performance can be dangerous. Ari Todd is examining the crater left by the fight. Eduan has warned Urek about attracting attention.
+
+| Openings | Rule here | Reported result |
+| --- | --- | --- |
+| 2–4 | Pass the floor | Rohan 2, Gojung 3, Berber 4 |
+| 5–9 | One test pass usable through 10F | Evelyn 5 |
+| 10–12 | Two passes | Urek 10, deliberately holding back |
+| All 13, ten on the pillar and three on the walls | Eligibility to take a single All-Pass test through 10F | Baek 13. A crescent appears and a creature attacks. Urek intervenes. |
+
+Garam arrives with Baek. His result creates a problem for the Ari officials who lack his records. Meanwhile on 5F the Princess tells Latur why she expects to find the serpent’s well there. The test staff have no reason to know that conversation. [UM59](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=59&titleId=838432&week=tue) · [Concurrent scenes](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-59-spoilers-discussion.3038304/page-3)
+
+Baek checks Urek’s origin, then asks about the moon. His father passed down a story. Baek says he was born **inside** the Tower. He associates moonlight with revealing hidden things and remembers being told to wait for someone from Outside. Urek questions whether that someone must be him. Preserve that uncertainty for another Irregular. The story is no guarantee of recognition, loyalty or shared abilities. [UM60](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=60&titleId=838432&week=tue) · [Baek’s explanation](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-60-spoilers-discussion.3038319/page-5)
+
+## If the user-controlled character intervenes
+
+- **Before the ballot**, a UCC who arranges an infirmary can save lives and gain witnesses. Keep the deadline running. If residents accept a relocation plan, retire Urek’s ultimatum unless someone still needs forcing out. Reconsider whether Baek ever hears the word Outside.
+- **At the canyon**, a UCC who restores Garam’s Pocket can reconnect her with Encho earlier. Baek still has his own reason to follow. Establish a new point of contact before bringing them to the examiner together.
+- **At the disc**, record the UCC’s actual result and who observed it. A strange score may draw scrutiny. A pass belonging to Evelyn or Urek confers no automatic place on Baek’s team. Continue with the [fifth-floor roster and terms](#src-side-story-moon).
+
+[src-side-story-city-cast]: https://www.namu.moe/w/우렉%20마지노%28웹툰%29/등장인물
+[src-side-story-city-baek]: https://namu.moe/w/백련%28신의%20탑%29
+[src-side-story-city-garam]: https://namu.moe/w/가람%20자하드
+<!-- END TowerOfGod/Canon/side_story/city.md -->
+
+---
+
+[Contents](#volume-contents) · `TowerOfGod/Canon/side_story/moon.md`
+
+<a id="src-side-story-moon"></a>
+
+<!-- BEGIN TowerOfGod/Canon/side_story/moon.md -->
+# Urek Mazino · the groom, the wells and the rising moon
+
+[Prequel index](#src-side-story-index) · [UM49–60 and the All-Pass qualification](#src-side-story-city) · [Episode dates and titles](#src-side-story-episodes)
+
+**UM60–70 spoilers through the ending.** Begin with five Regulars facing a test on 5F. End with two friends choosing to keep climbing. The escapees, the Princess’s plans and the Family Heads’ terms remain consequential in between. This is an earlier timeline of Tower of God. The journey to 77F and the founding of Wolhaiksong remain ahead.
+
+**Sources.** UM links open the original Korean episodes. Panel checks below identify selected details read there. Reader accounts help reconstruct action between those panels and often share a single translator. They count as one secondary account. Use the [Korean cast directory, §§3–4][src-side-story-moon-cast] for role and spelling checks. English names here are working forms. Keep claims by witnesses, including Family Heads, attributed to them.
+
+## UM60–61 · Five applicants and two tickets
+
+| Decision | What the briefing allows | What it costs |
+| --- | --- | --- |
+| Enter on Baek’s qualification | One test can cover the tests through 10F. The offer scales in difficulty with the number of companions, up to five people in all. Urek and Baek take Rohan, Evelyn and Po Bidau Berber. | This fills the team. Garam, Encho and Gojung can take part in events around the examination without occupying seats on this roster. [UM59](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=59&titleId=838432&week=tue) · [UM60](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=60&titleId=838432&week=tue) · [Offer](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-60-spoilers-discussion.3038319/page-5) |
+| Accept Ari Bolt’s assignment | Eliminate the groom **before the ceremony ends**. Urek understands the instruction as killing him. Bolt names Delamode, expected at the gate around ten two days after the briefing. | The countdown belongs to the wedding. The gate time is an opportunity for interception. An applicant cannot assume that a kidnapping or a change of groom will satisfy the examiner. [UM60](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=60&titleId=838432&week=tue) · [UM61](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=61&titleId=838432&week=tue) · [Briefing](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-61-62-spoilers-discussion.3038339/page-3) |
+| Board the *Screw* | Bolt issues two tickets. Urek and Baek use them in the Middle Area of 5F. | The rest of the party must use contacts, observation or another means of passage. A shipboard passenger has no automatic access to the wedding hall. [UM61](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=61&titleId=838432&week=tue) · [Ship and passengers](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-61-62-spoilers-discussion.3038339/page-3) |
+
+**Panel check, [UM60](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=60&titleId=838432&week=tue), introductions and reception, and [UM61](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=61&titleId=838432&week=tue), opening.** Evelyn’s reason for joining is to stay with Rue’s cap as long as she can. The group at the briefing is visible together. Bolt gives the time relative to the briefing and the two printed tickets are shown. Count the seats and the tickets independently.
+
+## UM61–63 · Two accounts of the same man
+
+**On the ship.** Baek wants enough information to judge the target and suspects a trap. Urek resists turning a judgment about who deserves death into an excuse for killing. Jack, a Regular passenger, asks for help. His partner Jasmine works aboard ship. He says a jealous captain has confined her and branded him a terrorist. The route to Delamode’s cabin runs past the captain’s quarters. Urek deals with the guards. Baek distracts the captain, another man frees Jasmine and Urek ejects the captain. The rescuer introduces himself as Delamode and declines Jasmine’s attention because he has promised someone a future. [UM61](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=61&titleId=838432&week=tue) · [Jack and Jasmine](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-61-62-spoilers-discussion.3038339/page-3) · [Passengers, §4.3][src-side-story-moon-cast]
+
+**In the family building.** Colombo recognizes Encho. Garam discovers why the former mayor can get them inside. He belongs to the Ari family and has been concealing his stalled climb. Ari Marie, a Ranker who addresses him as an uncle, explains the marriage. She and Delamode met before she requested the list of eligible husbands. His Ha mother made his appearance on that list plausible. The family later suspected he had approached her for access to a well. Marie warned him away by Pocket. A replacement, Po Bidau Penin, is already available. [UM62](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=62&titleId=838432&week=tue) · [Family visit and warning](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-61-62-spoilers-discussion.3038339/page-4)
+
+**Panel check, [UM62](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=62&titleId=838432&week=tue), Marie’s account of the well keepers.** She describes guarding a well alongside her husband as a family duty. She cares about that duty. A proposal that saves her by taking the choice away from her will meet resistance. This is testimony about the Ari arrangement, unsuitable as a marriage rule for every Great Family.
+
+**Where the two accounts meet.** Baek hears sincerity in Delamode’s feelings. That tells him little about what Delamode is willing to do for them. Obrion and Latur approach the groom under cover of Marie’s warning. The unnamed Princess wants him to flee. Delamode claims to have broken with those who meant to seize the well, refuses to run and arrives to see Marie. Colombo detains him on suspicion of trying to steal the well key. Evelyn informs Urek. [UM62](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=62&titleId=838432&week=tue) · [Meeting aboard ship](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-61-62-spoilers-discussion.3038339/page-4) · [UM63](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=63&titleId=838432&week=tue), arrest scene · [Custody](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-63-spoilers-discussion.3038348/page-2)
+
+| Time | What reaches Urek | What he does with it |
+| --- | --- | --- |
+| Following morning | Baek cannot locate the prisoner at will. Bolt’s Observer volunteers the location in the name of fairness. Rankers guard a room at the venue. Baek suspects the examiners want the killers to face Ha retaliation in their place. Evelyn understands why that risk matters. | Urek decides to meet the prisoner. He asks the others to prepare for the evening and calls Garam for a temporary truce. Passing the test and surviving the family response are separate problems. [UM63](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=63&titleId=838432&week=tue) · [Discussion](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-63-spoilers-discussion.3038348/page-2) |
+| Evening | Urek overcomes the guards while Baek holds the elevator. Delamode is prepared to risk his life for a ceremony. | The group prepares a wedding upstairs. Marie arrives in her dress. Encho is waiting for Colombo to intervene. The Princess, Obrion and Latur are below the building in search of the serpent. [UM63](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=63&titleId=838432&week=tue) · [Elevator and venue](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-63-spoilers-discussion.3038348/page-3) |
+
+## UM64–66 · Who has the key?
+
+1. **At the dance.** Gojung officiates. Colombo tries to stop the ceremony. Urek and Berber hold off the guards. Delamode describes help from a traitor inside Ari. Marie intends to move on after their farewell. The lights fail, Penin stabs Delamode and seizes Marie’s pendant. Urek follows Penin and leaves Baek with the wounded groom. [UM64](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=64&titleId=838432&week=tue) · [Ceremony and theft](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-64-spoilers-discussion.3038362/)
+2. **Below the building.** The Princess says opposing Urek is her own decision. She wants the serpent’s main body destroyed and has aligned herself with the Shining Ones. Penin uses words to direct fire. Obrion takes the supposed key. An alarm and flooding expose the room as a trap. Mago delays Urek while the Princess leaves for the other site. [UM65](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=65&titleId=838432&week=tue) · [Underground pursuit](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-65-spoilers-discussion.3038369/page-2)
+3. **A few minutes earlier in the hall.** Marie tells Evelyn the pendant is a decoy. Delamode opens his eyes and takes Marie away. Back in the present Baek calls Urek. Garam’s tracking powder on **Marie’s clothes** leads the search outside the building to the pool at the Regulars’ quarters. Following the pendant alone would have taken Urek in the wrong direction. [UM65](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=65&titleId=838432&week=tue) · [Call and tracking](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-65-spoilers-discussion.3038369/page-2)
+4. **By the pool.** Delamode has researched the longstanding water at the lodgings. He says he has broken with his former allies and misled the newcomers aboard the ship. He thinks the sealed power can free Marie from her family’s expectations. She objects. He cuts her hand and casts blood into the water. A serpent manifestation says the opening is too small for the main body. Its speculation about the Ari Head’s blood is no tested recipe. The Princess destroys the smaller snake. Baek approaches under observation. [UM65](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=65&titleId=838432&week=tue) · [Pool and serpent](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-65-spoilers-discussion.3038369/page-2)
+5. **Two dangerous judgments.** Urek tells Latur the staged wedding was a way to expose Delamode’s intentions. Baek’s warning concerned the danger in sincere love. At the pool Delamode turns his power against himself and falls in as Marie tries to stop him. A crescent forms. Bolt is watching for the effect Baek produced at the 4F test. Something other than the serpent emerges. [UM66](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=66&titleId=838432&week=tue) · [Urek’s account and the pool](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-66-spoilers-discussion.3038384/page-2)
+
+**Panel checks.** [UM64](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=64&titleId=838432&week=tue) shows the chain being torn away. [UM65](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=65&titleId=838432&week=tue) cuts from the Pocket call to the hall minutes earlier, where Marie identifies the key as false, then returns to the call. At the pool she objects before blood falls. In [UM66](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=66&titleId=838432&week=tue) the purple creature identifies Baek by the silver light it saw on coming out and seizes him. His presence has consequences even when he neither wants nor understands them.
+
+## UM67–68 · The route from the pool to the sea
+
+| Witness | Information or action | Limit in play |
+| --- | --- | --- |
+| Urek and Ari Jen, also rendered Zen | Urek damages appendages but risks hitting Baek and bystanders. Jen, Encho’s mother and a High Ranker, brings troops. Bolt’s Observer leads the creature away. Jen restrains Urek with red bands and his earring sparks. | Urek can break the restraint. That delay still gives the Observer a lead. Someone who watched from the building may never hear Bolt’s disclosure. [UM67](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=67&titleId=838432&week=tue) · [Pursuit](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-67-spoilers-discussion.3038392/page-2) · [Ari ranks][src-side-story-moon-cast] |
+| Baek and the Observer | Bolt says Todd’s report brought Baek to his attention. He describes a covert group of descendants seeking the overthrow of their respective families. He distinguishes them from FUG while allowing possible cooperation. | A tip from Todd does not establish Todd’s membership. Neither a group name nor a roster of known main-series conspirators follows from the disclosure. [UM67](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=67&titleId=838432&week=tue), Observer conversation · [Reader account](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-67-spoilers-discussion.3038392/page-2) |
+| Baek and the purple creature | Bolt calls the pool an offshoot of a much larger entrance at sea. He expects reflected light to work despite Baek’s refusal. The creature remembers its jailers with hatred. The sea opens, releasing multiple beings. Eduan arrives. | Treat the creature’s motives and Bolt’s project separately. Do not extrapolate from reflected light at these linked sites to any body of water. [UM67](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=67&titleId=838432&week=tue) · [Sea opening](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-67-spoilers-discussion.3038392/page-2) |
+| Eduan and Baek | Eduan freezes the sea. He agrees to let the creature go if it releases its captive and stays out of his way. It mentions meeting again if V returns. Baek reacts with a question. | Baek has heard a name. The exchange gives him no biography, timetable or proof of a return. [UM68](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=68&titleId=838432&week=tue) · [Release](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-68-spoilers-discussion.3038399/page-3) |
+| Garam, Jen and the Princess | Garam reports an evacuation. Jen calls for family reinforcements. The Princess follows a luminous figure she identifies as the serpent. Mago contacts Obrion and Latur. | Clearing the building does not secure the Regulars’ shelter. Tracking the serpent takes the Princess away from that shelter. [UM68](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=68&titleId=838432&week=tue) · [Separate responses](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-68-spoilers-discussion.3038399/page-3) |
+
+**Panel checks and terminology.** In [UM67](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=67&titleId=838432&week=tue) the Observer explicitly describes family dissidents, FUG and the relationship between pool and sea. In [UM68](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=68&titleId=838432&week=tue) Eduan describes the fate of the **Bari** (바리) outside the rift after an earlier event. The [cast record][src-side-story-moon-cast] calls this one **Violet Bari** (자색 바리), often rendered Purple Thryssa by readers. Keep it separate from the serpent and the later Red Thryssa. Eduan’s reference to an earlier day leaves its date open.
+
+## UM68–70 · Simultaneous dangers
+
+### The sea and the shelter
+
+The caption at the end of [UM68](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=68&titleId=838432&week=tue) names the Ari Family Head **Ari Shin** (아리 신). Eduan reverses the name in greeting. In [UM69](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=69&titleId=838432&week=tue), she objects to her old name and supplies a longer form, 아리 브라이튼 로로피아 신 1세. Use the caption for identification here. An [older reference to Ari Han](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-bridge) does not establish an alias, a relationship or a succession.
+
+Eduan and Shin combine water and lightning against the escapees. He warns her about the residential area. Baek and Urek witness the scale of the response. Meanwhile a red, four-eyed escapee recognizes the two Heads and recalls having been their companion. He goes into hiding among the Regulars. His recollection is private. The casualties inside are a separate event from the attack at sea. [UM69](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=69&titleId=838432&week=tue) · [Joint attack and intruder](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-69-spoilers-discussion.3038424/page-2)
+
+**Panel check, [UM69](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=69&titleId=838432&week=tue), room, flight and Marie’s report.** Rohan turns toward the intruder. The Dolphin Queen enlarges amid the violence. The red figure wants to conceal his awakening. Marie sees him take Delamode’s likeness and tells Urek a red **Da’an** (붉은 다안족) stole the groom’s face and fled. A sighting of that face after the attack cannot establish the groom’s survival, motives or responsibility for the killings.
+
+### Dorothy’s demand and Urek’s choice
+
+In [UM70](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=70&titleId=838432&week=tue) the serpent says it made a Princess of a child abandoned in a **pond** (연못). The Princess believes she was intended as a vessel. She wants to meet the woman who intends to return through her, understand Jahad’s fixation and kill him. She threatens the serpent with her allies’ power. It addresses her as **Dorothy** and reluctantly agrees to cooperate. She sees potential allies among those released. The intended woman’s identity remains open. The presence of Mago in Dorothy does not settle that question. [Finale account][src-side-story-moon-ending] · [Princess record, §2][src-side-story-moon-cast]
+
+Urek catches up with the fugitive. Dorothy wants him alive. Urek wants the person who killed his companions. Garam’s urgent Pocket call about Evelyn diverts him. His warning to those protecting the fugitive leaves the pursuit unresolved. Urek arrives after the serpent discussion has begun. Keep Dorothy’s full plan away from him unless a witness supplies it. [UM70](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=70&titleId=838432&week=tue) · [Confrontation][src-side-story-moon-ending]
+
+The injured Evelyn pleads with the Queen to return to her small form. Jen holds the Queen responsible for Encho’s death. Garam disputes that attribution. Urek stops the attack and Shin intervenes. **Panel check, [UM70](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=70&titleId=838432&week=tue)**, the embrace and demand to surrender the Queen. A grieving parent’s accusation and eyewitness testimony conflict. Hold the injury to Evelyn’s eye here, long after [the cap changes hands](#src-side-story-city).
+
+## UM70 · Put the ending in story order
+
+The episode presents the result before cutting back to Gojung. Use the following order for a running scene. [Original ending](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=70&titleId=838432&week=tue) · [Reader recap][src-side-story-moon-ending] · [Discussion of the offer](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-70-spoilers-discussion.3038456/page-8)
+
+| Relative time | What changes | Carry forward |
+| --- | --- | --- |
+| Immediately after the battle, shown in flashback | Gojung sits alone. Cheongeum (천금, also called Lapis) approaches him about a task. | The meeting precedes the notification by minutes. The task and Gojung’s future compliance remain open. |
+| After the situation settles | The Pocket notification reports a collective pass. The stated rationale invokes the existence of both a dead and a living Delamode. The narrator suspects a convenient way to keep people quiet. | Preserve the administrative decision, the implausible explanation and the narrator’s suspicion separately. A missing person or a corpse elsewhere cannot be converted into a pass by precedent. |
+| Next day | Two coffins float out to sea with Rohan and Berber. Evelyn scatters petals. Baek recalls his father’s warning and blames himself. Urek refuses to treat Baek’s existence as a mistake and insists he can choose his own direction. | The dead stay dead even though the message says everyone passed. Let grief inform the decision to keep climbing. |
+| Separate audience with the two Heads | They describe generations of Ari responsibility for the rifts and a breach that has widened. Eduan threatens lethal action against Baek but offers restraint if Urek can keep his power under control. They ask for help locating escapees and offer protection and assistance. | Urek counters that both should serve him and help find Delamode. There is no settled contract on the page. Do not give the party unrestricted protection or assume Baek heard the bargaining. |
+| Days later at the warp point | Baek chooses to continue with Urek. | The decision is personal. Leave the next arrival, the recovery of the fugitives and future institutions to their own scenes. |
+
+**Panel checks, [UM70](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=70&titleId=838432&week=tue).** Locate the Pocket message, the caption returning to minutes earlier, the blond visitor and the next-day coffins. At the audience, distinguish the condition concerning Baek from the separate request to help find escapees. The two Heads’ acknowledgment of Urek is meaningful to them. He does not need their approval to choose his companions.
+
+## Branches for a user-controlled character
+
+- **The third passenger.** If the UCC already works on the *Screw*, give them a credible route to Jasmine. They might remove the need for Delamode to intervene. Urek then lacks his first favorable witness to the groom’s conduct. Keep the accusation at the venue independent.
+- **The decoy.** A UCC who secures the pendant may spare Urek the chase. Establish who can warn him about Marie’s location. If he reaches the pool before Delamode cuts her hand, reconsider the blood, the serpent manifestation, Baek’s proximity and Bolt’s alternative options one by one.
+- **The hostage.** Separating Baek from the creature before the sea crossing removes Bolt’s demonstrated means of exposing the larger entrance to the light. Without a replacement cause, retire the mass escape, the red intruder’s attack and the Heads’ specific demands about those escapees.
+- **The shelter.** A local rescue can preserve one life without closing the rift. Update the surviving witnesses, the Queen’s response, Garam’s call, the coffins and the reasons Baek gives for staying or leaving. If Urek never gets the call, resolve his confrontation with Dorothy before moving to the next day.
+- **Another Irregular.** Baek can test a second outsider’s account of the moon. A person with that knowledge might earn a conversation. The UCC has no automatic claim to Baek’s trust, the role he chooses for Urek or the terms the Heads offer privately.
+
+[src-side-story-moon-cast]: https://www.namu.moe/w/우렉%20마지노%28웹툰%29/등장인물
+[src-side-story-moon-ending]: https://www.reddit.com/r/TowerofGod/comments/1ucno47/tower_of_god_urek_mazino_chapter_70_end/
+<!-- END TowerOfGod/Canon/side_story/moon.md -->
+
+---
+
+[Contents](#volume-contents) · `TowerOfGod/Canon/side_story/sources.md`
+
+<a id="src-side-story-sources"></a>
+
+<!-- BEGIN TowerOfGod/Canon/side_story/sources.md -->
+# Urek Mazino · evidence guide and unresolved questions
+
+[Phase 4](#src-side-story-index) · [70 episode links](#src-side-story-episodes) · [Timeline and witnesses](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-windows) · [Main sources](TOG_01_World_Laws_and_Sources.md#src-sources)
+
+**Checked 2 January 2027.** This guide uses SIU's prequel for Urek’s early climb. It uses the [main serial](https://www.webtoons.com/en/fantasy/tower-of-god/list?title_no=95) for Bam’s period. The [official English Urek listing](https://www.webtoons.com/en/fantasy/tower-of-god-urek-mazino/list?title_no=8136) establishes the author and pursuit premise. Its visible public list in this check exposed only the opening installments. That is a limitation of this view. Avoid drawing a conclusion about another reader’s app access.
+
+**Korean numbering.** The [opening list](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue), [middle list](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) and [latest list](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) cover UM01–70. The register matches each number and date to its individual Naver viewer. UM70 carries the ending marker 완 even though the catalogue header can display 휴재. The scope here ends at the published episode marked as the ending. This says nothing about what SIU might publish next. Dates in the register describe release, never elapsed time in the Tower.
+
+**What was read.** All 70 original viewer entries were checked for their episode identification. The following are selected content checks in the comic itself. Episode links go to the work. Scene landmarks are more stable than the image numbers or slices served to a particular device. The six linked guides distinguish these checks from surrounding reconstruction. This is selective research, with no claim of independent inspection of every panel, official translation of every term or complete accounting for every offscreen act.
+
+## Return to the scene that can decide a dispute
+
+| Primary location and landmark | What it settles | What still needs caution |
+| --- | --- | --- |
+| [UM01](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=1) · opening account, then the staff and the door | The six, Phantaminum and a later child in the prologue. Headon objects. Urek insists on entry in pursuit of his target. | The prologue is available to readers. A new entrant cannot learn it from seeing the staff. [Threshold](#src-side-story-first-tests) |
+| [UM03](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=3) · immediately after copying the Goat, then [UM04](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=4) · private instructions | The selector count is **24**. The public count later is **30** in ten triples. Three swallowed candidates have individual tasks. | Use the number in the announcement wherever a recap gives 27. The public roster alone misses the private rule. |
+| [UM05](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=5) · grading and [UM06](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=6) · grappling | The class result can disqualify. Danjon negotiates the visible loss. | An apparent defeat tells the room less than the participants know. |
+| [UM11](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=11) · diagrams, [UM12](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=12) · Pocket and eye, [UM13](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=13) · after the fight | Crown scoring, ties and outdoor hazards. The Administrator recognizes Urek’s origin. Danjon hears it separately. Urek needs the term explained. | For the finish time and the last occupant exception see the supporting [reader account](https://www.reddit.com/r/TowerofGod/comments/1l1k9g5). Individual permission has a limited subject. |
+| [UM25](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=25) · closing Pocket sequence | The new duel and terms with Rahab supersede treating the proposed tie as already agreed. | Check the distinction between wearing and scoring in [the game guide](#src-side-story-crown-crisis). |
+| [UM28](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=28) · Leo’s account and [UM29](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=29) · briefing aboard the ship | One of two times is described as stopped. Gojung's team receives a limited exemption. Leo sets the replacement sequence. | Neither the announcement about casualties nor Leo's account resolves what every prisoner experienced. |
+| [UM31](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=31) · boundary, [UM34](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=34) · Rue’s appeal, [UM35](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=35) · stones and altar | The Scout exit matters. The later test has three Ascetics and three keys. Death and breakage matter. | Temporary removal, breaking a key and a private yellow crystal have different effects. [Wishes](#src-side-story-wishes) |
+| [UM39](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=39) · hands on the crystal, [UM42](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=42) · borrowed Light, [UM43](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=43) · dust and [UM45](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=45) · the offer | The apparent betrayal has an earlier private exchange. Defeating a body leaves a second problem. | No measured percentage, universal reversal rule or proof of continuous control over the Princess follows. |
+| [UM46](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=46) · Obrion and [UM48](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=48) · Ark and the final strike | Separate a speaker's explanation, the collective wish, the appeal to an unidentified axis and the use of Light in Shinsu. | Leave the identity open. Avoid importing an entire external cosmology on the strength of 축. [Light](TOG_01_World_Laws_and_Sources.md#src-side-story-light) |
+| [UM49](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=49) · surviving line and cap, [UM53](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=53) · count and [UM54](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=54) · ultimatum and forest | Evelyn hands over the cap before her later injury. Separate the private tally, the reversed announcement, the public challenge and the evacuation. | Reading Shinsu and seeing the exposed evidence have different audiences. The forest follows contact on 3F. [City](#src-side-story-city) |
+| [UM59](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=59) · disc, gates and [UM60](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=60) · moon and roster | Thresholds are 2, 5, 10 and 13. Baek tells Urek he was born inside. Five names fill the All-Pass attempt. | Knowledge of a celestial body cannot prove origin. A pass to attempt the test differs from clearing it. |
+| [UM61](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=61) through [UM67](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=67) · cabin access, Marie’s account, pendant, pool and Observer | The wedding has a time condition. The family duty, competing routes and scale of the opening emerge through different encounters. | The [well guide](#src-side-story-moon) identifies the witnesses. Statements about the factions and the past require attribution. |
+| [UM68](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=68) · Head caption, [UM69](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=69) · address and stolen face | The caption gives Ari Shin. Marie describes a red Da’an taking Delamode's likeness. | The resemblance cannot authenticate identity. An older profile cannot supply an additional simultaneous Head. |
+| [UM70](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=70) · serpent, call, Pocket, flashback, coffins, audience and warp point | Dorothy is addressed by name. The pass stands. The short rewind precedes the notice in world time. Rohan and Berber are mourned. Urek invites Baek, the Heads make requests, Baek chooses. | A vessel's intended occupant, the attribution of each death, what the two Heads obtained and the next itinerary all need stronger evidence before a branch fixes them. |
+
+## Secondary material and use in play
+
+- The [cast record](https://www.namu.moe/w/우렉%20마지노%28웹툰%29/등장인물), [Urek profile](https://namu.moe/w/우렉%20마지노), [Baek profile](https://namu.moe/w/백련%28신의%20탑%29), [Garam profile](https://namu.moe/w/가람%20자하드) and [Mago entry](https://namu.moe/w/마고%28신의%20탑%29) help with Korean spellings and relationships. Check which passages concern later events, old profiles, games or reader speculation. The [cross-era comparison](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-bridge) explains the largest conflicts.
+- Episode-specific reader reports are linked next to the events in each guide. Multiple posts may repeat one translator. They are useful for connecting scenes, and count as one reading where dependent. A publisher page confirms the episode, while an attributed reading of a scene still needs its own check if disputed.
+- The [witness index](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-windows) compresses these accounts. Follow the local link to its scene guide before settling a contested inference. The graph validates citations to local prose. It cannot decide whether a speaker lied. UCC openings, responses, sample lines and alternate outcomes are original guidance. Keep actual player decisions in the active project.
+<!-- END TowerOfGod/Canon/side_story/sources.md -->
 
 ---
 
@@ -83,7 +681,7 @@ Selected panels in the official English **S1 E1** and **S1 E14** viewers were in
 
 The [official animated opening][src-outside-sources-tv1], [first finale][src-outside-sources-tv13] and [Workshop finale][src-outside-sources-tv26] establish adaptation beats. Use [the comparison guide](#src-screen-continuity) to check survivor lists, visible feats, the bargain and specific team arrangements. If someone starts after watching the anime, identify the last shared action, recover the comic’s team and information state, then resume from the following comic action. Avoid translating a TV episode number into a manhwa episode number directly.
 
-[Urek Mazino][src-outside-sources-um] supplies a separate pursuit premise. Its [history of the climb](#src-side-story-climb) is useful when the user selects that era. Main-story characters need a reason to know a prequel detail. Treat supplementary rankings, old creator commentary and wider-universe labels as attributed background unless the main episode establishes the fact in use.
+[Urek Mazino][src-outside-sources-um] supplies the earlier pursuit. [Phase 4](#src-side-story-sources) checks its scenes directly and identifies secondary reconstructions. Its [history of the climb](#src-side-story-climb) is useful when the user selects that era. Main-story characters need a reason to know a prequel detail. Treat supplementary rankings, old creator commentary and wider-universe labels as attributed background unless the main episode establishes the fact in use.
 
 Korean community pages can combine panel references, editorial interpretation and superseded information. A second mirror of the same article counts as one source. The English Fandom pages for Irregular, Outside, Pocket and Headon were inaccessible during this pass. No new claim relies solely on those pages. For a disputed literal condition, verify the chosen edition at the linked episode or keep the decision provisional. This matters especially for ambiguous victory conditions, contracts, routes out and hearsay about an entrant’s origins.
 
@@ -991,11 +1589,13 @@ Write the origin edition, last shared action, four or five decisive facts, the d
 
 [Story and witnesses](#src-side-story-climb) · [All 70 entries](#src-side-story-episodes) · [Main collection](TOG_01_World_Laws_and_Sources.md#src-index) · [Main-series Urek](TOG_03_Characters_and_Relationships.md#src-characters-allies) · [Publication notes](TOG_01_World_Laws_and_Sources.md#src-sources)
 
-**Separate prequel reference.** [English WEBTOON](https://www.webtoons.com/en/fantasy/tower-of-god-urek-mazino/list?title_no=8136) gives the premise of Urek following Phantaminum into the Tower. His early climb supplies a different cohort on familiar terrain. Keep it separate from the story after S3 E235. Use **UM** plus episode for notes to avoid confusion with Bam’s climb.
+**[Phase 4 · Play this earlier timeline](#src-side-story-index)** · [View Urek’s first encounter](#src-side-story-first-tests) · [Character guide](TOG_03_Characters_and_Relationships.md#src-side-story-people)
+
+**An earlier journey in the same Tower.** [English WEBTOON](https://www.webtoons.com/en/fantasy/tower-of-god-urek-mazino/list?title_no=8136) gives the premise of Urek following Phantaminum into the Tower. His early climb supplies a different cohort on familiar terrain. Keep it separate from the story after S3 E235. Use **UM** plus episode for notes to avoid confusion with Bam’s climb.
 
 ## What the episode lists establish
 
-The [Korean series](https://m.comic.naver.com/webtoon/list?titleId=838432&week=tue) has 70 numbered entries from 28 April 2025 to 3 August 2026. Episode 70 carries the ending marker 완. Catalogue headers can change. The English public list exposed five episodes when checked. Use the Korean list for the full numbered range. These are publication dates.
+The [Korean series](https://m.comic.naver.com/webtoon/list?titleId=838432&week=tue) has 70 numbered entries from 28 April 2025 to 3 August 2026. Episode 70 carries the ending marker 완. Catalogue headers can change. The English public list exposed five episodes when checked. Use the Korean list for the full numbered range. These are publication dates. The [evidence guide](#src-side-story-sources) separates catalogue facts from direct panel checks and secondary reconstructions.
 
 The following is a **title-based finder** built from the Korean catalogue, with descriptive English search cues. It leaves outcomes, elapsed time and speakers open.
 
@@ -1016,10 +1616,10 @@ The following is a **title-based finder** built from the Korean catalogue, with 
 
 - **Urek and Garam.** The [Korean character directory][src-side-story-urek-mazino-cast] describes a confrontation before cooperation. Start with their aims in that encounter. Later familiarity in the [Floor of Death](TOG_02_Timeline_Story_and_Checkpoints.md#s2-l) cannot establish trust on sight.
 - **Baek Ryun.** UM50 is the title lead. The [directory][src-side-story-urek-mazino-cast] connects him to a later friendship and Wolhaiksong. Check which obligations have actually arisen before placing a member of that organization in his service.
-- **Dorothy, Evelyn and Lu.** The same [directory][src-side-story-urek-mazino-cast] distinguishes a Princess pursuing a Month weapon, a Lo Po Bia Scout reluctant to handle animals and a developing Spear Bearer. These are secondary identification leads. Confirm the edition’s spellings and circumstances before relying on them.
+- **Dorothy, Evelyn and Lu.** The [cast directory](TOG_03_Characters_and_Relationships.md#src-side-story-people) distinguishes a Princess pursuing a Month weapon, a Lo Po Bia Scout reluctant to handle animals and a developing Spear Bearer. The Princess’s name belongs behind the [UM70 disclosure](#src-side-story-moon). Confirm the edition’s spellings and circumstances before relying on them.
 - **Ari and Arie** are distinct family names. For UM59–60 and 68 the Korean titles say 아리. Keep the [main-series family guide](TOG_01_World_Laws_and_Sources.md#src-institutions-index) handy when searching translations.
 
-A shared type of test can recur with different staff, teams and incentives. Check the local rules before using the second floor's familiar names. This supplementary finder has no entries in the main graph.
+A shared type of test can recur with different staff, teams and incentives. Check the local rules before using the second floor's familiar names. Use the [two Urek lookups](TOG_04_Tests_and_Interactive_Scenes.md#src-graph-urek-readme) for this era. The main webtoon graph retains its own clock.
 
 [src-side-story-urek-mazino-early]: https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue
 [src-side-story-urek-mazino-mid]: https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue
@@ -1036,82 +1636,82 @@ A shared type of test can recur with different staff, teams and incentives. Chec
 <!-- BEGIN TowerOfGod/Canon/side_story/episodes.md -->
 # Urek Mazino · Korean episode register
 
-[Story and witnesses](#src-side-story-climb) · [Edition notes](#src-side-story-urek-mazino) · [English series](https://www.webtoons.com/en/fantasy/tower-of-god-urek-mazino/list?title_no=8136)
+[Phase 4](#src-side-story-index) · [42 stops](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-windows) · [Story and witnesses](#src-side-story-climb) · [Edition notes](#src-side-story-urek-mazino) · [English series](https://www.webtoons.com/en/fantasy/tower-of-god-urek-mazino/list?title_no=8136)
 
-These are the 70 numbered Korean entries. Dates are the Naver list dates. The short English cues are editorial search aids drawn from the Korean headings. They make no claim about who prevailed, how many days passed or which English title will appear in an app. Open the corresponding source page for the original label. Pagination may change.
+These are the 70 numbered Korean entries. Dates are the Naver list dates. The short English cues are editorial search aids drawn from the Korean headings. They make no claim about who prevailed, how many days passed or which English title will appear in an app. Select the UM number for the original Korean episode or the page for its catalogue entry. Pagination and access can change. Two episodes can share a release date. The [scene timeline](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-windows) uses a different counter.
 
 | Episode | Korean listing | Search cue | Naver list |
 | --- | --- | --- | --- |
-| UM01 | 2025-04-28 | First selection | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
-| UM02 | 2025-05-05 | A rival in the field | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
-| UM03 | 2025-05-12 | Making teams | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
-| UM04 | 2025-05-19 | Cuckoos | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
-| UM05 | 2025-05-26 | Position classes | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
-| UM06 | 2025-06-02 | Wrestling | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
-| UM07 | 2025-06-09 | Lights out | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
-| UM08 | 2025-06-16 | Ghost | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
-| UM09 | 2025-06-23 | An empty vessel | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
-| UM10 | 2025-06-30 | The queen | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
-| UM11 | 2025-07-07 | Crown round I | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM12 | 2025-07-14 | Crown round II | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM13 | 2025-07-21 | Crown round III | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM14 | 2025-07-28 | Who rules this area? | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM15 | 2025-08-04 | An ambition | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM16 | 2025-08-11 | A queen’s demand | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM17 | 2025-08-18 | Baskerville I | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM18 | 2025-08-18 | Baskerville II | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM19 | 2025-08-25 | Cheongeum I | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM20 | 2025-09-01 | Cheongeum II | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM21 | 2025-09-08 | An intruder | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM22 | 2025-09-15 | Hunting the queen | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM23 | 2025-09-15 | The jewel | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM24 | 2025-09-22 | Anger I | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM25 | 2025-09-29 | Anger II | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM26 | 2025-10-06 | Mago I | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM27 | 2025-10-13 | Mago II | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM28 | 2025-10-20 | Mago III | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM29 | 2025-10-27 | New exam I | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM30 | 2025-11-03 | New exam II | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM31 | 2025-11-10 | New exam III | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM32 | 2025-11-17 | New exam IV | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM33 | 2025-11-24 | Interference | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM34 | 2025-12-01 | Support from a house | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM35 | 2025-12-08 | Final exam I | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM36 | 2025-12-15 | Final exam II | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM37 | 2025-12-22 | Lightning 1 | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM38 | 2025-12-29 | Lightning 2 | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM39 | 2026-01-05 | Lightning 3 | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM40 | 2026-01-12 | Lightning 4 | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM41 | 2026-01-19 | Lightning 5 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM42 | 2026-01-26 | Lightning 6 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM43 | 2026-02-02 | Lightning 7 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM44 | 2026-02-09 | Neo | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM45 | 2026-02-16 | Demon I | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM46 | 2026-02-23 | Demon II and Phantaminum | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM47 | 2026-03-02 | Time of light I | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM48 | 2026-03-09 | Time of light II | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM49 | 2026-03-16 | Garam | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM50 | 2026-03-23 | Baek Ryun | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM51 | 2026-03-30 | Lesters City | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM52 | 2026-04-06 | A promise involving the king | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM53 | 2026-04-13 | Voting | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM54 | 2026-04-20 | Latur I | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM55 | 2026-04-27 | Latur II | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM56 | 2026-04-27 | A spear’s target | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM57 | 2026-05-04 | One contest | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM58 | 2026-05-11 | Onis | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM59 | 2026-05-18 | Ari test I | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM60 | 2026-05-25 | Ari test II | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM61 | 2026-06-01 | Delamode and the keeper 1 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM62 | 2026-06-08 | Delamode and the keeper 2 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM63 | 2026-06-15 | Delamode and the keeper 3 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM64 | 2026-06-22 | Moonlight at the well 1 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM65 | 2026-06-29 | Moonlight at the well 2 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM66 | 2026-07-06 | Moonlight at the well 3 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM67 | 2026-07-13 | Moonlight at the well 4 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM68 | 2026-07-20 | The Ari Head | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM69 | 2026-07-27 | Three powers | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM70 | 2026-08-03 | The moon rises | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM01](https://m.comic.naver.com/webtoon/detail?listPage=3&listSortOrder=DESC&no=1&titleId=838432&week=tue) | 2025-04-28 | First selection | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM02](https://m.comic.naver.com/webtoon/detail?listPage=3&listSortOrder=DESC&no=2&titleId=838432&week=tue) | 2025-05-05 | A rival in the field | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM03](https://m.comic.naver.com/webtoon/detail?listPage=3&listSortOrder=DESC&no=3&titleId=838432&week=tue) | 2025-05-12 | Making teams | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM04](https://m.comic.naver.com/webtoon/detail?listPage=3&listSortOrder=DESC&no=4&titleId=838432&week=tue) | 2025-05-19 | Cuckoos | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM05](https://m.comic.naver.com/webtoon/detail?listPage=3&listSortOrder=DESC&no=5&titleId=838432&week=tue) | 2025-05-26 | Position classes | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM06](https://m.comic.naver.com/webtoon/detail?listPage=3&listSortOrder=DESC&no=6&titleId=838432&week=tue) | 2025-06-02 | Wrestling | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM07](https://m.comic.naver.com/webtoon/detail?listPage=3&listSortOrder=DESC&no=7&titleId=838432&week=tue) | 2025-06-09 | Lights out | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM08](https://m.comic.naver.com/webtoon/detail?listPage=3&listSortOrder=DESC&no=8&titleId=838432&week=tue) | 2025-06-16 | Ghost | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM09](https://m.comic.naver.com/webtoon/detail?listPage=3&listSortOrder=DESC&no=9&titleId=838432&week=tue) | 2025-06-23 | An empty vessel | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM10](https://m.comic.naver.com/webtoon/detail?listPage=3&listSortOrder=DESC&no=10&titleId=838432&week=tue) | 2025-06-30 | The queen | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM11](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=11&titleId=838432&week=tue) | 2025-07-07 | Crown round I | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM12](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=12&titleId=838432&week=tue) | 2025-07-14 | Crown round II | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM13](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=13&titleId=838432&week=tue) | 2025-07-21 | Crown round III | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM14](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=14&titleId=838432&week=tue) | 2025-07-28 | Who rules this area? | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM15](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=15&titleId=838432&week=tue) | 2025-08-04 | An ambition | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM16](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=16&titleId=838432&week=tue) | 2025-08-11 | A queen’s demand | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM17](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=17&titleId=838432&week=tue) | 2025-08-18 | Baskerville I | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM18](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=18&titleId=838432&week=tue) | 2025-08-18 | Baskerville II | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM19](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=19&titleId=838432&week=tue) | 2025-08-25 | Cheongeum I | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM20](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=20&titleId=838432&week=tue) | 2025-09-01 | Cheongeum II | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM21](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=21&titleId=838432&week=tue) | 2025-09-08 | An intruder | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM22](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=22&titleId=838432&week=tue) | 2025-09-15 | Hunting the queen | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM23](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=23&titleId=838432&week=tue) | 2025-09-15 | The jewel | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM24](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=24&titleId=838432&week=tue) | 2025-09-22 | Anger I | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM25](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=25&titleId=838432&week=tue) | 2025-09-29 | Anger II | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM26](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=26&titleId=838432&week=tue) | 2025-10-06 | Mago I | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM27](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=27&titleId=838432&week=tue) | 2025-10-13 | Mago II | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM28](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=28&titleId=838432&week=tue) | 2025-10-20 | Mago III | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM29](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=29&titleId=838432&week=tue) | 2025-10-27 | New exam I | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM30](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=30&titleId=838432&week=tue) | 2025-11-03 | New exam II | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM31](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=31&titleId=838432&week=tue) | 2025-11-10 | New exam III | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM32](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=32&titleId=838432&week=tue) | 2025-11-17 | New exam IV | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM33](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=33&titleId=838432&week=tue) | 2025-11-24 | Interference | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM34](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=34&titleId=838432&week=tue) | 2025-12-01 | Support from a house | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM35](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=35&titleId=838432&week=tue) | 2025-12-08 | Final exam I | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM36](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=36&titleId=838432&week=tue) | 2025-12-15 | Final exam II | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM37](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=37&titleId=838432&week=tue) | 2025-12-22 | Lightning 1 | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM38](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=38&titleId=838432&week=tue) | 2025-12-29 | Lightning 2 | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM39](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=39&titleId=838432&week=tue) | 2026-01-05 | Lightning 3 | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM40](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=40&titleId=838432&week=tue) | 2026-01-12 | Lightning 4 | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM41](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=41&titleId=838432&week=tue) | 2026-01-19 | Lightning 5 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM42](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=42&titleId=838432&week=tue) | 2026-01-26 | Lightning 6 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM43](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=43&titleId=838432&week=tue) | 2026-02-02 | Lightning 7 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM44](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=44&titleId=838432&week=tue) | 2026-02-09 | Neo | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM45](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=45&titleId=838432&week=tue) | 2026-02-16 | Demon I | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM46](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=46&titleId=838432&week=tue) | 2026-02-23 | Demon II and Phantaminum | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM47](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=47&titleId=838432&week=tue) | 2026-03-02 | Time of light I | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM48](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=48&titleId=838432&week=tue) | 2026-03-09 | Time of light II | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM49](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=49&titleId=838432&week=tue) | 2026-03-16 | Garam | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM50](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=50&titleId=838432&week=tue) | 2026-03-23 | Baek Ryun | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM51](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=51&titleId=838432&week=tue) | 2026-03-30 | Lesters City | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM52](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=52&titleId=838432&week=tue) | 2026-04-06 | A promise involving the king | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM53](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=53&titleId=838432&week=tue) | 2026-04-13 | Voting | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM54](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=54&titleId=838432&week=tue) | 2026-04-20 | Latur I | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM55](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=55&titleId=838432&week=tue) | 2026-04-27 | Latur II | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM56](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=56&titleId=838432&week=tue) | 2026-04-27 | A spear’s target | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM57](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=57&titleId=838432&week=tue) | 2026-05-04 | One contest | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM58](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=58&titleId=838432&week=tue) | 2026-05-11 | Onis | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM59](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=59&titleId=838432&week=tue) | 2026-05-18 | Ari test I | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM60](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=60&titleId=838432&week=tue) | 2026-05-25 | Ari test II | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM61](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=61&titleId=838432&week=tue) | 2026-06-01 | Delamode and the keeper 1 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM62](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=62&titleId=838432&week=tue) | 2026-06-08 | Delamode and the keeper 2 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM63](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=63&titleId=838432&week=tue) | 2026-06-15 | Delamode and the keeper 3 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM64](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=64&titleId=838432&week=tue) | 2026-06-22 | Moonlight at the well 1 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM65](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=65&titleId=838432&week=tue) | 2026-06-29 | Moonlight at the well 2 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM66](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=66&titleId=838432&week=tue) | 2026-07-06 | Moonlight at the well 3 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM67](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=67&titleId=838432&week=tue) | 2026-07-13 | Moonlight at the well 4 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM68](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=68&titleId=838432&week=tue) | 2026-07-20 | The Ari Head | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM69](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=69&titleId=838432&week=tue) | 2026-07-27 | Three powers | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM70](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=70&titleId=838432&week=tue) | 2026-08-03 | The moon rises | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
 <!-- END TowerOfGod/Canon/side_story/episodes.md -->
 
 ---
@@ -1123,19 +1723,21 @@ These are the 70 numbered Korean entries. Dates are the Naver list dates. The sh
 <!-- BEGIN TowerOfGod/Canon/side_story/climb.md -->
 # Urek’s early climb · scenes, factions and testimony
 
-[Series boundary](#src-side-story-urek-mazino) · [UM1–70 locator](#src-side-story-episodes) · [Main series](TOG_01_World_Laws_and_Sources.md#src-index)
+[Phase 4](#src-side-story-index) · [Scene timeline](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-windows) · [Series boundary](#src-side-story-urek-mazino) · [UM1–70 locator](#src-side-story-episodes) · [Main series](TOG_01_World_Laws_and_Sources.md#src-index)
 
 **Prequel spoilers throughout.** Use UM for this serial. Its opening follows Urek in pursuit of Phantaminum. His later reputation, responsibilities and friendships cannot be backdated to his first tests. [Publisher premise](https://www.webtoons.com/en/fantasy/tower-of-god-urek-mazino/list?title_no=8136)
 
-The numbered ranges locate surrounding action. Naver establishes the episode labels. The [Korean cast record][src-side-story-climb-cast] and the individual articles linked below supply **indirect** action and characterization. Descriptions of what an observer could infer are writing guidance. Confirm exact entrances, names and the order of blows against the chosen edition. English names vary, especially Rue or Lu, Gojung and the place rendered here as Lesters City.
+This is the short account. The six linked guides give the local rules, decisions and supporting evidence. Some action is reconstructed from chapter reports. See [direct checks and limits](#src-side-story-sources) and the [name guide](TOG_03_Characters_and_Relationships.md#src-side-story-people) before deciding a contested fact.
 
 ## What is pursuing what?
 
-The outside account describes six early Shining Ones and a conflict that calls forth an enforcer. Phantaminum defeats them and keeps their power in jewels. The Korean account also describes a break with the command to return. Urek comes later. Understanding that a pursuer exists is easier than understanding what it means to be a source of Light. The [Shining Ones account][src-side-story-climb-light], [Phantaminum record][src-side-story-climb-phant] and [Urek profile][src-side-story-climb-urek] describe this history with very different levels of detail.
+The outside account describes six early Shining Ones and a conflict that calls forth an enforcer. Phantaminum defeats them and keeps their power in jewels. The Korean account also describes a break with the command to return. Urek comes later. Understanding that a pursuer exists is easier than understanding what it means to be a source of Light. The [opening panels and conflict over Light](TOG_01_World_Laws_and_Sources.md#src-side-story-light), [Phantaminum record][src-side-story-climb-phant] and [Urek profile][src-side-story-climb-urek] describe this history with very different levels of detail.
 
 Keep three questions separate in play. Does a witness see an outsider using enormous force? Does someone recognize the quality of the light? Has an interested party explained its own version of the mission? A test official can answer the first without knowing either of the others. The story told about the palace in Bam’s era leaves much of this history out.
 
 ## UM1–10 · The mistake a strong candidate makes possible
+
+[From the threshold to the inspection](#src-side-story-first-tests) · [Light before entry](TOG_01_World_Laws_and_Sources.md#src-side-story-light)
 
 **UM1–4.** Rohan learns what happens when he disturbs a sleeping stranger. The relationship changes before the next game, in which Rohan, Neo and Urek become teammates. Rohan's exaggerated respect can sound like ridicule to someone who missed their first contact. Neo takes Urek's ignorance for provincial inexperience. Let him explain a basic Tower custom with complete confidence while drawing a poor conclusion about the person who needs it. The separate party of Evelyn, Rue and Sancho has its own loyalties. [Early list][src-side-story-climb-early] · [Candidates, §3.1][src-side-story-climb-cast]
 
@@ -1147,27 +1749,33 @@ Keep three questions separate in play. Does a witness see an outsider using enor
 
 ## UM11–25 · Who benefits when the rules change?
 
+[The outdoor game, two Pocket duels and the competing attacks](#src-side-story-crown-crisis)
+
 | Turn | Public consequence | Private leverage |
 | --- | --- | --- |
-| UM11–13, Crown Game | Urek sees a way through that could benefit the candidates together. Gojung accepts a competing offer and takes the throne. | The title gives Gojung a way to impress Aru. A private interest and a surveillance device matter more than his claims of fitness to rule. Check who saw the offer. |
-| UM14–18, a queen and a teacher | A clash draws intervention. The threat to the teaching staff becomes personal for Urek when he learns what happened to Baskerville. | The [Mago account][src-side-story-climb-mago] connects Urek’s presence to her early awakening. Her supporters want access to something he carries. A fighter near the throne can miss the order to obtain it. |
-| UM19–23, outside interference | A dangerous animal and intruders make surviving more urgent than ordinary scoring. Sancho and Pax are among the losses in the floor account. | The [staff record][src-side-story-climb-cast] distinguishes Baskerville’s death from apparent losses later revealed to be confinement. Ask whether each witness saw a body, a disappearance or a replacement. |
-| UM24–25, anger | Urek’s willingness to fight has a personal cause in addition to his original pursuit. | A person who discovered the change in personnel can point him toward a culprit. The candidate who survived by hiding may have the best evidence of who entered first. |
+| UM11–13, Crown Game | Holding the crown on the seat earns time. Danjon and Urek fight a separately authorized duel. | The Administrator recognizes Urek’s origin. Danjon hears it from Urek in another exchange. Gojung is watching Aru. |
+| UM14–18, a queen and a teacher | Sancho dies. The Queen accepts Evelyn. Urek proposes a zero-time tie. | Lapis kills Baskerville away from Urek. A character who sees the attack can change whom Urek pursues. |
+| UM19–23, outside interference | The Princess wounds Rohan. The Bull kills Pax. Rahab spears the Queen and the crown falls. | An obscured Lighthouse and a misleading scene around Rohan leave witnesses with incompatible accounts. |
+| UM24–25, anger | The Bull identifies Lapis. Rahab admits his own strike. The second duel is authorized. | Urek negotiates what happens if he wins and nobody wears the crown. The game is still unresolved. |
 
 **Staff continuity.** Rahab’s response to Urek’s Shinsu establishes that there is more to his authority than an announcement over a speaker. Danjon teaches Fishermen and supervises the early cull. Gisli handles Scouts and Anima. Baskerville oversees the Wave Controller class and Crown Game. Heidi teaches the spear class. The records distinguish Poudre’s Light Bearer post, the removal of staff, and later appointments involving Lapis, Mano and Leo. An announcement by the office may come from a different person tomorrow. [Personnel, §3.2 and §5.2][src-side-story-climb-cast]
 
 ## UM26–48 · A bargain inside the examination
 
-1. **UM26–28, Mago.** An older arrangement links Obrion, a jewel in a castle, the Angels and the price paid by Ascetics. Mago’s followers expect wishes to be granted. Their expectation explains obedience. It gives an outsider no reason to accept their interpretation of the cost. [Mago’s history][src-side-story-climb-mago] · [Korean account][src-side-story-climb-magok]
-2. **UM29–36, the new test through the final examination.** Jeanne’s survival is put to a collective choice. A single wish for something else can frustrate it. Her fate reveals a failure of unanimity. It cannot identify the dissenter to ordinary witnesses. Mago has a different view of the wishes, and her approaches to Evelyn, Neo and Gojung exploit that asymmetry. [Mago][src-side-story-climb-mago] · [Middle episodes][src-side-story-climb-mid]
-3. **UM37–43, lightning.** The struggle changes when Eduan attacks. The jewel, the amount of Light transmitted and the time for which it can sustain Mago matter independently. A companion who sees Neo carry out part of the plan may have good reason to accuse him and still lack the arrangement he made with Urek. [Eduan encounter][src-side-story-climb-magok] · [Transfer and expenditure][src-side-story-climb-mago]
-4. **UM44–48, Neo and the aftermath.** The version in the Mago record makes the limited transfer deliberate. Eduan overcomes her after that advantage runs out. Destruction of the principal jewel leaves a separate problem involving residue, Lapis and the Princess. A witness who has seen the jewel break cannot certify who controls another body. UM46 explicitly points back to Phantaminum's will. Keep the later disclosures behind their own scenes. [Final list][src-side-story-climb-late] · [Mago][src-side-story-climb-mago]
+[The wishes and the examinations](#src-side-story-wishes) · [The two battles](TOG_01_World_Laws_and_Sources.md#src-side-story-light)
 
-**Continuity after the losses.** Follow the hat from Rue to Urek. Preserve Evelyn’s injury and the costs of surviving the old cohort. If a project saves a casualty, revisit the transfer of the hat, the witness list and who can describe the change of staff. A later alliance cannot erase those changes. [Cast record][src-side-story-climb-cast]
+1. **UM26–29.** Mago appears. Someone has occupied the throne. Gojung’s team is recognized and receives a limited exemption. Leo replaces the training program. The announcement concerning the former staff and Rue's private account of the island have different audiences.
+2. **UM30–35.** A search for the castle and new position tests run alongside one another. Gisli and Poudre are alive. Jeanne burns during the first collective wish offered to this cohort and appears again. The three teams must protect the Ascetics and their colored altar keys. A yellow crystal has a different purpose.
+3. **UM36–43.** Neo appears to betray Urek. The amount of Light passed to Mago is deliberately limited. Rue leads companions out of the loop. Eduan outlasts Mago's advantage. The dust that speaks to Lapis leaves the outcome less final than it looks.
+4. **UM44–48.** Obrion offers a history of Neo and a theory about the Tower. The Princess takes the residue. Ark grants Jeanne's wish in a later collective decision. Urek appeals to an unidentified axis and strikes Obrion with Light in Shinsu. Stop before the island aftermath.
 
 ## UM49–58 · A hunt and an election
 
-Garam has a mission concerning the unnamed Princess. Opposition to Urek precedes cooperation. Her attitude toward a stranger at this point depends on whether they can identify the target or obstruct her. Dorothy's interest in obtaining a Month weapon has a political purpose. Access to the king, intent to kill him and actual capacity to do it are separate issues. Do not let visual similarity to a different Princess decide identity. [Garam and Dorothy, §2][src-side-story-climb-cast] · [UM49–53][src-side-story-climb-late]
+[Departure, the vote and the canyon](#src-side-story-city)
+
+**UM49.** As the curse lifts, Rue and Neo disappear. Evelyn brings Rue's cap to Urek. Keep her later eye injury on 5F. The survivors face a threat for speaking about the incident. Rohan is still alive when the next attack comes.
+
+Garam has a mission concerning the unnamed Princess. Opposition to Urek precedes cooperation. Her attitude toward a stranger at this point depends on whether they can identify the target or obstruct her. The Princess's interest in obtaining a Month weapon has a political purpose. Access to the king, intent to kill him and actual capacity to do it are separate issues. Do not let visual similarity to a different Princess decide identity. [Garam and Dorothy, §2][src-side-story-climb-cast] · [UM49–53][src-side-story-climb-late]
 
 At 3F, Baek Ryun enters the story working in a grocery. The city test involves an official with an interest in removing Regulars and a public performance of rescue. At the vote, Baek Ryun can hear evidence in Shinsu that exposes a fraud. Urek tries to clear the settlement by making himself the apparent villain. Baek Ryun resists when others leave. Their confrontation extends to the forest. The young worker’s decision to climb now has a person behind it. Leave the foundation of Wolhaiksong in the future. [Baek Ryun, UM50 and 53][src-side-story-climb-baek] · [Mayor and attendants][src-side-story-climb-cast]
 
@@ -1177,12 +1785,12 @@ UM54–55 turn to Latur. The following confrontation and UM58’s Onis belong in
 
 - **UM59–60.** Distinguish Ari Todd’s 4F examination role, Ari Bolt’s 5F role and the 5F ruler Colombo. A ruling by one does not establish permission from another. The people who knew Encho as mayor have different evidence of him from those who know his ties to Ari Jen. [Family and city records, §§4.1–4.2][src-side-story-climb-cast]
 - **UM61–63.** Delamode’s engagement to Ari Marie produces expectations that can matter even away from the family. On a vessel in the Middle Area, a passenger called Jack seeks Urek and Baek Ryun's help for Jasmine, a crew member held by the captain. A passenger can plausibly report the confinement without knowing the intended marriage or the family’s response. [Passengers, §4.3][src-side-story-climb-cast] · [Locator][src-side-story-climb-late]
-- **UM64–67.** The hidden well and moonlight recur across four entries. Track who knows the route, the engagement, the proposed new groom Po Bidau Penin and the sealed creature in the Regular area. The creature’s location and a caller’s story about it require different evidence. The cast record identifies these stakes but leaves the exact order of several ship and well scenes unresolved. [Characters][src-side-story-climb-cast] · [Titles][src-side-story-climb-late]
-- **UM68–70.** The Ari Head, light and darkness, and the rising moon close the numbered run. The [finale record][src-side-story-climb-last] lists participants including Garam, Dorothy, Baek Ryun, Urek and figures of both families. Its synopsis is incomplete. Treat each listed name as a locator. Avoid inferring that everyone attended one encounter or learned what the others learned. Leave exact final positions, disputed identities and any missing transition to the later climb open pending the panels.
+- **UM64–67.** Marie, Delamode and Penin have different interests in the ceremony. The pendant changes hands. The pool and the apparent well split the search. Urek's attack is constrained by the risk to Baek. [Ship, ceremony and breach](#src-side-story-moon)
+- **UM68–70.** Ari Shin and Eduan intervene. The stolen face, the serpent’s address to Dorothy, Garam's call about Evelyn and the report of a pass belong to different audiences. Rohan and Berber are mourned the next day. The Heads put conditions to Urek. Baek later chooses to climb with him. See [the final sequence](#src-side-story-moon) for the rewind and unresolved terms.
 
 ## The last tests in closer detail
 
-**Provisional reconstruction.** These episode-specific reader reports add detail unavailable in the catalogue. Several discussions repeat the same translator. They do not count as independent witnesses. The early discussion dates can precede the public Naver dates. Use episode numbers. Recheck the original edition for the exact contract, casualty state, spelling and timing before committing a branch.
+**Secondary reading.** These episode-specific reports supplement the [direct checks](#src-side-story-sources). Use the original episode for conflicting details. Several discussions repeat the same translator. They do not count as independent witnesses. The early discussion dates can precede the public Naver dates. Use episode numbers. Recheck the original edition for the exact contract, casualty state, spelling and timing before committing a branch.
 
 | Point of entry | What brings the parties together | What breaks if the scene changes |
 | --- | --- | --- |
@@ -1199,17 +1807,12 @@ In the [closing discussion](https://www.reddit.com/r/TowerofGod/comments/1ucno47
 
 ## Which version reaches the main climb?
 
-The reader can recognize the hat. A stranger on 21F sees an article of clothing. The reader knows how a grocery worker drew Urek’s attention. A Wolhaiksong member might only know a founding story. Give a witness the smallest defensible account and ask how it travelled. A project that imports prequel revelations should record both the source and the date each character learns them.
+The reader can recognize the hat. A stranger on 21F sees an article of clothing. The reader knows how a grocery worker drew Urek’s attention. A Wolhaiksong member might only know a founding story. Give a witness the smallest defensible account and ask how it travelled. Record the source and the point each character learns the information. See [the gap before Bam](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-bridge).
 
 [src-side-story-climb-cast]: https://www.namu.moe/w/우렉%20마지노%28웹툰%29/등장인물
-[src-side-story-climb-light]: https://towerofgod.fandom.com/wiki/Shining_Ones
 [src-side-story-climb-phant]: https://namu.moe/w/펜타미넘
 [src-side-story-climb-urek]: https://namu.moe/w/우렉%20마지노
-[src-side-story-climb-mago]: https://towerofgod.fandom.com/wiki/Mago_(Shining_One)
-[src-side-story-climb-magok]: https://namu.moe/w/마고%28신의%20탑%29
 [src-side-story-climb-baek]: https://namu.moe/w/백련%28신의%20탑%29
 [src-side-story-climb-early]: https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue
-[src-side-story-climb-mid]: https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue
 [src-side-story-climb-late]: https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue
-[src-side-story-climb-last]: https://towerofgod.fandom.com/wiki/Ep.70:_Rising_Moon_(Series_Finale)
 <!-- END TowerOfGod/Canon/side_story/climb.md -->

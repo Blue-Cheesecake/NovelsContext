@@ -2,15 +2,21 @@
 
 **01 World and laws** · [02 Story and timeline](TOG_02_Timeline_Story_and_Checkpoints.md) · [03 Characters](TOG_03_Characters_and_Relationships.md) · [04 Tests and scenes](TOG_04_Tests_and_Interactive_Scenes.md) · [05 Episodes, TV and Urek](TOG_05_Episode_Index_TV_and_Urek_Mazino.md)
 
+**Phase 4 · Urek Mazino** · [Blind opening](TOG_04_Tests_and_Interactive_Scenes.md#src-side-story-opening) · [Narrator guide](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-index) · [UM01–70](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-episodes) · [42 stops](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-windows) · [Cast](TOG_03_Characters_and_Relationships.md#src-side-story-people) · [Two eras](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-bridge) · [Evidence](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-sources)
+
 **Phase 3 · Irregular UCC** · [Spoiler-limited opening](TOG_04_Tests_and_Interactive_Scenes.md#src-outside-opening) · [Narrator guide](TOG_04_Tests_and_Interactive_Scenes.md#src-outside-index) · [Timeline](TOG_02_Timeline_Story_and_Checkpoints.md#src-outside-timeline) · [Witnesses](TOG_02_Timeline_Story_and_Checkpoints.md#src-outside-disclosures) · [Evidence](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-outside-sources)
 
 **Main webtoon through S3 E235.** Use the [Research map](#src-phase-2) to choose a topic. Start with the [world baseline](#src-01-world-baseline) for a new story or [the first scene](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s1-a) for a limited opening. The reference chapters contain later revelations.
 
-Keep all five Markdown volumes in the same folder for cross-volume links. This volume includes 28 of the 137 documents in the [source snapshot](https://github.com/Blue-Cheesecake/NovelsContext/tree/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/TowerOfGod). Graph data and query tools remain in the repository.
+Keep all five Markdown volumes in the same folder for cross-volume links. This volume includes 29 of the 153 documents in the [source snapshot](https://github.com/Blue-Cheesecake/NovelsContext/tree/4422529d7fb361b5c2d4bb63eb43f2bcadea389a/TowerOfGod). Graph data and query tools remain in the repository.
 
 <a id="volume-contents"></a>
 
 ## Contents
+
+### Phase 4 in this volume
+
+- [Light, the jewels and the two battles on 2F](#src-side-story-light)
 
 ### Phase 3 in this volume
 
@@ -70,6 +76,101 @@ Keep all five Markdown volumes in the same folder for cross-volume links. This v
 - [Sources and how to check a claim](#src-sources)
 - [Coverage and limits](#src-coverage)
 - [Details worth leaving open](#src-open-questions)
+
+---
+
+[Contents](#volume-contents) · `TowerOfGod/Canon/side_story/light.md`
+
+<a id="src-side-story-light"></a>
+
+<!-- BEGIN TowerOfGod/Canon/side_story/light.md -->
+# Light, the jewels and the two battles on 2F
+
+[Urek Mazino index](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-index) · [Wishes and examinations](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-wishes) · [Episode locator](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-episodes)
+
+**Spoilers through UM48.** Eduan fights Mago. Urek fights Obrion and the Emperor. Neo connects the two encounters by carrying a limited amount of Urek’s Light. A third group can change the fate of the island without defeating either opponent.
+
+Read the [opening account](https://m.comic.naver.com/webtoon/detail?listPage=3&listSortOrder=DESC&no=1&titleId=838432&week=tue) as information supplied to the reader. Read Mago’s promises, Obrion’s explanations and Urek’s conclusions as statements by people with interests in the outcome. The Korean episode links are the primary sources. Particular checks include the opening titles, the crystal in Urek’s hands, Mago’s description of Light, the conversation in the dust and the wording about an axis in UM46 and UM48. Linked English reader reports supply additional sequence and technique detail. Several repeat a single contributor. English names of techniques here describe their function and can vary by edition.
+
+## Vocabulary before anyone enters the castle
+
+| Term | Evidence from the earlier timeline | Limit in a scene |
+| --- | --- | --- |
+| Light and Darkness · 빛 and 어둠 | In [UM1](https://m.comic.naver.com/webtoon/detail?listPage=3&listSortOrder=DESC&no=1&titleId=838432&week=tue), life proliferates with Light. Six of the brightest assume leadership. Conflict follows. Darkness brings forth an enforcer of order, Phantaminum. | This account gives Darkness a purpose beyond malevolence. A bright attack alone says little about its user’s origin or allegiance. |
+| Shining Ones · 빛나는 자 | The original six use the name for themselves. Mago belongs to that group. The infant Urek is introduced later as a **new** Shining One and a possible answer to the others. [Opening](https://m.comic.naver.com/webtoon/detail?listPage=3&listSortOrder=DESC&no=1&titleId=838432&week=tue) · [Mago profile][src-side-story-light-mago] | Keep the original count separate from the later birth. Sharing a designation gives Urek no duty to cooperate with Mago. His treatment by former teachers matters. |
+| King of Jewels · 보석의 왕 | In the opening account Phantaminum subdues the six and seals them as jewels. Captivated by their radiance, he disobeys the command to return and takes the title for himself. [UM1](https://m.comic.naver.com/webtoon/detail?listPage=3&listSortOrder=DESC&no=1&titleId=838432&week=tue) · [Korean account, history section][src-side-story-light-phant] | The resemblance to a royal title inside the Tower gives him no demonstrated place in Zahard’s hierarchy. |
+| Those who swallowed Light · 빛을 삼킨 자들 | The opening uses a collective expression for the king and his followers. English accounts also use Light Swallowers or Devourers. Urek identifies Obrion with Phantaminum in [UM44](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=44&titleId=838432&week=tue). | A subordinate can serve an agent of the king without being one of the original six. Keep the speaker and the individual named when translating a title. |
+| Angels · 천사 | Leo defends the title through Mago’s promise about heaven and his group’s service to her. Urek challenges the premise. Lapis, Mano and others have specific jobs on the floor. [UM28](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=28&titleId=838432&week=tue) · [Cast, officials and followers][src-side-story-light-cast] | Wings, a staff appointment, devotion and membership of the six are different pieces of evidence. The islanders can call their killers Angels in good faith. |
+| Irregular | The [publisher’s premise][src-side-story-light-publisher] follows Urek into the Tower in pursuit of Phantaminum. The serial gives Urek a specific history before entry. | Outside origin alone tells a user-controlled entrant nothing about the jewels, the infant’s discovery or the king’s plans. Even the person addressed as a guide in the opening needs a separate link to any Tower institution. |
+
+### Urek and Mago remember the same lessons differently
+
+In [UM27](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=27&titleId=838432&week=tue) and [UM28](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=28&titleId=838432&week=tue), Mago treats Urek’s recognition and anger as signs of an intimate connection. She invokes what her side taught him about fighting and using Light. Urek remembers trusting his teachers and accuses them of taking his Light at its brightest. He connects Mago’s continued survival to the flower, which gives him a reason to seek it even after physically overpowering her. His refusal to indulge her is as important as his strength. He can cut off a discussion of their past to get back to the candidates. Mago can pursue an affectionate exchange and try to make him submit in the same encounter. [Reunion account](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-28-spoilers-discussion.3036974/page-2)
+
+When Urek warns the candidates in [UM33](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=33&titleId=838432&week=tue) that Mago has consumed planets, the warning has a practical purpose. He wants them to keep clear. Treat it as his testimony about the Outside. No one on the floor has measured how that feat translates into a test against a Family Head under current conditions. [Warning](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-33-spoilers-discussion.3037295/page-3) · [Korean summary][src-side-story-light-mago]
+
+## What is actually in each person’s hands?
+
+The word *jewel* can refer to an imprisoned being, the object in the castle, a test key, a carrier of power or a stone produced during combat. Identify the object by the action someone performed with it.
+
+| Stage | Custody and result | What remains uncertain |
+| --- | --- | --- |
+| [UM30](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=30&titleId=838432&week=tue) | The flower-like jewel below the castle draws Leo and then Asa. Mago later offers a **yellow crystal** to Leo for use on Urek. | The stories about which wish created which person change. See [Leo, Neo and the earlier attempt](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-wishes). Neither an altar key nor a wish at Ark’s circle is interchangeable with this flower. |
+| [UM35](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=35&titleId=838432&week=tue) · [UM36](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=36&titleId=838432&week=tue) | Leo passes the yellow crystal to Neo. The three Ascetics have separate red, green and blue stones. Removing those from the altar cuts Urek’s access to Mago’s chamber. | No one counting the keys can infer the contents of the yellow crystal. Ending access to a room leaves the occupant capable of action. |
+| [UM38](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=38&titleId=838432&week=tue) · [UM39](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=39&titleId=838432&week=tue) | The apparent stabbing gives Lapis a plausible story. A later view shows Urek arresting the crystal in his hands. Neo asks for time and for Mago to be kept alive. Urek allows a shallow contact. | A real transfer and cooperation can coexist. The scene supplies neither a percentage of Urek’s power nor a clock for its exhaustion. [Initial report](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-38-spoilers-discussion.3037601/page-3) · [Later view](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-39-spoilers-discussion.3037666/page-4) |
+| [UM40](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=40&titleId=838432&week=tue) | Neo wants his wish before he yields the crystal. Mago wants possession first. Eduan’s arrival makes delay expensive. He allows the handover because he wants to witness the result. Mago accepts the bargain and Neo disappears from the chamber. | Her declaration that the wish is granted does little to specify its terms for the spectators. Neo’s reunion with the others and their eventual choice at the circle still need to happen. [Exchange](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-40-spoilers-discussion.3037742/page-3) |
+| [UM41](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=41&titleId=838432&week=tue) · [UM42](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=42&titleId=838432&week=tue) | Eduan investigates a target within Mago as her body repairs itself. Yellow fragments remain luminous. Mago draws directly on the captured Light. | A damaged container can still be associated with an active effect. Destruction of a visible form, loss of its power supply and extinction of a person require separate observations. |
+| [UM43](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=43&titleId=838432&week=tue) · [UM45](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=45&titleId=838432&week=tue) | The supply fades. Eduan defeats Mago and crushes the remains. Lapis encounters sparkling dust, which asks to be moved quietly and offers him a future wish. He later brings it to the unnamed Princess. | Eduan’s view ends before the private arrangement. A report that he won can be completely sincere even as the danger moves elsewhere. |
+
+## How Eduan learns to fight Mago
+
+**Hope Reversal · 희망 역전.** A first approximation is that Mago can turn a desired outcome against the person hoping for it. In [UM27](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=27&titleId=838432&week=tue) even an effort to leave can be frustrated. In [UM33](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=33&titleId=838432&week=tue) the coordinated attack on her allies collapses against the attackers. In [UM36](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=36&titleId=838432&week=tue) she frames Urek’s trust in another person as a liability and takes satisfaction in hope becoming despair. This last manipulation also has an ordinary cause. Neo physically removes real stones from an altar. [Movement](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-27-spoilers-discussion.3036893/page-4) · [Ambush](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-33-spoilers-discussion.3037295/page-3) · [Ejection](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-36-spoilers-discussion.3037481/page-2)
+
+1. **Entry and first surprise · [UM39](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=39&titleId=838432&week=tue) to [UM40](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=40&titleId=838432&week=tue).** Maschenny and Rue open a route through a barrier. Eduan’s spear precedes his arrival. Mago fails to turn his first strike. Her realization that she must understand this opponent makes the next successful reversal informative. Someone who watches only the opening might incorrectly report that a Family Head is immune.
+2. **Probe and reversal · [UM41](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=41&titleId=838432&week=tue).** Repeated damage tells Eduan little while the body reforms. He examines the interior, tests what Mago will evade and tries to hit the jewel. The injury that comes back to him differs from the physical blow he attempted. Eduan infers that the relevant thing being turned is the hope behind the attack. Mago acknowledges his insight. [Combat account](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-41-spoilers-discussion.3037829/page-3)
+3. **The marlin spear · [UM41](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=41&titleId=838432&week=tue) to [UM42](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=42&titleId=838432&week=tue).** Eduan describes an electrical spear whose action outruns his conscious direction. Mago closes the distance. He lets the attack pierce him as well, relying on his ability to endure it. This combination explains why a simple order to move faster is poor advice to a teammate. The risk to the attacker is part of this solution. [Spear account](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-41-spoilers-discussion.3037829/) · [Close combat](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-42-spoilers-discussion.3037894/page-4)
+4. **Borrowed Light · [UM42](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=42&titleId=838432&week=tue).** Mago changes tactics. She distinguishes a jewel reflecting illumination from Urek’s ability to shine by himself. She treats access to his Light as an enduring supply. A draw of rose quartz gives her thorny restraints. Eduan is trapped and wounded. The apparent success depends on how much of the source she actually obtained. [Jewel draw](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-42-spoilers-discussion.3037894/page-4)
+5. **Lightning and diamond · [UM43](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=43&titleId=838432&week=tue).** Eduan breaks free in a lightning state. A returned electrical attack has little effect on him in that state. Mago draws diamond and relies on a barrier sustained by Urek’s Light. She expects his burst to end before her defense does. The transferred portion runs out first. Eduan is sufficiently spent to rest and privately recognizes the danger had she lasted longer. He also notes the absence of his principal spear. [Resolution](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-43-spoilers-discussion.3037941/page-4)
+
+The fight shows several ways to change a particular exchange. It leaves open how Mago identifies a target’s hope, how many people she can affect at once, what she can reverse in someone she has never encountered, and which of her resources would recover with time. A character cannot reliably defeat her by wishing aloud for the opposite outcome. **Mago** here is the person fighting Eduan. A shared rendering in old weapon material or a game is insufficient to make her the origin of his weapon. [Name discussion][src-side-story-light-mago]
+
+## Why the residue matters
+
+The end of [UM43](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=43&titleId=838432&week=tue) places the message to Lapis beside the resting Eduan. Silence matters because their exchange is meant to escape his notice. In [UM45](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=45&titleId=838432&week=tue) Maschenny leaves Asa to deal with the disrupted tests and the prospect of punishment. The younger Princess feels slighted by Maschenny’s lack of acknowledgment. Lapis makes a threat and offers strength through taking the grains into her body. She accepts quickly. The resulting change in demeanor gives an observer evidence of an intrusion. [Encounter account](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-45-spoilers-discussion.3038079/page-3)
+
+Keep four facts in the next scene. Who saw the dust? Who heard the threat? Who understood that Mago could enter? Who can now recognize a change in voice or purpose? The Princess’s hunger for power can explain her decision without granting advance consent to every use of her body. Her later speech and decisions need to be checked one scene at a time.
+
+## Obrion, the Emperor and Phantaminum’s purpose
+
+**Obrion · 오브리옹**, also rendered Aubrion. In [UM43](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=43&titleId=838432&week=tue) and [UM44](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=44&titleId=838432&week=tue) he draws Urek into a dispute about human desires. He distinguishes his effort to hide and awaken Mago from the castle’s arrival on the test floor, which he says was outside his plan. He describes aiding the reversal of Leo’s wish. His story about Neo is meant to hurt Urek. Obrion’s access to the history makes him a valuable witness and his treatment of Rue gives Urek a reason to distrust him. [Obrion’s account](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-44-spoilers-discussion.3037995/page-2) · [Earlier test](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-44-spoilers-discussion.3037995/page-3)
+
+**The Emperor.** [UM45](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=45&titleId=838432&week=tue) and [UM46](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=46&titleId=838432&week=tue) connect a swordsman under Obrion’s command with someone Urek knew long before this climb. The recollection reaches back to Earth and an attempt to keep the future Emperor out of Darkness. Urek regards him as an exceptionally radiant human turned into an exceptionally dark one. Obrion prefers to watch the former friends fight. The Emperor is a human example in their argument. A description of him as brilliant does not add another member to the six. [Emperor and earlier encounter](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-46-spoilers-discussion.3038091/page-6) · [Korean cast guide][src-side-story-light-cast]
+
+**What happened to the officials.** Obrion claims he recruited people who had already answered despair with cruelty. In the parallel confrontation Heidi challenges Rahab’s account of killing former companions. Bell wants the restrictions on killing Regulars removed. These motives help explain the corruption of the examinations. They give the staff individual reasons to act even if the jewels lose power. [UM46](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=46&titleId=838432&week=tue) · [Heidi and Rahab](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-46-spoilers-discussion.3038091/page-8) · [Bell in UM47](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=47&titleId=838432&week=tue)
+
+### What the new axis means here
+
+Read the last exchange of [UM46](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=46&titleId=838432&week=tue) with the closing attack of [UM48](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=48&titleId=838432&week=tue). The Korean term is **축**, rendered here as *axis*. Keep the steps of the argument with their speakers.
+
+| Speaker | Statement or action | Reasonable inference |
+| --- | --- | --- |
+| Obrion in UM46 | He reasons that the Tower tests and grows someone. He compares the scale of such a being to Urek and Phantaminum and speaks of what the world needs. | This is a conclusion about purpose. His question about the person’s identity matters. He supplies no name. |
+| Urek and Obrion in UM46 | Urek frames the possibility as the birth of a new axis. Obrion proposes seizing the Tower and consuming what was prepared for that person before the birth. He attributes the aim to Phantaminum. | The objective and the attribution are explicit. Phantaminum does not personally brief the candidates in this scene. |
+| Urek in UM48 | He relates his difficulty using his full power here to the possibility that Shinsu belongs to a new axis. He addresses an unknown being, asks to borrow power and puts Light into Shinsu. | The mixed attack works. A named respondent, spoken answer, contract and complete explanation of Shinsu remain unestablished. [Reader account](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-47-48-spoilers-discussion.3038122/page-8) |
+
+Older discussions of *Axis* or *Exis*, author powers and hierarchies appear beside the serial in [secondary material][src-side-story-light-phant]. The Korean exchange above establishes a live threat and the antagonists’ reason for acting early. Leave any identification with Bam, another main-series figure or a new entrant unresolved. There is no demonstrated method here for a user-controlled character to claim authorship, rewrite the Tower or recognize its intended beneficiary.
+
+### Two outcomes at once
+
+In [UM47](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=47&titleId=838432&week=tue), Urek acts on Danjon’s warning and gets the captives clear. Obrion kills Bell. Urek confronts the Emperor and Obrion with far more certainty once his companions can act for themselves. In [UM48](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=48&titleId=838432&week=tue) Obrion expects the group to put individual desire first again. Urek defends their freedom to choose while condemning the practice of tempting people and then mocking them for yielding. His gratitude to his teacher after the attack connects an early Shinsu lesson to his strike against an old enemy. Check [UM49 and the surviving jewel](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-city) before treating that blow as final. [Rescue and confrontation](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-47-48-spoilers-discussion.3038122/page-5) · [Second choice and strike](https://mangahelpers.com/forum/threads/tower-of-god-spin-off-urek-mazino-chapter-47-48-spoilers-discussion.3038122/page-8)
+
+**For a changed story**, protecting the Princess from Lapis can prevent this transfer while leaving the wish at Ark’s circle possible. Intercepting the yellow crystal earlier changes Mago’s options against Eduan and may cost Neo his bargain. Preventing Danjon’s call costs Urek the location of the captives. If the group still makes the same choice at the circle, give that success to them. The person who sees the resulting light from outside cannot reconstruct the prayer from its brightness.
+
+[src-side-story-light-publisher]: https://www.webtoons.com/en/fantasy/tower-of-god-urek-mazino/list?title_no=8136
+[src-side-story-light-mago]: https://namu.moe/w/마고%28신의%20탑%29
+[src-side-story-light-phant]: https://namu.moe/w/펜타미넘
+[src-side-story-light-cast]: https://www.namu.moe/w/우렉%20마지노%28웹툰%29/등장인물
+<!-- END TowerOfGod/Canon/side_story/light.md -->
 
 ---
 
@@ -149,6 +250,10 @@ Ask what the person has demonstrated so far. Arriving, knowing a lost address, h
 [src-outside-precedents-en]: https://namu.moe/w/엔류
 [src-outside-precedents-ph]: https://namu.moe/w/펜타미넘
 [src-outside-precedents-um]: https://www.webtoons.com/en/fantasy/tower-of-god-urek-mazino/list?title_no=8136
+
+## Earlier direct evidence from Urek's climb
+
+[UM01](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-first-tests) shows Headon trying to dissuade Urek and then allowing him to proceed. In [UM12–13](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-crown-crisis) the Administrator identifies the outsider during a duel request, while Danjon separately hears the origin from Urek and supplies the local term. In [UM60](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-city) Baek's knowledge of the moon prompts an understandable but mistaken guess. This gives a second entrant three different encounters to compare. Date any disclosure using [the earlier run](TOG_04_Tests_and_Interactive_Scenes.md#src-graph-urek-readme).
 <!-- END TowerOfGod/Canon/outside/precedents.md -->
 
 ---
@@ -316,13 +421,15 @@ At the next scene, retain the strongest claim actually supported. “Held the pa
 <!-- BEGIN TowerOfGod/INDEX.md -->
 # Tower of God · 신의 탑
 
+**[Phase 4 · Tower of God — Urek Mazino](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-index)** · [Blind opening](TOG_04_Tests_and_Interactive_Scenes.md#src-side-story-opening) · [UM01–70](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-episodes) · [42 earlier scenes](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-windows) · [Witness queries](TOG_04_Tests_and_Interactive_Scenes.md#src-graph-urek-readme) · [How the eras connect](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-bridge)
+
 **[Phase 3 · Entering from Outside as an Irregular](TOG_04_Tests_and_Interactive_Scenes.md#src-outside-index)** · [Blind opening for a UCC](TOG_04_Tests_and_Interactive_Scenes.md#src-outside-opening) · [Timeline through S3 E235](TOG_02_Timeline_Story_and_Checkpoints.md#src-outside-timeline) · [Who knows what](TOG_04_Tests_and_Interactive_Scenes.md#src-graph-outsider-readme)
 
 **[Phase 2 research map](#src-phase-2)** · [111 scene cutoffs](TOG_04_Tests_and_Interactive_Scenes.md#src-graph-scenes-readme) · [Subject lookup](TOG_04_Tests_and_Interactive_Scenes.md#src-graph-reference-readme) · [Independent story routes](TOG_04_Tests_and_Interactive_Scenes.md#src-play-independent)
 
 **Original webtoon by SIU** · English reference · Through Season 3 E235 · Checked 31 December 2026
 
-For a first scene following Bam, open [Bam and Headon](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s1-a) alone. For a later starting point, choose one of [38 scenes](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-index) by floor and action. The rest of this collection is for the author and discusses later revelations.
+For a scene during Urek’s climb, start with [the earlier timeline](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-index), checked 2 January 2027. For a first scene following Bam, open [Bam and Headon](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s1-a) alone. For a later starting point, choose one of [38 scenes](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-index) by floor and action. The rest of this collection is for the author and discusses later revelations.
 
 | I need to… | Open |
 | --- | --- |
@@ -335,12 +442,13 @@ For a first scene following Bam, open [Bam and Headon](TOG_04_Tests_and_Interact
 | Resolve a test or a fight | [Shinsu, contracts, weapons and limits](#src-laws-index) · [Examinations and team roles](TOG_04_Tests_and_Interactive_Scenes.md#src-laws-tests) · [Royal, family and faction authority](#src-institutions-index) |
 | Stage an ordinary day | [Locations and routes](#src-locations-index) · [Costs, work, communication and rest](#src-daily-life-index) · [Terminology](#src-glossary) |
 | Handle a player intervention | [Blank scene](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-blank) · [Change record](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-branch) · [Four worked examples](TOG_04_Tests_and_Interactive_Scenes.md#src-branch-effects) |
-| Compare another source | [Television episodes](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-screen-index) · [Urek Mazino prequel](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-urek-mazino) |
+| Write in Urek’s era | [First tests](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-first-tests) · [Light and the Outside](#src-side-story-light) · [Cast](TOG_03_Characters_and_Relationships.md#src-side-story-people) · [Voice](TOG_03_Characters_and_Relationships.md#src-side-story-friendship) · [UCC choices](TOG_04_Tests_and_Interactive_Scenes.md#src-side-story-play) · [Evidence](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-sources) |
+| Compare the adaptation | [Television episodes](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-screen-index) · [Continuity](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-screen-continuity) |
 | Check the evidence | [Sources](#src-sources) · [Coverage and limits](#src-coverage) · [Open questions](#src-open-questions) |
 
 **Evidence.** The English episode finder covers 652 catalogue positions. The story guides combine linked secondary accounts with publisher metadata, selected print descriptions and [selected original panel checks](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-outside-sources). Confirm wording and staging in the original episode when they determine an outcome.
 
-**Scope.** Keep played decisions, user-controlled characters and project-specific dates in the active project. The shared graph follows the main webtoon only.
+**Scope.** Keep played decisions, user-controlled characters and project-specific dates in the active project. Use the main webtoon runs for Bam’s era and the separate `urek` and `urek_pov` runs for the earlier climb. The counters are independent.
 <!-- END TowerOfGod/INDEX.md -->
 
 ---
@@ -356,7 +464,7 @@ For a first scene following Bam, open [Bam and Headon](TOG_04_Tests_and_Interact
 
 [Collection](#src-index) · [First scene](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s1-a) · [Choose another pause](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-index) · [How numbers work](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-evidence-webtoon)
 
-This is shared research for SIU's original Korean serial **신의 탑**, referenced by its official English WEBTOON episode labels. Use the selected edition for exact words and staging. The [TV series](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-screen-index) and [Urek Mazino](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-urek-mazino) have their own guides. The wider collection contains spoilers through Season 3 E235.
+This is shared research for SIU's original Korean serial **신의 탑**, referenced by its official English WEBTOON episode labels. Use the selected edition for exact words and staging. For **Urek's earlier climb**, use [Phase 4](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-index), [its opening](TOG_04_Tests_and_Interactive_Scenes.md#src-side-story-opening) and [its own graph cutoffs](TOG_04_Tests_and_Interactive_Scenes.md#src-graph-urek-readme) in place of Bam’s scene numbers. [TV](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-screen-index) is a secondary adaptation. The wider collection contains spoilers through Season 3 E235 and UM70.
 
 ## Choose the smallest useful context
 
@@ -447,7 +555,7 @@ Follow the project's language, voice, user-controlled character (UCC) profile an
 
 ## Other continuities
 
-Use the [Urek episode locator](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-episodes) and [early climb and cast](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-climb) for the separate prequel, with provisional material explicitly qualified. The [television guide](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-screen-index) and [edition comparisons](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-screen-continuity) cover the two television series. Neither source is imported as a new main-series event in the scene graph.
+For the expanded earlier journey start with [Phase 4](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-index). Use the [Urek episode locator](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-episodes) and [early climb and cast](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-climb) for the separate prequel, with provisional material explicitly qualified. The [television guide](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-screen-index) and [edition comparisons](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-screen-continuity) cover the two television series. Neither source is imported as a new main-series event in the scene graph.
 
 ## A way to review the collection
 
@@ -1227,6 +1335,10 @@ Give the stronger party a reason for restraint that can fail. A rescue might req
 For a UCC serving as a Scout, the first meaningful success might be identifying the next targeting lane. Passing the information costs time, exposes a transmitter and leaves someone else to act. If the UCC instead challenges the sniper, check remaining shots, ammunition already in flight, line of sight, the defender’s ordinary equipment and nearby escorts. Even greatly diminished Ranker strength can be overwhelming.
 
 Preserve the record after the encounter. Note the official result, witnesses who saw only the end, people with an incentive to exaggerate, injuries that persist and the next audience to learn the news. Let a local success earn an introduction or invite surveillance before making it a Tower-wide reputation.
+
+## A documented earlier challenge
+
+In [UM12–13 and UM25](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-crown-crisis) the Pocket and the Administrator matter to the authorization of specific fights. Track each application, response, wager and actual result. These examples give no automatic promotion to Ranker and no standing permission for unrelated violence.
 <!-- END TowerOfGod/Canon/laws/standing.md -->
 
 ---
@@ -1708,7 +1820,7 @@ The distinction between ordinary stone-like shinsu and the response of actual ma
 ## Other continuities and time periods
 
 - The TV production's [2020](https://tog-anime.com/1st/story/) and [2024](https://tog-anime.com/story/) episode summaries support the [39-episode guide](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-screen-index). The approximate comic ranges are editorial comparisons.
-- The [Korean Urek Mazino list](https://m.comic.naver.com/webtoon/list?titleId=838432&week=tue) and [English premise](https://www.webtoons.com/en/fantasy/tower-of-god-urek-mazino/list?title_no=8136) support a [separate finder](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-urek-mazino). The prequel is relevant to older relationships. Its release order gives no later date for Bam's story.
+- The [Korean Urek Mazino list](https://m.comic.naver.com/webtoon/list?titleId=838432&week=tue) and [English premise](https://www.webtoons.com/en/fantasy/tower-of-god-urek-mazino/list?title_no=8136) anchor [Phase 4](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-index). See the [episode register](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-episodes) and [selected panel checks](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-sources). The prequel is relevant to older relationships. Its release order gives no later date for Bam's story.
 
 ## A reproducible check
 
@@ -1736,13 +1848,15 @@ Use the [topic map](#src-phase-2) for article-level references. Follow the story
 <!-- BEGIN TowerOfGod/Canon/coverage.md -->
 # Coverage and limits
 
+[Phase 4](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-index) adds Urek’s earlier journey, checked 2 January 2027. The [register](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-episodes) links all 70 Naver viewers. [42 independent stops](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-windows) and [64 dated observations for 19 holders](TOG_04_Tests_and_Interactive_Scenes.md#src-graph-urek-readme) support play. [Evidence notes](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-sources) identify the limits of direct panel review.
+
 [Phase 3](TOG_04_Tests_and_Interactive_Scenes.md#src-outside-index) adds an independent Irregular opening, a timeline aligned to all 111 scene stops and [39 disclosure cutoffs](TOG_04_Tests_and_Interactive_Scenes.md#src-graph-outsider-readme) with 66 dated POV records for 22 holders. See the [evidence register](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-outside-sources) for direct panel checks and limits. Alternate outcomes remain project choices.
 
 [Collection](#src-index) · [Evidence directory](#src-sources) · [Unsettled details](#src-open-questions)
 
 [Phase 2 map](#src-phase-2) · [Scene cutoffs](TOG_04_Tests_and_Interactive_Scenes.md#src-graph-scenes-readme) · [Subject lookup](TOG_04_Tests_and_Interactive_Scenes.md#src-graph-reference-readme)
 
-**Snapshot checked 31 December 2026.** Full main-series spoilers. This collection supports scene preparation, continuity checks and original dialogue.
+**Main series checked 31 December 2026.** Full main-series spoilers. This collection supports scene preparation, continuity checks and original dialogue.
 
 | Material | Extent | Granularity |
 | --- | --- | --- |
@@ -1754,7 +1868,7 @@ Use the [topic map](#src-phase-2) for article-level references. Follow the story
 | [Cast](TOG_03_Characters_and_Relationships.md#src-characters-roster) and [knowledge](TOG_03_Characters_and_Relationships.md#src-relationships-knowledge) | Five extended profiles plus companions, staff, rivals, patrons, army figures and historical actors | Focused on decisions, speech, relationships and access to information. Minor participants can have group entries only. |
 | [World](#src-01-world-baseline) | Climbing, power, travel, institutions, material life, encounter constraints and terminology | Examples from relevant floors. Many floors remain undescribed in the story or unexamined here. |
 | [Scenes](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-index) and [graph](TOG_04_Tests_and_Interactive_Scenes.md#src-graph-webtoon-readme) | 38 original sheets plus a separate 111-cutoff run | The detailed run has 24, 45 and 42 pauses by season. The subject lookup uses the narrator layer and contains spoilers. |
-| [TV](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-screen-index) and [Urek](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-urek-mazino) | 13 plus 26 production summaries and a separate finder covering 70 Korean prequel titles | The TV page has one row per episode. The prequel has a dated register, a grouped title finder and an account of events with varying confidence. Neither contributes to the webtoon graph. |
+| [TV](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-screen-index) and [Urek](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-urek-mazino) | 13 plus 26 production summaries and 70 Korean prequel episodes | One row per TV episode. The prequel has six linked scene and lore guides, character studies and two dedicated graph runs. Neither series changes the main webtoon cutoffs. |
 
 ## What the expanded research can support
 
@@ -1764,7 +1878,7 @@ The [research map](#src-phase-2) links the deeper scene reconstructions, named s
 
 ## What was verified
 
-The English list pages furnished the episode metadata. In the accessible text view the original viewer pages exposed controls and image placeholders. Most event sequences therefore come from the linked reviews, chronologies and community articles. The prose reconstructs the important causes and exchanges across consecutive ranges. A range covering an episode does not mean every event or panel in it has been transcribed or independently verified.
+For the main webtoon, the English list pages furnished the episode metadata. In the accessible text view the original viewer pages exposed controls and image placeholders. Most event sequences therefore come from the linked reviews, chronologies and community articles. The prose reconstructs the important causes and exchanges across consecutive ranges. A range covering an episode does not mean every event or panel in it has been transcribed or independently verified.
 
 The Korean catalogue establishes a series boundary. The print descriptions give selected early cross-checks. Neither authenticates later dialogue. Voice notes, judgments about likely behavior, and the consequences of invented interventions are writing guidance. A graph evidence check verifies the cited local lines and their integrity. It cannot adjudicate canon.
 
@@ -1808,6 +1922,6 @@ When correcting a row, identify the edition and the action that resolves it. Mov
 
 - **Kukoko and Ledodo.** The English [Kukoko entry](https://towerofgod.fandom.com/wiki/Lo_Po_Bia_Kukoko) and [Ledodo entry](https://towerofgod.fandom.com/wiki/Lo_Po_Bia_Ledodo) give opposite starting directions for the territorial aggression. Retain the dispute, Yasratcha's suggestion and Kirin's execution of both under orders. For the initiating act, verify S3 E109 before assigning blame. [Branch register](TOG_03_Characters_and_Relationships.md#src-families-lo-po-bia)
 - **Advancement.** A report of reaching a floor can precede formal clearance. Check which criterion a source uses before granting a class, especially around 20F, 30F and 50F. Unshown upper thresholds remain open. [Progression](TOG_04_Tests_and_Interactive_Scenes.md#src-tests-index)
-- **Late prequel events.** Keep the numbered Korean publication record separate from reader translations and hypotheses about how the ending connects to later institutions. [Prequel](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-climb)
+- **Urek’s climb.** The [UM70 sequence](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-moon) separates the pass, mourning, proposal and departure. The intended occupant, the terms finally agreed, the next route, the identity of the axis and the transition to the [later organization](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-bridge) remain open. Keep a name spoken in private off the early roster.
 - **Television.** Where a comparative article conflicts with the official episode summary, preserve the explicit action from the production. Black March on 2F is a concrete example. [Edition notes](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-screen-continuity)
 <!-- END TowerOfGod/Canon/open_questions.md -->
