@@ -1,0 +1,8 @@
+{"lines":[428,430],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":40,"type":"save","v":1}
+{"id":"u40","kind":"event","lines":[428,428],"name":"Notice and rewind","type":"node"}
+{"id":"u40_summary","layer":"canon","lines":[432,432],"predicate":"summary","subject":"u40","type":"edge","value":"The Pocket announces a pass for all, citing the coexistence of a dead and a living Delamode. A short rewind places Lapis with Gojung just after combat."}
+{"id":"u40_limit","layer":"canon","lines":[434,434],"predicate":"knowledge_boundary","subject":"u40","type":"edge","value":"This is the order of disclosure. The meeting precedes the notice in event time. A suspected cover-up remains an interpretation."}
+{"id":"u40_delamode","layer":"canon","lines":[432,436],"object":"delamode","predicate":"mentions","subject":"u40","type":"edge"}
+{"id":"u40_gojung","layer":"canon","lines":[432,436],"object":"gojung","predicate":"mentions","subject":"u40","type":"edge"}
+{"id":"u40_lapis","layer":"canon","lines":[432,436],"object":"lapis","predicate":"mentions","subject":"u40","type":"edge"}
+{"id":"u40_lapis_approached_gojung","layer":"canon","lines":[432,436],"object":"gojung","predicate":"approached","subject":"lapis","type":"edge"}

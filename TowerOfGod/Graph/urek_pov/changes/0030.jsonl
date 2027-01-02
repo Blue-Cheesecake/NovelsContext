@@ -1,0 +1,3 @@
+{"lines":[325,327],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek_pov","save":30,"type":"save","v":1}
+{"aliases":["Enzo"],"id":"encho","kind":"character","lines":[329,333],"name":"Encho","type":"node"}
+{"basis":"She heard the private count.","holder":"garam","id":"u30_1","layer":"pov","lines":[333,333],"predicate":"count","stance":"knows","subject":"encho","type":"edge","value":"The mayor reported 232 to 157 in favor of staying."}

@@ -1,0 +1,9 @@
+{"lines":[177,179],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":16,"type":"save","v":1}
+{"id":"u16","kind":"event","lines":[177,177],"name":"The new staff","type":"node"}
+{"id":"gojung","kind":"character","lines":[181,185],"name":"Gojung","type":"node"}
+{"id":"u16_summary","layer":"canon","lines":[181,181],"predicate":"summary","subject":"u16","type":"edge","value":"Rahab credits Gojung's team and announces three staff deaths. Leo replaces the training program with a position test and final. Winners skip the next test."}
+{"id":"u16_limit","layer":"canon","lines":[183,183],"predicate":"knowledge_boundary","subject":"u16","type":"edge","value":"A death announcement can be challenged by live witnesses. An exemption has a specified scope."}
+{"id":"u16_gojung","layer":"canon","lines":[181,185],"object":"gojung","predicate":"mentions","subject":"u16","type":"edge"}
+{"id":"u16_leo","layer":"canon","lines":[181,185],"object":"leo","predicate":"mentions","subject":"u16","type":"edge"}
+{"id":"u16_rahab","layer":"canon","lines":[181,185],"object":"rahab","predicate":"mentions","subject":"u16","type":"edge"}
+{"id":"u16_rahab_credited_gojung","layer":"canon","lines":[181,185],"object":"gojung","predicate":"credited","subject":"rahab","type":"edge"}

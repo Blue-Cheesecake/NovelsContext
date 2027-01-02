@@ -1,0 +1,13 @@
+{"lines":[209,211],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":19,"type":"save","v":1}
+{"id":"u19","kind":"event","lines":[209,209],"name":"The first wish","type":"node"}
+{"id":"jeanne","kind":"character","lines":[213,217],"name":"Jeanne","type":"node"}
+{"id":"u19_summary","layer":"canon","lines":[213,213],"predicate":"summary","subject":"u19","type":"edge","value":"Mago requires a collective choice for Jeanne. Jeanne burns, then reappears with a team. Mago approaches Neo, Evelyn and Gojung separately."}
+{"id":"u19_limit","layer":"canon","lines":[215,215],"predicate":"knowledge_boundary","subject":"u19","type":"edge","value":"The visible failure gives no public list of private choices. Do not share all three offers."}
+{"id":"u19_evelyn","layer":"canon","lines":[213,217],"object":"evelyn","predicate":"mentions","subject":"u19","type":"edge"}
+{"id":"u19_gojung","layer":"canon","lines":[213,217],"object":"gojung","predicate":"mentions","subject":"u19","type":"edge"}
+{"id":"u19_jeanne","layer":"canon","lines":[213,217],"object":"jeanne","predicate":"mentions","subject":"u19","type":"edge"}
+{"id":"u19_mago","layer":"canon","lines":[213,217],"object":"mago","predicate":"mentions","subject":"u19","type":"edge"}
+{"id":"u19_neo","layer":"canon","lines":[213,217],"object":"neo","predicate":"mentions","subject":"u19","type":"edge"}
+{"id":"u19_mago_approached_neo","layer":"canon","lines":[213,217],"object":"neo","predicate":"approached","subject":"mago","type":"edge"}
+{"id":"u19_mago_approached_evelyn","layer":"canon","lines":[213,217],"object":"evelyn","predicate":"approached","subject":"mago","type":"edge"}
+{"id":"u19_mago_approached_gojung","layer":"canon","lines":[213,217],"object":"gojung","predicate":"approached","subject":"mago","type":"edge"}

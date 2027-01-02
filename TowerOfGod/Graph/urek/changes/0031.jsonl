@@ -1,0 +1,9 @@
+{"lines":[335,337],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":31,"type":"save","v":1}
+{"id":"u31","kind":"event","lines":[335,335],"name":"The public reversal","type":"node"}
+{"aliases":["Baek","백련"],"id":"baek","kind":"character","lines":[339,343],"name":"Baek Ryun","type":"node"}
+{"id":"u31_summary","layer":"canon","lines":[339,339],"predicate":"summary","subject":"u31","type":"edge","value":"Encho announces 232 to 157 for leaving. Baek reveals repeated fingerprints on ballots. Urek observes through a Lighthouse."}
+{"id":"u31_limit","layer":"canon","lines":[341,341],"predicate":"knowledge_boundary","subject":"u31","type":"edge","value":"Voters can inspect the exposed marks. They do not inherit Baek's way of hearing Shinsu or Urek's conversation with Garam."}
+{"id":"u31_baek","layer":"canon","lines":[339,343],"object":"baek","predicate":"mentions","subject":"u31","type":"edge"}
+{"id":"u31_encho","layer":"canon","lines":[339,343],"object":"encho","predicate":"mentions","subject":"u31","type":"edge"}
+{"id":"u31_urek","layer":"canon","lines":[339,343],"object":"urek","predicate":"mentions","subject":"u31","type":"edge"}
+{"id":"u31_baek_challenged_encho","layer":"canon","lines":[339,343],"object":"encho","predicate":"challenged","subject":"baek","type":"edge"}

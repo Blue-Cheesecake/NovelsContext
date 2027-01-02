@@ -1,0 +1,12 @@
+{"lines":[417,419],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":39,"type":"save","v":1}
+{"id":"u39","kind":"event","lines":[417,417],"name":"A name and a withdrawal","type":"node"}
+{"id":"serpent","kind":"character","lines":[421,426],"name":"Serpent","type":"node"}
+{"id":"u39_summary","layer":"canon","lines":[421,421],"predicate":"summary","subject":"u39","type":"edge","value":"The serpent addresses the Princess as Dorothy. Garam calls about Evelyn. Urek breaks off pursuit and negotiates safety and recovery of bodies."}
+{"id":"u39_limit","layer":"canon","lines":[423,423],"predicate":"knowledge_boundary","subject":"u39","type":"edge","value":"The name is local to the serpent exchange. The call about Evelyn supplies a separate reason to return."}
+{"id":"u39_evelyn","layer":"canon","lines":[421,426],"object":"evelyn","predicate":"mentions","subject":"u39","type":"edge"}
+{"id":"u39_garam","layer":"canon","lines":[421,426],"object":"garam","predicate":"mentions","subject":"u39","type":"edge"}
+{"id":"u39_princess","layer":"canon","lines":[421,426],"object":"princess","predicate":"mentions","subject":"u39","type":"edge"}
+{"id":"u39_serpent","layer":"canon","lines":[421,426],"object":"serpent","predicate":"mentions","subject":"u39","type":"edge"}
+{"id":"u39_urek","layer":"canon","lines":[421,426],"object":"urek","predicate":"mentions","subject":"u39","type":"edge"}
+{"id":"u39_serpent_addressed_princess","layer":"canon","lines":[421,426],"object":"princess","predicate":"addressed","subject":"serpent","type":"edge"}
+{"id":"u39_garam_called_urek","layer":"canon","lines":[421,426],"object":"urek","predicate":"called","subject":"garam","type":"edge"}

@@ -1,0 +1,8 @@
+{"lines":[345,347],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":32,"type":"save","v":1}
+{"id":"u32","kind":"event","lines":[345,345],"name":"A person to follow","type":"node"}
+{"id":"u32_summary","layer":"canon","lines":[349,349],"predicate":"summary","subject":"u32","type":"edge","value":"Urek makes himself a public threat. Baek refuses to flee. Urek carries him to the forest. Their argument reaches the subject of the Outside. Baek finds a reason to climb."}
+{"id":"u32_limit","layer":"canon","lines":[351,351],"predicate":"knowledge_boundary","subject":"u32","type":"edge","value":"The confrontation predates either man's later office. The shopkeeper and the residents have different opportunities to hear about it."}
+{"id":"u32_baek","layer":"canon","lines":[349,354],"object":"baek","predicate":"mentions","subject":"u32","type":"edge"}
+{"id":"u32_garam","layer":"canon","lines":[349,354],"object":"garam","predicate":"mentions","subject":"u32","type":"edge"}
+{"id":"u32_urek","layer":"canon","lines":[349,354],"object":"urek","predicate":"mentions","subject":"u32","type":"edge"}
+{"id":"u32_urek_carried_baek","layer":"canon","lines":[349,354],"object":"baek","predicate":"carried","subject":"urek","type":"edge"}

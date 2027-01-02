@@ -1,0 +1,11 @@
+{"lines":[115,117],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":10,"type":"save","v":1}
+{"id":"u10","kind":"event","lines":[115,115],"name":"The Bull","type":"node"}
+{"id":"bull","kind":"character","lines":[119,123],"name":"Bull","type":"node"}
+{"id":"sancho","kind":"character","lines":[119,123],"name":"Sancho","type":"node"}
+{"id":"u10_summary","layer":"canon","lines":[119,119],"predicate":"summary","subject":"u10","type":"edge","value":"Evelyn and Rue lose Sancho to the Bull. Rue's clothing takes on significance as Ascetic dress."}
+{"id":"u10_limit","layer":"canon","lines":[121,121],"predicate":"knowledge_boundary","subject":"u10","type":"edge","value":"A resemblance in clothing gives an observer a lead. Rue has yet to tell the cabin group his history."}
+{"id":"u10_bull","layer":"canon","lines":[119,123],"object":"bull","predicate":"mentions","subject":"u10","type":"edge"}
+{"id":"u10_evelyn","layer":"canon","lines":[119,123],"object":"evelyn","predicate":"mentions","subject":"u10","type":"edge"}
+{"id":"u10_rue","layer":"canon","lines":[119,123],"object":"rue","predicate":"mentions","subject":"u10","type":"edge"}
+{"id":"u10_sancho","layer":"canon","lines":[119,123],"object":"sancho","predicate":"mentions","subject":"u10","type":"edge"}
+{"id":"u10_bull_killed_sancho","layer":"canon","lines":[119,123],"object":"sancho","predicate":"killed","subject":"bull","type":"edge"}

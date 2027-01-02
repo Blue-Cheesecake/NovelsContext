@@ -1,0 +1,9 @@
+{"lines":[251,253],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":23,"type":"save","v":1}
+{"id":"u23","kind":"event","lines":[251,251],"name":"Two endings to a fight","type":"node"}
+{"aliases":["Eduan"],"id":"eduan","kind":"character","lines":[255,260],"name":"Khun Eduan","type":"node"}
+{"id":"u23_summary","layer":"canon","lines":[255,255],"predicate":"summary","subject":"u23","type":"edge","value":"Eduan allows the handover, tests the effect of Light and defeats Mago when the supply fails. Lapis hears a request from the residue."}
+{"id":"u23_limit","layer":"canon","lines":[257,257],"predicate":"knowledge_boundary","subject":"u23","type":"edge","value":"Eduan's immediate result and the later persistence of a voice can both be reported truthfully."}
+{"id":"u23_eduan","layer":"canon","lines":[255,260],"object":"eduan","predicate":"mentions","subject":"u23","type":"edge"}
+{"id":"u23_lapis","layer":"canon","lines":[255,260],"object":"lapis","predicate":"mentions","subject":"u23","type":"edge"}
+{"id":"u23_mago","layer":"canon","lines":[255,260],"object":"mago","predicate":"mentions","subject":"u23","type":"edge"}
+{"id":"u23_eduan_defeated_mago","layer":"canon","lines":[255,260],"object":"mago","predicate":"defeated","subject":"eduan","type":"edge"}

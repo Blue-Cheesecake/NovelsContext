@@ -1,0 +1,11 @@
+{"lines":[293,295],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":27,"type":"save","v":1}
+{"id":"u27","kind":"event","lines":[293,293],"name":"What leaves the island","type":"node"}
+{"id":"u27_summary","layer":"canon","lines":[297,297],"predicate":"summary","subject":"u27","type":"edge","value":"Rue and Neo disappear as the curse lifts. Survivors pass under threat for disclosure. Evelyn brings Rue's cap to Urek. Eduan leaves a contact through an earring."}
+{"id":"u27_limit","layer":"canon","lines":[299,299],"predicate":"knowledge_boundary","subject":"u27","type":"edge","value":"The cap is portable evidence of a handoff. An outsider cannot recover its history by inspection."}
+{"id":"u27_eduan","layer":"canon","lines":[297,302],"object":"eduan","predicate":"mentions","subject":"u27","type":"edge"}
+{"id":"u27_evelyn","layer":"canon","lines":[297,302],"object":"evelyn","predicate":"mentions","subject":"u27","type":"edge"}
+{"id":"u27_neo","layer":"canon","lines":[297,302],"object":"neo","predicate":"mentions","subject":"u27","type":"edge"}
+{"id":"u27_rue","layer":"canon","lines":[297,302],"object":"rue","predicate":"mentions","subject":"u27","type":"edge"}
+{"id":"u27_urek","layer":"canon","lines":[297,302],"object":"urek","predicate":"mentions","subject":"u27","type":"edge"}
+{"id":"u27_evelyn_handed_cap_to_urek","layer":"canon","lines":[297,302],"object":"urek","predicate":"handed_cap_to","subject":"evelyn","type":"edge"}
+{"id":"u27_eduan_left_contact_with_urek","layer":"canon","lines":[297,302],"object":"urek","predicate":"left_contact_with","subject":"eduan","type":"edge"}

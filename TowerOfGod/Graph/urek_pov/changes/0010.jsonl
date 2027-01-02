@@ -1,0 +1,3 @@
+{"lines":[115,117],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek_pov","save":10,"type":"save","v":1}
+{"id":"sancho","kind":"character","lines":[119,123],"name":"Sancho","type":"node"}
+{"basis":"She is with his group.","holder":"evelyn","id":"u10_1","layer":"pov","lines":[123,123],"predicate":"loss","stance":"knows","subject":"sancho","type":"edge","value":"We lost Sancho to the Bull."}

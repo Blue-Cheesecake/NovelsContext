@@ -40,3 +40,7 @@ Give the stronger party a reason for restraint that can fail. A rescue might req
 For a UCC serving as a Scout, the first meaningful success might be identifying the next targeting lane. Passing the information costs time, exposes a transmitter and leaves someone else to act. If the UCC instead challenges the sniper, check remaining shots, ammunition already in flight, line of sight, the defender’s ordinary equipment and nearby escorts. Even greatly diminished Ranker strength can be overwhelming.
 
 Preserve the record after the encounter. Note the official result, witnesses who saw only the end, people with an incentive to exaggerate, injuries that persist and the next audience to learn the news. Let a local success earn an introduction or invite surveillance before making it a Tower-wide reputation.
+
+## A documented earlier challenge
+
+In [UM12–13 and UM25](../side_story/crown_crisis.md) the Pocket and the Administrator matter to the authorization of specific fights. Track each application, response, wager and actual result. These examples give no automatic promotion to Ranker and no standing permission for unrelated violence.

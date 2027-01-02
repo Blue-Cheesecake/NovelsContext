@@ -69,3 +69,7 @@ Ask what the person has demonstrated so far. Arriving, knowing a lost address, h
 [en]: https://namu.moe/w/엔류
 [ph]: https://namu.moe/w/펜타미넘
 [um]: https://www.webtoons.com/en/fantasy/tower-of-god-urek-mazino/list?title_no=8136
+
+## Earlier direct evidence from Urek's climb
+
+[UM01](../side_story/first_tests.md) shows Headon trying to dissuade Urek and then allowing him to proceed. In [UM12–13](../side_story/crown_crisis.md) the Administrator identifies the outsider during a duel request, while Danjon separately hears the origin from Urek and supplies the local term. In [UM60](../side_story/city.md) Baek's knowledge of the moon prompts an understandable but mistaken guess. This gives a second entrant three different encounters to compare. Date any disclosure using [the earlier run](../../Graph/urek/README.md).

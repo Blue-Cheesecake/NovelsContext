@@ -1,0 +1,3 @@
+{"lines":[304,306],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek_pov","save":28,"type":"save","v":1}
+{"aliases":["Garam"],"id":"garam","kind":"character","lines":[308,312],"name":"Garam Jahad","type":"node"}
+{"basis":"She tells him privately.","holder":"urek","id":"u28_1","layer":"pov","lines":[312,312],"predicate":"wait","stance":"knows","subject":"garam","type":"edge","value":"Garam says she has waited about 150 years on this floor."}

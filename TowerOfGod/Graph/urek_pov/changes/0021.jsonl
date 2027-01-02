@@ -1,0 +1,4 @@
+{"lines":[229,231],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek_pov","save":21,"type":"save","v":1}
+{"aliases":["Cheongeum","라피스"],"id":"lapis","kind":"character","lines":[233,238],"name":"Lapis","type":"node"}
+{"basis":"He sees the apparent strike.","holder":"lapis","id":"u21_1","layer":"pov","lines":[237,237],"predicate":"attack","stance":"believes","subject":"neo","type":"edge","value":"Neo appears to have driven the crystal into Urek."}
+{"basis":"He hears Leo’s account before Leo disperses.","holder":"urek","id":"u21_2","layer":"pov","lines":[238,238],"predicate":"explanation","stance":"knows","subject":"leo","type":"edge","value":"Leo wants both versions to be able to exist."}

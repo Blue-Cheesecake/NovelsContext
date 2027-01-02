@@ -41,7 +41,7 @@
 
 ## Other continuities
 
-Use the [Urek episode locator](side_story/episodes.md) and [early climb and cast](side_story/climb.md) for the separate prequel, with provisional material explicitly qualified. The [television guide](screen/index.md) and [edition comparisons](screen/continuity.md) cover the two television series. Neither source is imported as a new main-series event in the scene graph.
+For the expanded earlier journey start with [Phase 4](side_story/index.md). Use the [Urek episode locator](side_story/episodes.md) and [early climb and cast](side_story/climb.md) for the separate prequel, with provisional material explicitly qualified. The [television guide](screen/index.md) and [edition comparisons](screen/continuity.md) cover the two television series. Neither source is imported as a new main-series event in the scene graph.
 
 ## A way to review the collection
 

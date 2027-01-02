@@ -1,0 +1,12 @@
+{"lines":[407,409],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":38,"type":"save","v":1}
+{"id":"u38","kind":"event","lines":[407,407],"name":"Intervention","type":"node"}
+{"id":"marie","kind":"character","lines":[411,415],"name":"Ari Marie","type":"node"}
+{"id":"shin","kind":"character","lines":[411,415],"name":"Ari Shin","type":"node"}
+{"id":"u38_summary","layer":"canon","lines":[411,411],"predicate":"summary","subject":"u38","type":"edge","value":"Eduan helps free Baek. The Ari Head is identified as Ari Shin. Marie reports that a red Da’an took Delamode’s face."}
+{"id":"u38_limit","layer":"canon","lines":[413,413],"predicate":"knowledge_boundary","subject":"u38","type":"edge","value":"The caption names a Head for readers. Verify who heard Marie. A face alone is unsafe identification."}
+{"id":"u38_baek","layer":"canon","lines":[411,415],"object":"baek","predicate":"mentions","subject":"u38","type":"edge"}
+{"id":"u38_delamode","layer":"canon","lines":[411,415],"object":"delamode","predicate":"mentions","subject":"u38","type":"edge"}
+{"id":"u38_eduan","layer":"canon","lines":[411,415],"object":"eduan","predicate":"mentions","subject":"u38","type":"edge"}
+{"id":"u38_marie","layer":"canon","lines":[411,415],"object":"marie","predicate":"mentions","subject":"u38","type":"edge"}
+{"id":"u38_shin","layer":"canon","lines":[411,415],"object":"shin","predicate":"mentions","subject":"u38","type":"edge"}
+{"id":"u38_eduan_helped_baek","layer":"canon","lines":[411,415],"object":"baek","predicate":"helped","subject":"eduan","type":"edge"}

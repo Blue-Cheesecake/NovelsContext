@@ -1,6 +1,6 @@
 # Phase 3 · An Irregular enters from Outside
 
-**For a first turn with no later plot information, load [the opening sheet](opening.md) alone.** The rest of this guide is for the narrator. It follows SIU’s main webtoon through **Season 3 Episode 235**. The anime is a secondary reference for adaptation choices. The Urek Mazino prequel has its own chronology.
+**For a first turn with no later plot information, load [the opening sheet](opening.md) alone.** The rest of this guide is for the narrator. It follows SIU’s main webtoon through **Season 3 Episode 235**. The anime is a secondary reference for adaptation choices. For an Irregular entering during Urek’s climb use [its own opening](../side_story/opening.md), [UM chronology](../side_story/windows.md) and [witness records](../../Graph/urek/README.md).
 
 [Collection](../../INDEX.md) · [Phase 2 research map](../phase_2.md) · [Episode evidence](sources.md) · [Interactive play](../00_start_here.md)
 

@@ -1,0 +1,11 @@
+{"lines":[273,275],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":25,"type":"save","v":1}
+{"id":"u25","kind":"event","lines":[273,273],"name":"Orders and prisoners","type":"node"}
+{"id":"bell","kind":"character","lines":[277,281],"name":"Bell","type":"node"}
+{"id":"u25_summary","layer":"canon","lines":[277,277],"predicate":"summary","subject":"u25","type":"edge","value":"Obrion describes an axis and a plan attributed to Phantaminum. Danjon gives Urek a location. Urek reaches Bell's captives."}
+{"id":"u25_limit","layer":"canon","lines":[279,279],"predicate":"knowledge_boundary","subject":"u25","type":"edge","value":"Rescue supplies no independent confirmation of Obrion’s cosmology."}
+{"id":"u25_bell","layer":"canon","lines":[277,281],"object":"bell","predicate":"mentions","subject":"u25","type":"edge"}
+{"id":"u25_danjon","layer":"canon","lines":[277,281],"object":"danjon","predicate":"mentions","subject":"u25","type":"edge"}
+{"id":"u25_obrion","layer":"canon","lines":[277,281],"object":"obrion","predicate":"mentions","subject":"u25","type":"edge"}
+{"id":"u25_phantaminum","layer":"canon","lines":[277,281],"object":"phantaminum","predicate":"mentions","subject":"u25","type":"edge"}
+{"id":"u25_urek","layer":"canon","lines":[277,281],"object":"urek","predicate":"mentions","subject":"u25","type":"edge"}
+{"id":"u25_danjon_informed_urek","layer":"canon","lines":[277,281],"object":"urek","predicate":"informed","subject":"danjon","type":"edge"}

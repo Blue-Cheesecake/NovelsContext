@@ -82,3 +82,7 @@ The [Lo Po Bia register](lo_po_bia.md) follows branch authority, Hatchlings, two
 | An officer gives a wartime order under an old seal | The crew who can execute it | Independent news of command changes, an authenticated counterorder or a messenger with standing |
 
 Before giving the user character a choice, make the price visible in ordinary terms. A family berth can mean a place to sleep, an older relative who expects reports and another student excluded from the team. Let the user decide whether to accept it.
+
+## The earlier Ari intervention
+
+The [UM68–69 captions and dialogue](../side_story/moon.md) give a primary check for Ari Shin. The [name comparison](../side_story/bridge.md) keeps older profile terminology and Arie Hon’s test distinguishable from this encounter.

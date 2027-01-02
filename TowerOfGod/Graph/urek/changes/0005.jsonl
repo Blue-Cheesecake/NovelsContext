@@ -1,0 +1,7 @@
+{"lines":[61,63],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":5,"type":"save","v":1}
+{"id":"u05","kind":"event","lines":[61,61],"name":"The unseen effect","type":"node"}
+{"id":"u05_summary","layer":"canon","lines":[65,65],"predicate":"summary","subject":"u05","type":"edge","value":"Neo demonstrates how to form a baang. A mass of Shinsu grows outside while the attempt appears ineffective close to Urek."}
+{"id":"u05_limit","layer":"canon","lines":[67,67],"predicate":"knowledge_boundary","subject":"u05","type":"edge","value":"Compare the deck and the cabin. A person at one site needs a report from the other."}
+{"id":"u05_neo","layer":"canon","lines":[65,70],"object":"neo","predicate":"mentions","subject":"u05","type":"edge"}
+{"id":"u05_urek","layer":"canon","lines":[65,70],"object":"urek","predicate":"mentions","subject":"u05","type":"edge"}
+{"id":"u05_neo_demonstrated_to_urek","layer":"canon","lines":[65,70],"object":"urek","predicate":"demonstrated_to","subject":"neo","type":"edge"}

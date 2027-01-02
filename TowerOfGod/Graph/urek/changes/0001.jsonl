@@ -1,0 +1,11 @@
+{"lines":[17,19],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":1,"type":"save","v":1}
+{"id":"u01","kind":"event","lines":[17,17],"name":"Threshold","type":"node"}
+{"id":"headon","kind":"character","lines":[21,26],"name":"Headon","type":"node"}
+{"id":"phantaminum","kind":"character","lines":[21,26],"name":"Phantaminum","type":"node"}
+{"aliases":["Urek","우렉 마지노"],"id":"urek","kind":"character","lines":[21,26],"name":"Urek Mazino","type":"node"}
+{"id":"u01_summary","layer":"canon","lines":[21,21],"predicate":"summary","subject":"u01","type":"edge","value":"Urek follows Phantaminum. Headon advises him against entering. Urek chooses to go on and Headon opens the way."}
+{"id":"u01_limit","layer":"canon","lines":[23,23],"predicate":"knowledge_boundary","subject":"u01","type":"edge","value":"Keep the prologue with the reader. No other applicant is a confirmed witness."}
+{"id":"u01_headon","layer":"canon","lines":[21,26],"object":"headon","predicate":"mentions","subject":"u01","type":"edge"}
+{"id":"u01_phantaminum","layer":"canon","lines":[21,26],"object":"phantaminum","predicate":"mentions","subject":"u01","type":"edge"}
+{"id":"u01_urek","layer":"canon","lines":[21,26],"object":"urek","predicate":"mentions","subject":"u01","type":"edge"}
+{"id":"u01_urek_seeks_phantaminum","layer":"canon","lines":[21,26],"object":"phantaminum","predicate":"seeks","subject":"urek","type":"edge"}

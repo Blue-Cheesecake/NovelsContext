@@ -1,0 +1,8 @@
+{"lines":[283,285],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":26,"type":"save","v":1}
+{"id":"u26","kind":"event","lines":[283,283],"name":"The second wish","type":"node"}
+{"id":"u26_summary","layer":"canon","lines":[287,287],"predicate":"summary","subject":"u26","type":"edge","value":"Ark grants Jeanne's wish after another collective decision. Urek appeals to an axis he cannot identify and combines Light with Shinsu against Obrion."}
+{"id":"u26_limit","layer":"canon","lines":[289,289],"predicate":"knowledge_boundary","subject":"u26","type":"edge","value":"Stop at the blow. The condition of those on the island belongs to the aftermath."}
+{"id":"u26_jeanne","layer":"canon","lines":[287,291],"object":"jeanne","predicate":"mentions","subject":"u26","type":"edge"}
+{"id":"u26_obrion","layer":"canon","lines":[287,291],"object":"obrion","predicate":"mentions","subject":"u26","type":"edge"}
+{"id":"u26_urek","layer":"canon","lines":[287,291],"object":"urek","predicate":"mentions","subject":"u26","type":"edge"}
+{"id":"u26_urek_struck_obrion","layer":"canon","lines":[287,291],"object":"obrion","predicate":"struck","subject":"urek","type":"edge"}

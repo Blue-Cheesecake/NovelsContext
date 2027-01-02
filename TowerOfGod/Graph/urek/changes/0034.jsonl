@@ -1,0 +1,9 @@
+{"lines":[366,368],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":34,"type":"save","v":1}
+{"id":"u34","kind":"event","lines":[366,366],"name":"Thirteen openings","type":"node"}
+{"id":"todd","kind":"character","lines":[370,374],"name":"Ari Todd","type":"node"}
+{"id":"u34_summary","layer":"canon","lines":[370,370],"predicate":"summary","subject":"u34","type":"edge","value":"Todd runs the gate test. Urek opens ten and Baek all thirteen. A creature appears. Baek qualifies to attempt the All-Pass test."}
+{"id":"u34_limit","layer":"canon","lines":[372,372],"predicate":"knowledge_boundary","subject":"u34","type":"edge","value":"Eligibility is only the opportunity to take the next test. Bonus passes have their own holders."}
+{"id":"u34_baek","layer":"canon","lines":[370,374],"object":"baek","predicate":"mentions","subject":"u34","type":"edge"}
+{"id":"u34_todd","layer":"canon","lines":[370,374],"object":"todd","predicate":"mentions","subject":"u34","type":"edge"}
+{"id":"u34_urek","layer":"canon","lines":[370,374],"object":"urek","predicate":"mentions","subject":"u34","type":"edge"}
+{"id":"u34_todd_examined_baek","layer":"canon","lines":[370,374],"object":"baek","predicate":"examined","subject":"todd","type":"edge"}

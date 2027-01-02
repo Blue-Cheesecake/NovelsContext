@@ -1,0 +1,3 @@
+{"lines":[83,85],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek_pov","save":7,"type":"save","v":1}
+{"id":"baskerville","kind":"character","lines":[87,91],"name":"Baskerville","type":"node"}
+{"basis":"He is among the examinees receiving the rules.","holder":"urek","id":"u07_1","layer":"pov","lines":[91,91],"predicate":"rules","stance":"knows","subject":"baskerville","type":"edge","value":"The crown and time on the seat affect the result."}

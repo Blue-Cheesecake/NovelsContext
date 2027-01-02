@@ -1,0 +1,9 @@
+{"lines":[397,399],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":37,"type":"save","v":1}
+{"id":"u37","kind":"event","lines":[397,397],"name":"Key and decoy","type":"node"}
+{"id":"penin","kind":"character","lines":[401,405],"name":"Po Bidau Penin","type":"node"}
+{"id":"u37_summary","layer":"canon","lines":[401,401],"predicate":"summary","subject":"u37","type":"edge","value":"Penin takes the pendant. The conspicuous well and the pool draw different searches. The danger to Baek constrains Urek's attack."}
+{"id":"u37_limit","layer":"canon","lines":[403,403],"predicate":"knowledge_boundary","subject":"u37","type":"edge","value":"Trace the key, the route and the endangered person separately. A tracking mark cannot report a conversation."}
+{"id":"u37_baek","layer":"canon","lines":[401,405],"object":"baek","predicate":"mentions","subject":"u37","type":"edge"}
+{"id":"u37_penin","layer":"canon","lines":[401,405],"object":"penin","predicate":"mentions","subject":"u37","type":"edge"}
+{"id":"u37_urek","layer":"canon","lines":[401,405],"object":"urek","predicate":"mentions","subject":"u37","type":"edge"}
+{"id":"u37_urek_pursued_penin","layer":"canon","lines":[401,405],"object":"penin","predicate":"pursued","subject":"urek","type":"edge"}

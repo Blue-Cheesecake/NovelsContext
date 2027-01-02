@@ -1,0 +1,8 @@
+{"lines":[104,106],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":9,"type":"save","v":1}
+{"id":"u09","kind":"event","lines":[104,104],"name":"The local word","type":"node"}
+{"id":"u09_summary","layer":"canon","lines":[108,108],"predicate":"summary","subject":"u09","type":"edge","value":"Urek beats Danjon and tells him he came from Outside. Danjon explains Irregulars with Jahad and the Heads as examples. Urek asks about returning, then gets Danjon to reveal an island while denying knowledge of a salty place."}
+{"id":"u09_limit","layer":"canon","lines":[110,110],"predicate":"knowledge_boundary","subject":"u09","type":"edge","value":"Do not relay this disclosure to the whole cohort. Knowing the local word and knowing a way out are different."}
+{"id":"u09_danjon","layer":"canon","lines":[108,113],"object":"danjon","predicate":"mentions","subject":"u09","type":"edge"}
+{"id":"u09_urek","layer":"canon","lines":[108,113],"object":"urek","predicate":"mentions","subject":"u09","type":"edge"}
+{"id":"u09_urek_defeated_danjon","layer":"canon","lines":[108,113],"object":"danjon","predicate":"defeated","subject":"urek","type":"edge"}
+{"id":"u09_urek_disclosed_to_danjon","layer":"canon","lines":[108,113],"object":"danjon","predicate":"disclosed_to","subject":"urek","type":"edge"}

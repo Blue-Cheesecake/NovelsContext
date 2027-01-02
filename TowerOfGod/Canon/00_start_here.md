@@ -4,7 +4,7 @@
 
 [Collection](../INDEX.md) · [First scene](checkpoints/s1-a.md) · [Choose another pause](checkpoints/index.md) · [How numbers work](evidence/webtoon.md)
 
-This is shared research for SIU's original Korean serial **신의 탑**, referenced by its official English WEBTOON episode labels. Use the selected edition for exact words and staging. The [TV series](screen/index.md) and [Urek Mazino](side_story/urek_mazino.md) have their own guides. The wider collection contains spoilers through Season 3 E235.
+This is shared research for SIU's original Korean serial **신의 탑**, referenced by its official English WEBTOON episode labels. Use the selected edition for exact words and staging. For **Urek's earlier climb**, use [Phase 4](side_story/index.md), [its opening](side_story/opening.md) and [its own graph cutoffs](../Graph/urek/README.md) in place of Bam’s scene numbers. [TV](screen/index.md) is a secondary adaptation. The wider collection contains spoilers through Season 3 E235 and UM70.
 
 ## Choose the smallest useful context
 

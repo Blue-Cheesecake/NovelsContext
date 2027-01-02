@@ -1,0 +1,4 @@
+{"lines":[407,409],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek_pov","save":38,"type":"save","v":1}
+{"id":"delamode","kind":"character","lines":[411,415],"name":"Delamode","type":"node"}
+{"id":"marie","kind":"character","lines":[411,415],"name":"Ari Marie","type":"node"}
+{"basis":"She gives her account during the crisis.","holder":"marie","id":"u38_1","layer":"pov","lines":[415,415],"predicate":"report","stance":"knows","subject":"delamode","type":"edge","value":"I reported a theft of Delamode’s face."}

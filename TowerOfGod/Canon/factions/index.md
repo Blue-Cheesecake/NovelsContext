@@ -62,3 +62,7 @@ The inner training associated with the Rice Pot and the movement seeking to disp
 | The arrivals in the battlefield | Reports of a separate society, discarded technology and language barriers complicate immediate identification. S3 E223 adds Enne's warning to Gustang. A local witness can describe unfamiliar weapons while knowing nothing of that earlier exchange. |
 
 The political project makes replacement of the Heads imaginable. It leaves open who would rule, who would benefit and how the various figures resembling Zahard are related. Keep claims about partitioned identities, the parentage of ring bearers and the identity of every Captain in the hypothesis column.
+
+## Before Wolhaiksong
+
+[The city vote and the forest](../side_story/city.md) and [Baek’s departure](../side_story/moon.md) anchor the earlier friendship. Keep the older [winged forest account](../side_story/bridge.md) as a tradition about the organization. No authority from a later office applies retroactively.

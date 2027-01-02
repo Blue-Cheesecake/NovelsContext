@@ -1,0 +1,4 @@
+{"lines":[72,74],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek_pov","save":6,"type":"save","v":1}
+{"aliases":["Evelyn"],"id":"evelyn","kind":"character","lines":[76,81],"name":"Lo Po Bia Evelyn","type":"node"}
+{"basis":"Urek experiences the suppression.","holder":"urek","id":"u06_1","layer":"pov","lines":[80,80],"predicate":"resemblance","stance":"suspects","subject":"rahab","type":"edge","value":"His intervention resembles the power of the Light Swallowers."}
+{"basis":"He pressed her to touch it.","holder":"gisli","id":"u06_2","layer":"pov","lines":[81,81],"predicate":"contact","stance":"knows","subject":"evelyn","type":"edge","value":"The dog turned on its handler after contact with Evelyn."}

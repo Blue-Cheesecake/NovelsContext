@@ -1,0 +1,4 @@
+{"lines":[251,253],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek_pov","save":23,"type":"save","v":1}
+{"aliases":["Eduan"],"id":"eduan","kind":"character","lines":[255,260],"name":"Khun Eduan","type":"node"}
+{"basis":"He tested it in combat.","holder":"eduan","id":"u23_1","layer":"pov","lines":[259,259],"predicate":"resistance","stance":"knows","subject":"mago","type":"edge","value":"Her defense failed. A longer fight could have been dangerous for me."}
+{"basis":"The request reaches him after the fight.","holder":"lapis","id":"u23_2","layer":"pov","lines":[260,260],"predicate":"residue","stance":"knows","subject":"mago","type":"edge","value":"The sparkling remains asked to be moved quietly."}

@@ -1,0 +1,14 @@
+{"lines":[438,440],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":41,"type":"save","v":1}
+{"id":"u41","kind":"event","lines":[438,438],"name":"Mourning and terms","type":"node"}
+{"id":"berber","kind":"character","lines":[442,447],"name":"Berber","type":"node"}
+{"id":"u41_summary","layer":"canon","lines":[442,442],"predicate":"summary","subject":"u41","type":"edge","value":"The next day brings the funeral for Rohan and Berber. Urek leaves the decision to Baek. In a private audience Ari Shin and Eduan request restraint and help with the escapees."}
+{"id":"u41_limit","layer":"canon","lines":[444,444],"predicate":"knowledge_boundary","subject":"u41","type":"edge","value":"A choice offered to a friend differs from terms proposed by the Heads. The precise agreement remains open."}
+{"id":"u41_baek","layer":"canon","lines":[442,447],"object":"baek","predicate":"mentions","subject":"u41","type":"edge"}
+{"id":"u41_berber","layer":"canon","lines":[442,447],"object":"berber","predicate":"mentions","subject":"u41","type":"edge"}
+{"id":"u41_eduan","layer":"canon","lines":[442,447],"object":"eduan","predicate":"mentions","subject":"u41","type":"edge"}
+{"id":"u41_rohan","layer":"canon","lines":[442,447],"object":"rohan","predicate":"mentions","subject":"u41","type":"edge"}
+{"id":"u41_shin","layer":"canon","lines":[442,447],"object":"shin","predicate":"mentions","subject":"u41","type":"edge"}
+{"id":"u41_urek","layer":"canon","lines":[442,447],"object":"urek","predicate":"mentions","subject":"u41","type":"edge"}
+{"id":"u41_urek_invited_baek","layer":"canon","lines":[442,447],"object":"baek","predicate":"invited","subject":"urek","type":"edge"}
+{"id":"u41_shin_approached_urek","layer":"canon","lines":[442,447],"object":"urek","predicate":"approached","subject":"shin","type":"edge"}
+{"id":"u41_eduan_approached_urek","layer":"canon","lines":[442,447],"object":"urek","predicate":"approached","subject":"eduan","type":"edge"}

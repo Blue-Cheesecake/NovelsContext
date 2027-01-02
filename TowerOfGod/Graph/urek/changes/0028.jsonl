@@ -1,0 +1,10 @@
+{"lines":[304,306],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":28,"type":"save","v":1}
+{"id":"u28","kind":"event","lines":[304,304],"name":"Garam's target","type":"node"}
+{"aliases":["Garam"],"id":"garam","kind":"character","lines":[308,312],"name":"Garam Jahad","type":"node"}
+{"id":"u28_summary","layer":"canon","lines":[308,308],"predicate":"summary","subject":"u28","type":"edge","value":"Garam acts against the survivors. Urek protects the sleeping Rohan. Pursuit brings Urek to Garam's quarters and their interests overlap."}
+{"id":"u28_limit","layer":"canon","lines":[310,310],"predicate":"knowledge_boundary","subject":"u28","type":"edge","value":"Her reasons for wanting to climb can be discussed without giving the rest of the city her orders."}
+{"id":"u28_garam","layer":"canon","lines":[308,312],"object":"garam","predicate":"mentions","subject":"u28","type":"edge"}
+{"id":"u28_rohan","layer":"canon","lines":[308,312],"object":"rohan","predicate":"mentions","subject":"u28","type":"edge"}
+{"id":"u28_urek","layer":"canon","lines":[308,312],"object":"urek","predicate":"mentions","subject":"u28","type":"edge"}
+{"id":"u28_urek_protected_rohan","layer":"canon","lines":[308,312],"object":"rohan","predicate":"protected","subject":"urek","type":"edge"}
+{"id":"u28_urek_followed_garam","layer":"canon","lines":[308,312],"object":"garam","predicate":"followed","subject":"urek","type":"edge"}

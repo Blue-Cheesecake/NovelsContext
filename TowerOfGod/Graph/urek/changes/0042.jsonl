@@ -1,0 +1,7 @@
+{"lines":[449,451],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":42,"type":"save","v":1}
+{"id":"u42","kind":"event","lines":[449,449],"name":"Departure","type":"node"}
+{"id":"u42_summary","layer":"canon","lines":[453,453],"predicate":"summary","subject":"u42","type":"edge","value":"A few days later Baek chooses to continue with Urek at the warp point."}
+{"id":"u42_limit","layer":"canon","lines":[455,455],"predicate":"knowledge_boundary","subject":"u42","type":"edge","value":"Leave the route beyond this departure open. Later biographies do not fill every intervening floor."}
+{"id":"u42_baek","layer":"canon","lines":[453,457],"object":"baek","predicate":"mentions","subject":"u42","type":"edge"}
+{"id":"u42_urek","layer":"canon","lines":[453,457],"object":"urek","predicate":"mentions","subject":"u42","type":"edge"}
+{"id":"u42_baek_joined_urek","layer":"canon","lines":[453,457],"object":"urek","predicate":"joined","subject":"baek","type":"edge"}

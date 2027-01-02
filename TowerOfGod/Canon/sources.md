@@ -26,7 +26,7 @@
 ## Other continuities and time periods
 
 - The TV production's [2020](https://tog-anime.com/1st/story/) and [2024](https://tog-anime.com/story/) episode summaries support the [39-episode guide](screen/index.md). The approximate comic ranges are editorial comparisons.
-- The [Korean Urek Mazino list](https://m.comic.naver.com/webtoon/list?titleId=838432&week=tue) and [English premise](https://www.webtoons.com/en/fantasy/tower-of-god-urek-mazino/list?title_no=8136) support a [separate finder](side_story/urek_mazino.md). The prequel is relevant to older relationships. Its release order gives no later date for Bam's story.
+- The [Korean Urek Mazino list](https://m.comic.naver.com/webtoon/list?titleId=838432&week=tue) and [English premise](https://www.webtoons.com/en/fantasy/tower-of-god-urek-mazino/list?title_no=8136) anchor [Phase 4](side_story/index.md). See the [episode register](side_story/episodes.md) and [selected panel checks](side_story/sources.md). The prequel is relevant to older relationships. Its release order gives no later date for Bam's story.
 
 ## A reproducible check
 

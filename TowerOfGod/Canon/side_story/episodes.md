@@ -1,78 +1,78 @@
 # Urek Mazino · Korean episode register
 
-[Story and witnesses](climb.md) · [Edition notes](urek_mazino.md) · [English series](https://www.webtoons.com/en/fantasy/tower-of-god-urek-mazino/list?title_no=8136)
+[Phase 4](index.md) · [42 stops](windows.md) · [Story and witnesses](climb.md) · [Edition notes](urek_mazino.md) · [English series](https://www.webtoons.com/en/fantasy/tower-of-god-urek-mazino/list?title_no=8136)
 
-These are the 70 numbered Korean entries. Dates are the Naver list dates. The short English cues are editorial search aids drawn from the Korean headings. They make no claim about who prevailed, how many days passed or which English title will appear in an app. Open the corresponding source page for the original label. Pagination may change.
+These are the 70 numbered Korean entries. Dates are the Naver list dates. The short English cues are editorial search aids drawn from the Korean headings. They make no claim about who prevailed, how many days passed or which English title will appear in an app. Select the UM number for the original Korean episode or the page for its catalogue entry. Pagination and access can change. Two episodes can share a release date. The [scene timeline](windows.md) uses a different counter.
 
 | Episode | Korean listing | Search cue | Naver list |
 | --- | --- | --- | --- |
-| UM01 | 2025-04-28 | First selection | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
-| UM02 | 2025-05-05 | A rival in the field | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
-| UM03 | 2025-05-12 | Making teams | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
-| UM04 | 2025-05-19 | Cuckoos | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
-| UM05 | 2025-05-26 | Position classes | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
-| UM06 | 2025-06-02 | Wrestling | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
-| UM07 | 2025-06-09 | Lights out | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
-| UM08 | 2025-06-16 | Ghost | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
-| UM09 | 2025-06-23 | An empty vessel | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
-| UM10 | 2025-06-30 | The queen | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
-| UM11 | 2025-07-07 | Crown round I | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM12 | 2025-07-14 | Crown round II | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM13 | 2025-07-21 | Crown round III | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM14 | 2025-07-28 | Who rules this area? | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM15 | 2025-08-04 | An ambition | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM16 | 2025-08-11 | A queen’s demand | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM17 | 2025-08-18 | Baskerville I | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM18 | 2025-08-18 | Baskerville II | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM19 | 2025-08-25 | Cheongeum I | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM20 | 2025-09-01 | Cheongeum II | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM21 | 2025-09-08 | An intruder | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM22 | 2025-09-15 | Hunting the queen | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM23 | 2025-09-15 | The jewel | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM24 | 2025-09-22 | Anger I | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM25 | 2025-09-29 | Anger II | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM26 | 2025-10-06 | Mago I | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM27 | 2025-10-13 | Mago II | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM28 | 2025-10-20 | Mago III | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM29 | 2025-10-27 | New exam I | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM30 | 2025-11-03 | New exam II | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM31 | 2025-11-10 | New exam III | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM32 | 2025-11-17 | New exam IV | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM33 | 2025-11-24 | Interference | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM34 | 2025-12-01 | Support from a house | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM35 | 2025-12-08 | Final exam I | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM36 | 2025-12-15 | Final exam II | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM37 | 2025-12-22 | Lightning 1 | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM38 | 2025-12-29 | Lightning 2 | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM39 | 2026-01-05 | Lightning 3 | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM40 | 2026-01-12 | Lightning 4 | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
-| UM41 | 2026-01-19 | Lightning 5 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM42 | 2026-01-26 | Lightning 6 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM43 | 2026-02-02 | Lightning 7 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM44 | 2026-02-09 | Neo | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM45 | 2026-02-16 | Demon I | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM46 | 2026-02-23 | Demon II and Phantaminum | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM47 | 2026-03-02 | Time of light I | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM48 | 2026-03-09 | Time of light II | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM49 | 2026-03-16 | Garam | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM50 | 2026-03-23 | Baek Ryun | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM51 | 2026-03-30 | Lesters City | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM52 | 2026-04-06 | A promise involving the king | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM53 | 2026-04-13 | Voting | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM54 | 2026-04-20 | Latur I | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM55 | 2026-04-27 | Latur II | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM56 | 2026-04-27 | A spear’s target | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM57 | 2026-05-04 | One contest | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM58 | 2026-05-11 | Onis | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM59 | 2026-05-18 | Ari test I | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM60 | 2026-05-25 | Ari test II | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM61 | 2026-06-01 | Delamode and the keeper 1 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM62 | 2026-06-08 | Delamode and the keeper 2 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM63 | 2026-06-15 | Delamode and the keeper 3 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM64 | 2026-06-22 | Moonlight at the well 1 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM65 | 2026-06-29 | Moonlight at the well 2 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM66 | 2026-07-06 | Moonlight at the well 3 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM67 | 2026-07-13 | Moonlight at the well 4 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM68 | 2026-07-20 | The Ari Head | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM69 | 2026-07-27 | Three powers | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
-| UM70 | 2026-08-03 | The moon rises | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM01](https://m.comic.naver.com/webtoon/detail?listPage=3&listSortOrder=DESC&no=1&titleId=838432&week=tue) | 2025-04-28 | First selection | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM02](https://m.comic.naver.com/webtoon/detail?listPage=3&listSortOrder=DESC&no=2&titleId=838432&week=tue) | 2025-05-05 | A rival in the field | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM03](https://m.comic.naver.com/webtoon/detail?listPage=3&listSortOrder=DESC&no=3&titleId=838432&week=tue) | 2025-05-12 | Making teams | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM04](https://m.comic.naver.com/webtoon/detail?listPage=3&listSortOrder=DESC&no=4&titleId=838432&week=tue) | 2025-05-19 | Cuckoos | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM05](https://m.comic.naver.com/webtoon/detail?listPage=3&listSortOrder=DESC&no=5&titleId=838432&week=tue) | 2025-05-26 | Position classes | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM06](https://m.comic.naver.com/webtoon/detail?listPage=3&listSortOrder=DESC&no=6&titleId=838432&week=tue) | 2025-06-02 | Wrestling | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM07](https://m.comic.naver.com/webtoon/detail?listPage=3&listSortOrder=DESC&no=7&titleId=838432&week=tue) | 2025-06-09 | Lights out | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM08](https://m.comic.naver.com/webtoon/detail?listPage=3&listSortOrder=DESC&no=8&titleId=838432&week=tue) | 2025-06-16 | Ghost | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM09](https://m.comic.naver.com/webtoon/detail?listPage=3&listSortOrder=DESC&no=9&titleId=838432&week=tue) | 2025-06-23 | An empty vessel | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM10](https://m.comic.naver.com/webtoon/detail?listPage=3&listSortOrder=DESC&no=10&titleId=838432&week=tue) | 2025-06-30 | The queen | [Page 3](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM11](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=11&titleId=838432&week=tue) | 2025-07-07 | Crown round I | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM12](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=12&titleId=838432&week=tue) | 2025-07-14 | Crown round II | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM13](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=13&titleId=838432&week=tue) | 2025-07-21 | Crown round III | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM14](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=14&titleId=838432&week=tue) | 2025-07-28 | Who rules this area? | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM15](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=15&titleId=838432&week=tue) | 2025-08-04 | An ambition | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM16](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=16&titleId=838432&week=tue) | 2025-08-11 | A queen’s demand | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM17](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=17&titleId=838432&week=tue) | 2025-08-18 | Baskerville I | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM18](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=18&titleId=838432&week=tue) | 2025-08-18 | Baskerville II | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM19](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=19&titleId=838432&week=tue) | 2025-08-25 | Cheongeum I | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM20](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=20&titleId=838432&week=tue) | 2025-09-01 | Cheongeum II | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM21](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=21&titleId=838432&week=tue) | 2025-09-08 | An intruder | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM22](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=22&titleId=838432&week=tue) | 2025-09-15 | Hunting the queen | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM23](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=23&titleId=838432&week=tue) | 2025-09-15 | The jewel | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM24](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=24&titleId=838432&week=tue) | 2025-09-22 | Anger I | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM25](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=25&titleId=838432&week=tue) | 2025-09-29 | Anger II | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM26](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=26&titleId=838432&week=tue) | 2025-10-06 | Mago I | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM27](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=27&titleId=838432&week=tue) | 2025-10-13 | Mago II | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM28](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=28&titleId=838432&week=tue) | 2025-10-20 | Mago III | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM29](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=29&titleId=838432&week=tue) | 2025-10-27 | New exam I | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM30](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=30&titleId=838432&week=tue) | 2025-11-03 | New exam II | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM31](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=31&titleId=838432&week=tue) | 2025-11-10 | New exam III | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM32](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=32&titleId=838432&week=tue) | 2025-11-17 | New exam IV | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM33](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=33&titleId=838432&week=tue) | 2025-11-24 | Interference | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM34](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=34&titleId=838432&week=tue) | 2025-12-01 | Support from a house | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM35](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=35&titleId=838432&week=tue) | 2025-12-08 | Final exam I | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM36](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=36&titleId=838432&week=tue) | 2025-12-15 | Final exam II | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM37](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=37&titleId=838432&week=tue) | 2025-12-22 | Lightning 1 | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM38](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=38&titleId=838432&week=tue) | 2025-12-29 | Lightning 2 | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM39](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=39&titleId=838432&week=tue) | 2026-01-05 | Lightning 3 | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM40](https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=40&titleId=838432&week=tue) | 2026-01-12 | Lightning 4 | [Page 2](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM41](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=41&titleId=838432&week=tue) | 2026-01-19 | Lightning 5 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM42](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=42&titleId=838432&week=tue) | 2026-01-26 | Lightning 6 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM43](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=43&titleId=838432&week=tue) | 2026-02-02 | Lightning 7 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM44](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=44&titleId=838432&week=tue) | 2026-02-09 | Neo | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM45](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=45&titleId=838432&week=tue) | 2026-02-16 | Demon I | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM46](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=46&titleId=838432&week=tue) | 2026-02-23 | Demon II and Phantaminum | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM47](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=47&titleId=838432&week=tue) | 2026-03-02 | Time of light I | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM48](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=48&titleId=838432&week=tue) | 2026-03-09 | Time of light II | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM49](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=49&titleId=838432&week=tue) | 2026-03-16 | Garam | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM50](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=50&titleId=838432&week=tue) | 2026-03-23 | Baek Ryun | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM51](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=51&titleId=838432&week=tue) | 2026-03-30 | Lesters City | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM52](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=52&titleId=838432&week=tue) | 2026-04-06 | A promise involving the king | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM53](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=53&titleId=838432&week=tue) | 2026-04-13 | Voting | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM54](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=54&titleId=838432&week=tue) | 2026-04-20 | Latur I | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM55](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=55&titleId=838432&week=tue) | 2026-04-27 | Latur II | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM56](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=56&titleId=838432&week=tue) | 2026-04-27 | A spear’s target | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM57](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=57&titleId=838432&week=tue) | 2026-05-04 | One contest | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM58](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=58&titleId=838432&week=tue) | 2026-05-11 | Onis | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM59](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=59&titleId=838432&week=tue) | 2026-05-18 | Ari test I | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM60](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=60&titleId=838432&week=tue) | 2026-05-25 | Ari test II | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM61](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=61&titleId=838432&week=tue) | 2026-06-01 | Delamode and the keeper 1 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM62](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=62&titleId=838432&week=tue) | 2026-06-08 | Delamode and the keeper 2 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM63](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=63&titleId=838432&week=tue) | 2026-06-15 | Delamode and the keeper 3 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM64](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=64&titleId=838432&week=tue) | 2026-06-22 | Moonlight at the well 1 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM65](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=65&titleId=838432&week=tue) | 2026-06-29 | Moonlight at the well 2 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM66](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=66&titleId=838432&week=tue) | 2026-07-06 | Moonlight at the well 3 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM67](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=67&titleId=838432&week=tue) | 2026-07-13 | Moonlight at the well 4 | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM68](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=68&titleId=838432&week=tue) | 2026-07-20 | The Ari Head | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM69](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=69&titleId=838432&week=tue) | 2026-07-27 | Three powers | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |
+| [UM70](https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=70&titleId=838432&week=tue) | 2026-08-03 | The moon rises | [Page 1](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) |

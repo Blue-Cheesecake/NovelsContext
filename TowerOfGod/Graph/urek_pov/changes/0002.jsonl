@@ -1,0 +1,6 @@
+{"lines":[28,30],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek_pov","save":2,"type":"save","v":1}
+{"id":"danjon","kind":"character","lines":[32,37],"name":"Danjon","type":"node"}
+{"id":"rahab","kind":"character","lines":[32,37],"name":"Rahab","type":"node"}
+{"id":"rohan","kind":"character","lines":[32,37],"name":"Rohan","type":"node"}
+{"basis":"He makes the mistake of waking him.","holder":"rohan","id":"u02_1","layer":"pov","lines":[36,36],"predicate":"encounter","stance":"knows","subject":"urek","type":"edge","value":"The sleeping man could put me out of the fight."}
+{"basis":"Danjon is directly involved.","holder":"danjon","id":"u02_2","layer":"pov","lines":[37,37],"predicate":"intervention","stance":"knows","subject":"rahab","type":"edge","value":"My superior intervened in my encounter with the candidate."}
