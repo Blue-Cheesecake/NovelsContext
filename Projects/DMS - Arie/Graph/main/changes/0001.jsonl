@@ -1,6 +1,6 @@
 {"inherits":[{"as":"ds","at":6,"path":"DemonSlayer/Graph/manga/graph.jsonl","project":"DemonSlayer","run":"manga"},{"as":"op","at":4,"path":"OnePiece/Graph/manga/graph.jsonl","project":"OnePiece","run":"manga"}],"lines":[23,34],"path":"Projects/DMS - Arie/Saves/dms_arie_save_points_01_to_10.md","project":"DMS - Arie","run":"main","save":1,"type":"save","v":1}
 {"id":"scene","kind":"scene","lines":[30,34],"name":"Active handoff","type":"node"}
-{"aliases":["อารี","Arie Arisaka","White Reaper","ยมทูตขาว"],"id":"arie","kind":"character","lines":[19,29],"name":"Arie","path":"Projects/DMS - Arie/dms_arie_ucc_appearance_and_profile_01.md","type":"node"}
+{"aliases":["อารี","Arie Arisaka","White Reaper","ยมทูตขาว"],"id":"arie","kind":"character","lines":[19,29],"name":"Arie","path":"Projects/DMS - Arie/dms_arie_ucc_appearance_and_profile_02.md","type":"node"}
 {"id":"black_copy","kind":"item","lines":[53,53],"name":"Black sword carried on Arie’s back","type":"node"}
 {"aliases":["2.1"],"id":"e001","kind":"event","lines":[57,57],"name":"§2.1","type":"node"}
 {"id":"title_1","layer":"narrator","lines":[57,57],"predicate":"section_title","subject":"e001","type":"edge","value":"The first near miss and the four trees"}
