@@ -1,0 +1,250 @@
+{"type":"save","v":1,"project":"TOG - Oscurita","run":"OSCRT-67C98A15","save":2,"path":"Projects/TOG - Oscurita/Saves/tog_oscrt_save_point_02.md","lines":[1,9],"inherits":[{"project":"TowerOfGod","run":"urek","at":4,"path":"TowerOfGod/Graph/urek/graph.jsonl","as":"um"}]}
+{"type":"node","id":"e16","kind":"event","name":"From the lobby to Danjon’s class","lines":[25,129]}
+{"type":"edge","id":"s02_e16_follows","layer":"story","subject":"e16","predicate":"follows","object":"e15","lines":[25,25]}
+{"type":"edge","id":"s02_e16_title","layer":"narrator","subject":"e16","predicate":"section_title","value":"From the lobby to Danjon’s class","lines":[25,25]}
+{"type":"node","id":"e17","kind":"event","name":"Urek lifts his instructor","lines":[133,208]}
+{"type":"edge","id":"s02_e17_follows","layer":"story","subject":"e17","predicate":"follows","object":"e16","lines":[133,133]}
+{"type":"edge","id":"s02_e17_title","layer":"narrator","subject":"e17","predicate":"section_title","value":"Urek lifts his instructor","lines":[133,133]}
+{"type":"node","id":"e18","kind":"event","name":"The staged defeat and passing grade","lines":[212,295]}
+{"type":"edge","id":"s02_e18_follows","layer":"story","subject":"e18","predicate":"follows","object":"e17","lines":[212,212]}
+{"type":"edge","id":"s02_e18_title","layer":"narrator","subject":"e18","predicate":"section_title","value":"The staged defeat and passing grade","lines":[212,212]}
+{"type":"node","id":"e19","kind":"event","name":"Urek explains the bargain and proposes a contest","lines":[299,352]}
+{"type":"edge","id":"s02_e19_follows","layer":"story","subject":"e19","predicate":"follows","object":"e18","lines":[299,299]}
+{"type":"edge","id":"s02_e19_title","layer":"narrator","subject":"e19","predicate":"section_title","value":"Urek explains the bargain and proposes a contest","lines":[299,299]}
+{"type":"node","id":"e20","kind":"event","name":"The stakes of the wager","lines":[356,397]}
+{"type":"edge","id":"s02_e20_follows","layer":"story","subject":"e20","predicate":"follows","object":"e19","lines":[356,356]}
+{"type":"edge","id":"s02_e20_title","layer":"narrator","subject":"e20","predicate":"section_title","value":"The stakes of the wager","lines":[356,356]}
+{"type":"node","id":"e21","kind":"event","name":"The bet and the Spear Bearer range","lines":[401,486]}
+{"type":"edge","id":"s02_e21_follows","layer":"story","subject":"e21","predicate":"follows","object":"e20","lines":[401,401]}
+{"type":"edge","id":"s02_e21_title","layer":"narrator","subject":"e21","predicate":"section_title","value":"The bet and the Spear Bearer range","lines":[401,401]}
+{"type":"node","id":"e22","kind":"event","name":"Three centimeters and a shattered target","lines":[490,682]}
+{"type":"edge","id":"s02_e22_follows","layer":"story","subject":"e22","predicate":"follows","object":"e21","lines":[490,490]}
+{"type":"edge","id":"s02_e22_title","layer":"narrator","subject":"e22","predicate":"section_title","value":"Three centimeters and a shattered target","lines":[490,490]}
+{"type":"node","id":"e23","kind":"event","name":"The wager paid and Daro’s dinner","lines":[686,787]}
+{"type":"edge","id":"s02_e23_follows","layer":"story","subject":"e23","predicate":"follows","object":"e22","lines":[686,686]}
+{"type":"edge","id":"s02_e23_title","layer":"narrator","subject":"e23","predicate":"section_title","value":"The wager paid and Daro’s dinner","lines":[686,686]}
+{"type":"node","id":"e24","kind":"event","name":"A perverted Light","lines":[791,840]}
+{"type":"edge","id":"s02_e24_follows","layer":"story","subject":"e24","predicate":"follows","object":"e23","lines":[791,791]}
+{"type":"edge","id":"s02_e24_title","layer":"narrator","subject":"e24","predicate":"section_title","value":"A perverted Light","lines":[791,791]}
+{"type":"node","id":"e25","kind":"event","name":"Urek’s account of the Princess and the Goat","lines":[844,893]}
+{"type":"edge","id":"s02_e25_follows","layer":"story","subject":"e25","predicate":"follows","object":"e24","lines":[844,844]}
+{"type":"edge","id":"s02_e25_title","layer":"narrator","subject":"e25","predicate":"section_title","value":"Urek’s account of the Princess and the Goat","lines":[844,844]}
+{"type":"node","id":"e26","kind":"event","name":"The dining hall and a proposed toast","lines":[897,985]}
+{"type":"edge","id":"s02_e26_follows","layer":"story","subject":"e26","predicate":"follows","object":"e25","lines":[897,897]}
+{"type":"edge","id":"s02_e26_title","layer":"narrator","subject":"e26","predicate":"section_title","value":"The dining hall and a proposed toast","lines":[897,897]}
+{"type":"node","id":"e27","kind":"event","name":"Oil, water and a drink","lines":[989,1029]}
+{"type":"edge","id":"s02_e27_follows","layer":"story","subject":"e27","predicate":"follows","object":"e26","lines":[989,989]}
+{"type":"edge","id":"s02_e27_title","layer":"narrator","subject":"e27","predicate":"section_title","value":"Oil, water and a drink","lines":[989,989]}
+{"type":"node","id":"e28","kind":"event","name":"Oscurita describes eating stars","lines":[1033,1076]}
+{"type":"edge","id":"s02_e28_follows","layer":"story","subject":"e28","predicate":"follows","object":"e27","lines":[1033,1033]}
+{"type":"edge","id":"s02_e28_title","layer":"narrator","subject":"e28","predicate":"section_title","value":"Oscurita describes eating stars","lines":[1033,1033]}
+{"type":"node","id":"e29","kind":"event","name":"The first living Light","lines":[1080,1132]}
+{"type":"edge","id":"s02_e29_follows","layer":"story","subject":"e29","predicate":"follows","object":"e28","lines":[1080,1080]}
+{"type":"edge","id":"s02_e29_title","layer":"narrator","subject":"e29","predicate":"section_title","value":"The first living Light","lines":[1080,1080]}
+{"type":"node","id":"e30","kind":"event","name":"Who decides whether they are enemies?","lines":[1136,1179]}
+{"type":"edge","id":"s02_e30_follows","layer":"story","subject":"e30","predicate":"follows","object":"e29","lines":[1136,1136]}
+{"type":"edge","id":"s02_e30_title","layer":"narrator","subject":"e30","predicate":"section_title","value":"Who decides whether they are enemies?","lines":[1136,1136]}
+{"type":"node","id":"e31","kind":"event","name":"Urek tries his luck with Kiri","lines":[1183,1275]}
+{"type":"edge","id":"s02_e31_follows","layer":"story","subject":"e31","predicate":"follows","object":"e30","lines":[1183,1183]}
+{"type":"edge","id":"s02_e31_title","layer":"narrator","subject":"e31","predicate":"section_title","value":"Urek tries his luck with Kiri","lines":[1183,1183]}
+{"type":"node","id":"e32","kind":"event","name":"Kiri takes a point back","lines":[1279,1335]}
+{"type":"edge","id":"s02_e32_follows","layer":"story","subject":"e32","predicate":"follows","object":"e31","lines":[1279,1279]}
+{"type":"edge","id":"s02_e32_title","layer":"narrator","subject":"e32","predicate":"section_title","value":"Kiri takes a point back","lines":[1279,1279]}
+{"type":"node","id":"e33","kind":"event","name":"Kiri refuses Oscurita’s request","lines":[1339,1419]}
+{"type":"edge","id":"s02_e33_follows","layer":"story","subject":"e33","predicate":"follows","object":"e32","lines":[1339,1339]}
+{"type":"edge","id":"s02_e33_title","layer":"narrator","subject":"e33","predicate":"section_title","value":"Kiri refuses Oscurita’s request","lines":[1339,1339]}
+{"type":"node","id":"e34","kind":"event","name":"A forgotten source and Evelyn’s question","lines":[1423,1466]}
+{"type":"edge","id":"s02_e34_follows","layer":"story","subject":"e34","predicate":"follows","object":"e33","lines":[1423,1423]}
+{"type":"edge","id":"s02_e34_title","layer":"narrator","subject":"e34","predicate":"section_title","value":"A forgotten source and Evelyn’s question","lines":[1423,1423]}
+{"type":"node","id":"e35","kind":"event","name":"Life in the dark and an invitation for drinks","lines":[1470,1586]}
+{"type":"edge","id":"s02_e35_follows","layer":"story","subject":"e35","predicate":"follows","object":"e34","lines":[1470,1470]}
+{"type":"edge","id":"s02_e35_title","layer":"narrator","subject":"e35","predicate":"section_title","value":"Life in the dark and an invitation for drinks","lines":[1470,1470]}
+{"type":"node","id":"e36","kind":"event","name":"A nap first and permission for Daro to eat","lines":[1590,1651]}
+{"type":"edge","id":"s02_e36_follows","layer":"story","subject":"e36","predicate":"follows","object":"e35","lines":[1590,1590]}
+{"type":"edge","id":"s02_e36_title","layer":"narrator","subject":"e36","predicate":"section_title","value":"A nap first and permission for Daro to eat","lines":[1590,1590]}
+{"type":"node","id":"e37","kind":"event","name":"A late visit during Neo’s Shinsu lesson","lines":[1655,1825]}
+{"type":"edge","id":"s02_e37_follows","layer":"story","subject":"e37","predicate":"follows","object":"e36","lines":[1655,1655]}
+{"type":"edge","id":"s02_e37_title","layer":"narrator","subject":"e37","predicate":"section_title","value":"A late visit during Neo’s Shinsu lesson","lines":[1655,1655]}
+{"type":"node","id":"fisherman_ground","kind":"place","name":"Fisherman training ground","lines":[66,86]}
+{"type":"node","id":"spear_range","kind":"place","name":"Spear Bearer range","lines":[425,435]}
+{"type":"node","id":"heidi","kind":"character","name":"Heidi","lines":[429,435]}
+{"type":"node","id":"dining_hall","kind":"place","name":"Cruise ship dining hall","lines":[924,930]}
+{"type":"node","id":"oscurita_room","kind":"place","name":"Oscurita’s room","lines":[1666,1666]}
+{"type":"node","id":"urek_room","kind":"place","name":"Urek’s room","lines":[1736,1738]}
+{"type":"end","target":"s01_here_oscurita","reason":"changed","lines":[50,68]}
+{"type":"end","target":"s01_here_kiri","reason":"changed","lines":[50,68]}
+{"type":"end","target":"s01_here_daro","reason":"changed","lines":[50,68]}
+{"type":"end","target":"s01_here_urek","reason":"changed","lines":[50,68]}
+{"type":"end","target":"s01_here_neo","reason":"changed","lines":[50,68]}
+{"type":"end","target":"s01_here_rohan","reason":"changed","lines":[50,68]}
+{"type":"end","target":"s01_address","reason":"changed","lines":[36,42]}
+{"type":"end","target":"s01_pending","reason":"resolved","lines":[36,36]}
+{"type":"end","target":"s01_interrupted","reason":"changed","lines":[1833,1833]}
+{"type":"end","target":"s01_kiri_uncertain","reason":"changed","lines":[1406,1408]}
+{"type":"end","target":"s01_limits","reason":"changed","lines":[1833,1833]}
+{"type":"end","target":"s01_place","reason":"changed","lines":[15,15]}
+{"type":"end","target":"s01_clock","reason":"changed","lines":[15,15]}
+{"type":"end","target":"s01_phase","reason":"changed","lines":[15,15]}
+{"type":"end","target":"s01_people","reason":"changed","lines":[15,15]}
+{"type":"end","target":"s01_last","reason":"changed","lines":[1824,1824]}
+{"type":"end","target":"s01_turn","reason":"changed","lines":[17,17]}
+{"type":"end","target":"s01_pin","reason":"changed","lines":[19,19]}
+{"type":"edge","id":"s02_reaction","layer":"story","subject":"oscurita","predicate":"reply_to_fishing_joke","value":"Covered his face and shook his head.","lines":[36,36]}
+{"type":"edge","id":"s02_split","layer":"story","subject":"e16","predicate":"departed_from","object":"lobby","lines":[50,68]}
+{"type":"edge","id":"s02_first_class","layer":"story","subject":"e16","predicate":"destination","object":"fisherman_ground","lines":[66,68]}
+{"type":"edge","id":"s02_grapple","layer":"story","subject":"e17","predicate":"occurred_at","object":"fisherman_ground","lines":[163,189]}
+{"type":"edge","id":"s02_grade_site","layer":"story","subject":"e18","predicate":"occurred_at","object":"fisherman_ground","lines":[260,288]}
+{"type":"edge","id":"s02_proposal_site","layer":"story","subject":"e19","predicate":"occurred_at","object":"fisherman_ground","lines":[319,329]}
+{"type":"edge","id":"s02_assessment","layer":"story","subject":"um:danjon","predicate":"explained_assessment","value":"Position grades run alongside tests. High marks earn benefits and an unsatisfactory grade can eliminate even a candidate who passes the other tests.","lines":[86,96]}
+{"type":"edge","id":"s02_front","layer":"story","subject":"um:danjon","predicate":"described_fisherman","value":"Engage directly, break defenses and create openings for teammates.","lines":[100,100]}
+{"type":"edge","id":"s02_lift","layer":"story","subject":"um:urek","predicate":"lifted_in_grappling","object":"um:danjon","lines":[171,191]}
+{"type":"edge","id":"s02_bargain","layer":"story","subject":"um:danjon","predicate":"whispered_offer_to","object":"um:urek","lines":[236,250]}
+{"type":"edge","id":"s02_dive","layer":"story","subject":"um:urek","predicate":"staged_concession","value":"Put Danjon down, fell and conceded before Danjon could throw him.","lines":[250,272]}
+{"type":"edge","id":"s02_grade","layer":"story","subject":"um:danjon","predicate":"announced_grade","value":"Everyone present passed today’s exercise.","lines":[278,288]}
+{"type":"edge","id":"s02_osc_pass","layer":"story","subject":"oscurita","predicate":"passed_exercise","object":"e18","lines":[1833,1833]}
+{"type":"edge","id":"s02_urek_pass","layer":"story","subject":"um:urek","predicate":"passed_exercise","object":"e18","lines":[1833,1833]}
+{"type":"edge","id":"s02_told","layer":"story","subject":"um:urek","predicate":"explained_bargain_to","object":"oscurita","lines":[319,325]}
+{"type":"edge","id":"s02_osc_brief","layer":"pov","subject":"um:danjon","predicate":"class_briefing","value":"Danjon described front-line duties, benefits and elimination risk.","holder":"oscurita","stance":"knows","basis":"Oscurita attended the opening briefing.","lines":[68,104]}
+{"type":"edge","id":"s02_danjon_lift","layer":"pov","subject":"um:urek","predicate":"grapple","value":"Urek lifted him and he could not break free.","holder":"um:danjon","stance":"knows","basis":"Danjon experienced the hold and struggled to escape.","lines":[179,236]}
+{"type":"edge","id":"s02_danjon_timing","layer":"pov","subject":"um:urek","predicate":"timing","value":"Urek fell before Danjon had started.","holder":"um:danjon","stance":"thought","basis":"Danjon privately reacted to the early fall.","lines":[252,272]}
+{"type":"edge","id":"s02_urek_offer","layer":"pov","subject":"um:danjon","predicate":"bargain","value":"Putting Danjon down and conceding secures a pass for the class.","holder":"um:urek","stance":"knows","basis":"Danjon whispered to him, confirmed the scope and announced the grade.","lines":[236,284]}
+{"type":"edge","id":"s02_osc_deal","layer":"pov","subject":"um:urek","predicate":"reported_bargain","value":"Urek said he took a dive in return for a class pass.","holder":"oscurita","stance":"knows","basis":"Urek explained privately after the public announcement.","lines":[315,325]}
+{"type":"edge","id":"s02_osc_thought","layer":"pov","subject":"e18","predicate":"private_reaction","value":"What?","holder":"oscurita","stance":"thought","basis":"The player marked this reaction as internal.","lines":[224,228]}
+{"type":"edge","id":"s02_terms","layer":"story","subject":"e20","predicate":"wager","value":"Oscurita backed Daro and Urek backed Rohan. Same spears and line, farthest throw wins. The losing side owes the agreed name.","lines":[370,396]}
+{"type":"edge","id":"s02_handshake","layer":"story","subject":"e21","predicate":"accepted_bet","object":"e20","lines":[413,419]}
+{"type":"edge","id":"s02_range","layer":"story","subject":"e21","predicate":"destination","object":"spear_range","lines":[421,435]}
+{"type":"edge","id":"s02_contest","layer":"story","subject":"e22","predicate":"occurred_at","object":"spear_range","lines":[537,545]}
+{"type":"edge","id":"s02_teacher","layer":"story","subject":"heidi","predicate":"instructs_at","object":"spear_range","lines":[425,435]}
+{"type":"edge","id":"s02_lesson","layer":"story","subject":"um:rohan","predicate":"coached","object":"um:rue","lines":[435,441]}
+{"type":"edge","id":"s02_permission","layer":"story","subject":"heidi","predicate":"permitted_contest","object":"e22","lines":[537,543]}
+{"type":"edge","id":"s02_winner","layer":"story","subject":"um:rohan","predicate":"outthrew","object":"daro","lines":[543,581]}
+{"type":"edge","id":"s02_margin","layer":"story","subject":"e22","predicate":"measured_margin","value":"Heidi measured three centimeters in Rohan’s favor.","lines":[575,581]}
+{"type":"edge","id":"s02_bet_result","layer":"story","subject":"e20","predicate":"settled_by","object":"e22","lines":[1834,1834]}
+{"type":"edge","id":"s02_squid","layer":"story","subject":"oscurita","predicate":"called_squid_butt","object":"daro","lines":[605,617]}
+{"type":"edge","id":"s02_collar","layer":"story","subject":"oscurita","predicate":"shook_by_collar","object":"daro","lines":[605,619]}
+{"type":"edge","id":"s02_spear","layer":"story","subject":"oscurita","predicate":"practice_throw","value":"An ordinary practice spear smashed through the farthest target and flew beyond view.","lines":[619,665]}
+{"type":"edge","id":"s02_halt","layer":"story","subject":"heidi","predicate":"range_order","value":"Halted throws and ordered everyone behind the line pending clearance.","lines":[663,669]}
+{"type":"edge","id":"s02_impact","layer":"story","subject":"e23","predicate":"landing","value":"A delayed impact far beyond the last target. No measured distance.","lines":[720,730]}
+{"type":"edge","id":"s02_use_name","layer":"story","subject":"oscurita","predicate":"used_winning_title","object":"um:urek","lines":[706,714]}
+{"type":"edge","id":"s02_bet_due","layer":"story","subject":"oscurita","predicate":"address_obligation","value":"Call Urek the Great Urek Mazino in front of everyone for the rest of Day 0. Used once and still in force.","lines":[1836,1836]}
+{"type":"edge","id":"s02_dinner","layer":"story","subject":"e23","predicate":"condition_given_to","object":"daro","lines":[742,756]}
+{"type":"edge","id":"s02_follow","layer":"story","subject":"um:urek","predicate":"followed","object":"oscurita","lines":[770,786]}
+{"type":"edge","id":"s02_tease","layer":"story","subject":"oscurita","predicate":"teased_about_light","value":"Called Urek a perverted Light.","lines":[807,823]}
+{"type":"edge","id":"s02_rue_help","layer":"pov","subject":"um:rohan","predicate":"lesson","value":"Move the hand forward and put the whole body into the throw.","holder":"um:rue","stance":"knows","basis":"Rohan coached Rue directly.","lines":[435,441]}
+{"type":"edge","id":"s02_rohan_rival","layer":"pov","subject":"daro","predicate":"power","value":"Daro has a powerful throwing arm.","holder":"um:rohan","stance":"thought","basis":"Rohan studied Daro’s throw before his own.","lines":[551,563]}
+{"type":"edge","id":"s02_osc_result","layer":"pov","subject":"e22","predicate":"contest_result","value":"Rohan beat Daro by three centimeters.","holder":"oscurita","stance":"knows","basis":"Oscurita backed Daro and reacted to the announcement.","lines":[575,609]}
+{"type":"edge","id":"s02_urek_result","layer":"pov","subject":"e22","predicate":"contest_result","value":"Rohan beat Daro by three centimeters.","holder":"um:urek","stance":"knows","basis":"Urek celebrated with Rohan.","lines":[575,609]}
+{"type":"edge","id":"s02_daro_result","layer":"pov","subject":"e22","predicate":"contest_result","value":"Rohan beat Daro by three centimeters.","holder":"daro","stance":"knows","basis":"Daro repeated the margin in protest.","lines":[575,609]}
+{"type":"edge","id":"s02_rohan_result","layer":"pov","subject":"e22","predicate":"contest_result","value":"Rohan beat Daro by three centimeters.","holder":"um:rohan","stance":"knows","basis":"Rohan competed and Urek celebrated with him.","lines":[575,609]}
+{"type":"edge","id":"s02_heidi_result","layer":"pov","subject":"e22","predicate":"contest_result","value":"Rohan beat Daro by three centimeters.","holder":"heidi","stance":"knows","basis":"Heidi rechecked the measurements and called the result.","lines":[575,609]}
+{"type":"edge","id":"s02_urek_throw","layer":"pov","subject":"oscurita","predicate":"spear_display","value":"His throw destroyed the farthest target and continued beyond it.","holder":"um:urek","stance":"knows","basis":"Urek tracked the spear and complimented the throw.","lines":[639,673]}
+{"type":"edge","id":"s02_rohan_throw","layer":"pov","subject":"oscurita","predicate":"spear_display","value":"His throw destroyed the farthest target and continued beyond it.","holder":"um:rohan","stance":"knows","basis":"Rohan shielded his face and asked about the practice spear.","lines":[633,659]}
+{"type":"edge","id":"s02_rue_throw","layer":"pov","subject":"oscurita","predicate":"spear_display","value":"His throw destroyed the farthest target and continued beyond it.","holder":"um:rue","stance":"knows","basis":"Rue watched downrange and nodded to Rohan.","lines":[633,661]}
+{"type":"edge","id":"s02_daro_throw","layer":"pov","subject":"oscurita","predicate":"spear_display","value":"His throw destroyed the farthest target and continued beyond it.","holder":"daro","stance":"knows","basis":"Daro stared at the wreckage and asked how to match it.","lines":[639,655]}
+{"type":"edge","id":"s02_heidi_throw","layer":"pov","subject":"oscurita","predicate":"spear_display","value":"His throw destroyed the farthest target and continued beyond it.","holder":"heidi","stance":"knows","basis":"Heidi saw the arm move, recognized the spear and stopped practice.","lines":[619,669]}
+{"type":"edge","id":"s02_heidi_delay","layer":"pov","subject":"oscurita","predicate":"flight_time","value":"The spear had still been airborne.","holder":"heidi","stance":"thought","basis":"Heidi turned at the distant impact and registered the delay.","lines":[722,730]}
+{"type":"edge","id":"s02_urek_title","layer":"pov","subject":"oscurita","predicate":"bet_term","value":"The agreed form of address runs through the rest of the day.","holder":"um:urek","stance":"knows","basis":"Urek reminded Oscurita of the term.","lines":[831,839]}
+{"type":"edge","id":"s02_osc_title","layer":"pov","subject":"um:urek","predicate":"bet_term","value":"Urek still expects his title in public today.","holder":"oscurita","stance":"knows","basis":"Urek reminded him directly.","lines":[831,839]}
+{"type":"edge","id":"s02_daro_limit","layer":"pov","subject":"oscurita","predicate":"throw_target","value":"Feared he had to exceed his boss’s throw before eating.","holder":"daro","stance":"thought","basis":"Daro called after Oscurita and repeated his concern to Rohan.","lines":[756,766]}
+{"type":"edge","id":"s02_rohan_limit","layer":"pov","subject":"daro","predicate":"throw_target","value":"Daro was unsure which throw he had to beat.","holder":"um:rohan","stance":"knows","basis":"He offered help and heard Daro’s objection.","lines":[756,768]}
+{"type":"edge","id":"s02_princess_account","layer":"story","subject":"um:urek","predicate":"reported_outcome","value":"Said the Princess challenged him, lost and was swallowed by the Goat. He could not say what followed.","lines":[866,880]}
+{"type":"edge","id":"s02_princess","layer":"story","subject":"e25","predicate":"subject_of_report","object":"um:princess","lines":[866,880]}
+{"type":"edge","id":"s02_osc_princess","layer":"pov","subject":"um:princess","predicate":"reported_fate","value":"Urek reported that the Goat swallowed her. Her fate remains open.","holder":"oscurita","stance":"knows","basis":"Oscurita asked about a killing and heard Urek’s account.","lines":[866,880]}
+{"type":"edge","id":"s02_urek_princess","layer":"pov","subject":"um:princess","predicate":"last_observation","value":"She challenged him and lost. He saw the Goat swallow her and did not know what followed.","holder":"um:urek","stance":"knows","basis":"Urek described his own encounter and the limit of his knowledge.","lines":[872,880]}
+{"type":"edge","id":"s02_food_arrival","layer":"story","subject":"e26","predicate":"destination","object":"dining_hall","lines":[924,930]}
+{"type":"edge","id":"s02_joined_meal","layer":"story","subject":"e31","predicate":"occurred_at","object":"dining_hall","lines":[1210,1218]}
+{"type":"edge","id":"s02_party_plan","layer":"story","subject":"e35","predicate":"occurred_at","object":"dining_hall","lines":[1513,1537]}
+{"type":"edge","id":"s02_osc_ticket","layer":"story","subject":"oscurita","predicate":"used_ticket_for","value":"Free food aboard the ship.","lines":[924,936]}
+{"type":"edge","id":"s02_osc_meal","layer":"pov","subject":"dining_hall","predicate":"ticket_use","value":"Tickets cover food.","holder":"oscurita","stance":"knows","basis":"Used a ticket for the meal.","lines":[924,936]}
+{"type":"edge","id":"s02_urek_ticket","layer":"story","subject":"um:urek","predicate":"used_ticket_for","value":"Free food aboard the ship.","lines":[924,936]}
+{"type":"edge","id":"s02_urek_meal","layer":"pov","subject":"dining_hall","predicate":"ticket_use","value":"Tickets cover food.","holder":"um:urek","stance":"knows","basis":"Used a ticket for the meal.","lines":[924,936]}
+{"type":"edge","id":"s02_drink","layer":"story","subject":"oscurita","predicate":"liquor","value":"Emptied two bottles and took a third.","lines":[940,960]}
+{"type":"edge","id":"s02_toast","layer":"story","subject":"oscurita","predicate":"toasted_with","object":"um:urek","lines":[980,1004]}
+{"type":"edge","id":"s02_star_report","layer":"story","subject":"oscurita","predicate":"reported_diet","value":"Reported eating both shining and unlit stars and disliking it.","lines":[1047,1055]}
+{"type":"edge","id":"s02_life","layer":"story","subject":"oscurita","predicate":"recollection","value":"Could not recall whether he checked the stars for life.","lines":[1071,1097]}
+{"type":"edge","id":"s02_first_light","layer":"story","subject":"oscurita","predicate":"reported_first_living_light","object":"um:urek","lines":[1101,1111]}
+{"type":"edge","id":"s02_opposition","layer":"story","subject":"oscurita","predicate":"explained_opposition","value":"All-pervading Light leaves no darkness. Darkness devours everything, including Light.","lines":[1150,1150]}
+{"type":"edge","id":"s02_friend","layer":"story","subject":"um:urek","predicate":"stated_attitude","value":"Chooses his own enemies and likes Oscurita so far.","lines":[1166,1170]}
+{"type":"edge","id":"s02_steak","layer":"story","subject":"um:urek","predicate":"shared_steak_with","object":"oscurita","lines":[1172,1206]}
+{"type":"edge","id":"s02_urek_diet","layer":"pov","subject":"oscurita","predicate":"reported_diet","value":"Oscurita said he ate stars whether they shone or not.","holder":"um:urek","stance":"knows","basis":"Urek asked about life before the Tower over their meal.","lines":[1047,1059]}
+{"type":"edge","id":"s02_urek_life","layer":"pov","subject":"oscurita","predicate":"reported_memory","value":"Oscurita could not recall checking for inhabitants.","holder":"um:urek","stance":"knows","basis":"Urek asked directly and heard the answer.","lines":[1071,1097]}
+{"type":"edge","id":"s02_urek_living_light","layer":"pov","subject":"oscurita","predicate":"first_light","value":"Oscurita called him the first living Light he had seen.","holder":"um:urek","stance":"knows","basis":"Urek repeated the claim in surprise.","lines":[1101,1111]}
+{"type":"edge","id":"s02_urek_shining","layer":"pov","subject":"oscurita","predicate":"prior_contact","value":"Wondered whether Oscurita had never met another Shining One.","holder":"um:urek","stance":"thought","basis":"Private response to Oscurita’s statement.","lines":[1101,1111]}
+{"type":"edge","id":"s02_urek_reason","layer":"pov","subject":"oscurita","predicate":"reported_reason","value":"Oscurita explained why he considers Light and Darkness opposed.","holder":"um:urek","stance":"knows","basis":"He asked why they should be natural enemies and heard the explanation.","lines":[1131,1154]}
+{"type":"edge","id":"s02_osc_recognition","layer":"pov","subject":"um:urek","predicate":"recognition_claim","value":"Urek said he had a good idea what Oscurita was at first sight.","holder":"oscurita","stance":"knows","basis":"Urek said so directly without specifying a relationship.","lines":[1127,1127]}
+{"type":"edge","id":"s02_osc_friend","layer":"pov","subject":"um:urek","predicate":"attitude","value":"Urek says he chooses his enemies and likes Oscurita.","holder":"oscurita","stance":"knows","basis":"He said so while offering steak.","lines":[1166,1178]}
+{"type":"edge","id":"s02_later_arrivals","layer":"story","subject":"e31","predicate":"arrivals","value":"Rohan and Rue came in, Neo was with Wave Controllers near the food, and Kiri and Evelyn arrived together.","lines":[1210,1218]}
+{"type":"edge","id":"s02_challenge","layer":"story","subject":"oscurita","predicate":"challenged_to_flirt","object":"um:urek","lines":[1222,1230]}
+{"type":"edge","id":"s02_flirt","layer":"story","subject":"um:urek","predicate":"offered_drink_to","object":"kiri","lines":[1236,1252]}
+{"type":"edge","id":"s02_refusal","layer":"story","subject":"kiri","predicate":"refused_request_from","object":"oscurita","lines":[1358,1386]}
+{"type":"edge","id":"s02_hearsay","layer":"story","subject":"oscurita","predicate":"reported_source_of_line","value":"Said he heard it from someone he could no longer recall.","lines":[1418,1441]}
+{"type":"edge","id":"s02_kiri_flirt","layer":"pov","subject":"um:urek","predicate":"challenge","value":"Urek was showing Oscurita how to flirt.","holder":"kiri","stance":"knows","basis":"She noticed him looking at Oscurita and heard his protest.","lines":[1268,1302]}
+{"type":"edge","id":"s02_osc_refusal","layer":"pov","subject":"kiri","predicate":"answer","value":"Kiri refused the request.","holder":"oscurita","stance":"knows","basis":"Kiri answered him directly.","lines":[1358,1378]}
+{"type":"edge","id":"s02_kiri_literal","layer":"pov","subject":"oscurita","predicate":"understanding","value":"Took his earlier fishing answer literally.","holder":"kiri","stance":"thought","basis":"Private reaction after his question about local customs.","lines":[1406,1408]}
+{"type":"edge","id":"s02_kiri_source","layer":"pov","subject":"oscurita","predicate":"reported_source","value":"Says he cannot remember who taught him the line.","holder":"kiri","stance":"knows","basis":"Kiri asked for the source and responded to his answer.","lines":[1418,1441]}
+{"type":"edge","id":"s02_evelyn_culture","layer":"pov","subject":"oscurita","predicate":"impression","value":"His strength surprised her alongside his apparent unfamiliarity with a basic social convention.","holder":"um:evelyn","stance":"thought","basis":"Evelyn reflected on the earlier punch and the exchange at the table.","lines":[1449,1457]}
+{"type":"edge","id":"s02_dark_place","layer":"story","subject":"oscurita","predicate":"reported_upbringing","value":"Remembered a dark place and a routine of eating and sleeping.","lines":[1487,1497]}
+{"type":"edge","id":"s02_kiri_past","layer":"pov","subject":"oscurita","predicate":"upbringing_report","value":"Oscurita recalled a dark place where he ate and slept.","holder":"kiri","stance":"knows","basis":"Kiri replied about his new drinking habit.","lines":[1487,1509]}
+{"type":"edge","id":"s02_evelyn_past","layer":"pov","subject":"oscurita","predicate":"upbringing_report","value":"Oscurita recalled a dark place where he ate and slept.","holder":"um:evelyn","stance":"knows","basis":"Evelyn asked and repeated part of the answer.","lines":[1487,1509]}
+{"type":"edge","id":"s02_urek_past","layer":"pov","subject":"oscurita","predicate":"upbringing_report","value":"Oscurita recalled a dark place where he ate and slept.","holder":"um:urek","stance":"knows","basis":"Urek was still at the table and laughed at his comparison.","lines":[1487,1509]}
+{"type":"edge","id":"s02_evelyn_guess","layer":"pov","subject":"oscurita","predicate":"origin","value":"Perhaps somewhere in the Outer Tower with little light.","holder":"um:evelyn","stance":"thought","basis":"Her private conjecture after hearing about the dark place.","lines":[1491,1493]}
+{"type":"edge","id":"s02_kiri_range","layer":"pov","subject":"daro","predicate":"training_report","value":"Rohan said Daro stayed to train because his dinner depended on it.","holder":"kiri","stance":"knows","basis":"Kiri asked Rohan at the table.","lines":[1525,1537]}
+{"type":"edge","id":"s02_evelyn_bet","layer":"pov","subject":"e22","predicate":"margin_report","value":"Urek reported three centimeters and celebrated his title.","holder":"um:evelyn","stance":"knows","basis":"Evelyn asked about the competition at dinner.","lines":[1515,1523]}
+{"type":"edge","id":"s02_invite","layer":"story","subject":"um:urek","predicate":"invited_for_drinks","object":"oscurita","lines":[1581,1585]}
+{"type":"edge","id":"s02_plan","layer":"story","subject":"oscurita","predicate":"planned_visit","object":"urek_room","lines":[1581,1606]}
+{"type":"edge","id":"s02_permission_to_eat","layer":"story","subject":"oscurita","predicate":"released_to_eat","object":"daro","lines":[1612,1614]}
+{"type":"edge","id":"s02_accepted","layer":"story","subject":"kiri","predicate":"accepted_message_for","object":"daro","lines":[1614,1640]}
+{"type":"edge","id":"s02_age","layer":"story","subject":"oscurita","predicate":"age_response","value":"Said he had lost count.","lines":[1646,1690]}
+{"type":"edge","id":"s02_return","layer":"story","subject":"oscurita","predicate":"returned_to","object":"oscurita_room","lines":[1662,1666]}
+{"type":"edge","id":"s02_kiri_age","layer":"pov","subject":"oscurita","predicate":"age_reply","value":"Oscurita says he has lost count of his age.","holder":"kiri","stance":"knows","basis":"She asked after hearing him refer to looking young like this.","lines":[1646,1698]}
+{"type":"edge","id":"s02_evelyn_age","layer":"story","subject":"um:evelyn","predicate":"age_speculation","value":"Suggested Oscurita might be older than her and Kiri combined.","lines":[1698,1700]}
+{"type":"edge","id":"s02_osc_msg","layer":"pov","subject":"kiri","predicate":"message_accepted","value":"Kiri agreed to tell Daro he could eat.","holder":"oscurita","stance":"knows","basis":"Kiri accepted the request at the table.","lines":[1614,1638]}
+{"type":"edge","id":"s02_relayed","layer":"story","subject":"kiri","predicate":"delivered_permission_to","object":"daro","lines":[1710,1718]}
+{"type":"edge","id":"s02_dinner_done","layer":"story","subject":"e23","predicate":"restriction_lifted_in","object":"e37","lines":[1847,1847]}
+{"type":"edge","id":"s02_record","layer":"story","subject":"daro","predicate":"reported_personal_gain","value":"Twelve centimeters beyond his own previous record.","lines":[1720,1728]}
+{"type":"edge","id":"s02_bread","layer":"story","subject":"kiri","predicate":"offered_bread_to","object":"daro","lines":[1730,1732]}
+{"type":"edge","id":"s02_kiri_last","layer":"story","subject":"kiri","predicate":"last_seen_at","object":"spear_range","lines":[1708,1732]}
+{"type":"edge","id":"s02_daro_last","layer":"story","subject":"daro","predicate":"last_seen_at","object":"spear_range","lines":[1708,1732]}
+{"type":"edge","id":"s02_kiri_gain","layer":"pov","subject":"daro","predicate":"personal_best_report","value":"Daro reported twelve centimeters of improvement and said he thought he had to beat his boss.","holder":"kiri","stance":"knows","basis":"Daro told her at the range.","lines":[1724,1728]}
+{"type":"edge","id":"s02_kiri_damage","layer":"pov","subject":"spear_range","predicate":"condition","value":"The farthest target was wrecked.","holder":"kiri","stance":"knows","basis":"Kiri looked at the remains when she brought the bread.","lines":[1730,1730]}
+{"type":"edge","id":"s02_daro_permission","layer":"pov","subject":"oscurita","predicate":"dinner_clearance","value":"Kiri said the boss had cleared him to eat and mentioned three centimeters.","holder":"daro","stance":"knows","basis":"He heard the message and asked about the margin.","lines":[1712,1720]}
+{"type":"edge","id":"s02_party","layer":"story","subject":"e37","predicate":"gathering","value":"Urek, Rohan, Rue and Evelyn gathered in Urek’s room. Neo arrived later.","lines":[1736,1756]}
+{"type":"edge","id":"s02_soda","layer":"story","subject":"um:rue","predicate":"new_experience","value":"Enjoyed his first canned soda.","lines":[1740,1740]}
+{"type":"edge","id":"s02_late","layer":"story","subject":"um:neo","predicate":"joined_later","object":"urek_room","lines":[1736,1752]}
+{"type":"edge","id":"s02_rue_left","layer":"story","subject":"um:rue","predicate":"left_with","object":"um:rohan","lines":[1756,1756]}
+{"type":"edge","id":"s02_evelyn_left","layer":"story","subject":"um:evelyn","predicate":"left_with","object":"um:rohan","lines":[1756,1756]}
+{"type":"edge","id":"s02_departure","layer":"story","subject":"um:rohan","predicate":"departed_from","object":"urek_room","lines":[1756,1756]}
+{"type":"edge","id":"s02_neo_cross","layer":"pov","subject":"um:rue","predicate":"shirt","value":"Noticed a large cross on Rue’s shirt.","holder":"um:neo","stance":"knows","basis":"Neo looked at the design and then looked away.","lines":[1750,1754]}
+{"type":"edge","id":"s02_neo_depart","layer":"pov","subject":"um:rohan","predicate":"departure","value":"Rohan left with Rue and Evelyn.","holder":"um:neo","stance":"knows","basis":"Neo was still present when they left.","lines":[1756,1758]}
+{"type":"edge","id":"s02_demo","layer":"story","subject":"um:neo","predicate":"demonstrated_baang_to","object":"um:urek","lines":[1758,1772]}
+{"type":"edge","id":"s02_request","layer":"story","subject":"um:urek","predicate":"requested_shinsu_lesson_from","object":"um:neo","lines":[1772,1782]}
+{"type":"edge","id":"s02_neo_isolation","layer":"pov","subject":"um:urek","predicate":"upbringing","value":"Wondered how isolated Urek had been growing up.","holder":"um:neo","stance":"thought","basis":"Private response to Urek’s professed ignorance of Shinsu.","lines":[1774,1780]}
+{"type":"edge","id":"s02_urek_baang","layer":"pov","subject":"um:neo","predicate":"demonstration","value":"Neo formed a Baang and identified it as a basic unit of Shinsu control.","holder":"um:urek","stance":"knows","basis":"Urek watched and asked to learn.","lines":[1764,1772]}
+{"type":"edge","id":"s02_arrival","layer":"story","subject":"oscurita","predicate":"fulfilled_visit","object":"urek_room","lines":[1849,1849]}
+{"type":"edge","id":"s02_door","layer":"story","subject":"oscurita","predicate":"at","object":"urek_room","lines":[15,15]}
+{"type":"edge","id":"s02_position","layer":"story","subject":"oscurita","predicate":"position_in_scene","value":"At the open doorway. No movement to the offered spot yet.","lines":[15,17]}
+{"type":"edge","id":"s02_urek_here","layer":"story","subject":"um:urek","predicate":"at","object":"urek_room","lines":[15,15]}
+{"type":"edge","id":"s02_neo_here","layer":"story","subject":"um:neo","predicate":"at","object":"urek_room","lines":[15,15]}
+{"type":"edge","id":"s02_lesson_site","layer":"story","subject":"e37","predicate":"destination","object":"urek_room","lines":[1788,1792]}
+{"type":"edge","id":"s02_attempt","layer":"story","subject":"um:urek","predicate":"visible_effect","value":"Nothing appeared above his palm during the attempt at the doorway scene.","lines":[1806,1816]}
+{"type":"edge","id":"s02_question","layer":"story","subject":"um:urek","predicate":"asked_about_shinsu","object":"oscurita","lines":[1822,1824]}
+{"type":"edge","id":"s02_address","layer":"story","subject":"um:urek","predicate":"last_remark_to","object":"oscurita","lines":[1822,1824]}
+{"type":"edge","id":"s02_osc_depart","layer":"pov","subject":"um:rohan","predicate":"reported_departure","value":"Neo said Rohan had just left with Rue and Evelyn.","holder":"oscurita","stance":"knows","basis":"Neo answered Oscurita’s question at the door.","lines":[1792,1800]}
+{"type":"edge","id":"s02_osc_lesson","layer":"pov","subject":"um:neo","predicate":"teaching","value":"Urek identified Neo as teaching him Shinsu.","holder":"oscurita","stance":"knows","basis":"Urek explained the lesson to Oscurita on arrival.","lines":[1790,1806]}
+{"type":"edge","id":"s02_osc_attempt","layer":"pov","subject":"um:urek","predicate":"local_observation","value":"Nothing appeared above Urek’s palm.","holder":"oscurita","stance":"knows","basis":"At the doorway when Urek showed his palm.","lines":[1806,1822]}
+{"type":"edge","id":"s02_urek_attempt","layer":"pov","subject":"um:urek","predicate":"local_observation","value":"Nothing appeared above Urek’s palm.","holder":"um:urek","stance":"knows","basis":"Examined both sides of his hand.","lines":[1806,1822]}
+{"type":"edge","id":"s02_neo_attempt","layer":"pov","subject":"um:urek","predicate":"local_observation","value":"Nothing appeared above Urek’s palm.","holder":"um:neo","stance":"knows","basis":"Observed the attempt and voiced surprise.","lines":[1806,1822]}
+{"type":"edge","id":"s02_neo_progress","layer":"pov","subject":"um:urek","predicate":"impression","value":"Had thought Urek was getting the hang of it.","holder":"um:neo","stance":"thought","basis":"Neo described his earlier impression after the apparent lack of effect.","lines":[1818,1820]}
+{"type":"edge","id":"s02_osc_prompt","layer":"pov","subject":"um:urek","predicate":"question","value":"Urek asked whether Oscurita knows how to use Shinsu.","holder":"oscurita","stance":"knows","basis":"Urek turned to address him directly.","lines":[1822,1824]}
+{"type":"edge","id":"s02_place","layer":"narrator","subject":"scene","predicate":"at","object":"urek_room","lines":[15,15]}
+{"type":"edge","id":"s02_clock","layer":"narrator","subject":"scene","predicate":"clock","value":"Day 0, evening on 2F. The gathering lasted about four hours. Exact time open.","lines":[15,15]}
+{"type":"edge","id":"s02_phase","layer":"narrator","subject":"scene","predicate":"timing","value":"After the group dispersed, during Neo’s Shinsu lesson aboard the flying cruise ship.","lines":[15,19]}
+{"type":"edge","id":"s02_people","layer":"narrator","subject":"scene","predicate":"witnesses","value":"Oscurita in first form at the open door. Urek seated inside with Neo. Rohan, Rue and Evelyn have left.","lines":[1788,1806]}
+{"type":"edge","id":"s02_last","layer":"narrator","subject":"scene","predicate":"last_action","object":"e37","lines":[1822,1824]}
+{"type":"edge","id":"s02_turn","layer":"narrator","subject":"scene","predicate":"next_turn","value":"Player controls Oscurita at the doorway. Stay paused until asked to resume.","lines":[15,17]}
+{"type":"edge","id":"s02_pending","layer":"narrator","subject":"scene","predicate":"pending_reply","value":"Urek asks if Oscurita knows how to use Shinsu. Leave the reply, movement and any demonstration to the player.","lines":[17,17]}
+{"type":"edge","id":"s02_limits","layer":"narrator","subject":"scene","predicate":"unresolved","value":"Tickets used for food. Issuance details, Pocket acquisition and inspection remain open.","lines":[1840,1840]}
+{"type":"edge","id":"s02_bet_limit","layer":"narrator","subject":"scene","predicate":"unresolved","value":"The title wager still applies for the rest of Day 0.","lines":[1836,1836]}
+{"type":"edge","id":"s02_flight_limit","layer":"narrator","subject":"scene","predicate":"unresolved","value":"The practice spear landed. Exact range, further damage and any formal clearance remain open.","lines":[1835,1835]}
+{"type":"edge","id":"s02_knowledge","layer":"narrator","subject":"scene","predicate":"witness_limits","value":"No report back to Oscurita of Daro’s improvement. The initial Baang and Neo’s private observations preceded Oscurita’s arrival.","lines":[1847,1849]}
+{"type":"edge","id":"s02_pin","layer":"narrator","subject":"scene","predicate":"canon_cutoff","value":"U04 complete. U05 (UM07) partial. No external observation or conclusion about failure yet.","lines":[19,19]}
