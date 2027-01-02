@@ -18,7 +18,8 @@ After SP30 the [save prompt](Utilities/dms_arie_incremental_save_point_prompt.md
 
 - [Arie Arisaka’s profile](dms_arie_ucc_appearance_and_profile_02.md) covers identity, appearance, history, equipment and disclosure limits.
 - The [Save 17 crew reference](Saves/dms_arie_x_op_crew_01.md) describes the party at departure. Later saves take precedence.
-- The [Vice Admiral mission generator](Utilities/dms_arie_vice_admiral_mission_generator_prompt.md) helps plan assignments, locations, allies and opponents for Arie’s Marine unit. Use it for spoiler-free briefings, arc planning or live play.
+- The [Vice Admiral mission prompt](Utilities/dms_arie_vice_admiral_mission_generator_prompt.md) generates briefings, arc outlines and encounters for Arie’s Marine unit.
+- [The bell at Second Bay](dms_arie_vice_admiral_mission_generator.md) is the proposed briefing for Arie’s first relief operation. Only events established in play carry forward.
 - [Shared narration instructions](../../Shared/base_narration_instructions.md) govern play. Keep Arie’s choices with the player.
 
 ## Research
