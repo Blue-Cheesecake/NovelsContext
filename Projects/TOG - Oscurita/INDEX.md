@@ -4,18 +4,19 @@
 
 ## Resume the story
 
-**[Save Point 01 · Fisherman assignments](Saves/tog_oscrt_save_point_01.md#stop)** · [Final exchange](Saves/tog_oscrt_save_point_01.md#e15) · [Continuity changes](Saves/tog_oscrt_save_point_01.md#changes) · [Graph guide](Graph/main/README.md) · [Compiled graph](Graph/main/graph.jsonl)
+**[Save Point 02 · Neo’s Shinsu lesson](Saves/tog_oscrt_save_point_02.md#stop)** · [Final exchange](Saves/tog_oscrt_save_point_02.md#e37) · [Continuity changes](Saves/tog_oscrt_save_point_02.md#changes) · [Graph guide](Graph/main/README.md) · [Compiled graph](Graph/main/graph.jsonl)
 
-**Interactive · Paused.** Day 0, Floor of Tests (2F), in the flying cruise ship’s lobby. Oscurita is in his first form with teammates Kiri Tal and Daro Venn. The roster assigns him and Urek to Danjon’s Fisherman class. Training has yet to begin.
+**Interactive · Paused.** Day 0, evening on the Floor of Tests (2F). Oscurita is in his first form at the open door of Urek’s room aboard the flying cruise ship. Only Urek and Neo remain inside. Neo has explained who left. Urek has tried forming Shinsu, with no visible result above his palm.
 
-**Next turn** — On resumption, the player decides how Oscurita responds to [Urek’s question about Danjon and his fishing joke](Saves/tog_oscrt_save_point_01.md#last-response). Kiri’s earlier question about the position remains open. Keep Oscurita’s viewpoint and follow the [shared narration rules](../../Shared/base_narration_instructions.md).
+**Next turn** — The player decides how Oscurita responds to [Urek’s question about using Shinsu](Saves/tog_oscrt_save_point_02.md#last-response). Keep his viewpoint at the doorway. His answer and any demonstration remain open. Follow the [shared narration rules](../../Shared/base_narration_instructions.md).
 
 | Save | Coverage | Graph input |
 | --- | --- | --- |
 | [00 · Independent entry](Saves/tog_oscrt_save_point_00.md) | [Opening stop](Saves/tog_oscrt_save_point_00.md#exact-stop) just after the crossing | [0000.jsonl](Graph/main/changes/0000.jsonl) |
 | [01 · Fisherman assignments](Saves/tog_oscrt_save_point_01.md) | [§2.1](Saves/tog_oscrt_save_point_01.md#e1)–[§2.15](Saves/tog_oscrt_save_point_01.md#e15) · First contact through the lobby announcement | [0001.jsonl](Graph/main/changes/0001.jsonl) |
+| [02 · Neo’s Shinsu lesson](Saves/tog_oscrt_save_point_02.md) | [§2.16](Saves/tog_oscrt_save_point_02.md#e16)–[§2.37](Saves/tog_oscrt_save_point_02.md#e37) · Position training through the evening visit | [0002.jsonl](Graph/main/changes/0002.jsonl) |
 
-Use project `TOG - Oscurita`, run `OSCRT-67C98A15`, latest checkpoint `--at 1`. Load the profile and SP00 once. Apply [increments](Saves/) in order through the requested stop, then any subsequent play. The next save is **02**. Follow the [project layout](../AGENTS.md).
+Use project `TOG - Oscurita`, run `OSCRT-67C98A15`, latest checkpoint `--at 2`. Load the profile and SP00 once. Apply [increments](Saves/) in order through the requested stop, then any subsequent play. The next save is **03**, starting with §2.38 for new play. Follow the [project layout](../AGENTS.md).
 
 ## Save the story
 
@@ -37,4 +38,5 @@ Witnesses have seen only the boy form. [Urek asked if Oscurita and Phantaminum c
 - **Active era** — [Tower of God · Urek Mazino](../../TowerOfGod/Canon/side_story/index.md). Use the original prequel for this period and [Outside lore](../../TowerOfGod/Canon/side_story/outside_lore.md) for background.
 - **SP00** — Use the [Urek-era opening](../../TowerOfGod/Canon/side_story/opening.md) with no inherited checkpoint.
 - **SP01** — Compare through [U03](../../TowerOfGod/Canon/side_story/windows.md) under `um`. [Oscurita was the 25th winner](Saves/tog_oscrt_save_point_01.md#e8) alongside the original 24. Only the UM05 lobby assignments have occurred within U04. Gisli hasn’t told the group where the tenth team is.
+- **SP02** — Advance `um` through [U04](../../TowerOfGod/Canon/side_story/windows.md). Danjon passed the Fishermen for the exercise and Rohan coached Rue. [UM07](../../TowerOfGod/Canon/side_story/first_tests.md) is partway through U05. The evening scene establishes only the view inside Urek’s room.
 - **Other references** — The [collection index](../../TowerOfGod/INDEX.md), [Irregular entry guide](../../TowerOfGod/Canon/outside/index.md) and [main timeline](../../TowerOfGod/Canon/outside/timeline.md) cover broader context. Keep Bam’s later chronology and witness records separate.
