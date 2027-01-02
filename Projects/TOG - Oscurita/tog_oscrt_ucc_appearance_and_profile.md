@@ -54,7 +54,7 @@ For context, see [Outside lore](../../TowerOfGod/Canon/side_story/outside_lore.m
 
 **Eyes.** Dark upper lashes frame large, clear red irises. At the center of each is a small, upright oval of gold with a fine dark slit inside it. The gold is easiest to see at close range. The half-lidded look in the standing portrait is one expression. Leave his temperament to the player.
 
-**Build and tail.** His shoulders are narrow, his waist slight and his limbs slim. A long, cord-thin dark tail descends behind him. In the standing view it curves into the space between his legs and ends just above the ankles in a broad, downward-pointing arrowhead. From the front, the tip may be the first part someone notices.
+**Height, build and tail.** Amiu stands **161 cm** tall, with narrow shoulders, a slight waist and slim limbs. A long, cord-thin dark tail descends behind him. In the standing view it curves into the space between his legs and ends just above the ankles in a broad, downward-pointing arrowhead. From the front, the tip may be the first part someone notices.
 
 **Clothing.** His fitted white jacket has a high standing collar edged in deep red. A single red line runs down the center to the split between two pointed front panels. The long sleeves widen toward the hands and end in broad red cuffs. Close-fitting white trousers repeat the red bands above his bare ankles. Low, pointed black shoes leave the tops of his feet visible.
 
@@ -64,7 +64,7 @@ For context, see [Outside lore](../../TowerOfGod/Canon/side_story/outside_lore.m
 
 [Full silhouette and side view](Images/tog_oscrt_true_form_1.png) · [Head and upper body, front view](Images/tog_oscrt_true_form_2.png)
 
-At a distance the black mantle gives him a broad, triangular outline. The pale figure at its center is extraordinarily thin. Up close, **six emaciated human bodies** can be distinguished in the shape of a single creature. Their skin is corpse-white, drawn tight over ribs, joints and the long bones of the limbs.
+Amiu stands **315 cm** tall in his true form. At a distance the black mantle gives him a broad, triangular outline. The pale figure at its center is extraordinarily thin. Up close, **six emaciated human bodies** can be distinguished in the shape of a single creature. Their skin is corpse-white, drawn tight over ribs, joints and the long bones of the limbs.
 
 **Head.** Above the human faces sits a skull shaped like a pteranodon’s. In profile a high, blade-like crest sweeps back from a long, sharply tapered beak. Two ridged horns curve out from the sides of the skull, then up and inward. Seen head-on, the horns trace an almost complete circle around the crest. The lowered beak can hide part of the uppermost face.
 
@@ -87,7 +87,7 @@ Whether those bodies ever lived separately remains unknown. Use the illustration
 
 ## 5. Voice and speech
 
-In his **boy form**, the sound of Amiu’s voice remains for the player to establish. His apparent age gives no reliable indication of its pitch.
+In his **boy form**, Amiu has a **boyish voice of medium pitch**.
 
 In his **true form**, he sounds like several people of different ages speaking at once. A listener might pick out a high, youthful voice, an older, rougher one and several pitches in between. Each begins the same word at the same instant. Even on a single short syllable, the listener can hear the difference in age and texture.
 
@@ -99,14 +99,24 @@ Write the player’s line **once** and attribute it to Amiu. Describe the overla
 
 Use the people, relationships and offices that exist at the chosen point in the [Tower timeline](../../TowerOfGod/Canon/outside/timeline.md). These are possible readings of a scene. None establishes that an encounter has happened.
 
+### First form — boy
+
 | Observer or situation | Plausible impression or response | What remains uncertain |
 | --- | --- | --- |
+| A listener on the other side of a door | Hearing a boyish voice, the listener might look for a child when the door opens. | The speaker’s age, height and appearance. |
 | A Regular meeting the boy | At a distance the white clothes and red trim stand out. Up close the Regular might trace the arrowhead near his ankles back to the tail. | His age, species, entry status and physical limits. |
 | An examiner who has seen him exert himself | The examiner might check the result, ask who saw the start of the movement or look for signs of Shinsu reinforcement. | A striking result alone cannot identify the source of his strength or how he entered. |
 | Headon or an Administrator with direct evidence of entry | They may recognize his status as an Irregular and address him on that basis. | Knowledge of the crossing and knowledge of his birth are separate matters. |
-| Urek in Amiu’s presence | He is very likely to recognize the connection to The Darkness. His first concern could be why Amiu is here. | Amiu’s intentions, his precise relationship to Phantaminum and what he will do next. |
-| A listener out of sight of the monster | Several people seem to have answered in perfect unison. The listener might look for a group. | The number of speakers and what they look like. |
-| A witness who sees only the monster | The horned head and black mantle are easy to describe even if the witness misses the individual faces. | Whether the creature is the same person as the boy seen earlier. |
+| Urek meeting Amiu as a boy | He is very likely to recognize the connection to The Darkness. His first concern could be why Amiu is here. | Amiu’s intentions, his precise relationship to Phantaminum and the existence of his true form. |
+
+### True form — monster
+
+| Observer or situation | Plausible impression or response | What remains uncertain |
+| --- | --- | --- |
+| A listener on the other side of a door | Several people seem to have answered in perfect unison. The listener might look for a group. | The number of speakers and what they look like. |
+| A witness who sees only the monster from a distance | The witness might describe a figure over three metres tall with a horned skull and a black mantle, yet miss the four faces beneath the beak. | Whether this is the same person someone else described as a boy. |
+| A witness at close range | The witness might look up at the beak for an answer, then catch sight of the wide-open eyes above a stitched mouth. | Which face, if any, produces the voices. |
+| Urek meeting Amiu in this form first | He is very likely to recognize Amiu’s connection to The Darkness, even if he has never seen the boy. | Amiu’s other appearance, his intentions and his precise relationship to Phantaminum. |
 | A witness who sees the change without interruption | The witness can connect both appearances to one individual and later identify him in either form. | The cause of the change, its limits and the nature of The Darkness. |
 
 <a id="abilities"></a>
