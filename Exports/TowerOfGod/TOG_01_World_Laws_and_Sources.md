@@ -2,17 +2,23 @@
 
 **01 World and laws** · [02 Story and timeline](TOG_02_Timeline_Story_and_Checkpoints.md) · [03 Characters](TOG_03_Characters_and_Relationships.md) · [04 Tests and scenes](TOG_04_Tests_and_Interactive_Scenes.md) · [05 Episodes, TV and Urek](TOG_05_Episode_Index_TV_and_Urek_Mazino.md)
 
+**Phase 4.1 · Urek and supplementary lore** · [Sources and conflicts](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-fandom) · [Who appears when](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-appearances) · [2F teams](TOG_03_Characters_and_Relationships.md#src-side-story-cohort) · [3F–5F](TOG_04_Tests_and_Interactive_Scenes.md#src-side-story-upper-route) · [Outside](#src-side-story-outside-lore) · [Techniques](TOG_04_Tests_and_Interactive_Scenes.md#src-side-story-power) · [SIU notes](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-author-notes)
+
 **Phase 4 · Urek Mazino** · [Blind opening](TOG_04_Tests_and_Interactive_Scenes.md#src-side-story-opening) · [Narrator guide](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-index) · [UM01–70](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-episodes) · [42 stops](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-windows) · [Cast](TOG_03_Characters_and_Relationships.md#src-side-story-people) · [Two eras](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-bridge) · [Evidence](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-sources)
 
 **Phase 3 · Irregular UCC** · [Spoiler-limited opening](TOG_04_Tests_and_Interactive_Scenes.md#src-outside-opening) · [Narrator guide](TOG_04_Tests_and_Interactive_Scenes.md#src-outside-index) · [Timeline](TOG_02_Timeline_Story_and_Checkpoints.md#src-outside-timeline) · [Witnesses](TOG_02_Timeline_Story_and_Checkpoints.md#src-outside-disclosures) · [Evidence](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-outside-sources)
 
 **Main webtoon through S3 E235.** Use the [Research map](#src-phase-2) to choose a topic. Start with the [world baseline](#src-01-world-baseline) for a new story or [the first scene](TOG_04_Tests_and_Interactive_Scenes.md#src-checkpoints-s1-a) for a limited opening. The reference chapters contain later revelations.
 
-Keep all five Markdown volumes in the same folder for cross-volume links. This volume includes 29 of the 153 documents in the [source snapshot](https://github.com/Blue-Cheesecake/NovelsContext/tree/4422529d7fb361b5c2d4bb63eb43f2bcadea389a/TowerOfGod). Graph data and query tools remain in the repository.
+Keep all five Markdown volumes in the same folder for cross-volume links. This volume includes 30 of the 160 documents in the [source snapshot](https://github.com/Blue-Cheesecake/NovelsContext/tree/d96a9660b0e1cfe361b2c378201196b4b1e61033/TowerOfGod). Graph data and query tools remain in the repository.
 
 <a id="volume-contents"></a>
 
 ## Contents
+
+### Phase 4.1 in this volume
+
+- [Outside the Tower and on the island of the Ascetics](#src-side-story-outside-lore)
 
 ### Phase 4 in this volume
 
@@ -79,6 +85,81 @@ Keep all five Markdown volumes in the same folder for cross-volume links. This v
 
 ---
 
+[Contents](#volume-contents) · `TowerOfGod/Canon/side_story/outside_lore.md`
+
+<a id="src-side-story-outside-lore"></a>
+
+<!-- BEGIN TowerOfGod/Canon/side_story/outside_lore.md -->
+# Outside the Tower and on the island of the Ascetics
+
+[Phase 4.1 research](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-fandom) · [Light and the two battles](#src-side-story-light) · [Wishes and examinations](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-wishes) · [Terms for an entrant](#src-glossary)
+
+**Narrator reference through UM70.** The most dangerous question for an outsider on the test floor may be an ordinary one. When Urek asks Danjon about a smell, Danjon supplies a location Urek has been trying to discover. An entrant can get far by paying attention to the person who answers. The prologue alone gives that entrant no memories.
+
+UM links open the original comic. The linked English names below lead to Fandom’s Tower of God Wiki. The ceremonial titles, classifications, possible etymologies and explanations on those pages need different levels of confidence. Use the named witness for dialogue and the evidence in the scene to decide a changed outcome.
+
+## What counts as Outside?
+
+| Question | Evidence and point of view | How far it travels |
+| --- | --- | --- |
+| What did Urek enter? | In [UM01](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=1), the story cuts from the infant to an adult on rock, already somewhere inside. Headon recognizes someone who opened the door himself. [Naver’s announcement](https://www.navercorp.com/media/pressReleasesDetail?seq=32486) confirms that means of entry. [The episode article](https://towerofgod.fandom.com/wiki/Ep.01:_The_Floor_of_Tests) correctly calls attention to the missing threshold shot. | The reader sees blue openings around Headon’s appearance and the transfer to the tests. The route through the original door is off panel. A person who saw the transfer has no automatic knowledge of the crossing. |
+| What is familiar to him? | [Outside](https://towerofgod.fandom.com/wiki/Outside) puts the open sky and stars in Urek’s later account beside Rachel’s hopes and a technical account attributed to Ashul Edwaru. The latter contrasts air with Shinsu and traces weapon models to the Great Warriors. Compare [Zygaena, S2 E32](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-32/viewer?episode_no=112&title_no=95) with [Urek’s first lesson](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-first-tests). | A physical analogy can help him grasp a weapon or movement while the medium resists his habits. Someone who grew up underground may have a very different vocabulary. Ask what the entrant actually saw. |
+| Do all the stories describe the same people? | The [Emperor](https://towerofgod.fandom.com/wiki/The_Emperor) is linked to Earth in [UM46](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=46). The account in Arlen’s Pocket reaches a different divine figure through a chain of tellers on [43F, S2 E240](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-240/viewer?episode_no=321&title_no=95). The wiki also collects a claim about a Workshop outside. | The address *Outside* gives no common nationality, calendar, acquaintances, chain of command or single god. A reference to the Workshop warrants investigation. It gives a stranger no access to a branch inside. |
+| How does someone get home? | Urek quickly wants to know whether any earlier entrant left again in [UM13](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=13). The [older profiles](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-author-notes) preserve later rumors and Wolhaiksong’s search. | Someone can know how they arrived and still be desperate for a return route. An apparent exit in a test may connect only two locations in the Tower. |
+
+## Six leaders, their captor and a later birth
+
+Read [the opening](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=1) in sequence. [Darkness](https://towerofgod.fandom.com/wiki/The_Darkness) precedes the disruption. Light brings life and conflict. Six especially bright beings take the lead and quarrel. Darkness creates a guardian to restore order. [Phantaminum](https://towerofgod.fandom.com/wiki/Phantaminum) defeats the six and seals them as jewels. Their brilliance moves him to defy the order to return. He takes the title King of Jewels. A later child is offered as a possible answer to his rule.
+
+The [Shining Ones](https://towerofgod.fandom.com/wiki/Shining_Ones) entry groups Urek with Mago, Obrion and Latur. Its history distinguishes the original six from Urek. **Count the generations separately.** A short list of notable members leaves identities open. The status field describes sealing. The later scenes follow particular people acting under changing conditions. A character who says they saw a jewel must still describe what it did.
+
+| Person or expression | What the supplementary page adds | Check against the episode before using it |
+| --- | --- | --- |
+| [Mago](https://towerofgod.fandom.com/wiki/Mago_%28Shining_One%29) · 마고 | Search *Battle of Sanba* for a prior encounter and *Mystery Gem Chest* for the later weapon draws. A repeated greeting from a teacher can feel affectionate to her and threatening to Urek. | [UM27–28](#src-side-story-light) gives Urek’s objection to how his teachers used him. The encounter name is a wiki lead. Its date, combatants and outcome remain open. |
+| [Obrion](https://towerofgod.fandom.com/wiki/Obrion) · 오브리옹, Aubrion, Aubryon | Light hair, blue eyes and a clerical silhouette make a useful witness description. The profile groups his methods under corruption and thralls. | His explanation of the island, the Emperor’s obedience and his orders to Bell are different evidence. In [UM44](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=44) he admits interference. In [UM46](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=46) he presents a theory about the Tower. Neither tells a witness how much choice every recruit retained. |
+| [Latur](https://towerofgod.fandom.com/wiki/Latur) · 라투르, Latour | Obrion seeks him out as someone able to defeat Urek. Older wine-name comparisons also help with variant spellings of all three names. | [UM49](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=49) gives Obrion a reason to look for help. In [UM54–56](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-city), recovering the Princess and Mago takes priority. A recommendation and a withdrawal leave the result of a full duel open. |
+| [Those who swallowed the Light](https://towerofgod.fandom.com/wiki/The_Ones_Who_Swallowed_The_Light) | The organization page connects the name to the palace incident. | The prologue supplies a collective label for the king and his followers. Keep the [later palace account](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-bridge) separate. It gives no complete attendance list for the palace or for an early test. |
+| [The Emperor](https://towerofgod.fandom.com/wiki/The_Emperor) | A suited human in a remembered meeting and a changed swordsman taking commands are both attached to the same title. The entry has very little history beyond that. | In [UM46–48](#src-side-story-light) Urek recognizes someone he tried to help. He can be furious with Obrion while speaking to the swordsman as a former friend. Leave the interval after the refusal and the prospects of recovery unresolved. *Emperor* here does not mean Zahard. |
+
+**Three unresolved classifications.** The articles about Mago, Obrion and Latur themselves flag uncertainty over entry as jewels. Existence Outside, transport across the threshold, opening it oneself and receiving a status from a Tower authority are four separate questions. Keep a sealed passenger’s classification open. Where the [Axis User](https://towerofgod.fandom.com/wiki/Axis_User) page imports terminology from the wider Talse Uzer setting, compare 엑시즈 with the actual word 축 in [UM46](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=46) and [UM48](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=48). A speaker’s theory about a future axis cannot give an entrant control over authorship. The beneficiary and the nature of the response to Urek remain unresolved.
+
+## A village, the crossing and the castle
+
+Start near the water. [Ascetics](https://towerofgod.fandom.com/wiki/Ascetics) wear a cross-marked garment, remember a tradition of rejection and understand the walk across the exposed flats as penance. The traditional explanation gives someone a reason to dress for the crossing, wait for the path or encourage a frightened relative. An X identifies a custom before it identifies an individual. The smell of salt and the clothes can prompt a question without revealing the curse.
+
+Follow three people through the same landscape.
+
+1. **A villager at the edge.** Neighbors regard the journey as a route to relief. [Rue](https://towerofgod.fandom.com/wiki/Rue) recalls deaths that the others fail to remember. He can recognize the next walker and fear for them. A relative may sincerely believe it is the first departure. In [UM29](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=29) he recounts Headon’s explanation of a response by the Tower. The fact he can lead people out of a repeating corridor later is an observable clue. It cannot date every crossing.
+2. **An Angel on duty.** The [Angels](https://towerofgod.fandom.com/wiki/Angels) guard the castle and spill the blood of people who expect salvation. Their account connects the blood to a crimson flower, power and a wish. For one recruit the reward is a future paradise. For another, removing restrictions on killing is reward enough. Give a guard a superior, an order and a specific fear of discovery.
+3. **A collector below the castle.** [Asa](https://towerofgod.fandom.com/wiki/Asa) has the office of Floor Ruler and the habits of a rich collector. Leo remembers a ruler who wanted a magnificent approach to the castle. [Mago’s Jewel](https://towerofgod.fandom.com/wiki/Mago%27s_Jewel) is described as a large blue-green flower with a prominent central yellow stone. In [UM30](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=30) Asa’s desire to inspire awe gives way to fascination with the object. The effect on that collector supplies no reliable dose, range or universal rule for touching a stone.
+
+**A practical test of an account.** A witness can report that an Ascetic was cut down on the flats, that the path appeared again, or that a person reappeared. To establish repetition, ask which earlier detail they recognized and what the returning person remembered. To test a rescue, follow the survivor to a safe place and check whether they stay there through the next change. This preserves the value of a rescue even when one rescued villager cannot end the cycle.
+
+## Who can give an order?
+
+| Speaker | Means and motives | Where their reach ends |
+| --- | --- | --- |
+| [Rahab](https://towerofgod.fandom.com/wiki/Rahab) | Public chief examiner. His Pocket identifies him as an Advanced Ranker in [UM25](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=25). His result announcement in [UM29](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=29) matters even to people who distrust him. | A title does not make every death report true. Compare the surviving prisoners in [UM34](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=34). |
+| [Leo](https://towerofgod.fandom.com/wiki/Leo) | Claims the equivalent office in a stopped time. He offers a replacement test. The profile uses the word paradox for the existence of both Leo and Neo. | The claim in [UM28](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=28) explains the conflicting offices. [Neo’s memories](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-wishes) include choices and a friendship Leo never experienced. A message to one reaches the other only through an established channel. |
+| [Lapis](https://towerofgod.fandom.com/wiki/Lapis) · Cheon-geum | Searches for an escaped Ascetic, interferes with the game, later teaches Scouts. His private thoughts suggest a past death. He has reason to conceal how he entered the test area. | His killing of Baskerville in [UM18](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=18) and his later custody of residue in [UM43–45](#src-side-story-light) require different witnesses. His own thoughts give no general rule for reviving staff. |
+| [Mano](https://towerofgod.fandom.com/wiki/Mano) | Reports the intrusion by Pocket, then takes the Light Bearer class. Her photography test lets her watch a candidate while making herself the hardest target. | Trace the call in [UM14](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=14), the last shot in [UM32](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=32) and the attack in [UM40](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=40). Someone who knows only the substitute teacher may see no connection with the call. |
+| [Bel](https://towerofgod.fandom.com/wiki/Bel) · Bell | A former examiner who would welcome permission to kill Regulars. She guards prisoners, survives Danjon’s intervention long enough for the rescue to matter and is discarded by Obrion. | Her stated preference in [UM46–47](#src-side-story-light) is evidence about her. Other staff can be frightened, ambitious or divided in loyalty. |
+| [Jeanne](https://towerofgod.fandom.com/wiki/Jeanne) and [Ark](https://towerofgod.fandom.com/wiki/Ark) | The threatened Ascetic and the entity at the circle occupy different roles. Use the earlier attempt in [UM44](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=44) to understand why a wish to travel with a friend can be disastrous. | Mago’s demonstration, Neo’s bargain over the crystal and the five minutes at the circle have different conditions. The name Ark gives no license to combine them into one wish system. |
+
+## What can change hands?
+
+| Item or effect | Evidence to preserve | Frequent mistake |
+| --- | --- | --- |
+| A flower, the colored keys and the yellow crystal | The flower draws the collector. Three Ascetics carry access stones. Neo bargains with a finite capture of Urek’s Light. [Custody through UM43](#src-side-story-light) | Describing a yellow object as the whole living source or using a key to pay for a wish. |
+| Mago’s draws in combat | Rose quartz produces restraining thorns. Diamond protects while borrowed Light lasts. [UM42](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=42) · [UM43](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=43) | The wiki also names mithril and adamantium as possibilities. No demonstrated effect or probability is available for either. Leave them out of a resolved attack. |
+| Powder after a victory | Lapis receives a private request, then approaches the Princess. [UM45](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=45) shows both a threat and her quick acceptance of greater strength. | Assuming Eduan saw the transfer or that the Princess agreed in advance to every subsequent act. Her earlier river spirits have their own evidence in [the equipment and powers guide](TOG_04_Tests_and_Interactive_Scenes.md#src-side-story-power). |
+| [Mago the spear](https://towerofgod.fandom.com/wiki/Mago_Spear) | An older weapon tradition attaches the same name to Eduan’s compression weapon. Even the weapon article questions a literal reading of its reported length. | Giving the weapon the Shining One’s memories or using a profile joke to measure the Tower. |
+
+A second Irregular who identifies the flower could interrupt the handoff, warn the people at the circle or hunt the buyer. Give each option its own travel time. Saving the Princess from the powder alters the pursuit on 3F and may cost Garam a clue. Helping Jeanne still depends on what the group actually wishes. Record those effects in the player’s story and carry forward the tests whose conditions survive.
+<!-- END TowerOfGod/Canon/side_story/outside_lore.md -->
+
+---
+
 [Contents](#volume-contents) · `TowerOfGod/Canon/side_story/light.md`
 
 <a id="src-side-story-light"></a>
@@ -91,6 +172,8 @@ Keep all five Markdown volumes in the same folder for cross-volume links. This v
 **Spoilers through UM48.** Eduan fights Mago. Urek fights Obrion and the Emperor. Neo connects the two encounters by carrying a limited amount of Urek’s Light. A third group can change the fate of the island without defeating either opponent.
 
 Read the [opening account](https://m.comic.naver.com/webtoon/detail?listPage=3&listSortOrder=DESC&no=1&titleId=838432&week=tue) as information supplied to the reader. Read Mago’s promises, Obrion’s explanations and Urek’s conclusions as statements by people with interests in the outcome. The Korean episode links are the primary sources. Particular checks include the opening titles, the crystal in Urek’s hands, Mago’s description of Light, the conversation in the dust and the wording about an axis in UM46 and UM48. Linked English reader reports supply additional sequence and technique detail. Several repeat a single contributor. English names of techniques here describe their function and can vary by edition.
+
+See [Outside names and the island](#src-side-story-outside-lore) for variant spellings, the Angels and competing accounts, and [Urek’s techniques](TOG_04_Tests_and_Interactive_Scenes.md#src-side-story-power) for what he can do in each period.
 
 ## Vocabulary before anyone enters the castle
 
@@ -420,6 +503,8 @@ At the next scene, retain the strongest claim actually supported. “Held the pa
 
 <!-- BEGIN TowerOfGod/INDEX.md -->
 # Tower of God · 신의 탑
+
+**[Phase 4.1 · Urek Mazino research](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-fandom)** · [Find a character by episode](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-appearances) · [Techniques](TOG_04_Tests_and_Interactive_Scenes.md#src-side-story-power) · [SIU and older accounts](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-author-notes)
 
 **[Phase 4 · Tower of God — Urek Mazino](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-index)** · [Blind opening](TOG_04_Tests_and_Interactive_Scenes.md#src-side-story-opening) · [UM01–70](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-episodes) · [42 earlier scenes](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-windows) · [Witness queries](TOG_04_Tests_and_Interactive_Scenes.md#src-graph-urek-readme) · [How the eras connect](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-bridge)
 
@@ -1828,6 +1913,8 @@ For “Khun saw what happened inside the bubble,” open [S1-H](TOG_04_Tests_and
 
 ## How to trace the expanded research
 
+For the prequel, compare the [Fandom audit](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-fandom) and [translated author materials](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-author-notes) with the [paired episode register](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-episodes).
+
 Use the [topic map](#src-phase-2) for article-level references. Follow the story window to the [episode directory](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-evidence-webtoon) to identify the serial installment, then compare the account with the chosen edition. Many source links are specialist community pages in Korean or English. Pages on the same wiki or reviews based on the same translation may share an error.
 
 | Claim | Evidence and limit |
@@ -1847,6 +1934,8 @@ Use the [topic map](#src-phase-2) for article-level references. Follow the story
 
 <!-- BEGIN TowerOfGod/Canon/coverage.md -->
 # Coverage and limits
+
+[Phase 4.1](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-fandom) pairs all 70 prequel entries with community rosters, indexes 64 [character headings](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-appearances) and compares [supplementary material](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-author-notes) with the serial. Wiki coverage varies. The Fandom summary field had text on six pages.
 
 [Phase 4](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-index) adds Urek’s earlier journey, checked 2 January 2027. The [register](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-episodes) links all 70 Naver viewers. [42 independent stops](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-windows) and [64 dated observations for 19 holders](TOG_04_Tests_and_Interactive_Scenes.md#src-graph-urek-readme) support play. [Evidence notes](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-sources) identify the limits of direct panel review.
 

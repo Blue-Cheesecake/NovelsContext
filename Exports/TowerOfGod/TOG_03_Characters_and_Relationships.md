@@ -2,17 +2,23 @@
 
 [01 World and laws](TOG_01_World_Laws_and_Sources.md) · [02 Story and timeline](TOG_02_Timeline_Story_and_Checkpoints.md) · **03 Characters** · [04 Tests and scenes](TOG_04_Tests_and_Interactive_Scenes.md) · [05 Episodes, TV and Urek](TOG_05_Episode_Index_TV_and_Urek_Mazino.md)
 
+**Phase 4.1 · Urek and supplementary lore** · [Sources and conflicts](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-fandom) · [Who appears when](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-appearances) · [2F teams](#src-side-story-cohort) · [3F–5F](TOG_04_Tests_and_Interactive_Scenes.md#src-side-story-upper-route) · [Outside](TOG_01_World_Laws_and_Sources.md#src-side-story-outside-lore) · [Techniques](TOG_04_Tests_and_Interactive_Scenes.md#src-side-story-power) · [SIU notes](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-author-notes)
+
 **Phase 4 · Urek Mazino** · [Blind opening](TOG_04_Tests_and_Interactive_Scenes.md#src-side-story-opening) · [Narrator guide](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-index) · [UM01–70](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-episodes) · [42 stops](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-windows) · [Cast](#src-side-story-people) · [Two eras](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-bridge) · [Evidence](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-sources)
 
 **Phase 3 · Irregular UCC** · [Spoiler-limited opening](TOG_04_Tests_and_Interactive_Scenes.md#src-outside-opening) · [Narrator guide](TOG_04_Tests_and_Interactive_Scenes.md#src-outside-index) · [Timeline](TOG_02_Timeline_Story_and_Checkpoints.md#src-outside-timeline) · [Witnesses](TOG_02_Timeline_Story_and_Checkpoints.md#src-outside-disclosures) · [Evidence](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-outside-sources)
 
 **Author notes through S3 E235.** Match a [name or alias](#src-characters-roster) to the selected scene. Read the latest applicable profile, then check [what reached the speaker](#src-relationships-knowledge) before writing an exchange. The [dialogue examples](#src-dialogue) are original exercises.
 
-Keep all five Markdown volumes in the same folder for cross-volume links. This volume includes 24 of the 153 documents in the [source snapshot](https://github.com/Blue-Cheesecake/NovelsContext/tree/4422529d7fb361b5c2d4bb63eb43f2bcadea389a/TowerOfGod). Graph data and query tools remain in the repository.
+Keep all five Markdown volumes in the same folder for cross-volume links. This volume includes 25 of the 160 documents in the [source snapshot](https://github.com/Blue-Cheesecake/NovelsContext/tree/d96a9660b0e1cfe361b2c378201196b4b1e61033/TowerOfGod). Graph data and query tools remain in the repository.
 
 <a id="volume-contents"></a>
 
 ## Contents
+
+### Phase 4.1 in this volume
+
+- [On the Floor of Tests with Urek · faces, teams and equipment](#src-side-story-cohort)
 
 ### Phase 4 in this volume
 
@@ -68,6 +74,112 @@ Keep all five Markdown volumes in the same folder for cross-volume links. This v
 
 ---
 
+[Contents](#volume-contents) · `TowerOfGod/Canon/side_story/cohort.md`
+
+<a id="src-side-story-cohort"></a>
+
+<!-- BEGIN TowerOfGod/Canon/side_story/cohort.md -->
+# On the Floor of Tests with Urek · faces, teams and equipment
+
+[Urek’s climb](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-index) · [Cast and offices](#src-side-story-people) · [First tests](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-first-tests) · [Crown Game](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-crown-crisis) · [Castle](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-wishes)
+
+**Narrator reference for UM01–48, with one identification from UM49–50.** Follow a person from the classroom into the field by their clothes, equipment and companions. A candidate who sees the same face twice can recognize it before learning a name. A reader who knows the name still needs a reason for that candidate to know it.
+
+**Sources.** Linked names open the Tower of God Wiki on Fandom. Its profiles supply English spellings, positions, appearance cues and leads to check. The [Korean character directory, §3][src-side-story-cohort-cast] provides another set of identifications. UM links point to the original Korean webtoon. The exchange, introductions, equipment and duel display below were checked against those scenes. Suggestions for a user-controlled character (UCC) are possible consequences in play.
+
+## Six candidates, two rosters and one exchange
+
+Start with the caption opening [UM17][src-side-story-cohort-um17]. It names the teams in order. When writing the next encounter, decide if the speaker knows the registration list, saw the exchange on the rocks, or heard the result aboard ship. All three can give different answers to “Who was with Aru?”
+
+| Before the bargain | How to recognize them | What they bring to the negotiation |
+| --- | --- | --- |
+| [Leb](https://towerofgod.fandom.com/wiki/Leb) · 랩 | Tall Fisherman, blond fringe, orange eyes, white collared shirt | Proposes a common defense and equal turns on the throne. Sharing a place among the five qualifying teams sounds attractive. Sending a teammate away makes the bargain costly. He nominates Gojung. |
+| [Gojung](https://towerofgod.fandom.com/wiki/Gojung) · 고중 | Scout, dark bowl cut, heavy rectangular glasses, striped shirt | Hesitates until Aru offers to go herself. Her praise makes going easier. Her immediate delight with his replacement makes it sting. He introduces himself to Hyeonseong as **Go Gojung** (고고중). |
+| [Aru](https://towerofgod.fandom.com/wiki/Aru) · 아루 | Fisherman, short blue hair, sailor collar with pink trim | Volunteers with tears in her eyes. She is openly impressed by what Blue can do. Leb goes so far as to suggest making the trade permanent. Watch Blue’s discomfort. |
+| [Hyeonseong](https://towerofgod.fandom.com/wiki/Hyeonseong) · 현성 | Tall, short dark hair, grey zip top and shorts | Wary of a deal without security. Once the arrangement is made, he and Gojung exchange introductions. Courtesy can survive distrust. |
+| [Blue](https://towerofgod.fandom.com/wiki/Blue) · 블루 | Light Bearer, long pale cyan hair, blue eyes, hooded top | Presents himself as a relatively weak fighter whose position lets him relay information. He can operate two Lighthouses and offers to leave one behind. His usefulness depends on keeping contact with the teammates he leaves. |
+| [Merry](https://towerofgod.fandom.com/wiki/Merry) · 메리 | Wave Controller, yellow twin tails, red eyes, cardigan and skirt | Stays with Hyeonseong. The two now have an unfamiliar Scout in place of their own Light Bearer. Give them a chance to check a warning with Blue before they trust Gojung. |
+
+**Two ways of watching.** In [UM11][src-side-story-cohort-um11] Gojung peers around a pillar while Aru offers Urek a drink on his run. In [UM17][src-side-story-cohort-um17] the tiny Observer high on the back of Aru’s top gives Gojung a way to keep watching after he has left with Hyeonseong and Merry. Blue has volunteered his communication arrangement in front of the others. Gojung keeps his advantage to himself. If the UCC spots the device, removing it limits future observation. A report already sent can still matter. Decide who saw it attached before assigning blame.
+
+**At the announcement.** [UM29][src-side-story-cohort-um29] shows **Leb, Gojung and Aru** as the winning team. Blue can be seen among the other candidates. Write the later exemption against the announced team. Fandom lists Hyeonseong and Merry as failed. Its suggestion that Lapis killed them on Gojung’s behalf rests on their absence. Leave both fates and the identity of any attacker open.
+
+**On the next floor.** In [UM49][src-side-story-cohort-um49], the blond man in the white shirt admires the [lodgings](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-city) and sits beside Gojung at dinner. Fandom identifies the blond sleeper killed during the attack as Leb. Keep that identification qualified. Locate the attack just after the [UM50][src-side-story-cohort-um50] title card.
+
+## What equipment reveals before a fight
+
+### Berber’s three views
+
+[Po Bidau Berber](https://towerofgod.fandom.com/wiki/Po_Bidau_Berber) has brown hair, glasses, a black high collar and an audience of one. On deck in [UM11][src-side-story-cohort-um11] he has arranged **three cyan Lighthouses** around himself to watch an animated adaptation of a popular comic. Urek shares the enthusiasm, though the attack name makes him cringe. Berber expects a reaction to his family name. Urek needs someone to explain what Po Bidau means. A newcomer can spend this conversation discussing the show without ever learning the family’s standing.
+
+In [UM32][src-side-story-cohort-um32] the same three viewpoints matter when other Light Bearers converge on Berber. He can photograph the tops of their heads. Mano, identifiable by round pink glasses and a pink folding phone, counts herself among the targets still on the field. Urek helps with the last shot using Berber’s Lighthouse. **For play**, a rival who saw Berber watching the show has a reason to look up. Getting under cover from one camera leaves the other angles to check. A clean photograph of every rival still leaves Mano.
+
+### The decoy and the people around it
+
+| Person | Recognition and action | Where a witness could be mistaken |
+| --- | --- | --- |
+| [Rohan](https://towerofgod.fandom.com/wiki/Rohan) | Red hair under a dark kerchief, green eyes, dark graphic shirt. The Spear Bearer can trade affectionate insults with a classmate then throw as soon as the game opens. [UM04][src-side-story-cohort-um04] · [UM11][src-side-story-cohort-um11] | Friendly banter between students gives little assurance of a truce in the field. A later arrival sees him wounded near the decoy. The Princess struck him. [Sequence](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-crown-crisis) |
+| [Fox](https://towerofgod.fandom.com/wiki/Fox) / Pax · 팍스 | The Princess’s muscular teammate, cropped dark hair, sleeveless white martial arts uniform and black belt. Fandom records a clash with Rohan. [UM04][src-side-story-cohort-um04] · [UM21][src-side-story-cohort-um21] | Both names refer to the candidate the Bull kills. The English and Korean profiles disagree on gender. The belt alone cannot identify a school or discipline. |
+| [Neo](https://towerofgod.fandom.com/wiki/Neo) | Long dark hair, pale eyes, white high neck. His Pocket distress signal gives Urek a reason to divert. The Princess reads his Orb attack in [UM21][src-side-story-cohort-um21]. | The three directions she sees come from a divided stream. Counting lines of fire gives a poor estimate of how many Orbs he has. Fandom’s broader account relates multiple Orbs to the jewel. |
+
+**What the Princess learns by moving.** One attack forces a dodge, another comes from the other side. When she retreats, Neo moves to surround her again. She recognizes a pattern and closes the distance. He has kept another attack in reserve. A UCC watching from cover could call out the repeated approach. Seeing its rhythm gives them no access to Neo’s private doubts about the jewel. [UM21][src-side-story-cohort-um21]
+
+### Animals and their allies
+
+- [Bichon](https://towerofgod.fandom.com/wiki/Bichon) · 비숑 is the penguin Urek interrupts sunbathing. In [UM17][src-side-story-cohort-um17] a large double-ended mallet and water accompany her attack. The Princess blocks a spear aimed at her. Fandom describes a conflict between penguin warriors and Lo Po Bia bears over capture. Let a family name prompt a question about that history. Evelyn’s own involvement would need evidence. [UM11][src-side-story-cohort-um11] · [Korean profile][src-side-story-cohort-cast]
+- [Lo Po Bia Evelyn](https://towerofgod.fandom.com/wiki/Lo_Po_Bia_Evelyn) wears her pale green hair tied low and carries a long narrow blade. Her Scout training and talent as an Anima give her two ways to approach an animal. The [Net Dolphin Queen](https://towerofgod.fandom.com/wiki/Net_Dolphin_Queen) · 망돌고래, with a purple body and white mane, makes her own choice about carrying Evelyn and Rue. Compare the animal information available in [UM11][src-side-story-cohort-um11] with the Queen’s use of the smaller dolphins to repair an injury in [UM22][src-side-story-cohort-um22]. A candidate who read the file need not have seen that happen.
+- [Sancho](https://towerofgod.fandom.com/wiki/Sancho), the older Scout with white facial hair and a bright sleeveless tunic, starts with Evelyn and [Rue](https://towerofgod.fandom.com/wiki/Rue). Rue wears his cap backward over short dark hair and has a large dark cross on his shirt. Similar clothing on a stranger catches Evelyn’s attention. Fandom’s description of Rue as a counteragent belongs with what he attributes to Headon. Let him decide when to tell someone about the curse. [UM04][src-side-story-cohort-um04] · [UM11][src-side-story-cohort-um11] · [Stranger and pursuit](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-crown-crisis) · [Rue’s account](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-wishes)
+
+## Five teachers and a chief examiner
+
+Compare the staff in [UM04][src-side-story-cohort-um04] and [UM05][src-side-story-cohort-um05] with the shipboard announcement in [UM29][src-side-story-cohort-um29]. A familiar item of clothing can give a former student a reason to approach someone even after hearing that person declared dead.
+
+| Class | Teacher and visible clues | What a student can carry forward |
+| --- | --- | --- |
+| Fisherman | [Danjon](https://towerofgod.fandom.com/wiki/Danjon) · 단존, wild black hair, red eyes, bare chest and a segmented gold arm | Students can recognize the examiner from the cull. An observer still has to learn why a rabbit doll matters to him. [Classes](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-first-tests) |
+| Scout | [Gisley](https://towerofgod.fandom.com/wiki/Gisley) / Gisli · 기슬리, horns, red eyes, shaggy purple mantle | The huge goat with the protruding tongue responds to the instructor’s direction. This display of Anima skill precedes the private pressure on Evelyn. |
+| Light Bearer | [Fedre](https://towerofgod.fandom.com/wiki/Fedre) / Poudre · 프드레, dark spiked hair, round glasses, high collar and a yellow Lighthouse | A student may recognize the operator who watches the field without knowing what disrupted that view. [UM22][src-side-story-cohort-um22] |
+| Wave Controller | [Baskerville](https://towerofgod.fandom.com/wiki/Baskerville) · 바스커빌, canine head, blue eyes, waistcoat, tie and pointer | The [Korean profile][src-side-story-cohort-cast] notes his joke about preferring “puppy” while still a bachelor. A student can remember the joke and still have no account of how he died. [Encounter](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-crown-crisis) |
+| Spear Bearer | [Heidi](https://towerofgod.fandom.com/wiki/Heidi) · 하이디, long silver curls, green jewel and formal green dress | She applauds successful throws in class, according to the [Korean profile][src-side-story-cohort-cast]. Her encouragement of Rue and her ties to Asa matter at different times. She has already heard his claim about the curse when she can impede his escape. [Castle](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-wishes) |
+
+**The chief’s rank.** [Rahab](https://towerofgod.fandom.com/wiki/Rahab) wears a mask with a purple jewel over the nose and spikes behind the neck. Fandom lists Wave Controller and Light Bearer and describes purple Shinsu. The [Korean profile][src-side-story-cohort-cast] describes the Shinsu that dims Urek’s light as dark. Color alone is a weak clue to the source of a power. The closing Pocket display in [UM25][src-side-story-cohort-um25] explicitly pairs Regular Urek Mazino (선별 인원 우렉 마지노) with **Advanced Ranker Rahab** (상위 랭커 라합). That screen identifies the duelists and their standings. Urek’s manner of entry remains a separate question.
+
+**Two corrections to the death report.** The ship hears that Baskerville, Gisli and Poudre died. The last two are alive in confinement. Check the familiar faces beside Rue in [UM39][src-side-story-cohort-um39]. Someone who sees them can contradict two entries in the announcement. Anyone still aboard needs the news to reach them. Preserve the earlier evidence for Baskerville’s death.
+
+## Two Khun connections at the castle
+
+**[Shine](https://towerofgod.fandom.com/wiki/Shine) · 샤인.** Grey bob with a small side braid, pink eyes, white clothes and long dark gloves. At the rocky exit she offers Evelyn a hand and introduces herself as a Scout. Urek realizes someone beat them there. The little round creature with a white tuft and purple ears is another companion. Keep track of both. [UM32][src-side-story-cohort-um32]
+
+Fandom lists Shine with the Khuns. By [UM39][src-side-story-cohort-um39] the Princess in red says she trusted Shine’s claim to belong to that family. At the barrier Shine waves to the figures outside. Incoming Pocket messages reach her while her replies fail. A UCC beside her can ask what the last message said. Someone beyond the barrier might still mistake silence for absence. A successful reply would change the rescuers’ information.
+
+**[Slimane](https://towerofgod.fandom.com/wiki/Slimane) · 슬리먼.** In [UM33][src-side-story-cohort-um33] look above the fight for pale blue hair with pink tips. Asensio occupies Leo with a spear whose parts change direction. Maschenny, the Princess in the blue cape, engages Asa. She privately puts their chances around five percent, counting on Asa’s condition and the hidden attacker escaping notice. Slimane listens for the heartbeat to grow louder and signals readiness. Fandom describes microscopic spears aimed at Asa’s heart. Its labels for Slimane’s rank conflict. Keep the rank open.
+
+A spectator can see the lightning and miss who is listening. A warning that makes Asa search overhead jeopardizes the surprise. Mago’s intervention in the [published sequence](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-wishes) gives a separate reason the plan fails.
+
+## Fandom episode rosters
+
+Use these to find another face in a scene. A listing can include people shown in different places in the same episode.
+
+[UM04 · The Cuckoos](https://towerofgod.fandom.com/wiki/Ep.04:_The_Cuckoos) · [UM11 · The Crown Game](https://towerofgod.fandom.com/wiki/Ep.11:_The_Crown_Game_%281%29) · [UM17 · Baskerville](https://towerofgod.fandom.com/wiki/Ep.17:_Baskerville_%281%29) · [UM29 · A New Test](https://towerofgod.fandom.com/wiki/Ep.29:_A_New_Test_%281%29) · [UM33 · Leave It To Me](https://towerofgod.fandom.com/wiki/Ep.33:_Leave_It_To_Me)
+
+[src-side-story-cohort-cast]: https://www.namu.moe/w/우렉%20마지노%28웹툰%29/등장인물
+[src-side-story-cohort-um04]: https://m.comic.naver.com/webtoon/detail?listPage=3&listSortOrder=DESC&no=4&titleId=838432&week=tue
+[src-side-story-cohort-um05]: https://m.comic.naver.com/webtoon/detail?listPage=3&listSortOrder=DESC&no=5&titleId=838432&week=tue
+[src-side-story-cohort-um11]: https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=11&titleId=838432&week=tue
+[src-side-story-cohort-um17]: https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=17&titleId=838432&week=tue
+[src-side-story-cohort-um21]: https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=21&titleId=838432&week=tue
+[src-side-story-cohort-um22]: https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=22&titleId=838432&week=tue
+[src-side-story-cohort-um25]: https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=25&titleId=838432&week=tue
+[src-side-story-cohort-um29]: https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=29&titleId=838432&week=tue
+[src-side-story-cohort-um32]: https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=32&titleId=838432&week=tue
+[src-side-story-cohort-um33]: https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=33&titleId=838432&week=tue
+[src-side-story-cohort-um39]: https://m.comic.naver.com/webtoon/detail?listPage=2&listSortOrder=DESC&no=39&titleId=838432&week=tue
+[src-side-story-cohort-um49]: https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=49&titleId=838432&week=tue
+[src-side-story-cohort-um50]: https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=50&titleId=838432&week=tue
+<!-- END TowerOfGod/Canon/side_story/cohort.md -->
+
+---
+
 [Contents](#volume-contents) · `TowerOfGod/Canon/side_story/people.md`
 
 <a id="src-side-story-people"></a>
@@ -78,6 +190,8 @@ Keep all five Markdown volumes in the same folder for cross-volume links. This v
 [Phase 4](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-index) · [Urek’s relationships](#src-side-story-friendship) · [Dated knowledge](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-windows) · [Sources](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-sources)
 
 **Author reference through UM70.** Use the names in the active edition. Korean forms are search keys. Spellings in English reader accounts vary. Do not address a person by a private identity simply because it appears here. Scene readings are grounded in the linked arc studies and [Korean character directory](https://www.namu.moe/w/우렉%20마지노%28웹툰%29/등장인물). The suggested replies and motives to test in play are interpretations.
+
+See also [who appears when](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-appearances), [other teams and instructors](#src-side-story-cohort), [the Angels](TOG_01_World_Laws_and_Sources.md#src-side-story-outside-lore) and [the upper floors of this journey](TOG_04_Tests_and_Interactive_Scenes.md#src-side-story-upper-route).
 
 ## Companions, rivals and the price of a place
 
@@ -92,7 +206,7 @@ Keep all five Markdown volumes in the same folder for cross-volume links. This v
 | The unnamed Princess · 자하드의 공주 | Competitive, can test a rival’s interpretation of the rules and exploit a negotiation. A Month promises a route to the king. Her wish to kill him is dangerous information. | Track her own speech, another presence and the person addressed. The serpent supplies **Dorothy** (도로시) in UM70, before the title card. No early roll call, inference from hairstyle or automatic identification with Enne. |
 | Aru · 아루 and Gojung / Go Gojung · 고고중 | She sees the advantage of a powerful Fisherman escort. Her teammate's desire for her attention extends to covert observation. | Interest, surveillance and permission are separate. His advantage at the throne costs the group a shared outcome. Later his contempt for people who stop climbing has a personal edge. Consult [the flashback](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-moon) before using his last assignment. |
 | Po Bidau Berber · 포 비더 베르베르 | Light Bearer. His use of a wide view in an exam is a warning to anyone assuming one hidden angle is enough. | Mano counts herself among the targets. Berber's presence in the five-person test gives him another stake beyond supplying photographs. |
-| Bichon · 비숑 and Pax · 팍스 | Bichon is a penguin warrior associated with a squid and opposition to capture. Pax is a physically imposing teammate of the Princess. | An observer can confuse the Bull’s attack on Pax with the Princess's attack on Rohan. Keep the two victims and the assailants distinct. |
+| Bichon · 비숑 and Pax / Fox · 팍스 | Bichon is a penguin warrior associated with a squid and opposition to capture. Pax is a physically imposing teammate of the Princess. | An observer can confuse the Bull’s attack on Pax with the Princess's attack on Rohan. Keep the two victims and the assailants distinct. |
 | Shine and the small companion | Follow the [Scout exit](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-wishes) and the team with Evelyn and Rue. | A lead at an exit supplies evidence of arrival, leaving open what the others saw en route. Avoid assigning a family or a complete ability list from a nickname. |
 
 For the actual participants in each game, use [selection and classes](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-first-tests) and [Crown Game](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-crown-crisis). The public roster, the people still alive and the authorized intruders can differ.
@@ -104,9 +218,9 @@ For the actual participants in each game, use [selection and classes](TOG_05_Epi
 | Headon · 헤돈 | Selects candidates from within the Tower. Addresses a self-opener at the threshold. Rue later attributes an explanation to him. | Ask which of these meetings a speaker actually witnessed. He can encourage one journey and try to prevent another. |
 | Rahab · 라합 | Masked chief examiner. Can counter the conspicuous Shinsu disturbance, intervene in a hunt and announce a result. | His manner with subordinates and his dealings with intruders serve different audiences. A familiar effect gives Urek a suspicion before an admission. |
 | Danjon · 단존 | First cull and Fishermen. Protects his standing before a class and cares about a rabbit doll. | He can bargain to save face. A later concession under pressure need not become a public announcement. |
-| Gisli · 기슬리 | Hand game, Scouts and Anima. Gives private instructions and pushes Evelyn to use an aptitude. | His ability to evaluate a skill does not make his treatment of a student safe. A report of his death has to contend with prisoners’ testimony. |
+| Gisli / Gisley · 기슬리 | Hand game, Scouts and Anima. Gives private instructions and pushes Evelyn to use an aptitude. | Gisli can recognize talent and still endanger a student. The prisoners can challenge the report of their deaths. |
 | Baskerville · 바스커빌 | Wave Controllers and the Crown Game. Offers Urek a method he can use. | His interruption in the field eliminates a teacher the novice values. Track who encountered Lapis, who saw the loss and who learned later. |
-| Poudre · 프드레 and Heidi · 하이디 | Light Bearer and Spear Bearer instructors respectively. Heidi can encourage Rue sincerely and still act against colleagues. | The two captives are Poudre and Gisli. Once they can speak, the earlier public story becomes vulnerable. Heidi has her own connection to Asa. |
+| Poudre / Fedre · 프드레 and Heidi · 하이디 | Light Bearer and Spear Bearer instructors respectively. Heidi can encourage Rue sincerely and still act against colleagues. | The two captives are Poudre and Gisli. Once they can speak, the earlier public story becomes vulnerable. Heidi has her own connection to Asa. |
 | Asa and Leo · 레오 | A ruler and an examiner with a history around the castle. Leo asserts jurisdiction tied to a stopped time. | Leo and Neo can be mistaken for each other. Their resemblance is evidence for a question. [UM28–44](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-wishes) gives three perspectives on it. |
 | Lapis / Cheongeum · 라피스 / 천금 and Mano · 마노 | The hunt, private calls and their arrival as new Scout and Light Bearer instructors link the attackers to official posts. | Ask whether someone heard a call or only saw the later uniform. Lapis's dealings with the Princess and Gojung occur under different conditions. |
 | Bell · 벨 | Former examiner with a personal interest in removing limits on killing candidates. | Bell’s preference for slaughter can help explain his support for a change in rule. A proposed exception has no general effect until it applies. |
@@ -122,7 +236,7 @@ For **Jeanne, the Ascetics, Mago, Obrion, Latur / Latour, the Emperor and Phanta
 | Garam’s attendant · 만먄 and Encho / Enzo · 엔초 | The attendant's testimony about the pond and the mayor's public claim to civic authority come from different investigations. | Check the death of the attendant, the false count and the mayor's dealings with the proctor separately. His later family connection is perilous leverage. |
 | Khun Maschenny, Asensio and Eduan · 쿤 에드안 | An expedition, a risky bid for advancement and a Head’s curiosity about Urek intersect on 2F. | A surviving contact through an earring gives an opportunity to call. Eduan wants a fight and has family interests. He cannot be summoned as an obedient weapon. |
 | Onis · 오니스 | A creature in the 4F bunker. | The threat inside the shelter changes the value of an offered refuge. [Separate routes](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-city) |
-| Ari Todd · 아리 토드, Bolt · 볼트 and Colombo · 콜롬보 | Todd handles the fourth-floor test, Bolt the fifth-floor test, Colombo the fifth-floor government. | A candidate can appeal to the wrong office. Keep each jurisdiction and the issuer of each pass. |
+| Ari Todd · 아리 토드, Bolt · 볼트 and Colombo · 콜롬보 | Todd handles the fourth-floor test, Bolt the fifth-floor test, Colombo the wedding venue on 5F. | A candidate can appeal to the wrong office. Keep each jurisdiction and the issuer of each pass. |
 | Ari Jen · 아리 젠, Encho and Ari Shin · 아리 신 | Jen is a High Ranker and Encho's mother. The Head enters the well crisis. | Trace who has learned Encho's surname. Do not collapse a mother’s interest, a proctor’s deal and the Head’s conditions into a single order. |
 | Jack · 잭 and Jasmine · 자스민 | A passenger and his lover among the crew of the Screw. Her confinement makes him seek intervention. | Access to a cabin and proximity to the groom do not give every crew member knowledge of the marriage arrangements. |
 | Delamode · 델라모드, Ari Marie · 아리 마리 and Po Bidau Penin · 포 비더 페닌 | The original engagement, a family duty, a replacement groom and control of the pendant bring their objectives into conflict. | Keep the face, the person, the name recognized by the test and the person Marie believes she is addressing separate. [Ship and well](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-moon) |
@@ -143,6 +257,8 @@ For **Jeanne, the Ascetics, Mago, Obrion, Latur / Latour, the Emperor and Phanta
 [Phase 4](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-index) · [Cast by role](#src-side-story-people) · [Later Urek](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-bridge) · [Scene timeline](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-windows)
 
 **Character study for the narrator.** The first column below anchors each reading in the serial. Reactions to a hypothetical stranger and all sample dialogue are original writing guidance. Urek can be the strongest person present and still be the one asking how the room works.
+
+Compare [earlier and later habits](TOG_04_Tests_and_Interactive_Scenes.md#src-side-story-power) and [SIU’s characterization in supplementary material](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-author-notes) before writing an encounter in another era.
 
 ## From the doorway to the warp point
 
