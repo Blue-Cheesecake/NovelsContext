@@ -8,6 +8,8 @@
 
 ## What the episode lists establish
 
+For aliases, scene checks and older source material, start with [Phase 4.1](fandom.md).
+
 The [Korean series](https://m.comic.naver.com/webtoon/list?titleId=838432&week=tue) has 70 numbered entries from 28 April 2025 to 3 August 2026. Episode 70 carries the ending marker 완. Catalogue headers can change. The English public list exposed five episodes when checked. Use the Korean list for the full numbered range. These are publication dates. The [evidence guide](sources.md) separates catalogue facts from direct panel checks and secondary reconstructions.
 
 The following is a **title-based finder** built from the Korean catalogue, with descriptive English search cues. It leaves outcomes, elapsed time and speakers open.

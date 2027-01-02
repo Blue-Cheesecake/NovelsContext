@@ -1,5 +1,7 @@
 # Tower of God · 신의 탑
 
+**[Phase 4.1 · Urek Mazino research](Canon/side_story/fandom.md)** · [Find a character by episode](Canon/side_story/appearances.md) · [Techniques](Canon/side_story/power.md) · [SIU and older accounts](Canon/side_story/author_notes.md)
+
 **[Phase 4 · Tower of God — Urek Mazino](Canon/side_story/index.md)** · [Blind opening](Canon/side_story/opening.md) · [UM01–70](Canon/side_story/episodes.md) · [42 earlier scenes](Canon/side_story/windows.md) · [Witness queries](Graph/urek/README.md) · [How the eras connect](Canon/side_story/bridge.md)
 
 **[Phase 3 · Entering from Outside as an Irregular](Canon/outside/index.md)** · [Blind opening for a UCC](Canon/outside/opening.md) · [Timeline through S3 E235](Canon/outside/timeline.md) · [Who knows what](Graph/outsider/README.md)

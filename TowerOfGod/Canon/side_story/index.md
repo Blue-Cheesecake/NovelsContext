@@ -4,6 +4,18 @@
 
 Use **UM** for the Korean prequel episode, **S** and **E** for the main webtoon, and **U** for a completed scene in the [play timeline](windows.md). Record the floor and the last action as well as the number. A scene can stop inside an episode. The prequel runs from the pursuit of Phantaminum to a decision to climb on. The remaining climb, the formation of Wolhaiksong and the interval before Bam's arrival have gaps. [How the two eras connect](bridge.md)
 
+## Phase 4.1 · Fandom and supplementary lore
+
+Start with [what the wiki adds and where accounts differ](fandom.md). The [episode register](episodes.md) pairs 70 Naver episodes with their Fandom pages. The [reverse cast index](appearances.md) finds a person across those pages. Both can reveal later names.
+
+| To prepare | Read |
+| --- | --- |
+| Urek’s pursuit, the jewel factions or a conversation with an Ascetic | [Outside lore and the island](outside_lore.md) · [Two battles](light.md) |
+| A teammate or staff member on 2F | [Other candidates, instructors and equipment](cohort.md) |
+| A resident, passenger, wedding guest or escapee on 3F–5F | [Lesters to the well](upper_route.md) |
+| A power, weapon, movement feat or challenge from another Irregular | [Techniques and gear by era](power.md) |
+| A claim about the later climb, Baek, Wolhaiksong or an SIU afterword | [Author comments and translated sources](author_notes.md) · [How the periods connect](bridge.md) |
+
 ## Choose one starting point
 
 | Moment | Load first | What drives the next exchange |

@@ -6,6 +6,8 @@
 
 This is the short account. The six linked guides give the local rules, decisions and supporting evidence. Some action is reconstructed from chapter reports. See [direct checks and limits](sources.md) and the [name guide](people.md) before deciding a contested fact.
 
+For names, places and less prominent witnesses, see [the Fandom guide](fandom.md) and [the cast by episode](appearances.md).
+
 ## What is pursuing what?
 
 The outside account describes six early Shining Ones and a conflict that calls forth an enforcer. Phantaminum defeats them and keeps their power in jewels. The Korean account also describes a break with the command to return. Urek comes later. Understanding that a pursuer exists is easier than understanding what it means to be a source of Light. The [opening panels and conflict over Light](light.md), [Phantaminum record][phant] and [Urek profile][urek] describe this history with very different levels of detail.
@@ -60,7 +62,7 @@ UM54–55 turn to Latur. The following confrontation and UM58’s Onis belong in
 
 ## UM59–70 · The well, the ship and the Ari family
 
-- **UM59–60.** Distinguish Ari Todd’s 4F examination role, Ari Bolt’s 5F role and the 5F ruler Colombo. A ruling by one does not establish permission from another. The people who knew Encho as mayor have different evidence of him from those who know his ties to Ari Jen. [Family and city records, §§4.1–4.2][cast]
+- **UM59–60.** Distinguish Ari Todd’s 4F examination role, Ari Bolt’s 5F role and Colombo’s management of the wedding venue on 5F. A ruling by one does not establish permission from another. The people who knew Encho as mayor have different evidence of him from those who know his ties to Ari Jen. [Family and city records, §§4.1–4.2][cast]
 - **UM61–63.** Delamode’s engagement to Ari Marie produces expectations that can matter even away from the family. On a vessel in the Middle Area, a passenger called Jack seeks Urek and Baek Ryun's help for Jasmine, a crew member held by the captain. A passenger can plausibly report the confinement without knowing the intended marriage or the family’s response. [Passengers, §4.3][cast] · [Locator][late]
 - **UM64–67.** Marie, Delamode and Penin have different interests in the ceremony. The pendant changes hands. The pool and the apparent well split the search. Urek's attack is constrained by the risk to Baek. [Ship, ceremony and breach](moon.md)
 - **UM68–70.** Ari Shin and Eduan intervene. The stolen face, the serpent’s address to Dorothy, Garam's call about Evelyn and the report of a pass belong to different audiences. Rohan and Berber are mourned the next day. The Heads put conditions to Urek. Baek later chooses to climb with him. See [the final sequence](moon.md) for the rewind and unresolved terms.

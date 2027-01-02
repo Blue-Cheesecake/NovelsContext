@@ -1,7 +1,7 @@
 {"lines":[39,41],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":3,"type":"save","v":1}
 {"id":"u03","kind":"event","lines":[39,39],"name":"Who chooses","type":"node"}
 {"aliases":["Evelyn"],"id":"evelyn","kind":"character","lines":[43,48],"name":"Lo Po Bia Evelyn","type":"node"}
-{"id":"gisli","kind":"character","lines":[43,48],"name":"Gisli","type":"node"}
+{"aliases":["Gisley","기슬리"],"id":"gisli","kind":"character","lines":[43,48],"name":"Gisli","type":"node"}
 {"id":"neo","kind":"character","lines":[43,48],"name":"Neo","type":"node"}
 {"id":"princess","kind":"character","lines":[43,48],"name":"Unnamed Princess","type":"node"}
 {"aliases":["Lu","Lou","루"],"id":"rue","kind":"character","lines":[43,48],"name":"Rue","type":"node"}

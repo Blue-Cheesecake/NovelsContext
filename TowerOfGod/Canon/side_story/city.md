@@ -6,6 +6,8 @@
 
 Episode links lead to the Korean Naver original. **Panel checks** identify directly examined details. The linked reader accounts reconstruct the surrounding action and often rely on the same translator. Treat their timing, spellings and interpretations as provisional. The [Korean cast directory, §§2–4][cast] helps distinguish characters. “Rue” also appears as Lu or Lou (루), Gojung as Gogojung (고고중), Encho as Enzo (엔초), and Latur as Latour. Keep the unnamed Princess’s later name out of introductions.
 
+For street-level details and test locations, see [Lesters, the canyon and the wedding](upper_route.md).
+
 ## UM49–50 · What survives the island
 
 | Where | What changes | Who could repeat it |

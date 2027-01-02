@@ -4,6 +4,8 @@
 
 **Same universe, earlier journey.** Use the events of the prequel when setting Urek's first tests. Use the original main webtoon for events in Bam's time. Publication order and the order in which the reader learns a fact can both differ from its date in the world. The interval between these stories is incompletely narrated. Treat older profiles as supplemental wherever the drawn story gives a different account.
 
+For the dates and reliability of older claims, see [SIU interviews, translated profiles and afterwords](author_notes.md). For equipment changing hands, see [techniques and gear by era](power.md).
+
 ## Three points where a timeline can go wrong
 
 | Fact to carry | What the early serial actually supplies | How to handle a competing account |
@@ -18,7 +20,7 @@
 
 - **Last fixed scene.** Urek and Baek choose to continue. Record the dead, Evelyn's condition, the escaped dangers and the terms actually offered in [UM70](moon.md). There is no demonstrated founding ceremony, complete itinerary to the top or dated transition from this party to the personnel on 77F.
 - **Training and the Train.** Later testimony about Urek's extraordinary strength on the Hell Train and the absence of a need for the usual Revolution process can coexist with his early Shinsu lessons. It concerns a later training method. It tells a new entrant neither how to create a baang nor whether they need instruction. [Techniques](../techniques/index.md) · [Korean profile](https://namu.moe/w/우렉%20마지노)
-- **Profile tradition.** The [collected translations of older Ranker profiles](https://vatoto.com/forums/topic/4664-rankers-1-15-blog-post-translations-collected/) describe surviving ten minutes against Arie Hon on 100F, Urek contesting him directly, and a reward connected to control of 77F. A [secondary compilation](https://www.epicdope.com/who-are-the-irregulars-in-the-tower-of-god-is-baam-one/) gives a fifty-year climb. These are useful reported milestones. Dividing fifty by 134 supplies no reliable time on 2F, and a test against one Head supplies no universal combat ranking.
+- **Profile tradition.** The [collected translations of older Ranker profiles](https://mangahelpers.com/forum/threads/tower-of-gods-author-blog-entry-translations.74406/) describe surviving ten minutes against Arie Hon on 100F, Urek contesting him directly, and a reward connected to control of 77F. A [secondary compilation](https://www.epicdope.com/who-are-the-irregulars-in-the-tower-of-god-is-baam-one/) gives a fifty-year climb. These are useful reported milestones. Dividing fifty by 134 supplies no reliable time on 2F, and a test against one Head supplies no universal combat ranking.
 - **Institution by Bam's era.** Baek is associated with leadership and Urek with the deputy role. The group seeks a way out. An emblem, a favor from a member, access to its base and authority to act in its name require different proof. See [Wolhaiksong](../factions/index.md), [the badge](../story/season_1.md) and [S2 E37](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-37/viewer?episode_no=117&title_no=95). A story set inside the gap should state whether it adopts the older account of the forest.
 
 ## The later Urek, in scene order

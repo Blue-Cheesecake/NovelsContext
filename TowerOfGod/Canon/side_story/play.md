@@ -4,6 +4,8 @@
 
 These are **worked alternatives** around the published story. Each intervention belongs to the active project. None is a missing episode. The user's character can pass through a scene without joining Urek. A hostile, curious or absent Urek can all be reasonable depending on the evidence.
 
+When using [Fandom and older profiles](fandom.md), check the [cast index](appearances.md) for leads and the [scene stops](windows.md) for what a speaker can actually use.
+
 ## Bringing in a second outsider
 
 | Situation | What to establish | Consequence to resist assuming |

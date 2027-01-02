@@ -4,6 +4,8 @@
 
 **Character study for the narrator.** The first column below anchors each reading in the serial. Reactions to a hypothetical stranger and all sample dialogue are original writing guidance. Urek can be the strongest person present and still be the one asking how the room works.
 
+Compare [earlier and later habits](power.md) and [SIU’s characterization in supplementary material](author_notes.md) before writing an encounter in another era.
+
 ## From the doorway to the warp point
 
 | Read at this moment | What Urek wants and how he acts | What a stranger can get wrong |

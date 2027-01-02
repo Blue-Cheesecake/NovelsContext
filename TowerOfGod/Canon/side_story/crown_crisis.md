@@ -10,7 +10,7 @@ The episode links open the Korean original. Key passages checked directly includ
 
 On his morning run Urek is easy to flatter. Aru, a fellow Fisherman, has planned the encounter and brought a drink. She wants his help getting through the next test. Her teammate Gojung watches jealously. His miniature Observer on Aru gives him a private way to follow her. Check its location and what it can pick up before giving him information. [UM11][um11] · [Morning account][r11] · [Aru and Gojung, §3.1][cast]
 
-Bichon, the penguin with a squid, has as much right to be here as anyone. Urek’s astonishment interrupts her sunbathing. Po Bidau Berber, a Light Bearer, shares Urek’s enthusiasm for a comic. The call to assemble interrupts a conversation about his family. Either encounter gives a new participant an opening that has little to do with fighting. [UM11][um11] · [Bichon and Berber, §3.1][cast]
+Bichon, the penguin with a squid, has as much right to be here as anyone. Urek’s astonishment interrupts her sunbathing. Po Bidau Berber has arranged [three Lighthouses](cohort.md) around him to watch an animated adaptation. Urek knows the comic. The attack name makes him cringe. The call to assemble interrupts a conversation about his family. Either encounter gives a new participant an opening that has little to do with fighting. [UM11][um11] · [Bichon and Berber, §3.1][cast]
 
 | What to track | What the players can act on |
 | --- | --- |
@@ -69,7 +69,7 @@ Bichon, the penguin with a squid, has as much right to be here as anyone. Urek�
 
 **UM24.** The Bull points out Lapis. Urek kills it and leaves Rohan in the care of Neo and the Princess. Evelyn and Rue go to the fallen Queen. Staff watching Rahab confront an intruder have a ready explanation for the fight, though Heidi wonders. Urek interrupts both men and demands responsibility for the wound. Rahab owns the strike. [UM24][um24] · [Confrontation][r23]
 
-**UM25.** Rahab wants to know how Urek recognizes the jewel. Urek wants to know how these men acquired it. Rahab calls for a Pocket duel. Urek asks for two concessions if he wins. Rahab agrees, confident Urek will lose. The system approves a duel between a Regular and High Ranker Rahab. [UM25, jewel exchange and closing Pocket panels][um25]
+**UM25.** Rahab wants to know how Urek recognizes the jewel. Urek wants to know how these men acquired it. Rahab calls for a Pocket duel. Urek asks for two concessions if he wins. Rahab agrees, confident Urek will lose. The system approves a duel between a Regular and [Advanced Ranker Rahab](cohort.md) (상위 랭커 라합). [UM25, jewel exchange and closing Pocket panels][um25]
 
 1. Defeating Rahab must not get Urek disqualified from the test.
 2. If the test ends without any candidate wearing the crown, everyone passes on a tie. Urek undertakes to prevent anyone from wearing it.

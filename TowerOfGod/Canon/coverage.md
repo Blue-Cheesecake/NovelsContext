@@ -1,5 +1,7 @@
 # Coverage and limits
 
+[Phase 4.1](side_story/fandom.md) pairs all 70 prequel entries with community rosters, indexes 64 [character headings](side_story/appearances.md) and compares [supplementary material](side_story/author_notes.md) with the serial. Wiki coverage varies. The Fandom summary field had text on six pages.
+
 [Phase 4](side_story/index.md) adds Urek’s earlier journey, checked 2 January 2027. The [register](side_story/episodes.md) links all 70 Naver viewers. [42 independent stops](side_story/windows.md) and [64 dated observations for 19 holders](../Graph/urek/README.md) support play. [Evidence notes](side_story/sources.md) identify the limits of direct panel review.
 
 [Phase 3](outside/index.md) adds an independent Irregular opening, a timeline aligned to all 111 scene stops and [39 disclosure cutoffs](../Graph/outsider/README.md) with 66 dated POV records for 22 holders. See the [evidence register](outside/sources.md) for direct panel checks and limits. Alternate outcomes remain project choices.

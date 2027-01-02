@@ -6,6 +6,8 @@
 
 Read the [opening account](https://m.comic.naver.com/webtoon/detail?listPage=3&listSortOrder=DESC&no=1&titleId=838432&week=tue) as information supplied to the reader. Read Mago’s promises, Obrion’s explanations and Urek’s conclusions as statements by people with interests in the outcome. The Korean episode links are the primary sources. Particular checks include the opening titles, the crystal in Urek’s hands, Mago’s description of Light, the conversation in the dust and the wording about an axis in UM46 and UM48. Linked English reader reports supply additional sequence and technique detail. Several repeat a single contributor. English names of techniques here describe their function and can vary by edition.
 
+See [Outside names and the island](outside_lore.md) for variant spellings, the Angels and competing accounts, and [Urek’s techniques](power.md) for what he can do in each period.
+
 ## Vocabulary before anyone enters the castle
 
 | Term | Evidence from the earlier timeline | Limit in a scene |

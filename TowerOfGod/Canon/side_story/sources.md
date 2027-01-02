@@ -1,8 +1,10 @@
 # Urek Mazino · evidence guide and unresolved questions
 
-[Phase 4](index.md) · [70 episode links](episodes.md) · [Timeline and witnesses](windows.md) · [Main sources](../sources.md)
+[Phase 4](index.md) · [70 episode pairs](episodes.md) · [Timeline and witnesses](windows.md) · [Main sources](../sources.md)
 
 **Checked 2 January 2027.** This guide uses SIU's prequel for Urek’s early climb. It uses the [main serial](https://www.webtoons.com/en/fantasy/tower-of-god/list?title_no=95) for Bam’s period. The [official English Urek listing](https://www.webtoons.com/en/fantasy/tower-of-god-urek-mazino/list?title_no=8136) establishes the author and pursuit premise. Its visible public list in this check exposed only the opening installments. That is a limitation of this view. Avoid drawing a conclusion about another reader’s app access.
+
+**Phase 4.1.** The [Fandom audit](fandom.md) records the limits of 70 community episode pages, character and object profiles, the selected Korean panel checks and conflicts between sources. Use [the reverse index](appearances.md) to find appearances, [older translations](author_notes.md) for supplementary lore and [the scene stops](windows.md) for the evidence behind graph entries.
 
 **Korean numbering.** The [opening list](https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue), [middle list](https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue) and [latest list](https://m.comic.naver.com/webtoon/list?page=1&sortOrder=DESC&titleId=838432&week=tue) cover UM01–70. The register matches each number and date to its individual Naver viewer. UM70 carries the ending marker 완 even though the catalogue header can display 휴재. The scope here ends at the published episode marked as the ending. This says nothing about what SIU might publish next. Dates in the register describe release, never elapsed time in the Tower.
 

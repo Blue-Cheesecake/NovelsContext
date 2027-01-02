@@ -78,7 +78,7 @@ The conductor clarifies the ticket problem and the Princess and Urek exchange ti
 **Witness limit.** Suspicion about Rahab and the cause of the dog's response require different evidence.
 
 - **Urek Mazino** · suspects · Rahab — His intervention resembles the power of the Light Swallowers. Urek experiences the suppression.
-- **Gisli** · knows · Lo Po Bia Evelyn — The dog turned on its handler after contact with Evelyn. He pressed her to touch it.
+- **Gisli** · knows · Lo Po Bia Evelyn — The dog turned on its handler after contact with Evelyn. Gisli pressed her to touch it.
 
 ## U07 · The outdoor crown
 
@@ -157,7 +157,7 @@ Rahab strikes the Queen and the crown comes loose. Neo redirects Urek toward the
 
 [UM24](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=24)–[UM25](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=25) · [Scene and evidence](crown_crisis.md)
 
-The Bull points to Lapis. Rahab admits striking the Queen. Urek unleashes Light. Rahab challenges him and agrees to protect his eligibility if he wins, with a collective tie if nobody wears the crown before time expires. The Pocket confirms a second duel.
+The Bull points to Lapis. Rahab admits striking the Queen. Urek unleashes Light. Rahab challenges him and agrees to protect his eligibility if he wins, with a collective tie if nobody wears the crown before time expires. The Pocket confirms a second duel and identifies Rahab as an Advanced Ranker.
 
 **Witness limit.** The two answers concern different acts. Urek cannot yet identify Baskerville’s killer. The Crown result has yet to be announced.
 

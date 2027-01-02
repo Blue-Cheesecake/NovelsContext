@@ -1,4 +1,4 @@
 {"lines":[262,264],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek_pov","save":24,"type":"save","v":1}
-{"id":"obrion","kind":"character","lines":[266,271],"name":"Obrion","type":"node"}
+{"aliases":["Aubrion","Aubryon"],"id":"obrion","kind":"character","lines":[266,271],"name":"Obrion","type":"node"}
 {"basis":"He hears the account.","holder":"urek","id":"u24_1","layer":"pov","lines":[270,270],"predicate":"account","stance":"knows","subject":"obrion","type":"edge","value":"Obrion has connected Neo with a prior ordeal involving Rue and Jeanne."}
 {"basis":"She receives it.","holder":"princess","id":"u24_2","layer":"pov","lines":[271,271],"predicate":"delivery","stance":"knows","subject":"lapis","type":"edge","value":"Lapis brought me what remained after the fight."}

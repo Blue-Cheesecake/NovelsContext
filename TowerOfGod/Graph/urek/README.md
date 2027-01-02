@@ -9,6 +9,20 @@ Use project `TowerOfGod`. Both lookups below use the **same U01–U42 counter** 
 | [urek](graph.jsonl) · [changes](changes/) | Canon event summaries, witness limits, mentions and selected relationships | Can be inherited as shared canon. Mentions can concern an absent person. A historical action does not set permanent ownership or allegiance. |
 | [urek_pov](../urek_pov/graph.jsonl) · [changes](../urek_pov/changes/) | 64 dated observations for 19 holders | Query directly with `--pov`. Private knowledge stays separate from an inherited world history. |
 
+## Search names from the episode lists
+
+The [community roster index](../../Canon/side_story/appearances.md) can locate people beyond the graph’s selected relationships. The two runs accept the following spellings where the person is indexed. A name match does not tell a witness what happened.
+
+| Graph name | Other search terms |
+| --- | --- |
+| Gisli | Gisley, 기슬리 |
+| Pax | Fox, 팍스 |
+| Poudre | Fedre, 프드레 |
+| Bell | Bel |
+| Obrion | Aubrion, Aubryon |
+
+For example, use `--entity Fox` on the canon run at U12 to check the casualty, or `--pov Gisley` on the witness run at U06 to check the dog incident. The Princess stays under `princess` throughout. Her later name belongs to a dated observation. See [Phase 4.1](../../Canon/side_story/fandom.md) for conflicts that remain outside the graphs.
+
 ## Check what someone could say
 
 From the repository root, compare U08 (duel authorization) with U09 (conversation after the fight).

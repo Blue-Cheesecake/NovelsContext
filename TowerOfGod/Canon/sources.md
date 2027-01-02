@@ -34,6 +34,8 @@ For “Khun saw what happened inside the bubble,” open [S1-H](checkpoints/s1-h
 
 ## How to trace the expanded research
 
+For the prequel, compare the [Fandom audit](side_story/fandom.md) and [translated author materials](side_story/author_notes.md) with the [paired episode register](side_story/episodes.md).
+
 Use the [topic map](phase_2.md) for article-level references. Follow the story window to the [episode directory](evidence/webtoon.md) to identify the serial installment, then compare the account with the chosen edition. Many source links are specialist community pages in Korean or English. Pages on the same wiki or reviews based on the same translation may share an error.
 
 | Claim | Evidence and limit |

@@ -1,7 +1,7 @@
 {"lines":[198,200],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":18,"type":"save","v":1}
 {"id":"u18","kind":"event","lines":[198,198],"name":"Exits and captives","type":"node"}
 {"id":"heidi","kind":"character","lines":[202,207],"name":"Heidi","type":"node"}
-{"id":"poudre","kind":"character","lines":[202,207],"name":"Poudre","type":"node"}
+{"aliases":["Fedre","프드레"],"id":"poudre","kind":"character","lines":[202,207],"name":"Poudre","type":"node"}
 {"id":"shine","kind":"character","lines":[202,207],"name":"Shine","type":"node"}
 {"id":"u18_summary","layer":"canon","lines":[202,202],"predicate":"summary","subject":"u18","type":"edge","value":"Leo recalls the castle. Shine reaches the Scout exit. Mago reverses the Khun attack. Gisli and Poudre survive in confinement. Rue appeals to Heidi."}
 {"id":"u18_limit","layer":"canon","lines":[204,204],"predicate":"knowledge_boundary","subject":"u18","type":"edge","value":"A candidate seeing a new examiner has no direct view into the prison."}
