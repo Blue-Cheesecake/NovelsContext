@@ -16,6 +16,10 @@ Oscurita has just crossed into the Tower independently, around the time of Urek 
 
 Use project `TOG - Oscurita`, run `OSCRT-67C98A15`, checkpoint `--at 0`. Load the profile and baseline once. Apply later [increments](Saves/) in order through the requested stop, then any subsequent play. The next save is 01. Follow the [project layout](../AGENTS.md).
 
+## Save the story
+
+Use the [incremental save point prompt](Utilities/tog_oscrt_incremental_save_point_prompt.md) for **SP01 onward**. Each save records only new play or corrections since its predecessor. The prompt includes a [first-save request](Utilities/tog_oscrt_incremental_save_point_prompt.md#how-to-run), graph checks and the pull request workflow. Add `Markdown only` to skip graph updates and publication.
+
 ## Character reference
 
 | Form | Height | Voice |
