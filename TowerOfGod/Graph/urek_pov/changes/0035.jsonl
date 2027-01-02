@@ -1,0 +1,3 @@
+{"lines":[376,378],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek_pov","save":35,"type":"save","v":1}
+{"basis":"He asked about Baek’s origin and received an answer.","holder":"urek","id":"u35_1","layer":"pov","lines":[384,384],"predicate":"birthplace","stance":"knows","subject":"baek","type":"edge","value":"Baek says he was born inside the Tower."}
+{"basis":"Baek explains it in the same exchange.","holder":"urek","id":"u35_2","layer":"pov","lines":[385,385],"predicate":"tradition","stance":"knows","subject":"baek","type":"edge","value":"Baek attributes his knowledge of the moon to his father."}

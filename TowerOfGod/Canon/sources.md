@@ -26,13 +26,15 @@
 ## Other continuities and time periods
 
 - The TV production's [2020](https://tog-anime.com/1st/story/) and [2024](https://tog-anime.com/story/) episode summaries support the [39-episode guide](screen/index.md). The approximate comic ranges are editorial comparisons.
-- The [Korean Urek Mazino list](https://m.comic.naver.com/webtoon/list?titleId=838432&week=tue) and [English premise](https://www.webtoons.com/en/fantasy/tower-of-god-urek-mazino/list?title_no=8136) support a [separate finder](side_story/urek_mazino.md). The prequel is relevant to older relationships. Its release order gives no later date for Bam's story.
+- The [Korean Urek Mazino list](https://m.comic.naver.com/webtoon/list?titleId=838432&week=tue) and [English premise](https://www.webtoons.com/en/fantasy/tower-of-god-urek-mazino/list?title_no=8136) anchor [Phase 4](side_story/index.md). See the [episode register](side_story/episodes.md) and [selected panel checks](side_story/sources.md). The prequel is relevant to older relationships. Its release order gives no later date for Bam's story.
 
 ## A reproducible check
 
 For “Khun saw what happened inside the bubble,” open [S1-H](checkpoints/s1-h.md) and [S1-I](checkpoints/s1-i.md). Find the end of the test in the [episode list](evidence/season_1.md) and compare [what each participant could know](relationships/knowledge.md). Identify a line of sight, a recording or a report. If all you have is his later suspicion, retain suspicion. If a panel changes that conclusion, cite the edition, episode, action and recipient beside the correction. Update the affected graph evidence whenever a scene sheet changes.
 
 ## How to trace the expanded research
+
+For the prequel, compare the [Fandom audit](side_story/fandom.md) and [translated author materials](side_story/author_notes.md) with the [paired episode register](side_story/episodes.md).
 
 Use the [topic map](phase_2.md) for article-level references. Follow the story window to the [episode directory](evidence/webtoon.md) to identify the serial installment, then compare the account with the chosen edition. Many source links are specialist community pages in Korean or English. Pages on the same wiki or reviews based on the same translation may share an error.
 

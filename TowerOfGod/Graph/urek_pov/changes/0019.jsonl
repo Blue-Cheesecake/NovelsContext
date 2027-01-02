@@ -1,0 +1,3 @@
+{"lines":[209,211],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek_pov","save":19,"type":"save","v":1}
+{"id":"mago","kind":"character","lines":[213,217],"name":"Mago","type":"node"}
+{"basis":"She hears her own offer.","holder":"evelyn","id":"u19_1","layer":"pov","lines":[217,217],"predicate":"offer","stance":"knows","subject":"mago","type":"edge","value":"I received a private alternative from Mago."}

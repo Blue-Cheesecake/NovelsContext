@@ -1,0 +1,3 @@
+{"lines":[387,389],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek_pov","save":36,"type":"save","v":1}
+{"id":"jack","kind":"character","lines":[391,395],"name":"Jack","type":"node"}
+{"basis":"He is one of the people approached aboard the ship.","holder":"baek","id":"u36_1","layer":"pov","lines":[395,395],"predicate":"request","stance":"knows","subject":"jack","type":"edge","value":"Jack asked us to help Jasmine."}

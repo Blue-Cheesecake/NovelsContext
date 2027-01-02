@@ -1,0 +1,4 @@
+{"lines":[61,63],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek_pov","save":5,"type":"save","v":1}
+{"id":"neo","kind":"character","lines":[65,70],"name":"Neo","type":"node"}
+{"basis":"He was watching the local exercise.","holder":"neo","id":"u05_1","layer":"pov","lines":[69,69],"predicate":"lesson","stance":"knows","subject":"urek","type":"edge","value":"I saw little happening at his hand during the attempt."}
+{"basis":"He is receiving instruction.","holder":"urek","id":"u05_2","layer":"pov","lines":[70,70],"predicate":"lesson","stance":"knows","subject":"neo","type":"edge","value":"Neo has demonstrated the technique for me."}

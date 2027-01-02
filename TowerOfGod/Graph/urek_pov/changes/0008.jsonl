@@ -1,0 +1,4 @@
+{"lines":[93,95],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek_pov","save":8,"type":"save","v":1}
+{"id":"administrator","kind":"character","lines":[97,102],"name":"2F Administrator","type":"node"}
+{"basis":"The Administrator recognizes him while considering the challenge.","holder":"administrator","id":"u08_1","layer":"pov","lines":[101,101],"predicate":"origin","stance":"knows","subject":"urek","type":"edge","value":"This candidate comes from Outside."}
+{"basis":"Danjon sees the response.","holder":"danjon","id":"u08_2","layer":"pov","lines":[102,102],"predicate":"permission","stance":"knows","subject":"urek","type":"edge","value":"His application for this duel went through readily."}

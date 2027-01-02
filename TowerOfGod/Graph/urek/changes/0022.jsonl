@@ -1,0 +1,13 @@
+{"lines":[240,242],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":22,"type":"save","v":1}
+{"id":"u22","kind":"event","lines":[240,240],"name":"The escape and the feint","type":"node"}
+{"id":"maschenny","kind":"character","lines":[244,249],"name":"Khun Maschenny","type":"node"}
+{"id":"u22_summary","layer":"canon","lines":[244,244],"predicate":"summary","subject":"u22","type":"edge","value":"Rue helps Maschenny and Evelyn out of the loop. Urek's recollection reveals that he caught the crystal and allowed limited contact."}
+{"id":"u22_limit","layer":"canon","lines":[246,246],"predicate":"knowledge_boundary","subject":"u22","type":"edge","value":"The reader now catches up with the agreement. The number escaping discreetly does not set a physical passenger limit."}
+{"id":"u22_evelyn","layer":"canon","lines":[244,249],"object":"evelyn","predicate":"mentions","subject":"u22","type":"edge"}
+{"id":"u22_maschenny","layer":"canon","lines":[244,249],"object":"maschenny","predicate":"mentions","subject":"u22","type":"edge"}
+{"id":"u22_neo","layer":"canon","lines":[244,249],"object":"neo","predicate":"mentions","subject":"u22","type":"edge"}
+{"id":"u22_rue","layer":"canon","lines":[244,249],"object":"rue","predicate":"mentions","subject":"u22","type":"edge"}
+{"id":"u22_urek","layer":"canon","lines":[244,249],"object":"urek","predicate":"mentions","subject":"u22","type":"edge"}
+{"id":"u22_rue_guided_maschenny","layer":"canon","lines":[244,249],"object":"maschenny","predicate":"guided","subject":"rue","type":"edge"}
+{"id":"u22_rue_guided_evelyn","layer":"canon","lines":[244,249],"object":"evelyn","predicate":"guided","subject":"rue","type":"edge"}
+{"id":"u22_urek_cooperated_with_neo","layer":"canon","lines":[244,249],"object":"neo","predicate":"cooperated_with","subject":"urek","type":"edge"}

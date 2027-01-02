@@ -1,0 +1,7 @@
+{"lines":[219,221],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":20,"type":"save","v":1}
+{"id":"u20","kind":"event","lines":[219,219],"name":"Three stones","type":"node"}
+{"id":"u20_summary","layer":"canon","lines":[223,223],"predicate":"summary","subject":"u20","type":"edge","value":"Three groups each have an Ascetic. Red, green and blue crystals must reach the altar. The announced failure conditions are an Ascetic dying or a key breaking. Neo has a separate yellow crystal."}
+{"id":"u20_limit","layer":"canon","lines":[225,225],"predicate":"knowledge_boundary","subject":"u20","type":"edge","value":"The extra crystal was privately supplied earlier. No fourth slot at the altar follows."}
+{"id":"u20_leo","layer":"canon","lines":[223,227],"object":"leo","predicate":"mentions","subject":"u20","type":"edge"}
+{"id":"u20_neo","layer":"canon","lines":[223,227],"object":"neo","predicate":"mentions","subject":"u20","type":"edge"}
+{"id":"u20_leo_supplied_neo","layer":"canon","lines":[223,227],"object":"neo","predicate":"supplied","subject":"leo","type":"edge"}

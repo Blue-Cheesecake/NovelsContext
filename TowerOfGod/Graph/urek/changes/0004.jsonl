@@ -1,0 +1,9 @@
+{"lines":[50,52],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":4,"type":"save","v":1}
+{"id":"u04","kind":"event","lines":[50,50],"name":"The apparent loss","type":"node"}
+{"id":"u04_summary","layer":"canon","lines":[54,54],"predicate":"summary","subject":"u04","type":"edge","value":"Danjon offers to pass the class if Urek concedes. Urek stages his own loss. Rohan helps Rue with the spear. The performance in class still matters for eligibility."}
+{"id":"u04_limit","layer":"canon","lines":[56,56],"predicate":"knowledge_boundary","subject":"u04","type":"edge","value":"Someone arriving after the bargain sees only Urek fall. Separate the class demonstration from a formal duel."}
+{"id":"u04_danjon","layer":"canon","lines":[54,59],"object":"danjon","predicate":"mentions","subject":"u04","type":"edge"}
+{"id":"u04_rohan","layer":"canon","lines":[54,59],"object":"rohan","predicate":"mentions","subject":"u04","type":"edge"}
+{"id":"u04_rue","layer":"canon","lines":[54,59],"object":"rue","predicate":"mentions","subject":"u04","type":"edge"}
+{"id":"u04_urek","layer":"canon","lines":[54,59],"object":"urek","predicate":"mentions","subject":"u04","type":"edge"}
+{"id":"u04_rohan_coached_rue","layer":"canon","lines":[54,59],"object":"rue","predicate":"coached","subject":"rohan","type":"edge"}

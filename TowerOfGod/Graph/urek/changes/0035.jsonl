@@ -1,0 +1,7 @@
+{"lines":[376,378],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":35,"type":"save","v":1}
+{"id":"u35","kind":"event","lines":[376,376],"name":"The moon","type":"node"}
+{"id":"u35_summary","layer":"canon","lines":[380,380],"predicate":"summary","subject":"u35","type":"edge","value":"Baek asks about the moon. Urek wonders if he too came from Outside. Baek tells him he was born inside and heard the story from his father."}
+{"id":"u35_limit","layer":"canon","lines":[382,382],"predicate":"knowledge_boundary","subject":"u35","type":"edge","value":"The question tests a shared reference. Keep the father's expectation separate from the identity of the person Baek should follow."}
+{"id":"u35_baek","layer":"canon","lines":[380,385],"object":"baek","predicate":"mentions","subject":"u35","type":"edge"}
+{"id":"u35_urek","layer":"canon","lines":[380,385],"object":"urek","predicate":"mentions","subject":"u35","type":"edge"}
+{"id":"u35_baek_confided_in_urek","layer":"canon","lines":[380,385],"object":"urek","predicate":"confided_in","subject":"baek","type":"edge"}

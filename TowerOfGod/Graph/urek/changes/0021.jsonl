@@ -1,0 +1,10 @@
+{"lines":[229,231],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":21,"type":"save","v":1}
+{"id":"u21","kind":"event","lines":[229,229],"name":"Apparent betrayal","type":"node"}
+{"id":"u21_summary","layer":"canon","lines":[233,233],"predicate":"summary","subject":"u21","type":"edge","value":"Neo trades the hiding place for protection, removes keys with Lapis and ejects Urek. Leo tells Urek about the double. Lapis sees what looks like a stabbing."}
+{"id":"u21_limit","layer":"canon","lines":[235,235],"predicate":"knowledge_boundary","subject":"u21","type":"edge","value":"A late arrival can see a weapon in use and still miss an agreement."}
+{"id":"u21_lapis","layer":"canon","lines":[233,238],"object":"lapis","predicate":"mentions","subject":"u21","type":"edge"}
+{"id":"u21_leo","layer":"canon","lines":[233,238],"object":"leo","predicate":"mentions","subject":"u21","type":"edge"}
+{"id":"u21_neo","layer":"canon","lines":[233,238],"object":"neo","predicate":"mentions","subject":"u21","type":"edge"}
+{"id":"u21_urek","layer":"canon","lines":[233,238],"object":"urek","predicate":"mentions","subject":"u21","type":"edge"}
+{"id":"u21_neo_cooperated_with_lapis","layer":"canon","lines":[233,238],"object":"lapis","predicate":"cooperated_with","subject":"neo","type":"edge"}
+{"id":"u21_leo_confided_in_urek","layer":"canon","lines":[233,238],"object":"urek","predicate":"confided_in","subject":"leo","type":"edge"}

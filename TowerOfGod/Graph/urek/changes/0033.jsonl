@@ -1,0 +1,16 @@
+{"lines":[356,358],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":33,"type":"save","v":1}
+{"id":"u33","kind":"event","lines":[356,356],"name":"Separated in the canyon","type":"node"}
+{"aliases":["Latour"],"id":"latur","kind":"character","lines":[360,364],"name":"Latur","type":"node"}
+{"id":"onis","kind":"character","lines":[360,364],"name":"Onis","type":"node"}
+{"id":"u33_summary","layer":"canon","lines":[360,360],"predicate":"summary","subject":"u33","type":"edge","value":"Latur carries away the Princess. Urek and Eduan contest a spear exchange. Onis attacks in the bunker. Baek finds Garam."}
+{"id":"u33_limit","layer":"canon","lines":[362,362],"predicate":"knowledge_boundary","subject":"u33","type":"edge","value":"Being on one route cannot give a witness the full outcome of the other two."}
+{"id":"u33_baek","layer":"canon","lines":[360,364],"object":"baek","predicate":"mentions","subject":"u33","type":"edge"}
+{"id":"u33_eduan","layer":"canon","lines":[360,364],"object":"eduan","predicate":"mentions","subject":"u33","type":"edge"}
+{"id":"u33_garam","layer":"canon","lines":[360,364],"object":"garam","predicate":"mentions","subject":"u33","type":"edge"}
+{"id":"u33_latur","layer":"canon","lines":[360,364],"object":"latur","predicate":"mentions","subject":"u33","type":"edge"}
+{"id":"u33_onis","layer":"canon","lines":[360,364],"object":"onis","predicate":"mentions","subject":"u33","type":"edge"}
+{"id":"u33_princess","layer":"canon","lines":[360,364],"object":"princess","predicate":"mentions","subject":"u33","type":"edge"}
+{"id":"u33_urek","layer":"canon","lines":[360,364],"object":"urek","predicate":"mentions","subject":"u33","type":"edge"}
+{"id":"u33_latur_carried_princess","layer":"canon","lines":[360,364],"object":"princess","predicate":"carried","subject":"latur","type":"edge"}
+{"id":"u33_baek_found_garam","layer":"canon","lines":[360,364],"object":"garam","predicate":"found","subject":"baek","type":"edge"}
+{"id":"u33_eduan_froze_onis","layer":"canon","lines":[360,364],"object":"onis","predicate":"froze","subject":"eduan","type":"edge"}

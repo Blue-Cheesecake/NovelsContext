@@ -1,0 +1,12 @@
+{"lines":[28,30],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":2,"type":"save","v":1}
+{"id":"u02","kind":"event","lines":[28,28],"name":"The field","type":"node"}
+{"id":"danjon","kind":"character","lines":[32,37],"name":"Danjon","type":"node"}
+{"id":"rahab","kind":"character","lines":[32,37],"name":"Rahab","type":"node"}
+{"id":"rohan","kind":"character","lines":[32,37],"name":"Rohan","type":"node"}
+{"id":"u02_summary","layer":"canon","lines":[32,32],"predicate":"summary","subject":"u02","type":"edge","value":"Danjon runs a cull from 400 to 200 within an hour. Rohan survives disturbing Urek. Rahab intervenes when the examiner and Urek clash."}
+{"id":"u02_limit","layer":"canon","lines":[34,34],"predicate":"knowledge_boundary","subject":"u02","type":"edge","value":"A survivor has grounds to fear the stranger. Rahab's private check of Urek’s record has a smaller audience."}
+{"id":"u02_danjon","layer":"canon","lines":[32,37],"object":"danjon","predicate":"mentions","subject":"u02","type":"edge"}
+{"id":"u02_rahab","layer":"canon","lines":[32,37],"object":"rahab","predicate":"mentions","subject":"u02","type":"edge"}
+{"id":"u02_rohan","layer":"canon","lines":[32,37],"object":"rohan","predicate":"mentions","subject":"u02","type":"edge"}
+{"id":"u02_urek","layer":"canon","lines":[32,37],"object":"urek","predicate":"mentions","subject":"u02","type":"edge"}
+{"id":"u02_rahab_intervened_with_danjon","layer":"canon","lines":[32,37],"object":"danjon","predicate":"intervened_with","subject":"rahab","type":"edge"}

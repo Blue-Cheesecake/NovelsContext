@@ -2,17 +2,33 @@
 
 [01 World and laws](TOG_01_World_Laws_and_Sources.md) · [02 Story and timeline](TOG_02_Timeline_Story_and_Checkpoints.md) · [03 Characters](TOG_03_Characters_and_Relationships.md) · **04 Tests and scenes** · [05 Episodes, TV and Urek](TOG_05_Episode_Index_TV_and_Urek_Mazino.md)
 
+**Phase 4.1 · Urek and supplementary lore** · [Sources and conflicts](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-fandom) · [Who appears when](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-appearances) · [2F teams](TOG_03_Characters_and_Relationships.md#src-side-story-cohort) · [3F–5F](#src-side-story-upper-route) · [Outside](TOG_01_World_Laws_and_Sources.md#src-side-story-outside-lore) · [Techniques](#src-side-story-power) · [SIU notes](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-author-notes)
+
+**Phase 4 · Urek Mazino** · [Blind opening](#src-side-story-opening) · [Narrator guide](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-index) · [UM01–70](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-episodes) · [42 stops](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-windows) · [Cast](TOG_03_Characters_and_Relationships.md#src-side-story-people) · [Two eras](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-bridge) · [Evidence](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-sources)
+
 **Phase 3 · Irregular UCC** · [Spoiler-limited opening](#src-outside-opening) · [Narrator guide](#src-outside-index) · [Timeline](TOG_02_Timeline_Story_and_Checkpoints.md#src-outside-timeline) · [Witnesses](TOG_02_Timeline_Story_and_Checkpoints.md#src-outside-disclosures) · [Evidence](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-outside-sources)
 
 **For a live scene, select one sheet.** Start with [Bam and Headon](#src-checkpoints-s1-a) or find the last action already reached in the [directory](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-index). Use the sheet through its evidence line and stop at the divider. The surrounding sheets and tables contain spoilers.
 
 The 38 sheets use the graph run `webtoon`. The 111 finer pauses use `scenes`. Their numbers differ. Check the [crosswalk](#src-graph-scenes-readme) before choosing a cutoff. For a character away from the main party, use [independent routes](#src-play-independent) and the [branch record](#src-checkpoints-branch).
 
-Keep all five Markdown volumes in the same folder for cross-volume links. This volume includes 59 of the 137 documents in the [source snapshot](https://github.com/Blue-Cheesecake/NovelsContext/tree/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/TowerOfGod). Graph data and query tools remain in the repository.
+Keep all five Markdown volumes in the same folder for cross-volume links. This volume includes 65 of the 160 documents in the [source snapshot](https://github.com/Blue-Cheesecake/NovelsContext/tree/d96a9660b0e1cfe361b2c378201196b4b1e61033/TowerOfGod). Graph data and query tools remain in the repository.
 
 <a id="volume-contents"></a>
 
 ## Contents
+
+### Phase 4.1 in this volume
+
+- [Urek in action · techniques, equipment and limits by era](#src-side-story-power)
+- [Urek Mazino · Lesters market, the canyon shelter and the Ari wedding](#src-side-story-upper-route)
+
+### Phase 4 in this volume
+
+- [At the threshold · Urek’s era](#src-side-story-opening)
+- [Playing an independent climb during Urek’s era](#src-side-story-play)
+- [Urek Mazino · canon and witness queries](#src-graph-urek-readme)
+- [Urek Mazino · witness index](#src-graph-urek-pov-readme)
 
 ### Phase 3 in this volume
 
@@ -109,6 +125,379 @@ Keep all five Markdown volumes in the same folder for cross-volume links. This v
 
 ---
 
+[Contents](#volume-contents) · `TowerOfGod/Canon/side_story/power.md`
+
+<a id="src-side-story-power"></a>
+
+<!-- BEGIN TowerOfGod/Canon/side_story/power.md -->
+# Urek in action · techniques, equipment and limits by era
+
+[Urek’s voice](TOG_03_Characters_and_Relationships.md#src-side-story-friendship) · [Who appears when](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-appearances) · [First tests](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-first-tests) · [Urek in Bam’s era](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-bridge) · [Author notes](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-author-notes)
+
+**Spoilers for both journeys.** If a man who can lift his instructor asks for help forming one baang, let the teacher take him seriously. In Urek’s first lessons, force, understanding and the ability to put an effect where he wants it advance at different rates. Use the events below to place a capability before putting it in a scene.
+
+## Recognizing him without knowing his résumé
+
+The later [Urek profile](https://towerofgod.fandom.com/wiki/Urek_Mazino) and [appearance page](https://towerofgod.fandom.com/wiki/Urek_Mazino/Appearance_and_Personality) agree more readily about red eyes, powerful build and the characteristic backward cap than about hair color. The table says silver. The prose says strawberry blond. For a new description, follow the art in the selected scene. Short, light hair is a safe first impression. The [older profile](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-author-notes) gives 195 cm. A height in a research note is more precise than a stranger’s glance.
+
+| What catches attention | First useful context | What someone can reasonably do with it |
+| --- | --- | --- |
+| Hands and balance | Danjon can be lifted in [UM06](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=6). He can also make a bargain with the student holding him up. | A witness can warn a friend against grappling. A classmate arriving for the official explanation may think Urek lost. |
+| A white cap with a dark brim | Rue wears it earlier. Evelyn gives it to Urek in [UM49](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=49). She worries about it during the fight in [UM57](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=57). | Someone asking about the hat may be asking about Rue. Another observer can recognize the style later. Treat the uninterrupted history of any particular cap across the entire climb as unproven. |
+| An earring that sparks | Eduan leaves a trace in [UM49](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=49). Urek uses it to request information in [UM52](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=52). A proposed bout gives Eduan a reason to respond. | An onlooker might suspect a signal. The connection offers no general way to contact Family Heads. If the earring is removed, rebuild the next encounter around how the two could locate one another. |
+| A back tattoo, winged tree or nickname | In the main story [Zygaena sequence](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-33/viewer?episode_no=113&title_no=95) recognition can follow an encounter. [Barracuda](https://towerofgod.fandom.com/wiki/Barracuda) explains the threatening animal association. The profile pairs it with *Ray*. | A later climber can recognize the High Ranker from a mark they were taught. An early 2F examiner has no basis for treating him as deputy of an organization that has yet to form. The animal name gives him no Anima bond. |
+
+The older [relationship summary](https://towerofgod.fandom.com/wiki/Urek_Mazino/Relationships) bundles Garam, Baek, Yuri, Joe and Bam under one man’s reputation. Place each relationship first. With Baek, Urek may remove a threat before asking whether the move costs his friend a home. With Garam, an urgent request can interrupt a personal pursuit. With Joe, an earlier act of generosity leaves a danger he has to help undo. With Bam, he can offer advice and leave a choice open. These are different reasons to help. A rumor about drinking companions or a broad joke about how women see him cannot decide a new character’s reaction.
+
+## What changes during the climb?
+
+| Moment | What the scene demonstrates | How to write the next attempt |
+| --- | --- | --- |
+| [UM05–07](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-first-tests) · training and lights out | A Fisherman receives a Wave Controller’s help. Neo demonstrates a baang, a unit of controlled Shinsu. Urek sees little happening close to his hands. People outside see a growing mass. | Describe what the person in the room can see, then give the outside observer a way to warn them. A failed aim can endanger people well beyond the intended target. |
+| [UM09](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=9) · conductor | Urek considers whether his own shining power would catch the regenerating figure. He tries Shinsu and hesitates to unleash his full strength against the Princess. | A witness can report a surge. The decision to hold something back belongs to Urek. Damage to the conductor still leaves the wrong ticket in someone’s hand. |
+| [UM10](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=10) · interruption | Rahab observes the control problem. Darkness intrudes into the discharge. Urek privately associates it with an enemy he knows. | A competent examiner might see dangerous technique. An old enemy might recognize a resemblance. Give the observer their own evidence before they name Phantaminum. |
+| [UM12–13](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-crown-crisis) · Danjon | The instructor closes against a novice struggling with accuracy. Urek does better when he stops trying to use the new medium. The Administrator permits a particular duel. | An instruction to close the distance was reasonable on the available evidence. The result revises the instructor’s judgment. Keep permission, the ability to manipulate Shinsu and the result of a grapple separate. |
+| [UM23–25](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-crown-crisis) · the Bull and the jewel | The altered Bull can scratch him. Breaking the jewel, learning who supplied it and making Rahab answer for the Queen require different actions. | A fresh wound can identify a dangerous contact. It cannot measure a fighter’s maximum output. A useful witness might redirect Urek before he harms the wrong target. |
+| [UM32](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=32) · photography | Urek helps Berber get the decisive picture with Berber’s Lighthouse. See [the three views](TOG_03_Characters_and_Relationships.md#src-side-story-cohort). | Borrowing an instrument briefly does not award a position, transfer ownership or reveal every other camera feed. |
+| [UM38–43](TOG_01_World_Laws_and_Sources.md#src-side-story-light) · crystal | Urek stops a thrust, hears Neo and permits a small transfer. Mago can spend the Light she obtains. The diamond defense eventually fails. | Check consent, contact, possession, expenditure and depletion. A stolen sample and a willing, limited transfer leave different evidence. The latter gives no conversion into percentages. |
+| [UM48](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=48) · combined attack | Urek reasons about the new axis, asks to borrow power and puts Light into Shinsu. Gratitude to his teacher connects the outcome with earlier instruction. | Both his power and what he learned matter. Success does not identify a respondent or establish a reusable contract. See [the terminology](TOG_01_World_Laws_and_Sources.md#src-side-story-outside-lore). |
+| [UM55–58](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-city) · Latur and Eduan | Urek stops a strike that would also hit the host. A falling Garam matters during a spear attack. Eduan diverts it and Urek still bleeds. A wager limits collateral damage, and a call to pause complicates the result. | A participant can boast of winning. An observer who saw only the last blow cannot reconstruct the interruption or settle an unrestricted fight. |
+| [UM59–60](#src-side-story-upper-route) · the measuring hall | Urek opens ten of thirteen openings. Baek opens all thirteen. | Record the apparatus, result, effort observed and eligibility it confers. Extrapolating a power ratio from opened gates loses the point of the test. |
+| [UM67–70](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-moon) · trapped ally, crowds, a fugitive | A powerful kick and attacks on appendages leave a live problem. Urek must locate Baek, avoid onlookers, get past Jen’s restraint and follow a moving threat. A later call changes whom he pursues. | A person who clears a safe line or relays a location can change the outcome without winning a duel. Track who is exposed behind the target and who loses sight of it during the delay. |
+
+## The Princess before and after Mago
+
+The [Princess profile](https://towerofgod.fandom.com/wiki/Dorothy_Zahard) uses her late name throughout. During the early climb *the Princess* is enough. The symbol on a hair clip, a fine blade with a distinctive hilt and a change of voice give a witness something to describe. None establishes the speaker's identity. Keep three kinds of evidence separate.
+
+1. **An examiner’s warning.** Inside the Goat in [UM04](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=4), Gisli has already been cautioned about possession (빙의). Candidates on deck have no access to that conversation.
+2. **Two distinct invocations in [UM09](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=9).** Soon after the conductor threatens her, the Princess offers herself as an empty vessel. The caption locates a water spirit downstream in the **sixteenth lake**. Blue currents surround her and the blade. A successful hit is followed by the conductor reforming. Later the caption moves to midstream and the **fifth river**. **Rotala Red** (로탈라 레드) brings red aquatic growth, a change in the voice and a rise in strength Urek notices. The two numbers belong to waterways. They supply neither floor numbers nor a scale of strength.
+3. **A separate bargain in [UM45](https://m.comic.naver.com/webtoon/detail?titleId=838432&no=45).** Lapis silences and threatens her, offers power and identifies material that can let Mago in. She takes the glowing residue readily. The wiki later attributes reversed movement to the shared body. In a particular scene ask who spoke, what desire was frustrated and what the witness actually saw. The earlier spirits already explain why a changed voice alone is inconclusive. The bargain leaves the duration and degree of control unresolved.
+
+A friend who saw the blue invocation might try to ask which spirit is present after UM45. A witness to the powder has a different reason to be afraid. If a player stops Lapis in time, retain both earlier invocations and revisit the later reversal, pursuit and negotiations.
+
+## The High Ranker in the main webtoon
+
+Use the [ability article](https://towerofgod.fandom.com/wiki/Urek_Mazino/Abilities_and_Powers) and [history](https://towerofgod.fandom.com/wiki/Urek_Mazino/History) for search terms. The links below identify the relevant main-series installments. Some names and technical readings come from translations or community descriptions. Follow the edition in use for exact phrasing.
+
+| Search term | Original scene or tradition | Useful limit |
+| --- | --- | --- |
+| [Supreme King’s Scorching Fist of Death](https://towerofgod.fandom.com/wiki/Supreme_King%27s_Scorching_Fist_of_Death) · 패왕열사권 | [S2 E33](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-33/viewer?episode_no=113&title_no=95) at Zygaena. A close-range release through the fist, delivered with restraint, still gravely endangers Viole. The article flags the proposed Hanja as a translator’s interpretation. | Look for Miseng, the reason Viole intervenes and the second flower. Similar embarrassment over a move name on 2F is a character echo. It cannot date mastery of this technique. |
+| [Opera](https://towerofgod.fandom.com/wiki/Opera) and resistance to a Lighthouse | His boast about a tiny interval is often repeated as a hard numerical defense. Compare the boast with the stakes at [Zygaena](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-33/viewer?episode_no=113&title_no=95). | Holding someone still, tracking them, coordinating an evacuation and getting a photograph require different things. A failed restraint leaves other functions possible. |
+| [Kranos](https://towerofgod.fandom.com/wiki/Kranos) and [Quadrado](https://towerofgod.fandom.com/wiki/Quadrado) | The history of the ignition weapon connects a Great Pioneer to Urek. [S2 E224](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-224/viewer?episode_no=305&title_no=95) puts it in Yuri’s hands against Karaka. The two articles differ over how definite a loan was. | Record the former owner, the reported loss to Urek and Yuri’s use. The handoff date and terms remain open. It is absent from Urek’s starting inventory here. |
+| Concealing anklet and the finger strike | [S2 E246](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-246/viewer?episode_no=327&title_no=95) and [E247](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-247/viewer?episode_no=328&title_no=95) on 43F. Concealment, the limited output cited against Karaka and the physical gesture belong to one encounter. | A reference to one percent supplies no health bar or universal measure. Keep recognition, concealment and actual injury on separate lines in a save. |
+| Joe, the Workshop remedy and a local loss of Shinsu | [S2 E250](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-250/viewer?episode_no=331&title_no=95) through [E257](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-257/viewer?episode_no=338&title_no=95). Removing the Red Thryssa while preserving Joe requires an opening and help from Bam. | Distinguish physical movement in a hostile medium from control of that medium. A use of one baang against a weak point tells us what worked, leaving the maximum count open. The purple creature in [UM67](#src-side-story-upper-route) needs its own evidence. |
+| [Space Distortion](https://towerofgod.fandom.com/wiki/Space_Distortion) · 공간 왜곡 | [S2 E257](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-257/viewer?episode_no=338&title_no=95). Urek closes on Gustang over distance. Gustang warns about the danger of getting the technique wrong. | Give the arrival a destination, a reason to risk it and people who could be harmed. An early blue ring, an earring call, a warp facility and this personal maneuver have different evidence. |
+| [Data Urek](https://towerofgod.fandom.com/wiki/Data_Urek) | [S2 E296](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-296/viewer?episode_no=377&title_no=95) through [E308](https://www.webtoons.com/en/fantasy/tower-of-god/season-2-ep-308/viewer?episode_no=389&title_no=95). The Hidden Floor, an unstable record, the Sworn Enemy and the mirror fragments explain a smaller figure with goals of his own. | Tag the speaker in a save. The living man cannot learn a conversation by resemblance. The figure’s size cannot establish his childhood appearance or combat limits. |
+| Gorgon’s Fist / Fist of Gorgons | See the engagement with Luslec around [S3 E183](https://www.webtoons.com/en/fantasy/tower-of-god/season-3-ep-183/viewer?episode_no=601&title_no=95). The familiar thirty percent description concerns Shinsu reinforcement of the left arm for an exchange. | Keep the limb, action and opponent with the number. A delay can accomplish Luslec’s purpose despite a broken attack. There is no reliable conversion to Karaka’s encounter or to an early use of Light. |
+
+## When a profile looks more precise than the comic
+
+- **One baang, net shape, solar radiance and colors.** The wiki table combines observations and classifications. A visible net can describe that technique. A bright effect may be Shinsu, Light or both. Reserve any general statement about Urek’s innate quality, fixed form or maximum simultaneous count until there is direct support.
+- **Contracts.** The [Eternal Life Contract entry](https://towerofgod.fandom.com/wiki/The_Eternal_Life_Contract) discusses aging and cites old Q&A material. It supplies no witnessed signing by Urek during UM01–70. Do not turn a generic aging entry into a dated personal pact, immunity to death, a floor’s Shinsu agreement or permission to attack a Ranker.
+- **Speed and strength.** A light motif, a character’s boast and an opponent’s failed reaction tell us different things. Write down the gap crossed, whether someone saw the start, what blocked the view and what actually landed. Avoid a universal speed, immunity or ranking derived from those incidents.
+
+**For another entrant from Outside**, establish the character’s own experience with the local medium. In a training scene, an instructor can ask for a small, visible result. A lookout can see where the actual effect is forming. A teammate can offer a correction. Leave the player free to accept, refuse, reveal a different skill or stop. A shared origin grants none of Urek’s personal history, gear or techniques.
+<!-- END TowerOfGod/Canon/side_story/power.md -->
+
+---
+
+[Contents](#volume-contents) · `TowerOfGod/Canon/side_story/upper_route.md`
+
+<a id="src-side-story-upper-route"></a>
+
+<!-- BEGIN TowerOfGod/Canon/side_story/upper_route.md -->
+# Urek Mazino · Lesters market, the canyon shelter and the Ari wedding
+
+[Prequel index](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-index) · [City and 4F chronology](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-city) · [5F chronology](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-moon) · [Two eras](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-bridge)
+
+**UM49–70 spoilers.** Use this field guide when a character walks into a scene with only local knowledge. The chronology files track the outcomes. Here the questions are where someone can stand, what they can recognize and how a report can reach them.
+
+**Evidence.** Panel notes point to the Korean original. The linked Tower of God Wiki pages on Fandom supply names, visual cues and interpretations. Korean and Japanese community profiles and translated blog archives preserve additional readings. All three kinds of supplementary source can repeat one another. The scene suggestions below are possibilities for play.
+
+## 3F · From the lodgings to the market
+
+**The first report.** The wiki identifies the sleeping blond victim as [Leb](https://towerofgod.fandom.com/wiki/Leb) and Garam’s crab-like companion as [Manmyan](https://towerofgod.fandom.com/wiki/Manmyan), a Regular. For someone investigating [UM49][src-side-story-upper-route-u49]–[50][src-side-story-upper-route-u50], separate the killing in the lodgings, Garam’s own shot and the interrupted attack in Rohan’s room. A person who wakes at the sound of the last attack cannot identify Leb’s killer on that evidence alone. Later, Manmyan’s own account and the creature that emerges from him complicate what Garam thinks happened. See [UM51][src-side-story-upper-route-u51] and [the investigation](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-city).
+
+**The way in.** The [3rd Floor](https://towerofgod.fandom.com/wiki/3rd_Floor) entry places distant observers in a floating castle above the forest. In [UM50][src-side-story-upper-route-u50], look across rough water at the arched crossing and the high wall. In Garam’s recollection in [UM51][src-side-story-upper-route-u51], the city is round. Narrow waterways run between blocks and around a circular central plaza with a fountain. A building overlooks the square. The story shows an approach over water. It supplies no complete count of exits.
+
+| Where a person waits | What they can pick up | What needs another source |
+| --- | --- | --- |
+| Near the crossing | Movement over the bridge, the direction of the crowd, whether whether someone is returning | A claim that the last person has left every building. The proctor in glasses allows expulsion or killing and sets one week to bring occupancy to zero. [UM50][src-side-story-upper-route-u50] |
+| In the market | Who worked that day, which traders fell ill, who heard the public result | The mayor’s private count or the source of the medicine. The public and private counts swap the same two figures. [Vote and outbreak](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-city) |
+| Above the forest | Broad movement and visible destruction, if the observers are watching | A conversation in a closed office. Establish a device, a witness or a report before quoting it. [3rd Floor](https://towerofgod.fandom.com/wiki/3rd_Floor) |
+
+**Baek Ryun on shift.** In the closing market sequence of [UM50][src-side-story-upper-route-u50], the proprietor has set out the produce. Wooden bins hold red fruit, striped melons, greens and long purple vegetables. He leaves Baek in charge and asks him to clean up at closing. A customer remarks that Baek holds the price while throwing in an extra apple. He is silver-haired and gold-eyed, in a dark blue outer layer over white. Play him as a practiced seller who remembers the terms of a deal. Someone asking him to leave immediately is also asking him to break a small promise. His later insistence on evidence about the ballots has a social cost among people who know him here.
+
+**The mayor at home and away.** [Ari Encho](https://towerofgod.fandom.com/wiki/Ari_Encho) and [Ari Marie](https://towerofgod.fandom.com/wiki/Ari_Marie) describe childhood playmates one generation apart. Marie calls him uncle. The wiki connects his silence about the stalled climb to his mother’s fear of family embarrassment. This helps explain why the man who can speak for a whole city is anxious about approaching his relatives. A merchant can know the mayor’s record without knowing his house. Reveal the connection to the traveling party at the family visit in [UM62][src-side-story-upper-route-u62]. Treat claims that relatives arranged particular examination results as inferences requiring separate evidence.
+
+## 4F · Three places a report can go wrong
+
+### The exposed road
+
+The [4th Floor](https://towerofgod.fandom.com/wiki/4th_Floor) entry describes reddish cliffs. A disturbance on the road, the exchange between the fighters and the danger underground occupy different sight lines. Someone watching the sky can see a change of trajectory and miss the reason for it.
+
+- **Latur’s attention.** The [Korean profile](https://d.namu.moe/w/%EB%9D%BC%ED%88%AC%EB%A5%B4%28%EC%8B%A0%EC%9D%98%20%ED%83%91%29) reads his anger as a response to the difference between the revival Obrion described and the Mago he finds. His teasing about the men who follow Urek and his readiness to withdraw at Mago’s urging give him a voice beyond carrying orders. He can taunt an opponent while listening for a single intervention from the host’s direction. [UM54][src-side-story-upper-route-u54] · [UM56][src-side-story-upper-route-u56]
+- **The turn.** In [UM56][src-side-story-upper-route-u56], watch Urek’s open hand and his surprise when the blue attack changes course. Latur also registers the turn toward him. In [UM57][src-side-story-upper-route-u57], Garam’s danger interrupts a different exchange. Ask which turn a witness saw before using their report to claim who aimed at whom. The [Latur profile](https://d.namu.moe/w/%EB%9D%BC%ED%88%AC%EB%A5%B4%28%EC%8B%A0%EC%9D%98%20%ED%83%91%29) describes evasion yet also uses the attack to estimate durability. Avoid a numerical comparison from that account.
+- **The name of the weapon.** The [Korean Eduan profile](https://www.namu.moe/w/%EC%BF%A4%20%EC%97%90%EB%93%9C%EC%95%88) distinguishes his marlin epithet, the lightning monocle used to inspect Mago and *Marlin Gigante* in the earlier fight. A [translated SIU blog archive, first season #40][src-side-story-upper-route-blog] separately describes a limited set of eleven Great Blue Spears with ignition capability. Blue light or a curved flight path alone cannot identify an individual weapon, an ignition or a repeat of the earlier named technique. The archive’s reference to Lighthouse-assisted aim also requires an operator in the actual scene.
+
+### The shelter
+
+The [UM58 wiki entry](https://towerofgod.fandom.com/wiki/Ep.58:_Onis) is useful for finding the episode. The host’s explanation comes from [UM58][src-side-story-upper-route-u58] itself. A round brick bathing space, steaming tub and lamp in [UM56][src-side-story-upper-route-u56] make the shelter look hospitable. Later, a closed door separates Gojung from the person calling him. The exit shown after the confrontation is a ladder to a round opening overhead.
+
+| Moment | Play the information gap |
+| --- | --- |
+| Before the door opens | Encho threatens to shout into his Pocket and alert companions outside. The threat is part of a bargain. He offers silence and access to the others’ rooms if Onis spares him. A rescue from outside needs an actual warning or an independent reason to come looking. |
+| While Onis is frozen | Onis has a human-looking upper body and a long segmented body with many legs. The host says he fell in love with her and that she would eat only living humans. He takes the blame and argues that she was feeding to survive. This is his defense of the arrangement. It establishes no diet for a whole species. |
+| At the ladder | Urek turns that logic back on the host. Anyone leaving before the final encounter can report his plea and the condition of the room. A character staying behind to watch or help changes who can later describe the outcome. |
+
+### The measuring hall
+
+The [4th Floor](https://towerofgod.fandom.com/wiki/4th_Floor) and [Ari Todd](https://towerofgod.fandom.com/wiki/Ari_Todd) pages distinguish the surface test building from the open cliffs where Todd investigates. In [UM59][src-side-story-upper-route-u59], ten outlets are on the pillar and three on the wall of a round chamber. A candidate kneels to put a palm on a small circular contact on the raised disc. After the first four-gate result, an announcement directs the candidate across a bridge that extends toward the platform. Other people can watch the result. Keep the apparatus, the operator’s interpretation and the candidate’s intent separate.
+
+For play, an observer hearing **four** can repeat that Berber passed. Someone seeing **ten** beside Urek still needs to know how hard he tried. Baek’s **thirteen** draws interest from people outside the hall. [UM66][src-side-story-upper-route-u66] shows Bolt watching the pool through a display and hoping to see the power from the test again. The later surveillance gives the result a consequence beyond the [pass schedule](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-city). Keep the wiki’s estimates of examiner combat ability out of official results.
+
+## 5F · Who can get through the door
+
+### From the *Screw* to Ari custody
+
+[WEBTOON’s English episode heading](https://usw-m.webtoons.com/en/fantasy/tower-of-god-urek-mazino/ep-61-the-woman-who-guards-the-well-and-delamode-1/viewer?episode_no=61&title_no=8136) gives **Delamode** for 델라모드. The wiki indexes him as [Ha Delamode](https://towerofgod.fandom.com/wiki/Ha_Delamode). Keep the short name until someone knows about his mother. An accurate description can circulate long before his family history.
+
+| Contact | How to recognize the encounter | What the encounter earns |
+| --- | --- | --- |
+| Jack and [Jasmine](https://towerofgod.fandom.com/wiki/Jasmine) | A Regular tries to reach a crew member. In the paneled corridor a man in a red uniform points Jack out as a terrorist and orders him killed. Later Baek reaches over Jack’s shoulder with light around his hand at the doorway. [UM61][src-side-story-upper-route-u61] | A witness down the hall can honestly repeat the accusation. Someone entering the cabin can investigate the captain’s treatment of Jasmine. The same event can produce two incompatible passenger accounts. |
+| Delamode | Swept-back dark hair and striking blue-green eyes. Watch the difference between the rescuer’s white shirt and the groom’s dark suit. The wiki attributes the Ranker identification to Berber and a concern about Ha reprisals to Evelyn. [UM61][src-side-story-upper-route-u61] · [UM63][src-side-story-upper-route-u63] | The rescue earns a favorable hearing. Evelyn’s political calculation remains a hypothesis about why the family might act indirectly. It cannot establish the terms of a deal between families. |
+| [Ari Colombo](https://towerofgod.fandom.com/wiki/Ari_Colombo) | Red-rimmed dark glasses, reddish hair and a high-collared blue uniform. He speaks courteously while detaining Delamode on suspicion of attempting to steal the key. When a subordinate reports the wedding, he reaches for a weapon. [UM63][src-side-story-upper-route-u63] | The subordinate addresses him as **지배인**, manager. Give him venue personnel and the power to interrupt a ceremony. The title alone conveys neither Floor Ruler authority nor a confirmed Ranker grade. |
+| [Ari Bolt](https://towerofgod.fandom.com/wiki/Ari_Bolt) | The 5F examiner addresses the group through a hovering gold-edged Observer with a circular center and cyan display rings. He invokes fairness and offers to send the room location to their Pockets. Blue-uniformed guards with slender weapons remain in the corridor. [UM63][src-side-story-upper-route-u63] | A recipient can share directions. The message provides no proof of permission to enter. A guard can carry out Colombo’s instructions while an examinee sincerely believes Bolt wants them inside. |
+
+**Equipment continuity.** The [translated blog archive, entry #221][src-side-story-upper-route-blog] discusses why an Observer matters even when a strong fighter is present. Here, trace what changes hands. Bolt supplies a location through the Observer and a Pocket. At the pool he watches a screen. Later the flying device can lead a captive away and speak to him. A person intercepting the first message has no demonstrated access to the later conversation. In [UM67][src-side-story-upper-route-u67], the other party to that conversation learns of a clandestine group drawn from several families. Keep Bolt’s account of its dealings with FUG separate from the orders Colombo gives his guards.
+
+### At the ceremony and below it
+
+**Before the lights fail.** Look for petals, tall candles and round lights set into the aisle. Garam changes into a short pale dress, Evelyn accompanies Marie and Urek turns up in his usual hoodie, shorts and backward cap. Garam’s objection to his clothes is funny because she takes the occasion seriously. Marie’s dark pointed pendant wrapped in gold stands out against white. A guest can describe it in detail while being wrong about what it opens. [UM63][src-side-story-upper-route-u63] · [UM64][src-side-story-upper-route-u64]
+
+**The replacement groom.** [Po Bidau Penin](https://towerofgod.fandom.com/wiki/Po_Bidau_Penin) has light brown hair cut in a bowl shape. His rank remains uncertain. In [UM65][src-side-story-upper-route-u65], after Obrion demands the key, Penin reaches into his clothes. Holding a narrow strip, he describes Shinsu becoming fire and rising over his enemies. The flames spread above them. Latur comments on the use of language to manipulate Shinsu. Record speech, object, placement and effect separately. The scene leaves open whether the strip is essential, whether silencing him would end an existing blaze and how much of the technique another Po Bidau could reproduce.
+
+**Two searches.** Someone following the necklace goes down toward the chamber that floods. Someone following the powder on Marie’s clothing heads out to the lodging pool. In [UM66][src-side-story-upper-route-u66], Latur complains that he was told to wait at the first site. At the second, the poolside group sees Baek run toward Delamode while a distant viewer watches the scene from above on a screen. A UCC who notices the surveillance can raise an alarm without knowing what Bolt hopes will happen.
+
+## The pool, sea, shelter and desert
+
+Keep one record per sighting. Fandom’s descriptive page titles make useful search terms. A character who sees a shape in the water need not know any of them.
+
+| Sighting | What to keep distinct | Next observable sign |
+| --- | --- | --- |
+| [Unnamed Snake Master](https://towerofgod.fandom.com/wiki/Unnamed_Snake_Master) in Lesters | The wiki describes a humanoid pursuer with snake transformations at the hands and head. Track this encounter apart from Manmyan and the snake that emerges from him. [UM52][src-side-story-upper-route-u52] | Urek’s encounter with another snake inside the first gives reason to doubt that breaking a head settles the pursuit. It supplies no count of surviving bodies. |
+| The pool serpent | The blood at the pool produces a manifestation. A pale eye reflects Baek and the people near him. His light draws attention before the next creature appears. [UM65][src-side-story-upper-route-u65] · [UM66][src-side-story-upper-route-u66] | The Princess expressly distinguishes what follows from the snake. Look for the pink-ringed eye and purple appendages. |
+| [Purple Thryssa](https://towerofgod.fandom.com/wiki/Purple_Thryssa), also Violet Bari (자색 바리) | The wiki tracks the creature through Urek’s kick. Baek is still in its hold. Urek needs a clear attack that spares his friend and the onlookers. [UM67][src-side-story-upper-route-u67] · [Wiki episode register](https://towerofgod.fandom.com/wiki/Ep.67:_The_Hidden_Well_and_Moonlight_%284%29) | [Ari Jen](https://towerofgod.fandom.com/wiki/Ari_Jen), responsible for guarding the wells, catches Urek in broad red bands. Bolt’s device gains distance. Eduan later bargains for Baek’s release at sea. Keep the reference to V within earshot of that exchange. [UM68][src-side-story-upper-route-u68] |
+| [Red Da’an escapee](https://towerofgod.fandom.com/wiki/Unnamed_Red_Da-an_Tribe_Ranker) | The profile calls him a former friend of the Heads. His private recollection establishes the basis for that reading. At the shelter Marie can describe the theft of Delamode’s likeness. [UM69][src-side-story-upper-route-u69] | The wiki attributes three killings to the intruder. Jen blames the Dolphin Queen for her son’s death and Garam challenges her. Let the witnesses disagree even when the narrator knows the casualties. [UM70][src-side-story-upper-route-u70] |
+| [Unnamed White Snake](https://towerofgod.fandom.com/wiki/Unnamed_White_Snake) | The red-eyed serpent has pale, smoke-like edges. The profile links it to the interception of the fugitive wearing the groom’s face. Distinguish that disguise from Penin’s very real status as another marriage candidate. | In [UM70][src-side-story-upper-route-u70], the caption places the conversation somewhere in a desert. The snake reluctantly agrees to cooperate. Only then does a streak of gold herald Urek. Someone following him can witness the confrontation and still miss the terms. |
+
+**The limits of the family profiles.** An [older Japanese family guide](https://wikiwiki.jp/towerofgod/%E5%8D%81%E5%AE%B6%E9%96%80) lists Ari Han at rank 18. The [Korean Ari Shin profile](https://www.namu.moe/w/%EC%95%84%EB%A6%AC%20%EC%8B%A0) flags that number as unconfirmed and extrapolates a possible scouting specialty from [Ari Bright Sharon](https://namu.moe/w/%EC%95%84%EB%A6%AC%20%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%B8%20%EC%83%A4%EB%A1%A0). Use the [UM68][src-side-story-upper-route-u68] caption for Shin’s identity. For what she actually does, [UM69][src-side-story-upper-route-u69] shows water spiraling outward from her hand, Eduan’s warning about the residential area and his lightning spreading through the mass of water. A coastal witness can describe that sequence. Leave Sharon’s specialized skills, Han’s old ranking and theories of succession out of that report.
+
+**After the call.** The [Fandom finale register](https://towerofgod.fandom.com/wiki/Ep.70:_Rising_Moon_%28Series_Finale%29) repeats Encho in the cast. Count him once. Keep separate lists for the people killed, the two coffins on the water, the recipients of the test result and the people who actually reach the warp point. Use [the ending in scene order](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-moon) when resuming after the funeral.
+
+[src-side-story-upper-route-blog]: https://mangahelpers.com/forum/threads/lighthouse-siu-blog-posts-tog-info.2997388/
+[src-side-story-upper-route-u49]: https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=49&titleId=838432&week=tue
+[src-side-story-upper-route-u50]: https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=50&titleId=838432&week=tue
+[src-side-story-upper-route-u51]: https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=51&titleId=838432&week=tue
+[src-side-story-upper-route-u52]: https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=52&titleId=838432&week=tue
+[src-side-story-upper-route-u54]: https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=54&titleId=838432&week=tue
+[src-side-story-upper-route-u56]: https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=56&titleId=838432&week=tue
+[src-side-story-upper-route-u57]: https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=57&titleId=838432&week=tue
+[src-side-story-upper-route-u58]: https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=58&titleId=838432&week=tue
+[src-side-story-upper-route-u59]: https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=59&titleId=838432&week=tue
+[src-side-story-upper-route-u61]: https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=61&titleId=838432&week=tue
+[src-side-story-upper-route-u62]: https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=62&titleId=838432&week=tue
+[src-side-story-upper-route-u63]: https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=63&titleId=838432&week=tue
+[src-side-story-upper-route-u64]: https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=64&titleId=838432&week=tue
+[src-side-story-upper-route-u65]: https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=65&titleId=838432&week=tue
+[src-side-story-upper-route-u66]: https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=66&titleId=838432&week=tue
+[src-side-story-upper-route-u67]: https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=67&titleId=838432&week=tue
+[src-side-story-upper-route-u68]: https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=68&titleId=838432&week=tue
+[src-side-story-upper-route-u69]: https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=69&titleId=838432&week=tue
+[src-side-story-upper-route-u70]: https://m.comic.naver.com/webtoon/detail?listPage=1&listSortOrder=DESC&no=70&titleId=838432&week=tue
+<!-- END TowerOfGod/Canon/side_story/upper_route.md -->
+
+---
+
+[Contents](#volume-contents) · `TowerOfGod/Canon/side_story/opening.md`
+
+<a id="src-side-story-opening"></a>
+
+<!-- BEGIN TowerOfGod/Canon/side_story/opening.md -->
+# At the threshold · Urek’s era
+
+**Interactive opening.** This sheet can be read alone. It gives no outcomes of later tests. The user controls the newcomer. A collected volume or a linked page may reveal future events.
+
+**If the user is entering from Outside**, keep their status private until there is a reason to know it. Check the supplied profile and save. Leave their name, abilities, possessions, memories, motives and prior contact with other people as supplied or open. Another outsider can have a different route here. Nothing about this premise assigns a shared homeland.
+
+Pin one moment. If the user already chose a later encounter, start at that encounter. If they said only “I come in with Urek,” clarify whether they intend to be beside him at the threshold or to reach the same group later. A separate arrival nearby is the least intrusive starting point when no meeting is specified.
+
+## What can be shown
+
+- A figure with long ears carries a staff tipped with a blue sphere. Use a name once introduced or recognized. Check the line of sight and whether conversation is intelligible before giving private information. A gesture or an unanswered question can precede a translation device.
+- If simultaneous arrival is established, a short-haired man in a light hooded top has his own urgent business. Let him attend to it. A new witness hears only the part of the exchange that overlaps. If the user arrives separately, leave him offstage.
+- Treat the response to this particular newcomer as a new encounter. Leave any equipment, examination, onward passage, companion or promise undecided until established in play.
+
+## One possible opening
+
+*Original scene for an independent arrival with a common language established.*
+
+The blue sphere at the end of the staff moves a little to the left. Its light reaches the ground on either side of the doorway.
+
+The figure holding it looks past you for a moment.
+
+“Should I wait for someone else?”
+
+**Stop here.** The question gives the user room to speak, observe, act or stay silent. If the player says nothing, let the figure react to the silence. Do not supply what the newcomer meant by it.
+
+For a handoff keep the relative moment, who was present, any words actually understood, what the newcomer showed, any agreement reached and the next unanswered action. No assumed conversation offstage.
+<!-- END TowerOfGod/Canon/side_story/opening.md -->
+
+---
+
+[Contents](#volume-contents) · `TowerOfGod/Canon/side_story/play.md`
+
+<a id="src-side-story-play"></a>
+
+<!-- BEGIN TowerOfGod/Canon/side_story/play.md -->
+# Playing an independent climb during Urek’s era
+
+[Phase 4](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-index) · [Scene order](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-windows) · [People](TOG_03_Characters_and_Relationships.md#src-side-story-people) · [Change record](#src-checkpoints-branch)
+
+These are **worked alternatives** around the published story. Each intervention belongs to the active project. None is a missing episode. The user's character can pass through a scene without joining Urek. A hostile, curious or absent Urek can all be reasonable depending on the evidence.
+
+When using [Fandom and older profiles](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-fandom), check the [cast index](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-appearances) for leads and the [scene stops](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-windows) for what a speaker can actually use.
+
+## Bringing in a second outsider
+
+| Situation | What to establish | Consequence to resist assuming |
+| --- | --- | --- |
+| Headon speaks with both entrants | Pin the start and end of the overlap. Who heard the warning, who could translate, and whom did Headon address? | Urek's determination to enter decides his own action. It provides no answer on the newcomer's behalf. |
+| The second entrant reaches 2F separately | Preserve who granted passage, arrival point and eligibility. A person seen falling from the sky might be mistaken for a transported candidate. | The proctor learns the conversation at the entrance only by a report, record or direct witness. |
+| The user sees something familiar in Light | Ask for the relevant part of the user's prior experience if recognition matters. A description of color is weaker evidence than predicting an effect or knowing an order. | No automatic kinship with Urek, recognition by Mago, immunity, jewel or knowledge of Phantaminum. |
+| The player wants to join the official cohort | Count seats at the chosen stop. Agree whether they occupy an untracked place, cause a displacement or take a parallel test. Log who loses an opportunity. | A fourth teammate in a triple or a sixth signature on a five-person entry changes the terms. |
+| The user arrives on 3F or 5F during these events | Date the encounter independently of the crossing. Record a viable pass, residence, job, transport or invitation and the reason the two paths intersect. | An unexplained gate on a higher floor is a new premise. No fabricated past victories or acquaintance. |
+
+**Power checks.** Start from what the user has established. Separate sensing a medium, moving it, surviving local conditions, understanding a rule and having legal access. At the first sign of exceptional strength a witness can step back, change an offer, call a superior or misidentify a family talent. A credible label needs a better source. [Outside precedents](TOG_01_World_Laws_and_Sources.md#src-outside-precedents) and [abilities](TOG_01_World_Laws_and_Sources.md#src-outside-abilities) are narrator references spanning both journeys. Use only the underlying distinctions in early dialogue.
+
+## Where a small action becomes a large change
+
+| Opening and canon pressure | Local intervention | Follow the consequence until the route is viable again |
+| --- | --- | --- |
+| [UM03–04](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-first-tests) · a candidate needs a partner | The UCC translates a rule and steps aside. | If the same picks stand, keep the teams and record who owes a favor. If a selector changes their pick, rebuild all affected triples, then recheck the secret entrants and their targets. |
+| [UM05–07](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-first-tests) · a teacher presses Evelyn | The UCC offers to handle the animal. | If the offer is refused the lesson can continue. If the animal never touches her, this class lacks its most alarming evidence. Preserve Evelyn's own knowledge. A later rumor needs a source. |
+| [UM16–25](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-crown-crisis) · simultaneous attacks | The UCC diverts the Bull or gives a precise warning to Baskerville. | Determine travel time and who receives it. A saved proctor can challenge the announcement and identify an attacker. A diverted Bull may never supply Urek with the same information. Revisit his target, the succession and losses individually. |
+| [UM35 and UM48](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-wishes) · two collective decisions | The UCC argues publicly for one wish. | Verify whether they are eligible and whether they can change another voter's incentives. Public assent leaves a private wish open. If the first outcome changes, reconsider Jeanne's presence and the later request before using the second scene. |
+| [UM49–53](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-city) · residents weigh their future | The UCC duplicates the tally before it changes. | A dated copy with witnesses gives a different challenge from Baek's perception. The mayor can dispute custody. Even a proven result leaves the test deadline, the sick and the residents' attachment to home. If Urek never plays the villain, find out whether Baek has another reason to follow. |
+| [UM59–60](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-city) · scarce passes | A climber offers to trade or carry someone through. | Verify the actual owner, validity, number of seats and conditions. A favor can change who needs the 5F test. It cannot silently change the examiner's jurisdiction. |
+| [UM64–67](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-moon) · two apparent destinations | The UCC keeps the pendant in view while someone follows the groom. | Write two reports with separate send times. A reliable early warning might reroute a party. If Baek is removed from danger, reconsider Urek's restraint and whether the conditions for the later intervention survive. |
+| [UM70](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-moon) · the group has a pass | The player offers to accompany Baek. | Baek still chooses. The offer can affect his support and the next departure. It gives the player no knowledge of the Heads' private terms. Record which terms, if any, anyone accepts. |
+
+## Run a turn in each mode
+
+These examples use a **fictional shop counter on 3F** during the dispute. The player has put down an envelope. A clerk and a sick resident are present. Only the player knows the contents. The public count has yet to be read.
+
+- **Interactive.** The clerk wipes both palms on his apron and slides the envelope away from a wet patch. “Who do you want me to give this to?” A cough comes from behind the flour sacks. Pause for the user. Keep both the contents and the recipient open.
+- **Narrative.** Across the lane a shopkeeper closes one shutter, leaving the other open so a late voter can find the place. Inside, the sick resident asks the clerk to fetch water. The clerk must choose between leaving the counter and calling a neighbor. Advance the background to the next established deadline. Keep the player's envelope where the handoff left it unless someone acts on it.
+- **Hybrid.** The clerk calls for his neighbor. By the time she gets there the line outside has doubled. He holds the envelope by a dry corner. “She can take it over with the others. Is that all right?” Return control before permission, disclosure or refusal.
+
+A short NPC thought should reflect an immediate concern such as the wet paper or who saw a delivery. A clerk has no privileged access to the mayor's count. Preserve the user's language preference and chosen thought style. Dialogue here is original writing.
+
+## Handoff across years
+
+Record the episode and last action, floor, legal status, pass holder, injuries, debts, objects, messages sent and received, surviving witnesses and which published causes still hold. Follow the project's incremental save policy. A later era requires its own endpoint. A witness may have died, changed allegiance or kept a promise of silence. Ask for any consequential choice during the gap before making it part of the player's history. The [bridge](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-bridge) gives examples for a mixed-era campaign.
+<!-- END TowerOfGod/Canon/side_story/play.md -->
+
+---
+
+[Contents](#volume-contents) · `TowerOfGod/Graph/urek/README.md`
+
+<a id="src-graph-urek-readme"></a>
+
+<!-- BEGIN TowerOfGod/Graph/urek/README.md -->
+# Urek Mazino · canon and witness queries
+
+[Phase 4](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-index) · [42 stops](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-windows) · [Episode finder](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-episodes) · [Graph tool](https://github.com/Blue-Cheesecake/NovelsContext/blob/d96a9660b0e1cfe361b2c378201196b4b1e61033/Utilities/KnowledgeGraph/README.md)
+
+Use project `TowerOfGod`. Both lookups below use the **same U01–U42 counter** for this earlier era. Take the last completed action, drop the U and use the integer for `--at`. Before U01 start with [the opening](#src-side-story-opening) alone. None of these numbers correspond to an episode, floor, day, player save or the main webtoon graph.
+
+| Run | What is indexed | Use |
+| --- | --- | --- |
+| [urek](https://github.com/Blue-Cheesecake/NovelsContext/blob/d96a9660b0e1cfe361b2c378201196b4b1e61033/TowerOfGod/Graph/urek/graph.jsonl) · [changes](https://github.com/Blue-Cheesecake/NovelsContext/tree/d96a9660b0e1cfe361b2c378201196b4b1e61033/TowerOfGod/Graph/urek/changes) | Canon event summaries, witness limits, mentions and selected relationships | Can be inherited as shared canon. Mentions can concern an absent person. A historical action does not set permanent ownership or allegiance. |
+| [urek_pov](https://github.com/Blue-Cheesecake/NovelsContext/blob/d96a9660b0e1cfe361b2c378201196b4b1e61033/TowerOfGod/Graph/urek_pov/graph.jsonl) · [changes](https://github.com/Blue-Cheesecake/NovelsContext/tree/d96a9660b0e1cfe361b2c378201196b4b1e61033/TowerOfGod/Graph/urek_pov/changes) | 64 dated observations for 19 holders | Query directly with `--pov`. Private knowledge stays separate from an inherited world history. |
+
+## Search names from the episode lists
+
+The [community roster index](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-appearances) can locate people beyond the graph’s selected relationships. The two runs accept the following spellings where the person is indexed. A name match does not tell a witness what happened.
+
+| Graph name | Other search terms |
+| --- | --- |
+| Gisli | Gisley, 기슬리 |
+| Pax | Fox, 팍스 |
+| Poudre | Fedre, 프드레 |
+| Bell | Bel |
+| Obrion | Aubrion, Aubryon |
+
+For example, use `--entity Fox` on the canon run at U12 to check the casualty, or `--pov Gisley` on the witness run at U06 to check the dog incident. The Princess stays under `princess` throughout. Her later name belongs to a dated observation. See [Phase 4.1](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-side-story-fandom) for conflicts that remain outside the graphs.
+
+## Check what someone could say
+
+From the repository root, compare U08 (duel authorization) with U09 (conversation after the fight).
+
+```sh
+kg=Utilities/KnowledgeGraph/kg.py
+world=TowerOfGod/Graph/urek/graph.jsonl
+voices=TowerOfGod/Graph/urek_pov/graph.jsonl
+python3 -B "$kg" query "$world" --project TowerOfGod --run urek --layer canon --at 8 --entity u08 --predicate knowledge_boundary
+python3 -B "$kg" query "$voices" --project TowerOfGod --run urek_pov --at 8 --pov administrator --entity urek --predicate origin
+python3 -B "$kg" query "$voices" --project TowerOfGod --run urek_pov --at 8 --pov danjon --entity urek --predicate origin
+python3 -B "$kg" query "$voices" --project TowerOfGod --run urek_pov --at 9 --pov danjon --entity urek --predicate origin
+```
+
+The Administrator has an entry at U08. Danjon has no indexed origin statement there, then has Urek's disclosure at U09. For the moon conversation use `--pov urek --entity baek --predicate birthplace` at 34 and 35. For the Princess use `--pov princess --predicate name` at 38 and 39. The alias list deliberately omits the late name.
+
+An empty result means unindexed at this cutoff. Asking for a person before their first record can yield an unknown-entity error. Use the latest testimony, its stance, the speaker’s source and evidence in the active project. The observations describe what was learned or believed at a particular point. They do not certify a present belief, an accurate accusation or that the user was there. A flashback is indexed when disclosed. The witness may have known earlier.
+
+## Use as a project baseline
+
+Supply only the canon reference in a story save's `inherits` array. For example, just after the duel conversation use the following entry.
+
+```json
+{"as":"um","path":"TowerOfGod/Graph/urek/graph.jsonl","project":"TowerOfGod","run":"urek","at":9}
+```
+
+Use qualified IDs such as `um:urek`. Write player changes in the story project. Advance the parent only through compatible actions. If a branch saves a casualty, record an explicit exception before the published death could enter the project. For stories starting in Bam’s time use the [main graph](#src-graph-webtoon-readme) and [bridge](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-bridge) to select the specific past fact that actually reached the speaker. Matching names across runs do not automatically merge entities.
+
+For remote queries append `--repo Blue-Cheesecake/NovelsContext --ref` and a revision that contains both graphs. For a local rebuild use a fresh output path.
+
+```sh
+scratch=$(mktemp -d)
+for run in urek urek_pov
+do
+  folder="TowerOfGod/Graph/$run"
+  python3 -B Utilities/KnowledgeGraph/kg.py check "$folder/graph.jsonl"
+  python3 -B Utilities/KnowledgeGraph/kg.py update "$scratch/$run.jsonl" "$folder"/changes/*.jsonl
+  cmp "$folder/graph.jsonl" "$scratch/$run.jsonl"
+done
+```
+<!-- END TowerOfGod/Graph/urek/README.md -->
+
+---
+
+[Contents](#volume-contents) · `TowerOfGod/Graph/urek_pov/README.md`
+
+<a id="src-graph-urek-pov-readme"></a>
+
+<!-- BEGIN TowerOfGod/Graph/urek_pov/README.md -->
+# Urek Mazino · witness index
+
+[Query examples, interpretation and rebuild](#src-graph-urek-readme) · [Witness passages](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-windows) · [Compiled records](https://github.com/Blue-Cheesecake/NovelsContext/blob/d96a9660b0e1cfe361b2c378201196b4b1e61033/TowerOfGod/Graph/urek_pov/graph.jsonl) · [Changes](https://github.com/Blue-Cheesecake/NovelsContext/tree/d96a9660b0e1cfe361b2c378201196b4b1e61033/TowerOfGod/Graph/urek_pov/changes)
+
+Use `--project TowerOfGod --run urek_pov --pov HOLDER --at NUMBER`. The holder is the person whose knowledge is being checked. Use `--entity` for the subject of the observation. Cutoffs U01–U42 match the [earlier canon run](#src-graph-urek-readme). Query this witness run directly. It contains private statements and beliefs and is ineligible as a shared canon parent.
+<!-- END TowerOfGod/Graph/urek_pov/README.md -->
+
+---
+
 [Contents](#volume-contents) · `TowerOfGod/Canon/outside/opening.md`
 
 <a id="src-outside-opening"></a>
@@ -169,7 +558,7 @@ Record the last completed user action, exact location relative to the crossing, 
 <!-- BEGIN TowerOfGod/Canon/outside/index.md -->
 # Phase 3 · An Irregular enters from Outside
 
-**For a first turn with no later plot information, load [the opening sheet](#src-outside-opening) alone.** The rest of this guide is for the narrator. It follows SIU’s main webtoon through **Season 3 Episode 235**. The anime is a secondary reference for adaptation choices. The Urek Mazino prequel has its own chronology.
+**For a first turn with no later plot information, load [the opening sheet](#src-outside-opening) alone.** The rest of this guide is for the narrator. It follows SIU’s main webtoon through **Season 3 Episode 235**. The anime is a secondary reference for adaptation choices. For an Irregular entering during Urek’s climb use [its own opening](#src-side-story-opening), [UM chronology](TOG_02_Timeline_Story_and_Checkpoints.md#src-side-story-windows) and [witness records](#src-graph-urek-readme).
 
 [Collection](TOG_01_World_Laws_and_Sources.md#src-index) · [Phase 2 research map](TOG_01_World_Laws_and_Sources.md#src-phase-2) · [Episode evidence](TOG_05_Episode_Index_TV_and_Urek_Mazino.md#src-outside-sources) · [Interactive play](TOG_01_World_Laws_and_Sources.md#src-00-start-here)
 
@@ -485,7 +874,7 @@ Save one line for each changed fact in the active project. A usable example is �
 
 [Start a scene](#src-outside-opening) · [Evidence rows](TOG_02_Timeline_Story_and_Checkpoints.md#src-outside-disclosures) · [Main canon parent](#src-graph-webtoon-readme) · [Scene lookup](#src-graph-scenes-readme)
 
-This optional **outsider** run indexes 66 dated observations, statements and interpretations for 22 point-of-view holders, across 39 disclosures in the original serial. Query it separately. The [graph](https://github.com/Blue-Cheesecake/NovelsContext/blob/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/TowerOfGod/Graph/outsider/graph.jsonl) uses POV edges. The existing webtoon run remains the canon parent for project inheritance. The shared data contains no UCC, proposed encounters, anime events or prequel additions.
+This optional **outsider** run indexes 66 dated observations, statements and interpretations for 22 point-of-view holders, across 39 disclosures in the original serial. Query it separately. The [graph](https://github.com/Blue-Cheesecake/NovelsContext/blob/d96a9660b0e1cfe361b2c378201196b4b1e61033/TowerOfGod/Graph/outsider/graph.jsonl) uses POV edges. The existing webtoon run remains the canon parent for project inheritance. The shared data contains no UCC, proposed encounters, anime events or prequel additions.
 
 ## What can Khun tell the group?
 
@@ -548,7 +937,7 @@ For an alternate story, compare the actual witnesses, route of communication and
 
 ## Verification
 
-The [reviewed changes](https://github.com/Blue-Cheesecake/NovelsContext/tree/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/TowerOfGod/Graph/outsider/changes) cite the Markdown ledger by line. To check the evidence and rebuild a copy without touching a live graph, use an empty temporary directory.
+The [reviewed changes](https://github.com/Blue-Cheesecake/NovelsContext/tree/d96a9660b0e1cfe361b2c378201196b4b1e61033/TowerOfGod/Graph/outsider/changes) cite the Markdown ledger by line. To check the evidence and rebuild a copy without touching a live graph, use an empty temporary directory.
 
 ```sh
 python3 -B Utilities/KnowledgeGraph/kg.py check TowerOfGod/Graph/outsider/graph.jsonl
@@ -557,7 +946,7 @@ python3 -B Utilities/KnowledgeGraph/kg.py update "$workdir/graph.jsonl" TowerOfG
 cmp "$workdir/graph.jsonl" TowerOfGod/Graph/outsider/graph.jsonl
 ```
 
-Review the new excerpt locations and rebuild when changing the ledger. The compact JSONL uses the repository’s sorted keys and passage digests. See the [graph specification](https://github.com/Blue-Cheesecake/NovelsContext/blob/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/Utilities/KnowledgeGraph/SPEC.md).
+Review the new excerpt locations and rebuild when changing the ledger. The compact JSONL uses the repository’s sorted keys and passage digests. See the [graph specification](https://github.com/Blue-Cheesecake/NovelsContext/blob/d96a9660b0e1cfe361b2c378201196b4b1e61033/Utilities/KnowledgeGraph/SPEC.md).
 <!-- END TowerOfGod/Graph/outsider/README.md -->
 
 ---
@@ -2157,7 +2546,7 @@ This is the main-series boundary. No next move, complete casualty list, stable d
 
 [Finer scene cutoffs](#src-graph-scenes-readme) · [Full subject lookup](#src-graph-reference-readme)
 
-[Collection](TOG_01_World_Laws_and_Sources.md#src-index) · [All 38 numbered pauses](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-index) · [Graph utility](https://github.com/Blue-Cheesecake/NovelsContext/blob/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/Utilities/KnowledgeGraph/README.md) · [Compiled graph](https://github.com/Blue-Cheesecake/NovelsContext/blob/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/TowerOfGod/Graph/webtoon/graph.jsonl)
+[Collection](TOG_01_World_Laws_and_Sources.md#src-index) · [All 38 numbered pauses](TOG_02_Timeline_Story_and_Checkpoints.md#src-checkpoints-index) · [Graph utility](https://github.com/Blue-Cheesecake/NovelsContext/blob/d96a9660b0e1cfe361b2c378201196b4b1e61033/Utilities/KnowledgeGraph/README.md) · [Compiled graph](https://github.com/Blue-Cheesecake/NovelsContext/blob/d96a9660b0e1cfe361b2c378201196b4b1e61033/TowerOfGod/Graph/webtoon/graph.jsonl)
 
 Use project `TowerOfGod`, run `webtoon`, layer `canon`. This graph is an author’s index of events. Each number includes the preceding pauses and the named action on its own sheet. A pause can be **inside** its reading range. Select the last pause already reached. Before the first encounter, omit the graph.
 
@@ -2182,7 +2571,7 @@ python3 -B "$kg" query "$graph" --project TowerOfGod --run webtoon --layer canon
 
 The first query returns the witness limit for the bubble. The second returns no match. The third finds the push. The fourth identifies the name in use for the author. Wangnan cannot use the result as a personal introduction. An entity absent at an earlier cutoff can produce an unknown-entity error. Drop the entity filter and inspect the predicate if checking for its first appearance.
 
-For a remote query append `--repo Blue-Cheesecake/NovelsContext --ref` and a revision containing the graph. For a project that [inherits canon](https://github.com/Blue-Cheesecake/NovelsContext/blob/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/Utilities/KnowledgeGraph/README.md#share-canon-across-stories), insert an entry like this into the save's `inherits` array. Adjust the cutoff to the last compatible pause.
+For a remote query append `--repo Blue-Cheesecake/NovelsContext --ref` and a revision containing the graph. For a project that [inherits canon](https://github.com/Blue-Cheesecake/NovelsContext/blob/d96a9660b0e1cfe361b2c378201196b4b1e61033/Utilities/KnowledgeGraph/README.md#share-canon-across-stories), insert an entry like this into the save's `inherits` array. Adjust the cutoff to the last compatible pause.
 
 ```json
 {"as":"tog","path":"TowerOfGod/Graph/webtoon/graph.jsonl","project":"TowerOfGod","run":"webtoon","at":8}
@@ -2193,7 +2582,7 @@ For a remote query append `--repo Blue-Cheesecake/NovelsContext --ref` and a rev
 - Every scene ID has `summary` and `knowledge_boundary` extracts plus `mentions` links. A mention may concern a missing person. It establishes neither attendance nor direct contact.
 - Relations such as `lent`, `uses_name`, `seeks` and `informed` record an occurrence at a pause. They stay searchable as history. Check the last handover, change of aim or separation before assuming current possession, identity in use or allegiance.
 - This run contains no player state or automatic character POV. Use [the separate outsider run](#src-graph-outsider-readme) for selected character disclosures at its own cutoffs. Check the [knowledge guide](TOG_03_Characters_and_Relationships.md#src-relationships-knowledge) and the active project's evidence. The graph covers selected facts from pauses, so an empty search can mean a detail is unindexed.
-- Review [the changes](https://github.com/Blue-Cheesecake/NovelsContext/tree/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/TowerOfGod/Graph/webtoon/changes) in numeric order. To reproduce the graph after correcting the Markdown or the changes, choose a fresh output path. The tool verifies the source excerpts. Review their meaning separately.
+- Review [the changes](https://github.com/Blue-Cheesecake/NovelsContext/tree/d96a9660b0e1cfe361b2c378201196b4b1e61033/TowerOfGod/Graph/webtoon/changes) in numeric order. To reproduce the graph after correcting the Markdown or the changes, choose a fresh output path. The tool verifies the source excerpts. Review their meaning separately.
 
 ```sh
 python3 -B "$kg" check "$graph"
@@ -2212,7 +2601,7 @@ cmp "$graph" "$scratch/rebuilt.jsonl"
 <!-- BEGIN TowerOfGod/Graph/scenes/README.md -->
 # Tower of God · 111 scene cutoffs
 
-[Collection](TOG_01_World_Laws_and_Sources.md#src-index) · [Original 38 pauses](#src-graph-webtoon-readme) · [Full subject index](#src-graph-reference-readme) · [Compiled scenes](https://github.com/Blue-Cheesecake/NovelsContext/blob/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/TowerOfGod/Graph/scenes/graph.jsonl) · [Changes](https://github.com/Blue-Cheesecake/NovelsContext/tree/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/TowerOfGod/Graph/scenes/changes)
+[Collection](TOG_01_World_Laws_and_Sources.md#src-index) · [Original 38 pauses](#src-graph-webtoon-readme) · [Full subject index](#src-graph-reference-readme) · [Compiled scenes](https://github.com/Blue-Cheesecake/NovelsContext/blob/d96a9660b0e1cfe361b2c378201196b4b1e61033/TowerOfGod/Graph/scenes/graph.jsonl) · [Changes](https://github.com/Blue-Cheesecake/NovelsContext/tree/d96a9660b0e1cfe361b2c378201196b4b1e61033/TowerOfGod/Graph/scenes/changes)
 
 Use project `TowerOfGod`, run `scenes`. [Season 1](#src-checkpoints-detail-s1) covers 1–24, [Season 2](#src-checkpoints-detail-s2) covers 25–69 and [Season 3](#src-checkpoints-detail-s3) covers 70–111. The tables contain later spoilers. To retrieve one moment without loading later rows, query its ID in this run. Use the last action reached, even when the next action shares its episode range. Before the opening action omit the run.
 
@@ -2287,7 +2676,7 @@ python3 -B "$kg" update "$scratch/scenes.jsonl" TowerOfGod/Graph/scenes/changes/
 cmp "$graph" "$scratch/scenes.jsonl"
 ```
 
-An integrity check verifies that each excerpt still matches its source. Episode evidence and attribution require editorial review. The [utility guide](https://github.com/Blue-Cheesecake/NovelsContext/blob/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/Utilities/KnowledgeGraph/README.md) covers remote lookups, project saves and inheritance.
+An integrity check verifies that each excerpt still matches its source. Episode evidence and attribution require editorial review. The [utility guide](https://github.com/Blue-Cheesecake/NovelsContext/blob/d96a9660b0e1cfe361b2c378201196b4b1e61033/Utilities/KnowledgeGraph/README.md) covers remote lookups, project saves and inheritance.
 <!-- END TowerOfGod/Graph/scenes/README.md -->
 
 ---
@@ -2314,7 +2703,7 @@ python3 -B "$kg" query "$graph" --project TowerOfGod --run reference --layer nar
 python3 -B "$kg" check "$graph"
 ```
 
-[Compiled lookup](https://github.com/Blue-Cheesecake/NovelsContext/blob/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/TowerOfGod/Graph/reference/graph.jsonl) · [Reviewed input](https://github.com/Blue-Cheesecake/NovelsContext/blob/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/TowerOfGod/Graph/reference/changes/0001.jsonl) · [Research map](TOG_01_World_Laws_and_Sources.md#src-phase-2) · [Graph utility](https://github.com/Blue-Cheesecake/NovelsContext/blob/6f7927f7fbd8f1ee4138f599fdd7ab3e9e6c56cf/Utilities/KnowledgeGraph/README.md)
+[Compiled lookup](https://github.com/Blue-Cheesecake/NovelsContext/blob/d96a9660b0e1cfe361b2c378201196b4b1e61033/TowerOfGod/Graph/reference/graph.jsonl) · [Reviewed input](https://github.com/Blue-Cheesecake/NovelsContext/blob/d96a9660b0e1cfe361b2c378201196b4b1e61033/TowerOfGod/Graph/reference/changes/0001.jsonl) · [Research map](TOG_01_World_Laws_and_Sources.md#src-phase-2) · [Graph utility](https://github.com/Blue-Cheesecake/NovelsContext/blob/d96a9660b0e1cfe361b2c378201196b4b1e61033/Utilities/KnowledgeGraph/README.md)
 
 Rebuild from the repository root into a new file with the utility's update command and the change file above. If a paragraph moves, check its meaning again and correct the source lines before rebuilding.
 <!-- END TowerOfGod/Graph/reference/README.md -->

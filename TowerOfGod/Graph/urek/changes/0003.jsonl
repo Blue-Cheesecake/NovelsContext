@@ -1,0 +1,18 @@
+{"lines":[39,41],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":3,"type":"save","v":1}
+{"id":"u03","kind":"event","lines":[39,39],"name":"Who chooses","type":"node"}
+{"aliases":["Evelyn"],"id":"evelyn","kind":"character","lines":[43,48],"name":"Lo Po Bia Evelyn","type":"node"}
+{"aliases":["Gisley","기슬리"],"id":"gisli","kind":"character","lines":[43,48],"name":"Gisli","type":"node"}
+{"id":"neo","kind":"character","lines":[43,48],"name":"Neo","type":"node"}
+{"id":"princess","kind":"character","lines":[43,48],"name":"Unnamed Princess","type":"node"}
+{"aliases":["Lu","Lou","루"],"id":"rue","kind":"character","lines":[43,48],"name":"Rue","type":"node"}
+{"id":"u03_summary","layer":"canon","lines":[43,43],"predicate":"summary","subject":"u03","type":"edge","value":"Of the candidates imitating the Goat, 24 earn a pick. Rue chooses Evelyn. Neo joins Urek and Rohan. Ten triples qualify publicly. Gisli briefs three Cuckoos separately."}
+{"id":"u03_limit","layer":"canon","lines":[45,45],"predicate":"knowledge_boundary","subject":"u03","type":"edge","value":"Being swallowed is a poor basis for a death report. The private task changes which tickets matter."}
+{"id":"u03_evelyn","layer":"canon","lines":[43,48],"object":"evelyn","predicate":"mentions","subject":"u03","type":"edge"}
+{"id":"u03_gisli","layer":"canon","lines":[43,48],"object":"gisli","predicate":"mentions","subject":"u03","type":"edge"}
+{"id":"u03_neo","layer":"canon","lines":[43,48],"object":"neo","predicate":"mentions","subject":"u03","type":"edge"}
+{"id":"u03_princess","layer":"canon","lines":[43,48],"object":"princess","predicate":"mentions","subject":"u03","type":"edge"}
+{"id":"u03_rohan","layer":"canon","lines":[43,48],"object":"rohan","predicate":"mentions","subject":"u03","type":"edge"}
+{"id":"u03_rue","layer":"canon","lines":[43,48],"object":"rue","predicate":"mentions","subject":"u03","type":"edge"}
+{"id":"u03_urek","layer":"canon","lines":[43,48],"object":"urek","predicate":"mentions","subject":"u03","type":"edge"}
+{"id":"u03_rue_chose_evelyn","layer":"canon","lines":[43,48],"object":"evelyn","predicate":"chose","subject":"rue","type":"edge"}
+{"id":"u03_neo_joined_urek","layer":"canon","lines":[43,48],"object":"urek","predicate":"joined","subject":"neo","type":"edge"}

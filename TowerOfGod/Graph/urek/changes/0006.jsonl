@@ -1,0 +1,12 @@
+{"lines":[72,74],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":6,"type":"save","v":1}
+{"id":"u06","kind":"event","lines":[72,72],"name":"Inspection and interruption","type":"node"}
+{"id":"u06_summary","layer":"canon","lines":[76,76],"predicate":"summary","subject":"u06","type":"edge","value":"The conductor clarifies the ticket problem and the Princess and Urek exchange tickets. Rahab suppresses a surge. Neo cautions Urek. In class a dog attacks its handler after contact with Evelyn."}
+{"id":"u06_limit","layer":"canon","lines":[78,78],"predicate":"knowledge_boundary","subject":"u06","type":"edge","value":"Suspicion about Rahab and the cause of the dog's response require different evidence."}
+{"id":"u06_evelyn","layer":"canon","lines":[76,81],"object":"evelyn","predicate":"mentions","subject":"u06","type":"edge"}
+{"id":"u06_gisli","layer":"canon","lines":[76,81],"object":"gisli","predicate":"mentions","subject":"u06","type":"edge"}
+{"id":"u06_neo","layer":"canon","lines":[76,81],"object":"neo","predicate":"mentions","subject":"u06","type":"edge"}
+{"id":"u06_princess","layer":"canon","lines":[76,81],"object":"princess","predicate":"mentions","subject":"u06","type":"edge"}
+{"id":"u06_rahab","layer":"canon","lines":[76,81],"object":"rahab","predicate":"mentions","subject":"u06","type":"edge"}
+{"id":"u06_urek","layer":"canon","lines":[76,81],"object":"urek","predicate":"mentions","subject":"u06","type":"edge"}
+{"id":"u06_princess_exchanged_with_urek","layer":"canon","lines":[76,81],"object":"urek","predicate":"exchanged_with","subject":"princess","type":"edge"}
+{"id":"u06_neo_warned_urek","layer":"canon","lines":[76,81],"object":"urek","predicate":"warned","subject":"neo","type":"edge"}

@@ -1,0 +1,13 @@
+{"lines":[125,127],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":11,"type":"save","v":1}
+{"id":"u11","kind":"event","lines":[125,125],"name":"A way through together","type":"node"}
+{"aliases":["Cheongeum","라피스"],"id":"lapis","kind":"character","lines":[129,134],"name":"Lapis","type":"node"}
+{"id":"queen","kind":"character","lines":[129,134],"name":"Dolphin Queen","type":"node"}
+{"id":"u11_summary","layer":"canon","lines":[129,129],"predicate":"summary","subject":"u11","type":"edge","value":"Lapis kills Baskerville. The Dolphin Queen accepts Evelyn. Urek proposes exploiting a tie at zero to get everyone through."}
+{"id":"u11_limit","layer":"canon","lines":[131,131],"predicate":"knowledge_boundary","subject":"u11","type":"edge","value":"These developments have different witnesses. Urek's proposal has to survive interference and an empty scoreboard."}
+{"id":"u11_baskerville","layer":"canon","lines":[129,134],"object":"baskerville","predicate":"mentions","subject":"u11","type":"edge"}
+{"id":"u11_evelyn","layer":"canon","lines":[129,134],"object":"evelyn","predicate":"mentions","subject":"u11","type":"edge"}
+{"id":"u11_lapis","layer":"canon","lines":[129,134],"object":"lapis","predicate":"mentions","subject":"u11","type":"edge"}
+{"id":"u11_princess","layer":"canon","lines":[129,134],"object":"princess","predicate":"mentions","subject":"u11","type":"edge"}
+{"id":"u11_queen","layer":"canon","lines":[129,134],"object":"queen","predicate":"mentions","subject":"u11","type":"edge"}
+{"id":"u11_urek","layer":"canon","lines":[129,134],"object":"urek","predicate":"mentions","subject":"u11","type":"edge"}
+{"id":"u11_lapis_killed_baskerville","layer":"canon","lines":[129,134],"object":"baskerville","predicate":"killed","subject":"lapis","type":"edge"}

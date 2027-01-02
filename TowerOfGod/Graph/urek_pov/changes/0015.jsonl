@@ -1,0 +1,4 @@
+{"lines":[166,168],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek_pov","save":15,"type":"save","v":1}
+{"id":"leo","kind":"character","lines":[170,175],"name":"Leo","type":"node"}
+{"basis":"She is within hearing.","holder":"princess","id":"u15_1","layer":"pov","lines":[174,174],"predicate":"mistaken_address","stance":"knows","subject":"neo","type":"edge","value":"I heard Lapis call him Leo."}
+{"basis":"He hears Leo explain his position.","holder":"urek","id":"u15_2","layer":"pov","lines":[175,175],"predicate":"explanation","stance":"knows","subject":"leo","type":"edge","value":"Leo claims one of two times on this floor stopped."}

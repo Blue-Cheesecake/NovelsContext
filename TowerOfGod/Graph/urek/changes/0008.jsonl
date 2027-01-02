@@ -1,0 +1,9 @@
+{"lines":[93,95],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":8,"type":"save","v":1}
+{"id":"u08","kind":"event","lines":[93,93],"name":"A challenge accepted","type":"node"}
+{"id":"administrator","kind":"character","lines":[97,102],"name":"2F Administrator","type":"node"}
+{"id":"u08_summary","layer":"canon","lines":[97,97],"predicate":"summary","subject":"u08","type":"edge","value":"Urek uses the Pocket to challenge Danjon. The floor Administrator recognizes an outsider privately and authorizes the duel with responsibility on the participants."}
+{"id":"u08_limit","layer":"canon","lines":[99,99],"predicate":"knowledge_boundary","subject":"u08","type":"edge","value":"Permission belongs to this encounter. It does not waive restrictions across the field."}
+{"id":"u08_administrator","layer":"canon","lines":[97,102],"object":"administrator","predicate":"mentions","subject":"u08","type":"edge"}
+{"id":"u08_danjon","layer":"canon","lines":[97,102],"object":"danjon","predicate":"mentions","subject":"u08","type":"edge"}
+{"id":"u08_urek","layer":"canon","lines":[97,102],"object":"urek","predicate":"mentions","subject":"u08","type":"edge"}
+{"id":"u08_urek_challenged_danjon","layer":"canon","lines":[97,102],"object":"danjon","predicate":"challenged","subject":"urek","type":"edge"}

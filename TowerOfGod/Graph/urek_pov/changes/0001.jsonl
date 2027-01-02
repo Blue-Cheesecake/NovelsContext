@@ -1,0 +1,5 @@
+{"lines":[17,19],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek_pov","save":1,"type":"save","v":1}
+{"id":"headon","kind":"character","lines":[21,26],"name":"Headon","type":"node"}
+{"aliases":["Urek","우렉 마지노"],"id":"urek","kind":"character","lines":[21,26],"name":"Urek Mazino","type":"node"}
+{"basis":"Urek answers him directly.","holder":"headon","id":"u01_1","layer":"pov","lines":[25,25],"predicate":"choice","stance":"knows","subject":"urek","type":"edge","value":"The newcomer insists on entering despite the warning."}
+{"basis":"He hears the objection at the threshold.","holder":"urek","id":"u01_2","layer":"pov","lines":[26,26],"predicate":"warning","stance":"knows","subject":"headon","type":"edge","value":"Headon has advised me to stay out of the Tower."}

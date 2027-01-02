@@ -1,0 +1,10 @@
+{"lines":[146,148],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":13,"type":"save","v":1}
+{"id":"u13","kind":"event","lines":[146,146],"name":"Losing the crown","type":"node"}
+{"id":"u13_summary","layer":"canon","lines":[150,150],"predicate":"summary","subject":"u13","type":"edge","value":"Rahab strikes the Queen and the crown comes loose. Neo redirects Urek toward the Bull."}
+{"id":"u13_limit","layer":"canon","lines":[152,152],"predicate":"knowledge_boundary","subject":"u13","type":"edge","value":"Someone involved in the Bull fight can miss the attack on the Queen."}
+{"id":"u13_neo","layer":"canon","lines":[150,154],"object":"neo","predicate":"mentions","subject":"u13","type":"edge"}
+{"id":"u13_queen","layer":"canon","lines":[150,154],"object":"queen","predicate":"mentions","subject":"u13","type":"edge"}
+{"id":"u13_rahab","layer":"canon","lines":[150,154],"object":"rahab","predicate":"mentions","subject":"u13","type":"edge"}
+{"id":"u13_urek","layer":"canon","lines":[150,154],"object":"urek","predicate":"mentions","subject":"u13","type":"edge"}
+{"id":"u13_rahab_struck_queen","layer":"canon","lines":[150,154],"object":"queen","predicate":"struck","subject":"rahab","type":"edge"}
+{"id":"u13_neo_redirected_urek","layer":"canon","lines":[150,154],"object":"urek","predicate":"redirected","subject":"neo","type":"edge"}

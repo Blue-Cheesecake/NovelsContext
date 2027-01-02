@@ -2,11 +2,15 @@
 
 [Story and witnesses](climb.md) · [All 70 entries](episodes.md) · [Main collection](../../INDEX.md) · [Main-series Urek](../characters/allies.md) · [Publication notes](../sources.md)
 
-**Separate prequel reference.** [English WEBTOON](https://www.webtoons.com/en/fantasy/tower-of-god-urek-mazino/list?title_no=8136) gives the premise of Urek following Phantaminum into the Tower. His early climb supplies a different cohort on familiar terrain. Keep it separate from the story after S3 E235. Use **UM** plus episode for notes to avoid confusion with Bam’s climb.
+**[Phase 4 · Play this earlier timeline](index.md)** · [View Urek’s first encounter](first_tests.md) · [Character guide](people.md)
+
+**An earlier journey in the same Tower.** [English WEBTOON](https://www.webtoons.com/en/fantasy/tower-of-god-urek-mazino/list?title_no=8136) gives the premise of Urek following Phantaminum into the Tower. His early climb supplies a different cohort on familiar terrain. Keep it separate from the story after S3 E235. Use **UM** plus episode for notes to avoid confusion with Bam’s climb.
 
 ## What the episode lists establish
 
-The [Korean series](https://m.comic.naver.com/webtoon/list?titleId=838432&week=tue) has 70 numbered entries from 28 April 2025 to 3 August 2026. Episode 70 carries the ending marker 완. Catalogue headers can change. The English public list exposed five episodes when checked. Use the Korean list for the full numbered range. These are publication dates.
+For aliases, scene checks and older source material, start with [Phase 4.1](fandom.md).
+
+The [Korean series](https://m.comic.naver.com/webtoon/list?titleId=838432&week=tue) has 70 numbered entries from 28 April 2025 to 3 August 2026. Episode 70 carries the ending marker 완. Catalogue headers can change. The English public list exposed five episodes when checked. Use the Korean list for the full numbered range. These are publication dates. The [evidence guide](sources.md) separates catalogue facts from direct panel checks and secondary reconstructions.
 
 The following is a **title-based finder** built from the Korean catalogue, with descriptive English search cues. It leaves outcomes, elapsed time and speakers open.
 
@@ -27,10 +31,10 @@ The following is a **title-based finder** built from the Korean catalogue, with 
 
 - **Urek and Garam.** The [Korean character directory][cast] describes a confrontation before cooperation. Start with their aims in that encounter. Later familiarity in the [Floor of Death](../story/season_2.md#s2-l) cannot establish trust on sight.
 - **Baek Ryun.** UM50 is the title lead. The [directory][cast] connects him to a later friendship and Wolhaiksong. Check which obligations have actually arisen before placing a member of that organization in his service.
-- **Dorothy, Evelyn and Lu.** The same [directory][cast] distinguishes a Princess pursuing a Month weapon, a Lo Po Bia Scout reluctant to handle animals and a developing Spear Bearer. These are secondary identification leads. Confirm the edition’s spellings and circumstances before relying on them.
+- **Dorothy, Evelyn and Lu.** The [cast directory](people.md) distinguishes a Princess pursuing a Month weapon, a Lo Po Bia Scout reluctant to handle animals and a developing Spear Bearer. The Princess’s name belongs behind the [UM70 disclosure](moon.md). Confirm the edition’s spellings and circumstances before relying on them.
 - **Ari and Arie** are distinct family names. For UM59–60 and 68 the Korean titles say 아리. Keep the [main-series family guide](../institutions/index.md) handy when searching translations.
 
-A shared type of test can recur with different staff, teams and incentives. Check the local rules before using the second floor's familiar names. This supplementary finder has no entries in the main graph.
+A shared type of test can recur with different staff, teams and incentives. Check the local rules before using the second floor's familiar names. Use the [two Urek lookups](../../Graph/urek/README.md) for this era. The main webtoon graph retains its own clock.
 
 [early]: https://m.comic.naver.com/webtoon/list?page=3&sortOrder=DESC&titleId=838432&week=tue
 [mid]: https://m.comic.naver.com/webtoon/list?page=2&sortOrder=DESC&titleId=838432&week=tue

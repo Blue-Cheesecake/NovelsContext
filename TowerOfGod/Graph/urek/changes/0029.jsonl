@@ -1,0 +1,10 @@
+{"lines":[314,316],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":29,"type":"save","v":1}
+{"id":"u29","kind":"event","lines":[314,314],"name":"An occupied city","type":"node"}
+{"aliases":["Enzo"],"id":"encho","kind":"character","lines":[318,323],"name":"Encho","type":"node"}
+{"id":"u29_summary","layer":"canon","lines":[318,318],"predicate":"summary","subject":"u29","type":"edge","value":"The test demands an empty city within a week. Encho proposes voting within three days. Illness spreads. Urek investigates the attendant and asks Eduan about the serpent."}
+{"id":"u29_limit","layer":"canon","lines":[320,320],"predicate":"knowledge_boundary","subject":"u29","type":"edge","value":"The mayor's proposal does not pause the examination. The origin of an illness needs more than an afflicted witness."}
+{"id":"u29_eduan","layer":"canon","lines":[318,323],"object":"eduan","predicate":"mentions","subject":"u29","type":"edge"}
+{"id":"u29_encho","layer":"canon","lines":[318,323],"object":"encho","predicate":"mentions","subject":"u29","type":"edge"}
+{"id":"u29_evelyn","layer":"canon","lines":[318,323],"object":"evelyn","predicate":"mentions","subject":"u29","type":"edge"}
+{"id":"u29_urek","layer":"canon","lines":[318,323],"object":"urek","predicate":"mentions","subject":"u29","type":"edge"}
+{"id":"u29_urek_consulted_eduan","layer":"canon","lines":[318,323],"object":"eduan","predicate":"consulted","subject":"urek","type":"edge"}

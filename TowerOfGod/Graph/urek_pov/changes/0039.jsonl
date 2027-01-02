@@ -1,0 +1,4 @@
+{"lines":[417,419],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek_pov","save":39,"type":"save","v":1}
+{"id":"serpent","kind":"character","lines":[421,426],"name":"Serpent","type":"node"}
+{"basis":"She is the addressee.","holder":"princess","id":"u39_1","layer":"pov","lines":[425,425],"predicate":"name","stance":"knows","subject":"serpent","type":"edge","value":"The serpent addressed me as Dorothy."}
+{"basis":"He receives the urgent call.","holder":"urek","id":"u39_2","layer":"pov","lines":[426,426],"predicate":"emergency","stance":"knows","subject":"garam","type":"edge","value":"Garam called about the danger to Evelyn."}

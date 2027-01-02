@@ -1,0 +1,5 @@
+{"lines":[198,200],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek_pov","save":18,"type":"save","v":1}
+{"id":"heidi","kind":"character","lines":[202,207],"name":"Heidi","type":"node"}
+{"aliases":["Fedre","프드레"],"id":"poudre","kind":"character","lines":[202,207],"name":"Poudre","type":"node"}
+{"basis":"She hears his appeal during the spear test.","holder":"heidi","id":"u18_1","layer":"pov","lines":[206,206],"predicate":"appeal","stance":"knows","subject":"rue","type":"edge","value":"Rue says he can lift the curse."}
+{"basis":"They are held together.","holder":"poudre","id":"u18_2","layer":"pov","lines":[207,207],"predicate":"survival","stance":"knows","subject":"gisli","type":"edge","value":"Gisli is alive here with me."}

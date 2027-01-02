@@ -1,0 +1,14 @@
+{"lines":[262,264],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":24,"type":"save","v":1}
+{"id":"u24","kind":"event","lines":[262,262],"name":"What remained","type":"node"}
+{"aliases":["Aubrion","Aubryon"],"id":"obrion","kind":"character","lines":[266,271],"name":"Obrion","type":"node"}
+{"id":"u24_summary","layer":"canon","lines":[266,266],"predicate":"summary","subject":"u24","type":"edge","value":"Obrion describes a previous attempt involving Neo, Rue and Jeanne. Lapis brings the residue to the Princess and she takes it."}
+{"id":"u24_limit","layer":"canon","lines":[268,268],"predicate":"knowledge_boundary","subject":"u24","type":"edge","value":"A speaker's story about an earlier attempt enters the record here. Keep the Princess’s own will distinct from the other presence."}
+{"id":"u24_jeanne","layer":"canon","lines":[266,271],"object":"jeanne","predicate":"mentions","subject":"u24","type":"edge"}
+{"id":"u24_lapis","layer":"canon","lines":[266,271],"object":"lapis","predicate":"mentions","subject":"u24","type":"edge"}
+{"id":"u24_neo","layer":"canon","lines":[266,271],"object":"neo","predicate":"mentions","subject":"u24","type":"edge"}
+{"id":"u24_obrion","layer":"canon","lines":[266,271],"object":"obrion","predicate":"mentions","subject":"u24","type":"edge"}
+{"id":"u24_princess","layer":"canon","lines":[266,271],"object":"princess","predicate":"mentions","subject":"u24","type":"edge"}
+{"id":"u24_rue","layer":"canon","lines":[266,271],"object":"rue","predicate":"mentions","subject":"u24","type":"edge"}
+{"id":"u24_urek","layer":"canon","lines":[266,271],"object":"urek","predicate":"mentions","subject":"u24","type":"edge"}
+{"id":"u24_obrion_told_urek","layer":"canon","lines":[266,271],"object":"urek","predicate":"told","subject":"obrion","type":"edge"}
+{"id":"u24_lapis_delivered_to_princess","layer":"canon","lines":[266,271],"object":"princess","predicate":"delivered_to","subject":"lapis","type":"edge"}

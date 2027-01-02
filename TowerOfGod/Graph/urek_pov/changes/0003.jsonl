@@ -1,0 +1,6 @@
+{"lines":[39,41],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek_pov","save":3,"type":"save","v":1}
+{"aliases":["Gisley","기슬리"],"id":"gisli","kind":"character","lines":[43,48],"name":"Gisli","type":"node"}
+{"id":"princess","kind":"character","lines":[43,48],"name":"Unnamed Princess","type":"node"}
+{"aliases":["Lu","Lou","루"],"id":"rue","kind":"character","lines":[43,48],"name":"Rue","type":"node"}
+{"basis":"Both sought him for their teams.","holder":"urek","id":"u03_1","layer":"pov","lines":[47,47],"predicate":"choice","stance":"knows","subject":"rue","type":"edge","value":"Rue chose Evelyn when given the choice."}
+{"basis":"She receives the Cuckoo briefing.","holder":"princess","id":"u03_2","layer":"pov","lines":[48,48],"predicate":"instruction","stance":"knows","subject":"gisli","type":"edge","value":"I have to displace a qualifier myself."}

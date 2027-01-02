@@ -1,0 +1,12 @@
+{"lines":[136,138],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":12,"type":"save","v":1}
+{"id":"u12","kind":"event","lines":[136,136],"name":"Two casualties","type":"node"}
+{"aliases":["Fox","팍스"],"id":"pax","kind":"character","lines":[140,144],"name":"Pax","type":"node"}
+{"id":"u12_summary","layer":"canon","lines":[140,140],"predicate":"summary","subject":"u12","type":"edge","value":"The Princess wounds Rohan. The Bull kills Pax. Urek initially attributes Rohan’s wound to the Bull."}
+{"id":"u12_limit","layer":"canon","lines":[142,142],"predicate":"knowledge_boundary","subject":"u12","type":"edge","value":"The visible injuries alone cannot identify the source of each one."}
+{"id":"u12_bull","layer":"canon","lines":[140,144],"object":"bull","predicate":"mentions","subject":"u12","type":"edge"}
+{"id":"u12_pax","layer":"canon","lines":[140,144],"object":"pax","predicate":"mentions","subject":"u12","type":"edge"}
+{"id":"u12_princess","layer":"canon","lines":[140,144],"object":"princess","predicate":"mentions","subject":"u12","type":"edge"}
+{"id":"u12_rohan","layer":"canon","lines":[140,144],"object":"rohan","predicate":"mentions","subject":"u12","type":"edge"}
+{"id":"u12_urek","layer":"canon","lines":[140,144],"object":"urek","predicate":"mentions","subject":"u12","type":"edge"}
+{"id":"u12_princess_wounded_rohan","layer":"canon","lines":[140,144],"object":"rohan","predicate":"wounded","subject":"princess","type":"edge"}
+{"id":"u12_bull_killed_pax","layer":"canon","lines":[140,144],"object":"pax","predicate":"killed","subject":"bull","type":"edge"}

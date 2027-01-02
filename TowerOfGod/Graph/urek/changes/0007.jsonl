@@ -1,0 +1,8 @@
+{"lines":[83,85],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":7,"type":"save","v":1}
+{"id":"u07","kind":"event","lines":[83,83],"name":"The outdoor crown","type":"node"}
+{"id":"baskerville","kind":"character","lines":[87,91],"name":"Baskerville","type":"node"}
+{"id":"u07_summary","layer":"canon","lines":[87,87],"predicate":"summary","subject":"u07","type":"edge","value":"Baskerville introduces the throne, cumulative time and qualifying ties. Pocket information on local creatures matters outside the arena."}
+{"id":"u07_limit","layer":"canon","lines":[89,89],"predicate":"knowledge_boundary","subject":"u07","type":"edge","value":"Reading a species entry cannot reveal which creature will attack next."}
+{"id":"u07_baskerville","layer":"canon","lines":[87,91],"object":"baskerville","predicate":"mentions","subject":"u07","type":"edge"}
+{"id":"u07_urek","layer":"canon","lines":[87,91],"object":"urek","predicate":"mentions","subject":"u07","type":"edge"}
+{"id":"u07_baskerville_briefed_urek","layer":"canon","lines":[87,91],"object":"urek","predicate":"briefed","subject":"baskerville","type":"edge"}

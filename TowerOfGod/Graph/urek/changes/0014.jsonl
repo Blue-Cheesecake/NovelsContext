@@ -1,0 +1,10 @@
+{"lines":[156,158],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":14,"type":"save","v":1}
+{"id":"u14","kind":"event","lines":[156,156],"name":"Responsibility","type":"node"}
+{"id":"u14_summary","layer":"canon","lines":[160,160],"predicate":"summary","subject":"u14","type":"edge","value":"The Bull points to Lapis. Rahab admits striking the Queen. Urek unleashes Light. Rahab challenges him and agrees to protect his eligibility if he wins, with a collective tie if nobody wears the crown before time expires. The Pocket confirms a second duel and identifies Rahab as an Advanced Ranker."}
+{"id":"u14_limit","layer":"canon","lines":[162,162],"predicate":"knowledge_boundary","subject":"u14","type":"edge","value":"The two answers concern different acts. Urek cannot yet identify Baskerville’s killer. The Crown result has yet to be announced."}
+{"id":"u14_baskerville","layer":"canon","lines":[160,164],"object":"baskerville","predicate":"mentions","subject":"u14","type":"edge"}
+{"id":"u14_lapis","layer":"canon","lines":[160,164],"object":"lapis","predicate":"mentions","subject":"u14","type":"edge"}
+{"id":"u14_rahab","layer":"canon","lines":[160,164],"object":"rahab","predicate":"mentions","subject":"u14","type":"edge"}
+{"id":"u14_urek","layer":"canon","lines":[160,164],"object":"urek","predicate":"mentions","subject":"u14","type":"edge"}
+{"id":"u14_rahab_answered_urek","layer":"canon","lines":[160,164],"object":"urek","predicate":"answered","subject":"rahab","type":"edge"}
+{"id":"u14_rahab_challenged_urek","layer":"canon","lines":[160,164],"object":"urek","predicate":"challenged","subject":"rahab","type":"edge"}

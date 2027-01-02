@@ -1,0 +1,3 @@
+{"lines":[177,179],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek_pov","save":16,"type":"save","v":1}
+{"id":"gojung","kind":"character","lines":[181,185],"name":"Gojung","type":"node"}
+{"basis":"It is announced on the vessel.","holder":"gojung","id":"u16_1","layer":"pov","lines":[185,185],"predicate":"exemption","stance":"knows","subject":"rahab","type":"edge","value":"Our victory excuses us from the next test."}

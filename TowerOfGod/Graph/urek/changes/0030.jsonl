@@ -1,0 +1,9 @@
+{"lines":[325,327],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":30,"type":"save","v":1}
+{"id":"u30","kind":"event","lines":[325,325],"name":"Before the announcement","type":"node"}
+{"id":"u30_summary","layer":"canon","lines":[329,329],"predicate":"summary","subject":"u30","type":"edge","value":"Encho tells Garam and Urek the count favors staying, 232 to 157. He offers to reverse the result."}
+{"id":"u30_limit","layer":"canon","lines":[331,331],"predicate":"knowledge_boundary","subject":"u30","type":"edge","value":"Stop before the crowd hears a result. The private tally has a narrow audience."}
+{"id":"u30_encho","layer":"canon","lines":[329,333],"object":"encho","predicate":"mentions","subject":"u30","type":"edge"}
+{"id":"u30_garam","layer":"canon","lines":[329,333],"object":"garam","predicate":"mentions","subject":"u30","type":"edge"}
+{"id":"u30_urek","layer":"canon","lines":[329,333],"object":"urek","predicate":"mentions","subject":"u30","type":"edge"}
+{"id":"u30_encho_informed_garam","layer":"canon","lines":[329,333],"object":"garam","predicate":"informed","subject":"encho","type":"edge"}
+{"id":"u30_encho_informed_urek","layer":"canon","lines":[329,333],"object":"urek","predicate":"informed","subject":"encho","type":"edge"}

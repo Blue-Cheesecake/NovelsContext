@@ -1,0 +1,11 @@
+{"lines":[187,189],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":17,"type":"save","v":1}
+{"id":"u17","kind":"event","lines":[187,187],"name":"The cabin","type":"node"}
+{"id":"u17_summary","layer":"canon","lines":[191,191],"predicate":"summary","subject":"u17","type":"edge","value":"Rue describes repeated deaths on the route from the salt island and relays Headon's account of an antibody. Evelyn and Urek listen. Neo overhears."}
+{"id":"u17_limit","layer":"canon","lines":[193,193],"predicate":"knowledge_boundary","subject":"u17","type":"edge","value":"This is a memory and a reported explanation. Neither is a public lesson."}
+{"id":"u17_evelyn","layer":"canon","lines":[191,196],"object":"evelyn","predicate":"mentions","subject":"u17","type":"edge"}
+{"id":"u17_headon","layer":"canon","lines":[191,196],"object":"headon","predicate":"mentions","subject":"u17","type":"edge"}
+{"id":"u17_neo","layer":"canon","lines":[191,196],"object":"neo","predicate":"mentions","subject":"u17","type":"edge"}
+{"id":"u17_rue","layer":"canon","lines":[191,196],"object":"rue","predicate":"mentions","subject":"u17","type":"edge"}
+{"id":"u17_urek","layer":"canon","lines":[191,196],"object":"urek","predicate":"mentions","subject":"u17","type":"edge"}
+{"id":"u17_rue_confided_in_evelyn","layer":"canon","lines":[191,196],"object":"evelyn","predicate":"confided_in","subject":"rue","type":"edge"}
+{"id":"u17_rue_confided_in_urek","layer":"canon","lines":[191,196],"object":"urek","predicate":"confided_in","subject":"rue","type":"edge"}

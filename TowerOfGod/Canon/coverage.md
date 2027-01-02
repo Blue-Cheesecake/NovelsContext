@@ -1,12 +1,16 @@
 # Coverage and limits
 
+[Phase 4.1](side_story/fandom.md) pairs all 70 prequel entries with community rosters, indexes 64 [character headings](side_story/appearances.md) and compares [supplementary material](side_story/author_notes.md) with the serial. Wiki coverage varies. The Fandom summary field had text on six pages.
+
+[Phase 4](side_story/index.md) adds Urek’s earlier journey, checked 2 January 2027. The [register](side_story/episodes.md) links all 70 Naver viewers. [42 independent stops](side_story/windows.md) and [64 dated observations for 19 holders](../Graph/urek/README.md) support play. [Evidence notes](side_story/sources.md) identify the limits of direct panel review.
+
 [Phase 3](outside/index.md) adds an independent Irregular opening, a timeline aligned to all 111 scene stops and [39 disclosure cutoffs](../Graph/outsider/README.md) with 66 dated POV records for 22 holders. See the [evidence register](outside/sources.md) for direct panel checks and limits. Alternate outcomes remain project choices.
 
 [Collection](../INDEX.md) · [Evidence directory](sources.md) · [Unsettled details](open_questions.md)
 
 [Phase 2 map](phase_2.md) · [Scene cutoffs](../Graph/scenes/README.md) · [Subject lookup](../Graph/reference/README.md)
 
-**Snapshot checked 31 December 2026.** Full main-series spoilers. This collection supports scene preparation, continuity checks and original dialogue.
+**Main series checked 31 December 2026.** Full main-series spoilers. This collection supports scene preparation, continuity checks and original dialogue.
 
 | Material | Extent | Granularity |
 | --- | --- | --- |
@@ -18,7 +22,7 @@
 | [Cast](characters/roster.md) and [knowledge](relationships/knowledge.md) | Five extended profiles plus companions, staff, rivals, patrons, army figures and historical actors | Focused on decisions, speech, relationships and access to information. Minor participants can have group entries only. |
 | [World](01_world_baseline.md) | Climbing, power, travel, institutions, material life, encounter constraints and terminology | Examples from relevant floors. Many floors remain undescribed in the story or unexamined here. |
 | [Scenes](checkpoints/index.md) and [graph](../Graph/webtoon/README.md) | 38 original sheets plus a separate 111-cutoff run | The detailed run has 24, 45 and 42 pauses by season. The subject lookup uses the narrator layer and contains spoilers. |
-| [TV](screen/index.md) and [Urek](side_story/urek_mazino.md) | 13 plus 26 production summaries and a separate finder covering 70 Korean prequel titles | The TV page has one row per episode. The prequel has a dated register, a grouped title finder and an account of events with varying confidence. Neither contributes to the webtoon graph. |
+| [TV](screen/index.md) and [Urek](side_story/urek_mazino.md) | 13 plus 26 production summaries and 70 Korean prequel episodes | One row per TV episode. The prequel has six linked scene and lore guides, character studies and two dedicated graph runs. Neither series changes the main webtoon cutoffs. |
 
 ## What the expanded research can support
 
@@ -28,7 +32,7 @@ The [research map](phase_2.md) links the deeper scene reconstructions, named spe
 
 ## What was verified
 
-The English list pages furnished the episode metadata. In the accessible text view the original viewer pages exposed controls and image placeholders. Most event sequences therefore come from the linked reviews, chronologies and community articles. The prose reconstructs the important causes and exchanges across consecutive ranges. A range covering an episode does not mean every event or panel in it has been transcribed or independently verified.
+For the main webtoon, the English list pages furnished the episode metadata. In the accessible text view the original viewer pages exposed controls and image placeholders. Most event sequences therefore come from the linked reviews, chronologies and community articles. The prose reconstructs the important causes and exchanges across consecutive ranges. A range covering an episode does not mean every event or panel in it has been transcribed or independently verified.
 
 The Korean catalogue establishes a series boundary. The print descriptions give selected early cross-checks. Neither authenticates later dialogue. Voice notes, judgments about likely behavior, and the consequences of invented interventions are writing guidance. A graph evidence check verifies the cited local lines and their integrity. It cannot adjudicate canon.
 

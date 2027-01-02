@@ -1,0 +1,14 @@
+{"lines":[166,168],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":15,"type":"save","v":1}
+{"id":"u15","kind":"event","lines":[166,166],"name":"The replacement offer","type":"node"}
+{"id":"leo","kind":"character","lines":[170,175],"name":"Leo","type":"node"}
+{"id":"mago","kind":"character","lines":[170,175],"name":"Mago","type":"node"}
+{"id":"u15_summary","layer":"canon","lines":[170,170],"predicate":"summary","subject":"u15","type":"edge","value":"Mago appears. The occupied throne blocks the plan for everyone to pass. Urek accepts Leo’s alternative. Lapis addresses Neo as Leo."}
+{"id":"u15_limit","layer":"canon","lines":[172,172],"predicate":"knowledge_boundary","subject":"u15","type":"edge","value":"Leo’s explanation of two times on the floor is his account. The name a pursuer uses can be a mistake."}
+{"id":"u15_lapis","layer":"canon","lines":[170,175],"object":"lapis","predicate":"mentions","subject":"u15","type":"edge"}
+{"id":"u15_leo","layer":"canon","lines":[170,175],"object":"leo","predicate":"mentions","subject":"u15","type":"edge"}
+{"id":"u15_mago","layer":"canon","lines":[170,175],"object":"mago","predicate":"mentions","subject":"u15","type":"edge"}
+{"id":"u15_neo","layer":"canon","lines":[170,175],"object":"neo","predicate":"mentions","subject":"u15","type":"edge"}
+{"id":"u15_princess","layer":"canon","lines":[170,175],"object":"princess","predicate":"mentions","subject":"u15","type":"edge"}
+{"id":"u15_urek","layer":"canon","lines":[170,175],"object":"urek","predicate":"mentions","subject":"u15","type":"edge"}
+{"id":"u15_urek_accepted_offer_from_leo","layer":"canon","lines":[170,175],"object":"leo","predicate":"accepted_offer_from","subject":"urek","type":"edge"}
+{"id":"u15_lapis_misidentified_neo","layer":"canon","lines":[170,175],"object":"neo","predicate":"misidentified","subject":"lapis","type":"edge"}

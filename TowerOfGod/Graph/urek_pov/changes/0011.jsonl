@@ -1,0 +1,4 @@
+{"lines":[125,127],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek_pov","save":11,"type":"save","v":1}
+{"id":"queen","kind":"character","lines":[129,134],"name":"Dolphin Queen","type":"node"}
+{"basis":"She experiences a different outcome from the class incident.","holder":"evelyn","id":"u11_1","layer":"pov","lines":[133,133],"predicate":"contact","stance":"knows","subject":"queen","type":"edge","value":"The Queen accepted contact with me."}
+{"basis":"She hears the proposal.","holder":"princess","id":"u11_2","layer":"pov","lines":[134,134],"predicate":"proposal","stance":"knows","subject":"urek","type":"edge","value":"He wants a collective result by tying at zero."}

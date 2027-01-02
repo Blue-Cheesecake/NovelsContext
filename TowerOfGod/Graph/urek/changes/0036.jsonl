@@ -1,0 +1,16 @@
+{"lines":[387,389],"path":"TowerOfGod/Canon/side_story/windows.md","project":"TowerOfGod","run":"urek","save":36,"type":"save","v":1}
+{"id":"u36","kind":"event","lines":[387,387],"name":"The five and the groom","type":"node"}
+{"id":"bolt","kind":"character","lines":[391,395],"name":"Bolt","type":"node"}
+{"id":"delamode","kind":"character","lines":[391,395],"name":"Delamode","type":"node"}
+{"id":"jack","kind":"character","lines":[391,395],"name":"Jack","type":"node"}
+{"id":"jasmine","kind":"character","lines":[391,395],"name":"Jasmine","type":"node"}
+{"id":"u36_summary","layer":"canon","lines":[391,391],"predicate":"summary","subject":"u36","type":"edge","value":"Bolt's five-person test concerns the groom and a ceremony. On the Screw, Jack seeks help for Jasmine. Urek and Baek face Delamode and the implications of his engagement."}
+{"id":"u36_limit","layer":"canon","lines":[393,393],"predicate":"knowledge_boundary","subject":"u36","type":"edge","value":"Information about confinement, the marriage and the precise exam condition comes from different people."}
+{"id":"u36_baek","layer":"canon","lines":[391,395],"object":"baek","predicate":"mentions","subject":"u36","type":"edge"}
+{"id":"u36_bolt","layer":"canon","lines":[391,395],"object":"bolt","predicate":"mentions","subject":"u36","type":"edge"}
+{"id":"u36_delamode","layer":"canon","lines":[391,395],"object":"delamode","predicate":"mentions","subject":"u36","type":"edge"}
+{"id":"u36_jack","layer":"canon","lines":[391,395],"object":"jack","predicate":"mentions","subject":"u36","type":"edge"}
+{"id":"u36_jasmine","layer":"canon","lines":[391,395],"object":"jasmine","predicate":"mentions","subject":"u36","type":"edge"}
+{"id":"u36_urek","layer":"canon","lines":[391,395],"object":"urek","predicate":"mentions","subject":"u36","type":"edge"}
+{"id":"u36_jack_appealed_to_baek","layer":"canon","lines":[391,395],"object":"baek","predicate":"appealed_to","subject":"jack","type":"edge"}
+{"id":"u36_jack_appealed_to_urek","layer":"canon","lines":[391,395],"object":"urek","predicate":"appealed_to","subject":"jack","type":"edge"}
