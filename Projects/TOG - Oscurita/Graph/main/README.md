@@ -1,42 +1,45 @@
 # TOG - Oscurita · Story graph
 
-[Project index](../../INDEX.md) · [Save Point 00](../../Saves/tog_oscrt_save_point_00.md) · [Reviewed input](changes/0000.jsonl) · [Compiled graph](graph.jsonl)
+[Project index](../../INDEX.md) · [Profile](../../tog_oscrt_ucc_appearance_and_profile.md) · [Compiled graph](graph.jsonl) · [Current stop](../../Saves/tog_oscrt_save_point_01.md#stop)
 
-The `main` directory holds run **`OSCRT-67C98A15`** for **`TOG - Oscurita`**. Coverage begins and ends at Save Point **00**. The [profile](../../tog_oscrt_ucc_appearance_and_profile.md) supplies the character facts. The save records the player’s premise, timing and next turn. Each row cites the passage that supports it.
+Project **`TOG - Oscurita`** uses persistent run **`OSCRT-67C98A15`** in `Graph/main/`. Coverage is **SP00–SP01**.
 
-## Read the opening
+| Story checkpoint | Reviewed input | Events and handoff | Prequel cutoff |
+| --- | --- | --- | --- |
+| [SP00](../../Saves/tog_oscrt_save_point_00.md) | [0000.jsonl](changes/0000.jsonl) | `crossing` at `threshold` · narrator opens | None. Use the [opening sheet](../../../../TowerOfGod/Canon/side_story/opening.md). |
+| [SP01](../../Saves/tog_oscrt_save_point_01.md) | [0001.jsonl](changes/0001.jsonl) | `e1`–`e15` · player’s turn in `lobby` | `um` through U03. UM05 is partway through U04. |
 
-Run from the repository root at one revision. For a GitHub lookup, append `--repo Blue-Cheesecake/NovelsContext --ref <commit>` to each query, using the same commit for the graph and sources.
+**Interactive · Paused.** On Day 0 aboard the 2F cruise ship, Urek has approached Oscurita after both were assigned to Danjon’s Fisherman class. Resume at [the final response](../../Saves/tog_oscrt_save_point_01.md#last-response). The player decides whether and how to answer Urek. Kiri’s interrupted question is still open. Training has yet to begin.
+
+## Query the current scene
+
+Run from the repository root at one revision. For GitHub queries append `--repo Blue-Cheesecake/NovelsContext --ref <commit>` to each command. Use that commit for all graphs and sources.
 
 ```sh
 kg=Utilities/KnowledgeGraph/kg.py
 graph='Projects/TOG - Oscurita/Graph/main/graph.jsonl'
-project='TOG - Oscurita'
-run='OSCRT-67C98A15'
-python3 -B "$kg" query "$graph" --project "$project" --run "$run" --at 0 --layer narrator --entity scene
-python3 -B "$kg" query "$graph" --project "$project" --run "$run" --at 0 --layer story --entity oscurita
-python3 -B "$kg" query "$graph" --project "$project" --run "$run" --at 0 --layer story --entity crossing
-python3 -B "$kg" query "$graph" --project "$project" --run "$run" --at 0 --layer effective --entity oscurita
-python3 -B "$kg" query "$graph" --project "$project" --run "$run" --at 0 --layer narrator --entity oscurita
-python3 -B "$kg" query "$graph" --project "$project" --run "$run" --at 0 --pov oscurita
-python3 -B "$kg" query "$graph" --project "$project" --run "$run" --at 0 --layer canon
+query_oscurita() {
+  python3 -B "$kg" query "$graph" --project 'TOG - Oscurita' --run OSCRT-67C98A15 "$@"
+}
+query_oscurita --at 1 --layer narrator --entity scene
+query_oscurita --at 1 --layer story --entity oscurita
+query_oscurita --at 1 --layer effective --entity oscurita
+query_oscurita --at 1 --layer narrator --entity e15
+for observer in oscurita um:urek kiri daro um:rohan um:neo; do
+  query_oscurita --at 1 --pov "$observer"
+done
+query_oscurita --at 1 --layer canon --entity um:u03 --predicate summary
+query_oscurita --at 1 --layer effective --entity um:u03 --predicate summary
+python3 -B "$kg" query TowerOfGod/Graph/urek_pov/graph.jsonl --project TowerOfGod --run urek_pov --at 3 --pov urek
 ```
 
-- `scene` gives the Interactive handoff to the narrator. `crossing` records the independent arrival and its approximate timing. `threshold` locates Oscurita just inside the Tower.
-- `oscurita` is one character in both forms. Follow `current_form` to `boy` for the active height and voice. The `monster` node describes his other form. Its presence in the graph records no transformation.
-- The narrator view keeps possible kinship and recognition conditional. No character has a recorded POV claim at 00. An empty result leaves knowledge open. No NPC has been placed or given testimony.
+- **Chronology.** [§2.1](../../Saves/tog_oscrt_save_point_01.md#e1) is `e1`, which follows `crossing`. Each exchange through [§2.15](../../Saves/tog_oscrt_save_point_01.md#e15) has a story `follows` edge and narrator `section_title`. For a moment inside SP01, query `--at 0` and read forward only to that moment.
+- **People.** `oscurita` is one character. Only `boy` has appeared. `monster` is a profile reference. Check `team_oscurita`, `team_urek` and `team_evelyn` for rosters. Use qualified IDs such as `um:urek` and `um:headon` at SP01. If a future pin exposes canon IDs for `sancho` or `berber`, document the identity links and query both histories.
+- **Knowledge.** Read each holder’s evidence and stance. Consult [urek_pov](../../../../TowerOfGod/Graph/urek_pov/README.md) separately with bare IDs at the matching U checkpoint. Urek counted nine teams after Gisli announced ten. The group at the pier did not hear her private briefing. No POV claims or inherited aliases apply at SP00.
 
 ## Urek’s timeline
 
-Use the [opening sheet](../../../../TowerOfGod/Canon/side_story/opening.md) at 00. The [prequel graphs](../../../../TowerOfGod/Graph/urek/README.md) begin at U01. Saving Oscurita’s arrival does not settle whether Urek has already spoken to Headon. The canon view is empty and the effective view contains only local story facts.
-
-When play first establishes a compatible completed checkpoint, put the corresponding `inherits` reference in **that save’s** header. This example applies only once U01 is complete.
-
-```json
-{"as":"um","path":"TowerOfGod/Graph/urek/graph.jsonl","project":"TowerOfGod","run":"urek","at":1}
-```
-
-Use qualified IDs such as `um:urek` and `um:headon` once available. Query [urek_pov](../../../../TowerOfGod/Graph/urek_pov/README.md) separately at the same completed prequel checkpoint. At 00, Urek and Headon have no local character nodes. A lookup for an unavailable ID can fail. Record knowledge about Oscurita only when the story supplies evidence. Keep the story save number independent of the prequel counter.
+[Prequel graphs](../../../../TowerOfGod/Graph/urek/README.md) use a separate counter. SP01 first pins `TowerOfGod/Graph/urek/graph.jsonl` as `um` at **3**. The canon summary `um:u03_summary` records 24 selectors. The local story overrides it in the effective view because [Oscurita was the 25th successful imitator](../../Saves/tog_oscrt_save_point_01.md#e8). Keep the pin at U03 until another compatible checkpoint is complete. The class assignments alone do not complete U04.
 
 ## Verify and extend
 
@@ -47,4 +50,4 @@ python3 -B "$kg" check "$dir/graph.jsonl"
 python3 -B "$kg" update "$dir/graph.jsonl" "$dir"/changes/*.jsonl --dry-run
 ```
 
-Replay should report `new_rows: 0`. For Save Point 01, write `Saves/tog_oscrt_save_point_01.md` as an increment, then prepare `changes/0001.jsonl`. End any superseded handoff or state edges before recording their replacements. Preserve the crossing as history. Follow the [save workflow](../../../../Utilities/KnowledgeGraph/PROMPTS.md#after-each-save) and [graph specification](../../../../Utilities/KnowledgeGraph/SPEC.md). Check both snapshots and update the index and coverage together.
+Replay should report `new_rows: 0`. Write **SP02** in `Saves/tog_oscrt_save_point_02.md` before preparing `changes/0002.jsonl`. The next new exchange is §2.16 (`e16` following `e15`). Carry forward the pin by omitting an unchanged reference. End superseded local claims, preserve earlier events and compare both snapshots. Follow the [save workflow](../../../../Utilities/KnowledgeGraph/PROMPTS.md#after-each-save) and [graph specification](../../../../Utilities/KnowledgeGraph/SPEC.md).

@@ -1,0 +1,240 @@
+{"type":"save","v":1,"project":"TOG - Oscurita","run":"OSCRT-67C98A15","save":1,"path":"Projects/TOG - Oscurita/Saves/tog_oscrt_save_point_01.md","lines":[1,9],"inherits":[{"project":"TowerOfGod","run":"urek","at":3,"path":"TowerOfGod/Graph/urek/graph.jsonl","as":"um"}]}
+{"type":"node","id":"e1","kind":"event","name":"A punch and a question about Phantaminum","lines":[29,71]}
+{"type":"edge","id":"s01_e1_follows","layer":"story","subject":"e1","predicate":"follows","object":"crossing","lines":[29,29]}
+{"type":"edge","id":"s01_e1_title","layer":"narrator","subject":"e1","predicate":"section_title","value":"A punch and a question about Phantaminum","lines":[29,29]}
+{"type":"node","id":"e2","kind":"event","name":"Urek asks why Oscurita came","lines":[76,110]}
+{"type":"edge","id":"s01_e2_follows","layer":"story","subject":"e2","predicate":"follows","object":"e1","lines":[76,76]}
+{"type":"edge","id":"s01_e2_title","layer":"narrator","subject":"e2","predicate":"section_title","value":"Urek asks why Oscurita came","lines":[76,76]}
+{"type":"node","id":"e3","kind":"event","name":"The rabbit’s pitch and the smell of Light","lines":[115,160]}
+{"type":"edge","id":"s01_e3_follows","layer":"story","subject":"e3","predicate":"follows","object":"e2","lines":[115,115]}
+{"type":"edge","id":"s01_e3_title","layer":"narrator","subject":"e3","predicate":"section_title","value":"The rabbit’s pitch and the smell of Light","lines":[115,115]}
+{"type":"node","id":"e4","kind":"event","name":"Rahab ends the first test","lines":[165,289]}
+{"type":"edge","id":"s01_e4_follows","layer":"story","subject":"e4","predicate":"follows","object":"e3","lines":[165,165]}
+{"type":"edge","id":"s01_e4_title","layer":"narrator","subject":"e4","predicate":"section_title","value":"Rahab ends the first test","lines":[165,165]}
+{"type":"node","id":"e5","kind":"event","name":"A pufferfish within earshot","lines":[294,344]}
+{"type":"edge","id":"s01_e5_follows","layer":"story","subject":"e5","predicate":"follows","object":"e4","lines":[294,294]}
+{"type":"edge","id":"s01_e5_title","layer":"narrator","subject":"e5","predicate":"section_title","value":"A pufferfish within earshot","lines":[294,294]}
+{"type":"node","id":"e6","kind":"event","name":"Names and the transfer to Gisli’s test","lines":[349,406]}
+{"type":"edge","id":"s01_e6_follows","layer":"story","subject":"e6","predicate":"follows","object":"e5","lines":[349,349]}
+{"type":"edge","id":"s01_e6_title","layer":"narrator","subject":"e6","predicate":"section_title","value":"Names and the transfer to Gisli’s test","lines":[349,349]}
+{"type":"node","id":"e7","kind":"event","name":"A question about eating the Goat","lines":[411,447]}
+{"type":"edge","id":"s01_e7_follows","layer":"story","subject":"e7","predicate":"follows","object":"e6","lines":[411,411]}
+{"type":"edge","id":"s01_e7_title","layer":"narrator","subject":"e7","predicate":"section_title","value":"A question about eating the Goat","lines":[411,411]}
+{"type":"node","id":"e8","kind":"event","name":"The twenty-fifth winner","lines":[452,542]}
+{"type":"edge","id":"s01_e8_follows","layer":"story","subject":"e8","predicate":"follows","object":"e7","lines":[452,452]}
+{"type":"edge","id":"s01_e8_title","layer":"narrator","subject":"e8","predicate":"section_title","value":"The twenty-fifth winner","lines":[452,452]}
+{"type":"node","id":"e9","kind":"event","name":"Evelyn makes the first pick","lines":[547,586]}
+{"type":"edge","id":"s01_e9_follows","layer":"story","subject":"e9","predicate":"follows","object":"e8","lines":[547,547]}
+{"type":"edge","id":"s01_e9_title","layer":"narrator","subject":"e9","predicate":"section_title","value":"Evelyn makes the first pick","lines":[547,547]}
+{"type":"node","id":"e10","kind":"event","name":"Kiri Tal and Daro Venn join Oscurita","lines":[591,753]}
+{"type":"edge","id":"s01_e10_follows","layer":"story","subject":"e10","predicate":"follows","object":"e9","lines":[591,591]}
+{"type":"edge","id":"s01_e10_title","layer":"narrator","subject":"e10","predicate":"section_title","value":"Kiri Tal and Daro Venn join Oscurita","lines":[591,591]}
+{"type":"node","id":"e11","kind":"event","name":"Two teams trade boasts","lines":[758,830]}
+{"type":"edge","id":"s01_e11_follows","layer":"story","subject":"e11","predicate":"follows","object":"e10","lines":[758,758]}
+{"type":"edge","id":"s01_e11_title","layer":"narrator","subject":"e11","predicate":"section_title","value":"Two teams trade boasts","lines":[758,758]}
+{"type":"node","id":"e12","kind":"event","name":"Thirty announced, twenty-seven at the pier","lines":[835,926]}
+{"type":"edge","id":"s01_e12_follows","layer":"story","subject":"e12","predicate":"follows","object":"e11","lines":[835,835]}
+{"type":"edge","id":"s01_e12_title","layer":"narrator","subject":"e12","predicate":"section_title","value":"Thirty announced, twenty-seven at the pier","lines":[835,835]}
+{"type":"node","id":"e13","kind":"event","name":"Gisli sidesteps the question","lines":[931,989]}
+{"type":"edge","id":"s01_e13_follows","layer":"story","subject":"e13","predicate":"follows","object":"e12","lines":[931,931]}
+{"type":"edge","id":"s01_e13_title","layer":"narrator","subject":"e13","predicate":"section_title","value":"Gisli sidesteps the question","lines":[931,931]}
+{"type":"node","id":"e14","kind":"event","name":"Natural enemies board the ship","lines":[994,1079]}
+{"type":"edge","id":"s01_e14_follows","layer":"story","subject":"e14","predicate":"follows","object":"e13","lines":[994,994]}
+{"type":"edge","id":"s01_e14_title","layer":"narrator","subject":"e14","predicate":"section_title","value":"Natural enemies board the ship","lines":[994,994]}
+{"type":"node","id":"e15","kind":"event","name":"Fisherman assignments","lines":[1084,1165]}
+{"type":"edge","id":"s01_e15_follows","layer":"story","subject":"e15","predicate":"follows","object":"e14","lines":[1084,1084]}
+{"type":"edge","id":"s01_e15_title","layer":"narrator","subject":"e15","predicate":"section_title","value":"Fisherman assignments","lines":[1084,1084]}
+{"type":"node","id":"field","kind":"place","name":"Rocky first test field","lines":[187,213]}
+{"type":"node","id":"arena","kind":"place","name":"Flip or Flop venue","lines":[376,406]}
+{"type":"node","id":"pier","kind":"place","name":"Flying cruise ship pier","lines":[868,874]}
+{"type":"node","id":"lobby","kind":"place","name":"Flying cruise ship lobby","lines":[1043,1065]}
+{"type":"node","id":"goat","kind":"creature","name":"Mr. Goat","lines":[476,488],"aliases":["Goat"]}
+{"type":"node","id":"kiri","kind":"character","name":"Kiri Tal","lines":[639,645],"aliases":["Kiri"]}
+{"type":"node","id":"daro","kind":"character","name":"Daro Venn","lines":[683,689],"aliases":["Daro"]}
+{"type":"node","id":"sancho","kind":"character","name":"Sancho","lines":[727,727]}
+{"type":"node","id":"berber","kind":"character","name":"Po Bidau Berber","lines":[1125,1125],"aliases":["Berber"]}
+{"type":"node","id":"team_oscurita","kind":"group","name":"Oscurita, Kiri Tal and Daro Venn","lines":[1183,1184]}
+{"type":"node","id":"team_urek","kind":"group","name":"Urek Mazino, Rohan and Neo","lines":[727,727]}
+{"type":"node","id":"team_evelyn","kind":"group","name":"Evelyn, Rue and Sancho","lines":[727,727]}
+{"type":"end","target":"s00_location","reason":"changed","lines":[1174,1174]}
+{"type":"end","target":"s00_place","reason":"changed","lines":[1174,1174]}
+{"type":"end","target":"s00_clock","reason":"changed","lines":[15,15]}
+{"type":"end","target":"s00_last","reason":"changed","lines":[41,41]}
+{"type":"end","target":"s00_turn","reason":"resolved","lines":[34,34]}
+{"type":"end","target":"s00_pending","reason":"changed","lines":[19,19]}
+{"type":"end","target":"s00_cast","reason":"changed","lines":[17,17]}
+{"type":"end","target":"s00_era","reason":"changed","lines":[1185,1185]}
+{"type":"end","target":"s00_scope","reason":"changed","lines":[21,21]}
+{"type":"end","target":"s00_terms","reason":"changed","lines":[1175,1176]}
+{"type":"end","target":"s00_recognition","reason":"resolved","lines":[59,69]}
+{"type":"edge","id":"s01_e1_place","layer":"story","subject":"e1","predicate":"occurred_at","object":"field","lines":[34,71]}
+{"type":"edge","id":"s01_e2_place","layer":"story","subject":"e2","predicate":"occurred_at","object":"field","lines":[81,110]}
+{"type":"edge","id":"s01_e3_place","layer":"story","subject":"e3","predicate":"occurred_at","object":"field","lines":[120,160]}
+{"type":"edge","id":"s01_e4_place","layer":"story","subject":"e4","predicate":"occurred_at","object":"field","lines":[170,289]}
+{"type":"edge","id":"s01_e5_place","layer":"story","subject":"e5","predicate":"occurred_at","object":"field","lines":[299,344]}
+{"type":"edge","id":"s01_e6_to","layer":"story","subject":"e6","predicate":"destination","object":"arena","lines":[370,402]}
+{"type":"edge","id":"s01_e7_place","layer":"story","subject":"e7","predicate":"occurred_at","object":"arena","lines":[416,447]}
+{"type":"edge","id":"s01_e8_place","layer":"story","subject":"e8","predicate":"occurred_at","object":"arena","lines":[457,542]}
+{"type":"edge","id":"s01_e9_place","layer":"story","subject":"e9","predicate":"occurred_at","object":"arena","lines":[552,586]}
+{"type":"edge","id":"s01_e10_place","layer":"story","subject":"e10","predicate":"occurred_at","object":"arena","lines":[596,753]}
+{"type":"edge","id":"s01_e11_place","layer":"story","subject":"e11","predicate":"occurred_at","object":"arena","lines":[763,830]}
+{"type":"edge","id":"s01_e12_to","layer":"story","subject":"e12","predicate":"destination","object":"pier","lines":[862,874]}
+{"type":"edge","id":"s01_e13_place","layer":"story","subject":"e13","predicate":"occurred_at","object":"pier","lines":[936,989]}
+{"type":"edge","id":"s01_e14_to","layer":"story","subject":"e14","predicate":"destination","object":"lobby","lines":[1043,1059]}
+{"type":"edge","id":"s01_e15_place","layer":"story","subject":"e15","predicate":"occurred_at","object":"lobby","lines":[1089,1165]}
+{"type":"edge","id":"s01_contact","layer":"story","subject":"oscurita","predicate":"punched","object":"um:urek","lines":[34,55]}
+{"type":"edge","id":"s01_palm","layer":"story","subject":"um:urek","predicate":"impact","value":"Caught the punch in his palm, slid several metres and cracked the ground at his heel. His palm reddened and hurt.","lines":[41,55]}
+{"type":"edge","id":"s01_greeting","layer":"story","subject":"oscurita","predicate":"described_greeting","value":"Called the punch a greeting.","lines":[132,132]}
+{"type":"edge","id":"s01_forms","layer":"story","subject":"oscurita","predicate":"seen_as","object":"boy","lines":[1174,1174]}
+{"type":"edge","id":"s01_condition","layer":"narrator","subject":"oscurita","predicate":"observed_limits","value":"Only the first form appeared. No injury to Oscurita, named technique, stated cost or change of form was shown.","lines":[1174,1174]}
+{"type":"edge","id":"s01_language","layer":"story","subject":"oscurita","predicate":"conversed_with","object":"um:urek","lines":[1175,1175]}
+{"type":"edge","id":"s01_quarry","layer":"story","subject":"um:urek","predicate":"seeks","object":"um:phantaminum","lines":[65,65]}
+{"type":"edge","id":"s01_origin_question","layer":"story","subject":"um:urek","predicate":"asked_about","value":"Asked Oscurita if he came from the same Darkness as Phantaminum and where Phantaminum went.","lines":[65,71]}
+{"type":"edge","id":"s01_no_location","layer":"story","subject":"oscurita","predicate":"answered","value":"Gave Urek no location for Phantaminum.","lines":[81,90]}
+{"type":"edge","id":"s01_rabbit","layer":"story","subject":"oscurita","predicate":"reported_source","object":"um:headon","lines":[1176,1176]}
+{"type":"edge","id":"s01_motive","layer":"story","subject":"oscurita","predicate":"stated_motive","value":"Was bored and heard from the rabbit that everything could be found at the top.","lines":[120,138]}
+{"type":"edge","id":"s01_light","layer":"story","subject":"oscurita","predicate":"addressed_as_light","object":"um:urek","lines":[144,160]}
+{"type":"edge","id":"s01_first_limits","layer":"narrator","subject":"oscurita","predicate":"disclosure_limits","value":"Urek voiced his suspicion. No confirmation of origin, kinship, acquaintance with Phantaminum or knowledge of the other form. No other listener to this exchange is established.","lines":[1174,1175]}
+{"type":"edge","id":"s01_route","layer":"narrator","subject":"crossing","predicate":"unresolved","value":"The rabbit is Headon by player direction. Details of the crossing, order of arrival, route and translation mechanism remain open.","lines":[1176,1176]}
+{"type":"edge","id":"s01_osc_quarry","layer":"pov","subject":"um:urek","predicate":"reported_pursuit","value":"Urek says he followed Phantaminum here.","lines":[63,71],"holder":"oscurita","stance":"knows","basis":"Urek told him directly in a language they both use."}
+{"type":"edge","id":"s01_osc_question","layer":"pov","subject":"um:urek","predicate":"origin_question","value":"Urek asked whether Oscurita came from the same Darkness as Phantaminum.","lines":[69,69],"holder":"oscurita","stance":"knows","basis":"Urek asked him directly."}
+{"type":"edge","id":"s01_osc_light","layer":"pov","subject":"um:urek","predicate":"identification","value":"Identifies Urek with Light and calls him a natural enemy.","lines":[120,146],"holder":"oscurita","stance":"believes","basis":"Oscurita addressed him as Light and described their opposition."}
+{"type":"edge","id":"s01_osc_rabbit","layer":"pov","subject":"um:headon","predicate":"summit_claim","value":"The rabbit advertised everything at the summit.","lines":[122,122],"holder":"oscurita","stance":"knows","basis":"Oscurita reported what the rabbit said. The player identified the speaker."}
+{"type":"edge","id":"s01_urek_dark","layer":"pov","subject":"oscurita","predicate":"origin","value":"May have been born from the same Darkness as Phantaminum.","lines":[59,69],"holder":"um:urek","stance":"suspects","basis":"Private recognition followed by a direct question, without confirmation."}
+{"type":"edge","id":"s01_urek_connection","layer":"pov","subject":"oscurita","predicate":"acquaintance","value":"Oscurita might know Phantaminum.","lines":[102,102],"holder":"um:urek","stance":"suspects","basis":"Urek explained why he asked."}
+{"type":"edge","id":"s01_urek_no_lead","layer":"pov","subject":"oscurita","predicate":"answer","value":"Oscurita offered no lead on Phantaminum.","lines":[88,102],"holder":"um:urek","stance":"knows","basis":"He heard the reply."}
+{"type":"edge","id":"s01_urek_force","layer":"pov","subject":"oscurita","predicate":"punch","value":"His punch hurt and pushed Urek back.","lines":[41,55],"holder":"um:urek","stance":"knows","basis":"He caught the blow himself."}
+{"type":"edge","id":"s01_urek_greeting","layer":"pov","subject":"oscurita","predicate":"greeting","value":"Oscurita called the punch a greeting.","lines":[132,134],"holder":"um:urek","stance":"knows","basis":"Direct answer."}
+{"type":"edge","id":"s01_urek_goal","layer":"pov","subject":"oscurita","predicate":"stated_motive","value":"He said he was bored and a rabbit had advertised everything at the top.","lines":[138,142],"holder":"um:urek","stance":"knows","basis":"He heard the explanation and reflected on the claim."}
+{"type":"edge","id":"s01_urek_light","layer":"pov","subject":"oscurita","predicate":"teasing","value":"Oscurita called him Light, pinched his nose and admitted teasing him.","lines":[144,183],"holder":"um:urek","stance":"knows","basis":"He asked about the gesture and got a reply."}
+{"type":"edge","id":"s01_sleep","layer":"story","subject":"um:urek","predicate":"reported_attack","value":"Said others tried to kill him in his sleep. Rue backed him up.","lines":[193,201]}
+{"type":"edge","id":"s01_challenge","layer":"story","subject":"um:urek","predicate":"challenged","object":"um:danjon","lines":[219,239]}
+{"type":"edge","id":"s01_wrist","layer":"story","subject":"um:urek","predicate":"removed_hand_of","object":"um:danjon","lines":[237,247]}
+{"type":"edge","id":"s01_intervention","layer":"story","subject":"um:rahab","predicate":"intervened_with","object":"um:danjon","lines":[259,275]}
+{"type":"edge","id":"s01_test1","layer":"story","subject":"e4","predicate":"result","value":"Rahab stopped the first test at 200 remaining. The final elimination was not shown.","lines":[1177,1177]}
+{"type":"edge","id":"s01_joke","layer":"story","subject":"e5","predicate":"exchange","value":"Oscurita likened Rahab to a pufferfish. Rahab heard that and Urek’s whisper.","lines":[306,328]}
+{"type":"edge","id":"s01_name","layer":"story","subject":"oscurita","predicate":"gave_full_name_to","object":"um:rahab","lines":[344,364]}
+{"type":"edge","id":"s01_memory","layer":"story","subject":"um:rahab","predicate":"stated_intent","value":"Said he would remember Oscurita’s name.","lines":[362,368]}
+{"type":"edge","id":"s01_transfer","layer":"story","subject":"e6","predicate":"result","value":"Rahab ordered the transfer. All 200 reached the next venue.","lines":[370,382]}
+{"type":"edge","id":"s01_introduced","layer":"story","subject":"um:urek","predicate":"introduced_self_to","object":"oscurita","lines":[384,390]}
+{"type":"edge","id":"s01_osc_sleep","layer":"pov","subject":"um:urek","predicate":"attack_report","value":"Urek said he was attacked while sleeping and Rue corroborated it.","lines":[193,201],"holder":"oscurita","stance":"knows","basis":"He heard both responses to his accusation."}
+{"type":"edge","id":"s01_rue_attack","layer":"pov","subject":"um:urek","predicate":"attack_report","value":"Rue vouched for Urek’s account of an attack while he slept.","lines":[199,201],"holder":"um:rue","stance":"knows","basis":"His own public corroboration. No further basis was specified."}
+{"type":"edge","id":"s01_evelyn_impact","layer":"pov","subject":"oscurita","predicate":"force","value":"Attributed Urek’s slide to one punch from Oscurita.","lines":[203,207],"holder":"um:evelyn","stance":"knows","basis":"She looked at the fist and skid marks and privately connected them."}
+{"type":"edge","id":"s01_evelyn_hears","layer":"pov","subject":"oscurita","predicate":"audibility","value":"The mock whisper about bullying children was audible.","lines":[189,209],"holder":"um:evelyn","stance":"knows","basis":"She said she could hear the pair."}
+{"type":"edge","id":"s01_princess_notice","layer":"pov","subject":"um:urek","predicate":"detection","value":"Urek noticed the hidden examiner.","lines":[219,235],"holder":"um:princess","stance":"knows","basis":"She reacted to him addressing the watcher."}
+{"type":"edge","id":"s01_danjon_grip","layer":"pov","subject":"um:urek","predicate":"grip","value":"Urek could remove his hand against resistance.","lines":[239,249],"holder":"um:danjon","stance":"knows","basis":"He felt Urek lift his wrist."}
+{"type":"edge","id":"s01_danjon_stop","layer":"pov","subject":"um:rahab","predicate":"intervention","value":"His superior ordered him to stop and end the test.","lines":[259,275],"holder":"um:danjon","stance":"knows","basis":"Danjon received the order in the field."}
+{"type":"edge","id":"s01_rahab_marks","layer":"pov","subject":"oscurita","predicate":"attention","value":"Saw the boy beside Urek and the cracked ground near Urek’s feet.","lines":[285,289],"holder":"um:rahab","stance":"knows","basis":"Rahab looked between the two. This does not establish that he saw the strike."}
+{"type":"edge","id":"s01_rahab_heard","layer":"pov","subject":"oscurita","predicate":"pufferfish","value":"Heard the pufferfish remark and Urek’s quieter follow-up.","lines":[306,328],"holder":"um:rahab","stance":"knows","basis":"He answered and distinguished their volumes."}
+{"type":"edge","id":"s01_rahab_name","layer":"pov","subject":"oscurita","predicate":"name","value":"Aecheonsa Neroma Oscurita","lines":[362,368],"holder":"um:rahab","stance":"knows","basis":"He asked and repeated the full name."}
+{"type":"edge","id":"s01_urek_name","layer":"pov","subject":"oscurita","predicate":"name","value":"Oscurita","lines":[362,390],"holder":"um:urek","stance":"knows","basis":"He used the first name after the exchange with Rahab."}
+{"type":"edge","id":"s01_osc_name","layer":"pov","subject":"um:urek","predicate":"name","value":"Urek Mazino","lines":[384,390],"holder":"oscurita","stance":"knows","basis":"Urek introduced himself after transfer."}
+{"type":"edge","id":"s01_game","layer":"story","subject":"e8","predicate":"examiner","object":"um:gisli","lines":[474,484]}
+{"type":"edge","id":"s01_demo","layer":"story","subject":"e8","predicate":"demonstrator","object":"goat","lines":[480,494]}
+{"type":"edge","id":"s01_selection","layer":"story","subject":"oscurita","predicate":"flip_or_flop","value":"Copied the full sequence and earned the 25th right to choose an opponent.","lines":[508,534]}
+{"type":"edge","id":"s01_change","layer":"story","subject":"e8","predicate":"diverges_from","object":"um:u03","lines":[458,458]}
+{"type":"edge","id":"s01_count","layer":"story","subject":"um:u03","predicate":"summary","value":"Oscurita is the 25th selector among 200. Kiri and Daro join him. Urek, Rohan and Neo stay together, as do Evelyn, Rue and Sancho. Ten trios announced, nine seen.","lines":[1182,1189],"overrides":"um:u03_summary"}
+{"type":"edge","id":"s01_eligible","layer":"story","subject":"e8","predicate":"remaining_pool","value":"175 candidates eligible for selection.","lines":[522,534]}
+{"type":"edge","id":"s01_nominates","layer":"story","subject":"e9","predicate":"first_challenger","object":"um:evelyn","lines":[578,586]}
+{"type":"edge","id":"s01_refuses","layer":"story","subject":"oscurita","predicate":"declined_team_with","object":"um:urek","lines":[607,615]}
+{"type":"edge","id":"s01_eliminations","layer":"story","subject":"e10","predicate":"outcome","value":"The Goat swallowed Evelyn’s first opponent and several beaten by Oscurita. Their subsequent fates are open.","lines":[1182,1182]}
+{"type":"edge","id":"s01_first_loss","layer":"story","subject":"oscurita","predicate":"deliberately_lost_to","object":"kiri","lines":[639,673]}
+{"type":"edge","id":"s01_second_loss","layer":"story","subject":"oscurita","predicate":"deliberately_lost_to","object":"daro","lines":[683,707]}
+{"type":"edge","id":"s01_partner","layer":"story","subject":"kiri","predicate":"joined","object":"oscurita","lines":[649,677]}
+{"type":"edge","id":"s01_third","layer":"story","subject":"daro","predicate":"joined","object":"team_oscurita","lines":[683,725]}
+{"type":"edge","id":"s01_warning","layer":"story","subject":"oscurita","predicate":"intimidated_by_look","value":"Both winners received a threatening look before choosing to join. The threat was never spoken.","lines":[1183,1183]}
+{"type":"edge","id":"s01_creation","layer":"narrator","subject":"e10","predicate":"player_direction","value":"Two new teammates were authorized to preserve established teams.","lines":[596,596]}
+{"type":"edge","id":"s01_kiri_appearance","layer":"story","subject":"kiri","predicate":"appearance","value":"Chin-length black-violet bob, amber eyes, dark grey jacket.","lines":[639,643]}
+{"type":"edge","id":"s01_kiri_kit","layer":"story","subject":"kiri","predicate":"carries","value":"Small wire spools at both sides of her waist.","lines":[639,643]}
+{"type":"edge","id":"s01_daro_appearance","layer":"story","subject":"daro","predicate":"appearance","value":"Nearly two metres tall, brown skin, wavy copper hair and small fangs.","lines":[685,687]}
+{"type":"edge","id":"s01_daro_kit","layer":"story","subject":"daro","predicate":"carries","value":"Three short harpoon-tipped spears on his back.","lines":[685,687]}
+{"type":"edge","id":"s01_team_oscurita","layer":"story","subject":"oscurita","predicate":"member_of","object":"team_oscurita","lines":[1183,1184]}
+{"type":"edge","id":"s01_team_kiri","layer":"story","subject":"kiri","predicate":"member_of","object":"team_oscurita","lines":[1183,1184]}
+{"type":"edge","id":"s01_team_daro","layer":"story","subject":"daro","predicate":"member_of","object":"team_oscurita","lines":[1183,1184]}
+{"type":"edge","id":"s01_team_urek","layer":"story","subject":"um:urek","predicate":"member_of","object":"team_urek","lines":[727,727]}
+{"type":"edge","id":"s01_team_rohan","layer":"story","subject":"um:rohan","predicate":"member_of","object":"team_urek","lines":[727,727]}
+{"type":"edge","id":"s01_team_neo","layer":"story","subject":"um:neo","predicate":"member_of","object":"team_urek","lines":[727,727]}
+{"type":"edge","id":"s01_team_evelyn","layer":"story","subject":"um:evelyn","predicate":"member_of","object":"team_evelyn","lines":[727,727]}
+{"type":"edge","id":"s01_team_rue","layer":"story","subject":"um:rue","predicate":"member_of","object":"team_evelyn","lines":[727,727]}
+{"type":"edge","id":"s01_team_sancho","layer":"story","subject":"sancho","predicate":"member_of","object":"team_evelyn","lines":[727,727]}
+{"type":"edge","id":"s01_choice","layer":"story","subject":"oscurita","predicate":"recruitment","value":"Admitted choosing his teammates at random.","lines":[774,784]}
+{"type":"edge","id":"s01_chant","layer":"story","subject":"team_oscurita","predicate":"boast","value":"Daro and Kiri backed Oscurita’s claim to have the stronger team. Urek objected that the two wins were at a hand game.","lines":[788,818]}
+{"type":"edge","id":"s01_nickname","layer":"story","subject":"oscurita","predicate":"nickname_for_urek","value":"Squid-Butt","lines":[1011,1025]}
+{"type":"edge","id":"s01_approval","layer":"story","subject":"oscurita","predicate":"praised","object":"team_oscurita","lines":[850,858]}
+{"type":"edge","id":"s01_osc_eval","layer":"pov","subject":"team_oscurita","predicate":"capabilities","value":"Wondered what the two random picks could do.","lines":[741,743],"holder":"oscurita","stance":"thought","basis":"Player-supplied private thought."}
+{"type":"edge","id":"s01_osc_losses","layer":"pov","subject":"e10","predicate":"intent","value":"Deliberately lost to both eventual teammates.","lines":[596,598],"holder":"oscurita","stance":"knows","basis":"His player specified both losses and the pressure before each choice."}
+{"type":"edge","id":"s01_osc_partners","layer":"pov","subject":"team_oscurita","predicate":"members","value":"Kiri Tal and Daro Venn joined him.","lines":[725,753],"holder":"oscurita","stance":"knows","basis":"They introduced themselves after choosing him."}
+{"type":"edge","id":"s01_kiri_throw","layer":"pov","subject":"oscurita","predicate":"first_loss","value":"He may have lost to Kiri on purpose.","lines":[649,679],"holder":"kiri","stance":"suspects","basis":"She noticed the wrong move and privately questioned it."}
+{"type":"edge","id":"s01_daro_win","layer":"pov","subject":"oscurita","predicate":"hand_game","value":"Daro celebrated beating Oscurita.","lines":[693,697],"holder":"daro","stance":"knows","basis":"His own match and immediate reaction."}
+{"type":"edge","id":"s01_kiri_pressure","layer":"pov","subject":"oscurita","predicate":"stare","value":"Both recruits received the same intimidating look.","lines":[703,721],"holder":"kiri","stance":"knows","basis":"They compared their experiences after Daro joined."}
+{"type":"edge","id":"s01_kiri_pick","layer":"pov","subject":"oscurita","predicate":"selection","value":"He said he picked them at random.","lines":[774,784],"holder":"kiri","stance":"knows","basis":"Both reacted to his answer to Kiri."}
+{"type":"edge","id":"s01_kiri_first_day","layer":"pov","subject":"um:urek","predicate":"first_meeting","value":"Urek said they met today and Oscurita punched him before giving his name.","lines":[1019,1031],"holder":"kiri","stance":"knows","basis":"Urek addressed both of them and showed his palm."}
+{"type":"edge","id":"s01_kiri_doubts","layer":"pov","subject":"oscurita","predicate":"rivalry","value":"Doubts whether Oscurita and Urek are actually enemies.","lines":[1011,1035],"holder":"kiri","stance":"suspects","basis":"Heard both men and discussed their familiarity."}
+{"type":"edge","id":"s01_daro_pressure","layer":"pov","subject":"oscurita","predicate":"stare","value":"Both recruits received the same intimidating look.","lines":[703,721],"holder":"daro","stance":"knows","basis":"They compared their experiences after Daro joined."}
+{"type":"edge","id":"s01_daro_pick","layer":"pov","subject":"oscurita","predicate":"selection","value":"He said he picked them at random.","lines":[774,784],"holder":"daro","stance":"knows","basis":"Both reacted to his answer to Kiri."}
+{"type":"edge","id":"s01_daro_first_day","layer":"pov","subject":"um:urek","predicate":"first_meeting","value":"Urek said they met today and Oscurita punched him before giving his name.","lines":[1019,1031],"holder":"daro","stance":"knows","basis":"Urek addressed both of them and showed his palm."}
+{"type":"edge","id":"s01_daro_doubts","layer":"pov","subject":"oscurita","predicate":"rivalry","value":"Doubts whether Oscurita and Urek are actually enemies.","lines":[1011,1035],"holder":"daro","stance":"suspects","basis":"Heard both men and discussed their familiarity."}
+{"type":"edge","id":"s01_kiri_punch","layer":"pov","subject":"oscurita","predicate":"boast","value":"Says Oscurita sent Urek flying and both teammates beat Oscurita.","lines":[812,812],"holder":"kiri","stance":"knows","basis":"Her shouted comparison. The source of her knowledge of the punch is unspecified."}
+{"type":"edge","id":"s01_daro_punch","layer":"pov","subject":"um:urek","predicate":"identity","value":"Took Urek to be the one punched earlier.","lines":[731,739],"holder":"daro","stance":"suspects","basis":"Asked for identification when Urek called across the field."}
+{"type":"edge","id":"s01_urek_declined","layer":"pov","subject":"oscurita","predicate":"refusal","value":"Oscurita refused to team with him and called him smelly.","lines":[607,615],"holder":"um:urek","stance":"knows","basis":"He answered the refusal directly."}
+{"type":"edge","id":"s01_urek_boast","layer":"pov","subject":"team_oscurita","predicate":"hand_game","value":"Kiri claimed two wins over Oscurita. Urek pointed out they were at a hand game.","lines":[812,818],"holder":"um:urek","stance":"knows","basis":"He answered her shout."}
+{"type":"edge","id":"s01_rohan_joke","layer":"pov","subject":"oscurita","predicate":"nickname","value":"Heard Oscurita call Urek Squid-Butt.","lines":[786,792],"holder":"um:rohan","stance":"knows","basis":"Rohan laughed beside Urek as the teams traded shouts."}
+{"type":"edge","id":"s01_neo_boast","layer":"pov","subject":"kiri","predicate":"boast","value":"Kiri used both game wins to claim superiority.","lines":[812,822],"holder":"um:neo","stance":"knows","basis":"He replied to the comparison."}
+{"type":"edge","id":"s01_neo_rivalry","layer":"pov","subject":"oscurita","predicate":"rivalry","value":"Noticed the phrase natural enemies.","lines":[1037,1039],"holder":"um:neo","stance":"knows","basis":"He repeated it after the exchange on the bridge."}
+{"type":"edge","id":"s01_urek_address","layer":"pov","subject":"oscurita","predicate":"nickname","value":"Oscurita calls him Squid-Butt.","lines":[1013,1025],"holder":"um:urek","stance":"knows","basis":"Urek objected and repeated his own name."}
+{"type":"edge","id":"s01_headcount","layer":"story","subject":"um:gisli","predicate":"announced_result","value":"Ten teams of three, 30 qualifiers.","lines":[864,864]}
+{"type":"edge","id":"s01_observed","layer":"story","subject":"e12","predicate":"present","value":"Nine visible teams, 27 people at the pier.","lines":[890,914]}
+{"type":"edge","id":"s01_asked","layer":"story","subject":"um:urek","predicate":"asked_about_tenth_team","object":"um:gisli","lines":[945,969]}
+{"type":"edge","id":"s01_deferral","layer":"story","subject":"um:gisli","predicate":"answer","value":"Did not identify the remaining three or say where they were.","lines":[955,973]}
+{"type":"edge","id":"s01_rivalry","layer":"story","subject":"oscurita","predicate":"called_natural_enemy","object":"um:urek","lines":[1011,1019]}
+{"type":"edge","id":"s01_met_today","layer":"story","subject":"um:urek","predicate":"reported_first_meeting","value":"Said he and Oscurita first met today, with the punch before introductions.","lines":[1019,1025]}
+{"type":"edge","id":"s01_boarded","layer":"story","subject":"e14","predicate":"count","value":"27 gathered in the lobby after boarding.","lines":[1043,1059]}
+{"type":"edge","id":"s01_urek_count","layer":"pov","subject":"e12","predicate":"count","value":"Counted nine teams against ten announced.","lines":[890,902],"holder":"um:urek","stance":"knows","basis":"He counted repeatedly and asked about the tenth team."}
+{"type":"edge","id":"s01_rohan_count","layer":"pov","subject":"e12","predicate":"count","value":"Urek queried the announced ten teams.","lines":[896,906],"holder":"um:rohan","stance":"knows","basis":"Rohan answered and started recounting."}
+{"type":"edge","id":"s01_neo_count","layer":"pov","subject":"e12","predicate":"count","value":"Counted 27 people.","lines":[908,910],"holder":"um:neo","stance":"knows","basis":"He looked at the boarding group and reported the count."}
+{"type":"edge","id":"s01_kiri_count","layer":"pov","subject":"e12","predicate":"count","value":"Noticed three missing.","lines":[912,914],"holder":"kiri","stance":"knows","basis":"She stopped at the pier and noted the discrepancy."}
+{"type":"edge","id":"s01_osc_count","layer":"pov","subject":"e12","predicate":"missing_team","value":"Urek was looking for another team.","lines":[918,945],"holder":"oscurita","stance":"knows","basis":"Urek asked him. Oscurita suggested asking the examiner."}
+{"type":"edge","id":"s01_gisli_count","layer":"pov","subject":"um:urek","predicate":"count","value":"Urek challenged the gap between 30 announced and 27 present.","lines":[955,963],"holder":"um:gisli","stance":"knows","basis":"Gisli answered his question."}
+{"type":"edge","id":"s01_urek_reply","layer":"pov","subject":"um:gisli","predicate":"answer","value":"Gisli did not tell him where the tenth team was.","lines":[963,977],"holder":"um:urek","stance":"knows","basis":"He asked and she declined to specify."}
+{"type":"edge","id":"s01_neo_count_reason","layer":"pov","subject":"um:gisli","predicate":"count","value":"Regards the discrepancy as intentional.","lines":[963,981],"holder":"um:neo","stance":"believes","basis":"He discounted a counting error after Gisli’s reply."}
+{"type":"edge","id":"s01_here_oscurita","layer":"story","subject":"oscurita","predicate":"at","object":"lobby","lines":[15,15]}
+{"type":"edge","id":"s01_here_kiri","layer":"story","subject":"kiri","predicate":"at","object":"lobby","lines":[17,17]}
+{"type":"edge","id":"s01_here_daro","layer":"story","subject":"daro","predicate":"at","object":"lobby","lines":[17,17]}
+{"type":"edge","id":"s01_here_urek","layer":"story","subject":"um:urek","predicate":"at","object":"lobby","lines":[17,17]}
+{"type":"edge","id":"s01_here_neo","layer":"story","subject":"um:neo","predicate":"at","object":"lobby","lines":[17,17]}
+{"type":"edge","id":"s01_here_rohan","layer":"story","subject":"um:rohan","predicate":"at","object":"lobby","lines":[17,17]}
+{"type":"edge","id":"s01_position_oscurita","layer":"story","subject":"oscurita","predicate":"position","value":"Fisherman","lines":[1121,1121]}
+{"type":"edge","id":"s01_position_urek","layer":"story","subject":"um:urek","predicate":"position","value":"Fisherman","lines":[1121,1121]}
+{"type":"edge","id":"s01_position_rohan","layer":"story","subject":"um:rohan","predicate":"position","value":"Spear Bearer","lines":[1122,1122]}
+{"type":"edge","id":"s01_position_rue","layer":"story","subject":"um:rue","predicate":"position","value":"Spear Bearer","lines":[1122,1122]}
+{"type":"edge","id":"s01_position_daro","layer":"story","subject":"daro","predicate":"position","value":"Spear Bearer","lines":[1122,1122]}
+{"type":"edge","id":"s01_position_evelyn","layer":"story","subject":"um:evelyn","predicate":"position","value":"Scout","lines":[1123,1123]}
+{"type":"edge","id":"s01_position_kiri","layer":"story","subject":"kiri","predicate":"position","value":"Scout","lines":[1123,1123]}
+{"type":"edge","id":"s01_position_neo","layer":"story","subject":"um:neo","predicate":"position","value":"Wave Controller","lines":[1124,1124]}
+{"type":"edge","id":"s01_position_berber","layer":"story","subject":"berber","predicate":"position","value":"Light Bearer","lines":[1125,1125]}
+{"type":"edge","id":"s01_instructor_oscurita","layer":"story","subject":"oscurita","predicate":"assigned_instructor","object":"um:danjon","lines":[1190,1190]}
+{"type":"edge","id":"s01_instructor_urek","layer":"story","subject":"um:urek","predicate":"assigned_instructor","object":"um:danjon","lines":[1190,1190]}
+{"type":"edge","id":"s01_literal","layer":"story","subject":"oscurita","predicate":"fisherman_reply","value":"Answered Kiri in terms of fishing. Her follow-up was interrupted.","lines":[1103,1115]}
+{"type":"edge","id":"s01_exchange","layer":"story","subject":"e15","predicate":"addressed_by","object":"um:urek","lines":[1159,1165]}
+{"type":"edge","id":"s01_address","layer":"story","subject":"um:urek","predicate":"last_remark_to","object":"oscurita","lines":[1159,1165]}
+{"type":"edge","id":"s01_osc_class","layer":"pov","subject":"um:urek","predicate":"shared_assignment","value":"Both were assigned Fisherman.","lines":[1093,1095],"holder":"oscurita","stance":"knows","basis":"The player established the joint assignment and glance."}
+{"type":"edge","id":"s01_osc_stop","layer":"pov","subject":"um:urek","predicate":"remark","value":"Urek recalled the clash with Danjon and joked about going fishing.","lines":[1153,1165],"holder":"oscurita","stance":"knows","basis":"Urek approached and spoke directly to him."}
+{"type":"edge","id":"s01_kiri_uncertain","layer":"pov","subject":"oscurita","predicate":"understanding","value":"Unsure if he was joking about fishing.","lines":[1103,1113],"holder":"kiri","stance":"thought","basis":"His reply prompted her interrupted question."}
+{"type":"edge","id":"s01_kiri_class","layer":"pov","subject":"oscurita","predicate":"shared_assignment","value":"Oscurita and Urek are in the same Fisherman class.","lines":[1129,1137],"holder":"kiri","stance":"knows","basis":"She read the list and told Oscurita."}
+{"type":"edge","id":"s01_kiri_post","layer":"pov","subject":"kiri","predicate":"position","value":"Scout","lines":[1123,1131],"holder":"kiri","stance":"knows","basis":"She checked the roster against her expectation."}
+{"type":"edge","id":"s01_daro_post","layer":"pov","subject":"daro","predicate":"position","value":"Spear Bearer","lines":[1122,1127],"holder":"daro","stance":"knows","basis":"He celebrated the displayed assignment."}
+{"type":"edge","id":"s01_urek_instructor","layer":"pov","subject":"um:danjon","predicate":"role","value":"The golden-armed man from the test is their Fisherman instructor.","lines":[1149,1165],"holder":"um:urek","stance":"knows","basis":"He read the display, checked with Neo and approached Oscurita."}
+{"type":"edge","id":"s01_neo_instructor","layer":"pov","subject":"um:danjon","predicate":"role","value":"Danjon is Urek’s instructor and the examiner with the golden arm.","lines":[1147,1157],"holder":"um:neo","stance":"knows","basis":"Neo directed Urek to the name and confirmed the identification."}
+{"type":"edge","id":"s01_urek_look","layer":"pov","subject":"oscurita","predicate":"glance","value":"Oscurita pulled a face at him before he spoke.","lines":[1139,1145],"holder":"um:urek","stance":"knows","basis":"They made eye contact and he objected."}
+{"type":"edge","id":"s01_place","layer":"narrator","subject":"scene","predicate":"at","object":"lobby","lines":[15,15]}
+{"type":"edge","id":"s01_clock","layer":"narrator","subject":"scene","predicate":"clock","value":"Day 0, after boarding on 2F. Time of day and elapsed interval unspecified.","lines":[15,15]}
+{"type":"edge","id":"s01_phase","layer":"narrator","subject":"scene","predicate":"timing","value":"Positions posted in the cruise ship lobby. Training has yet to begin.","lines":[15,15]}
+{"type":"edge","id":"s01_people","layer":"narrator","subject":"scene","predicate":"witnesses","value":"Oscurita, Kiri and Daro with Urek approaching, Rohan and Neo nearby. 27 gathered. Danjon is named on screen.","lines":[17,17]}
+{"type":"edge","id":"s01_last","layer":"narrator","subject":"scene","predicate":"last_action","object":"e15","lines":[1159,1165]}
+{"type":"edge","id":"s01_turn","layer":"narrator","subject":"scene","predicate":"next_turn","value":"Player controls Oscurita. Stay paused until asked to resume.","lines":[15,19]}
+{"type":"edge","id":"s01_pending","layer":"narrator","subject":"scene","predicate":"pending_reply","value":"Urek has just recalled Danjon and joked about fishing. Leave Oscurita’s reaction open.","lines":[19,19]}
+{"type":"edge","id":"s01_interrupted","layer":"narrator","subject":"scene","predicate":"unresolved","value":"Kiri’s question about Fisherman was interrupted. His understanding remains open.","lines":[19,19]}
+{"type":"edge","id":"s01_team_gap","layer":"narrator","subject":"scene","predicate":"unresolved","value":"The boarding group has no answer for the three missing qualifiers. Keep private canon testimony separate.","lines":[1189,1189]}
+{"type":"edge","id":"s01_limits","layer":"narrator","subject":"scene","predicate":"unresolved","value":"No individual ticket handoff, Pocket acquisition, bargain or completed class was shown.","lines":[1190,1190]}
+{"type":"edge","id":"s01_pin","layer":"narrator","subject":"scene","predicate":"canon_cutoff","value":"U03 with 25 selectors in play. Only UM05 lobby assignments of U04 have occurred.","lines":[21,21]}
+{"type":"edge","id":"s01_status","layer":"narrator","subject":"scene","predicate":"play_status","value":"Paused","lines":[15,19]}
